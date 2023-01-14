@@ -1,6 +1,43 @@
-Welcome to the CS7545 wiki!
+# Welcome to the CS7545 wiki!
 
-This is math: $$\sum_{i=1}^\infty \frac 1 {i^2} = \frac{\pi^2}{6}$$
+Here we are going to host lecture content for CS 7545. Students have signed up to scribe various lectures for the course, and they should contribute their notes here.
 
-1. Testing
-1. Testing again 
+Lecture notes should be written in a combination of Markdown, for English writing and explanations, and LaTeX, for mathematical expressions. Markdown is a much simpler formatting language, and should make writing notes much easier. [Here is a good tutorial](https://ashki23.github.io/markdown-latex.html) which gives an overview of how to combine Markdown+LaTeX. 
+
+
+## Lecture content
+
+| Date | Lecture | 
+| :------------: |:-------------: |
+| 1/10/2023   | [Lecture 01](Lecture_01) |
+| 1/12/2023   | [Lecture 02](Lecture_02) |
+| 1/17/2023   | [Lecture 03](Lecture_03) |
+| 1/19/2023   | [Lecture 04](Lecture_04) |
+| 1/24/2023   | [Lecture 05](Lecture_05) |
+| 1/26/2023   | [Lecture 06](Lecture_06) |
+| 1/31/2023   | [Lecture 07](Lecture_07) |
+| 2/2/2023    | [Lecture 08](Lecture_08) |
+| 2/7/2023    | [Lecture 09](Lecture_09) |
+| 2/9/2023    | [Lecture 10](Lecture_10) |
+| 2/14/2023   | [Lecture 11](Lecture_11) |
+| 2/16/2023   | [Lecture 12](Lecture_12) |
+| 2/21/2023   | [Lecture 13](Lecture_13) |
+| 2/23/2023   | [Lecture 14](Lecture_14) |
+| 2/28/2023   | [Lecture 15](Lecture_15) |
+| 3/2/2023    | [Lecture 16](Lecture_16) |
+| 3/7/2023    | [Lecture 17](Lecture_17) |
+| 3/9/2023    | [Lecture 18](Lecture_18) |
+| 3/14/2023   | [Lecture 19](Lecture_19) |
+| 3/16/2023   | [Lecture 20](Lecture_20) |
+| 4/4/2023    | [Lecture 21](Lecture_21) |
+| 4/6/2023    | [Lecture 22](Lecture_22) |
+| 4/11/2023   | [Lecture 23](Lecture_23) |
+| 4/13/2023   | [Lecture 24](Lecture_24) |
+| 4/18/2023   | [Lecture 25](Lecture_25) |
+| 4/20/2023   | [Lecture 26](Lecture_26) |
+| 4/25/2023   | [Lecture 27](Lecture_27) |
+
+
+
+
+
