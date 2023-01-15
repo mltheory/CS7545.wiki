@@ -5,7 +5,7 @@
 <h4 align=center> Scribes: David Gordon, Cameron Bennett </h4>
 
 
-# 2.1 Notation
+# Notation
 * Prof. Abernethy will try to use a notation to specify vectors (for example $\overline{x}$, $\vec{x}$, or $\hat{x}$), but often any lowercase Latin letter (especially $x$, $y$, or $z$) likely represents a vector.
 * We'll be using subscript $x_i$ to denote the $i$-th coordinate of a vector.
 * An uppercase letter such as $M$ or $A$ will likely denote a matrix.
