@@ -1,10 +1,8 @@
-<h1 align="center">Introduction </h1>
-<h3 align="center">CS 7545 : Machine Learning Theory</h3>
-<h3 align="center">Instructor : Jacob Abernethy</h3>
-<h3 align="center">Spring 2023</h3>
-
+<h1 align=center> CS 7545: Machine Learning Theory -- Spring 2023 </h1>
+<h4 align=center> Instructor: Jacob Abernethy </h4>
+<h2 align=center> Notes for Lecture XX</h2>
+<h3 align=center> January YY, 2023 </h3>
 <h4 align="center">Scribes : Deepak Gouda, Eric Chen</h4>
-<br>
 
 # 1.1 Course Information
 #### **Instructor**
