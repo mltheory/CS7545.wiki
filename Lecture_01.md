@@ -1,11 +1,9 @@
+<h1 align="center">Introduction </h1>
+<h3 align="center">CS 7545 : Machine Learning Theory</h3>
+<h3 align="center">Instructor : Jacob Abernethy</h3>
+<h3 align="center">Spring 2023</h3>
 
-# <p style="text-align: center;">Introduction</p>
-### <p style="text-align: center;">CS 7545 : Machine Learning Theory</p>
-### <p style="text-align: center;">Instructor : Jacob Abernethy</p>
-### _<p style="text-align: center;">Spring 2023</p>_
----
-
-#### <p style="text-align: center;">**Scribes** : Deepak Gouda, Eric Chen</p>
+<h4 align="center">Scribes : Deepak Gouda, Eric Chen</h4>
 <br>
 
 # 1.1 Course Information
@@ -66,4 +64,3 @@ TBA; Professor mentioned a potential one week HW late policy (distributed throug
 # 1.6 Class Format
 - Class is intended to follow a 35-5-35 minute split to break up content with a 5 minute break.
 - Some TAs will be delivering lectures pertaining to their research experience and background.
-
