@@ -1,7 +1,7 @@
-<h1 align=center> Introduction </h1>
-<h3 align=center> CS 7545: Machine Learning Theory </h2>
-<h3 align=center> Instructor: Jacob Abernethy </h3>
-<h3 align=center> Spring 2023 </h3>
+<h1 align=center> CS 7545: Machine Learning Theory -- Spring 2023 </h1>
+<h4 align=center> Instructor: Jacob Abernethy </h4>
+<h2 align=center> Notes for Lecture 02</h2>
+<h3 align=center> January 12, 2023 </h3>
 <h4 align=center> Scribes: David Gordon, Cameron Bennett </h4>
 
 
