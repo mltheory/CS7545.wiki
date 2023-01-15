@@ -1,8 +1,8 @@
 # Welcome to the CS7545 wiki!
 
-Here we are going to host lecture content for CS 7545. Students have signed up to scribe various lectures for the course, and they should contribute their notes here.
+Here we are going to host lecture content for CS 7545. You can sign up to scribe a lecture at [Lecture Scribing Schedule](Lecture_Scribe_Signup). After students have taken in-class notes, they should write them up and post them at the appropriate lecture page below.
 
-Lecture notes should be written in a combination of Markdown, for English writing and explanations, and LaTeX, for mathematical expressions. Markdown is a much simpler formatting language, and should make writing notes much easier. [Here is a good tutorial](https://ashki23.github.io/markdown-latex.html) which gives an overview of how to combine Markdown+LaTeX. 
+Lecture notes should be written in a combination of Markdown, for English writing and explanations, and LaTeX, for mathematical expressions. Markdown is a much simpler formatting language, and should make writing notes much easier. [Here is a good tutorial](https://ashki23.github.io/markdown-latex.html) which gives an overview of how to combine Markdown+LaTeX. We have also created a [Template](Lecture_template) for lecture scribe notes which you should use. Finally, there are some minor issues when combining Markdown and LaTeX, and we recommend you look at the [Markdown_Latex_Issues page](Markdown_Latex_Issues). 
 
 
 ## Lecture content
@@ -11,6 +11,13 @@ Lecture notes should be written in a combination of Markdown, for English writin
 | :------------: |:-------------: |
 | 1/10/2023   | [Lecture 01](Lecture_01) |
 | 1/12/2023   | [Lecture 02](Lecture_02) |
+
+## Future lectures
+
+#### Move these items up when you've completed compiling your notes!
+
+| Date | Lecture | 
+| :------------: |:-------------: |
 | 1/17/2023   | [Lecture 03](Lecture_03) |
 | 1/19/2023   | [Lecture 04](Lecture_04) |
 | 1/24/2023   | [Lecture 05](Lecture_05) |
