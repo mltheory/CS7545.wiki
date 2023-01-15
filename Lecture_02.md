@@ -76,10 +76,10 @@ $ab < \frac{1}{p}a^{p} + \frac{1}{q}b^{q}$
 **Proof:**
 
 $$\begin{align*}
-    log(ab) &= log(a) + log(b)\\
-    &= \frac{1}{p}log(a^{p}) + \frac{1}{q}log(b^{q})\\
-    &\leq log(\frac{1}{p}a^{p} + \frac{1}{q}b^{q})
-    && \text{By the concavity of } log(\cdot)
+    \log(ab) &= \log(a) + \log(b)\\
+    &= \frac{1}{p}\log(a^{p}) + \frac{1}{q}\log(b^{q})\\
+    &\leq \log(\frac{1}{p}a^{p} + \frac{1}{q}b^{q})
+    && \text{By the concavity of } \log(\cdot)
 \end{align*}$$
 
 ### Theorem 2.3 (Holder's Inequality for p-Norms)
