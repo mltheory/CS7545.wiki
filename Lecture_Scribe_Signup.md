@@ -3,7 +3,7 @@
 | :------------: |:-------------: |:-------------: |
 | 1/10/2023   |  Eric Chen |  Deepak Gouda  |
 | 1/12/2023   |  David Gordon |  Cameron Bennett  |
-| 1/17/2023   |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
+| 1/17/2023   |  Julia Grigni |  STUDENT_NAME_2  |
 | 1/19/2023   |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
 | 1/24/2023   |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
 | 1/26/2023   |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
