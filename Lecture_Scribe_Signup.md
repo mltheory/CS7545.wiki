@@ -5,7 +5,7 @@
 | 1/12/2023   |  David Gordon |  Cameron Bennett  |
 | 1/17/2023   |  Julia Grigni |  Salil Kamath  |
 | 1/19/2023   |  Suvan Adhikari |  Sooraj Karthik  |
-| 1/24/2023   |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
+| 1/24/2023   |  Neelkamal Bhuyan |  Shaan Ul Haque  |
 | 1/26/2023   |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
 | 1/31/2023   |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
 | 2/2/2023    |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
