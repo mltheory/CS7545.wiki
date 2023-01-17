@@ -8,7 +8,7 @@
 | 1/24/2023   |  Neelkamal Bhuyan |  Shaan Ul Haque  |
 | 1/26/2023   |  Conner Yurkon |  John Collins Hill  |
 | 1/31/2023   |  Hassan Naveed |  Bar Alluf  |
-| 2/2/2023    |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
+| 2/2/2023    |  Ignat Georgiev |  STUDENT_NAME_2  |
 | 2/7/2023    |  Yitong Li |  STUDENT_NAME_2  |
 | 2/9/2023    |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
 | 2/14/2023   |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
