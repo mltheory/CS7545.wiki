@@ -13,7 +13,7 @@
 | 2/9/2023    |  Matthew Lau |  Jay Lee |
 | 2/14/2023   |  Tianle Huang |  Joshua Hsu  |
 | 2/16/2023   |  Rishi Banerjee |  Raj Srivastava |
-| 2/21/2023   |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
+| 2/21/2023   |  Paul Horton |  Nazal Mohamed  |
 | 2/23/2023   |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
 | 2/28/2023   |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
 | 3/2/2023    |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
