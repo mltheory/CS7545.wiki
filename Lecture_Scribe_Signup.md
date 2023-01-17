@@ -6,7 +6,7 @@
 | 1/17/2023   |  Julia Grigni |  Salil Kamath  |
 | 1/19/2023   |  Suvan Adhikari |  Sooraj Karthik  |
 | 1/24/2023   |  Neelkamal Bhuyan |  Shaan Ul Haque  |
-| 1/26/2023   |  Conner Yurkon |  John Collins Hill  |
+| 1/26/2023   |  Conner Yurkon |  STUDENT_NAME_2  |
 | 1/31/2023   |  Hassan Naveed |  Bar Alluf  |
 | 2/2/2023    |  Ignat Georgiev |  Rahul Aggarwal  |
 | 2/7/2023    |  Yitong Li |  Sachit Kuhar  |
@@ -15,7 +15,7 @@
 | 2/16/2023   |  Rishi Banerjee |  Raj Srivastava |
 | 2/21/2023   |  Paul Horton |  Nazal Mohamed  |
 | 2/23/2023   |  Zheyi Zhang |  STUDENT_NAME_2  |
-| 2/28/2023   |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
+| 2/28/2023   |  John Collins Hill |  Victor Coleman  |
 | 3/2/2023    |  Chaewon Park |  STUDENT_NAME_2  |
 | 3/7/2023    |  Aman Singh |  STUDENT_NAME_2  |
 | 3/9/2023    |  Leyan Pan |  Yifan Wang  |
