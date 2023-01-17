@@ -9,7 +9,7 @@
 | 1/26/2023   |  Conner Yurkon |  John Collins Hill  |
 | 1/31/2023   |  Hassan Naveed |  Bar Alluf  |
 | 2/2/2023    |  Ignat Georgiev |  Rahul Aggarwal  |
-| 2/7/2023    |  Yitong Li |  STUDENT_NAME_2  |
+| 2/7/2023    |  Yitong Li |  Sachit Kuhar  |
 | 2/9/2023    |  Matthew Lau |  Jay Lee |
 | 2/14/2023   |  Tianle Huang |  STUDENT_NAME_2  |
 | 2/16/2023   |  Rishi Banerjee |  STUDENT_NAME_2  |
