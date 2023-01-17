@@ -10,7 +10,7 @@
 | 1/31/2023   |  Hassan Naveed |  Bar Alluf  |
 | 2/2/2023    |  Ignat Georgiev |  Rahul Aggarwal  |
 | 2/7/2023    |  Yitong Li |  STUDENT_NAME_2  |
-| 2/9/2023    |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
+| 2/9/2023    |  Matthew Lau |  Jay Lee |
 | 2/14/2023   |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
 | 2/16/2023   |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
 | 2/21/2023   |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
