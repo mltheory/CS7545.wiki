@@ -90,7 +90,7 @@ Holder's Inequality for p-Norms states that iff $\frac{1}{p} + \frac{1}{q} = 1$,
 $$\begin{align*}
     \frac{\langle \vec{x},\vec{y} \rangle}{||x||_p||y||_q} &\leq \sum_{i}\left(\frac{|x_{i}|}{||x||_{p}}\right)\left(\frac{|y_{i}|}{||y||_{q}}\right)
     && \text{By definition of } \langle x,y \rangle \text{ and the fact that } |x_i| > x_i\\
-    &\leq \sum_{i}\left(\left(\frac{1}{p}\frac{|x_{i}|}{||x||_{p}}\right)^{p} + \left(\frac{1}{q}\frac{|y_{i}|}{||y||_{q}}\right)^{q}\right)
+    &\leq \sum_{i}\left(\frac{1}{p}\left(\frac{|x_{i}|}{||x||_{p}}\right)^{p} + \frac{1}{q}\left(\frac{|y_{i}|}{||y||_{q}}\right)^{q}\right)
     && \text{By Young's inequality} \\ 
     &\leq \frac{1}{p}\frac{\sum_i|x_{i}|^{p}}{||x_{i}||^{p}_{p}} + \frac{1}{q}\frac{\sum_i |y_{i}|^{q}}{||x_{i}||^{q}_{q}}
     && \text{Pulling constants out of the sum}\\
