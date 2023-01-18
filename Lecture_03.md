@@ -123,7 +123,7 @@ $$\begin{align*}
     &= (\lambda + 1) (\lambda - 3) \text{, which yeilds } \lambda_1=3, \lambda_2 = -1
 \end{align*}$$
 
-Moral of the story: PSD matrices are counterintuitive, and you need to prove everything.
+Moral of the story: PSD matrices are not intuitive, and you need to prove everything.
 
 *Note:* There are at least 2 ways to check whether a matrix is PSD:
 1. Compute all of the eigenvalues and check that $\lambda_i \geq 0$ $\forall i \in {1, ..., n}$
