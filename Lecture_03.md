@@ -5,7 +5,9 @@
 <h4 align=center> Scribes: Julia Grigni, Salil Kamath </h4>
 
 # Announcements
-Scribes should ensure that a draft of the lecture notes is available within 72 hours of the lecture.
+* Scribes should ensure that a draft of the lecture notes is available within 72 hours of the lecture.
+* If you find inconsistencies between markdown and TeX while scribing, note them in the appropriate page in the wiki
+* The teaching team in currently deciding on whether or not to accept scanned, handwritten homework solutions; if you feel strongly about this make a post on Piazza
 
 # Derivatives
 **Definition 3.1 (Gradient)**
@@ -15,7 +17,7 @@ $$\nabla f(x) = \left [ \frac{\partial f}{\partial x_i} \right ]_{i=1,...,n}$$
 
 **Definition 3.2 (Hessian)**
 The Hessian of $f$ at $x$ is the matrix
-$$\nabla ^2 f(x) = \left [ \frac{\partial^2 f}{\partial x_i x_j}\right ]_{1\leq i,j \leq n}$$  
+$$\nabla ^2 f(x) = \left [ \frac{\partial^2 f}{\partial x_i x_j}\right ]_{1\leq i \leq n; 1\leq j \leq n}$$  
 *Note:* $\nabla ^2 f(x)$ is always symmetric.
 
 **Theorem 3.1 (Intermediate Value Theorem)** 
@@ -27,6 +29,8 @@ For differentiable $g$, $\forall x,y\in domain(g)$  $$g(x)-g(y)=\langle \nabla g
 We say a function $f$ is $c$-Lipschitz $\left ( c\geq0 \right )$ with respect to a norm $\lVert\cdot\rVert$ if 
 $\forall x,y \in domain(f)$
 $$f(x)-f(y) \leq c\lVert x-y\rVert$$
+
+* Intuition: $f$ is c-Lipschitz if it doesn't change very fast; the gradient is bounded by $c$ w.r.t. unit distance
 
 **Examples:**
 1. $\sigma(x)=\frac{1}{1+e^{-x}}$ is Lipschitz.
@@ -42,7 +46,8 @@ $$\lVert\nabla f(x)\rVert_* \leq c$$.
 
 $$\begin{align*}f(x)-f(y)&=\nabla f(z)^\top (x-y) && \text{for some $z$ by Intermediate Value Theorem} \\ 
 f(x)-f(y)&\leq \lVert\nabla f(z)\rVert_* \lVert x-y\rVert && \text{by Hölder's inequality}\\
-&\leq c\lVert x-y\rVert && \text{by the assumption} & \square
+&\leq c\lVert x-y\rVert && \text{by the assumption} \\
+\text{By definition, f is c-Lipschitz} & \square
 \end{align*}$$  
 
 **Exercise:** Prove $\implies$.
@@ -55,7 +60,7 @@ A set $\mathcal{U}\subseteq \mathbb{R}^n$ is convex if $\forall x,y \in \mathcal
 **Definition 3.5 (Convex Function)**
 A function $f$ is convex if $domain(f)$ is convex and $\forall x,y \in domain(f)$ 
 $$f(\frac{x+y}{2})\leq \frac{f(x)+f(y)}{2}$$
-The linear interpolation has to lie above the function.
+That is, the linear interpolation has to lie above the function.
 
 **Theorem 3.3** $f$ is convex iff $\forall x,y \in domain(f)$, $\alpha \in [0,1]$,  
 $$f(\alpha x +(1-\alpha) y) \leq \alpha f(x) + (1-\alpha) f(y)$$.  
@@ -65,7 +70,7 @@ $$f(\alpha x +(1-\alpha) y) \leq \alpha f(x) + (1-\alpha) f(y)$$.
 **Theorem 3.4**
 Let $f$ be differentiable. Then $f$ is convex iff $\forall x,y \in domain(f)$ 
 $$f(y)\geq f(x) + \langle \nabla f(x), y-x\rangle$$
-The linear approximation is a lower bound.
+That is, the linear approximation is a lower bound.
 
 **Theorem 3.5 (Jensen's Inequality)**
 Jensen's Inequality states that $f$ is convex if and only if, for all random variables $X$, $f[\mathbb{E}(X)] \leq \mathbb{E}[f(X)]$ .
