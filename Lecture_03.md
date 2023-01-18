@@ -94,8 +94,8 @@ $$eigs(M-\alpha I) = eigs(M) - \begin{bmatrix} \alpha & \alpha & ... & \alpha \e
 
 ### Note: $\mu$-strong convexity, $\mu$-smoothness and twice differentiability
 If $f$ is twice differentiable, then
-1. $f$ is $\mu$-strongly convex if and only if, $\forall x \in domain(f)$, $\nabla ^2 f(x) \succeq \mu I $, or equivalently, $\nabla ^2 f(x) - \mu I \succeq 0 $
+1. $f$ is $\mu$-strongly convex w.r.t. the 2-norm if and only if, $\forall x \in domain(f)$, $\nabla ^2 f(x) \succeq \mu I $, or equivalently, $\nabla ^2 f(x) - \mu I \succeq 0 $
    * By Lemma 3.1, this is equivalent to the statement that all the eigenvalues of $\nabla ^2 f(x)$ are at least $\mu$.
-2. $f$ is $\mu$-smooth if and only if, $\forall x \in domain(f)$, $\nabla ^2 f(x) \preceq \mu I $
+2. $f$ is $\mu$-smooth w.r.t. the 2-norm if and only if, $\forall x \in domain(f)$, $\nabla ^2 f(x) \preceq \mu I $
 
 **Sidenote**: Smoothness does not depend on complexity, and a function can be neither, both, or either one. For example, $f(x)= \frac{1}{2} \lVert x \rVert ^2$ is both $1$-smooth and $1$-strongly convex.
