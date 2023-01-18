@@ -6,8 +6,8 @@
 
 # Announcements
 * Scribes should ensure that a draft of the lecture notes is available within 72 hours of the lecture.
-* If you find inconsistencies between markdown and TeX while scribing, note them in the appropriate page in the wiki
-* The teaching team in currently deciding on whether or not to accept scanned, handwritten homework solutions; if you feel strongly about this make a post on Piazza
+* If you find inconsistencies between markdown and TeX while scribing, note them in the appropriate page in the wiki.
+* The teaching team in currently deciding on whether or not to accept scanned, handwritten homework solutions; if you feel strongly about this make a post on Piazza.
 
 # Derivatives
 **Definition 3.1 (Gradient)**
@@ -30,7 +30,7 @@ We say a function $f$ is $c$-Lipschitz $\left ( c\geq0 \right )$ with respect to
 $\forall x,y \in domain(f)$
 $$f(x)-f(y) \leq c\lVert x-y\rVert$$
 
-* Intuition: $f$ is c-Lipschitz if it doesn't change very fast; the gradient is bounded by $c$ w.r.t. unit distance
+* Intuition: $f$ is c-Lipschitz if it doesn't change very fast; the gradient is bounded by $c$ w.r.t. unit distance.
 
 **Examples:**
 1. $\sigma(x)=\frac{1}{1+e^{-x}}$ is Lipschitz.
@@ -96,7 +96,7 @@ $$\begin{align*}
         \end{bmatrix}\\
 \end{align*}$$
 
-Next, we want to find the eigenvalues of $\nabla^2 f(x)$. Since $\nabla^2 f(x)$ is a $2 \times 2$ matrix with rank 1, 1 one of the eigenvalues is 0. Furthermore, since $$tr(A) = \sum_{i=1}^{n}\lambda_i$$ the other eigenvalue must be 4.
+Next, we want to find the eigenvalues of $\nabla^2 f(x)$. Since $\nabla^2 f(x)$ is a $2 \times 2$ matrix with rank 1, one of the eigenvalues is 0. Furthermore, since $$tr(A) = \sum_{i=1}^{n}\lambda_i$$ the other eigenvalue must be 4.
 
 Since we have $\lambda_1 = 4$, $\lambda_2=0$, that means $\nabla^2 f(x)$ is PSD. Therefore, $f$ is convex.
 
@@ -120,7 +120,7 @@ $$\begin{align*}
     &= (1-\lambda)^2 - 4 \\
     &= 1 - 2\lambda + \lambda^2 - 4 \\
     &= \lambda^2 - 2\lambda - 3 \\
-    &= (\lambda + 1) (\lambda - 3) \text{, which yeilds } \lambda_1=3, \lambda_2 = -1
+    &= (\lambda + 1) (\lambda - 3) \text{, which yields } \lambda_1=3, \lambda_2 = -1
 \end{align*}$$
 
 Moral of the story: PSD matrices are not intuitive, and you need to prove everything.
@@ -133,7 +133,7 @@ Moral of the story: PSD matrices are not intuitive, and you need to prove everyt
 
 # Strong Convexity and Smoothness
 **Definition 3.6 (f is $\mu$-strongly convex)**
-A function $f$ is $\mu$-strongly convex with respect to norm $\lVert \cdot \rVert$ if, $\forall x, y \in domain(f)$,
+A differentiable function $f$ is $\mu$-strongly convex with respect to norm $\lVert \cdot \rVert$ if, $\forall x, y \in domain(f)$,
 $$f(x) \geq f(y) + \langle\nabla f(y), x-y\rangle + \frac{\mu}{2} \lVert y-x \rVert ^2 $$
 * Intuition behind this definition and convexity
   * With *convexity*, the function cannot curve down, it can only curve up.
@@ -148,7 +148,7 @@ Let $\alpha \in \mathbb{R}$, and let $M$ be a PSD matrix. Denote the eigenvalues
 
 $$eigs(M-\alpha I) = eigs(M) - \begin{bmatrix} \alpha & \alpha & ... & \alpha \end{bmatrix} $$
 
-*Note:* $\mu$-strong convexity, $\mu$-smoothness and twice differentiability
+*Note:* $(\mu$-strong convexity, $\mu$-smoothness and twice differentiability)
 If $f$ is twice differentiable, then
 1. $f$ is $\mu$-strongly convex w.r.t. the 2-norm if and only if, $\forall x \in domain(f)$, $\nabla ^2 f(x) \succeq \mu I $, or equivalently, $\nabla ^2 f(x) - \mu I \succeq 0 $
    * By Lemma 3.1, this is equivalent to the statement that all the eigenvalues of $\nabla ^2 f(x)$ are at least $\mu$.
