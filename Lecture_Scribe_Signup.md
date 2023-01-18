@@ -16,7 +16,7 @@
 | 2/21/2023   |  Paul Horton |  Nazal Mohamed  |
 | 2/23/2023   |  Zheyi Zhang |  Chen Lin  |
 | 2/28/2023   |  John Collins Hill |  Victor Coleman  |
-| 3/2/2023    |  Chaewon Park |  STUDENT_NAME_2  |
+| 3/2/2023    |  Chaewon Park |  Dunstan Becht  |
 | 3/7/2023    |  Aman Singh |  STUDENT_NAME_2  |
 | 3/9/2023    |  Leyan Pan |  Yifan Wang  |
 | 3/14/2023   |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
