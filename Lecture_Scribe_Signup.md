@@ -14,12 +14,12 @@
 | 2/14/2023   |  Tianle Huang |  Joshua Hsu  |
 | 2/16/2023   |  Rishi Banerjee |  Raj Srivastava |
 | 2/21/2023   |  Paul Horton |  Nazal Mohamed  |
-| 2/23/2023   |  Zheyi Zhang |  Chen Lin  |
+| 2/23/2023   |  Zheyi Zhang |  STUDENT_NAME_2  |
 | 2/28/2023   |  John Collins Hill |  Victor Coleman  |
 | 3/2/2023    |  Chaewon Park |  Dunstan Becht  |
 | 3/7/2023    |  Aman Singh |  Junchen Lu  |
 | 3/9/2023    |  Leyan Pan |  Yifan Wang  |
-| 3/14/2023   |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
+| 3/14/2023   |  Chen Lin |  STUDENT_NAME_2  |
 | 3/16/2023   |  Sriram Yenamandra |  Bo Yuan  |
 | 4/4/2023    |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
 | 4/6/2023    |  Hongjian Lan |  STUDENT_NAME_2  |
