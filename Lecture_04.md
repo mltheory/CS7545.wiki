@@ -94,9 +94,9 @@ D_f(x,y) &= f(x)-f(y)-\langle\nabla f(y),x-y \rangle \\
 **Definition 4.5 (Probability Density Function):** Given a random variable $X$ with a differentiable CDF $F(x)$, then the probability density function (PDF) of $X$ is defined as $f(x)=F'(x)$. Note it is possible to have a random variable without a PDF (when the CDF is not differentiable).
 
 **Definition 4.6 (Expectation):** Given a random variable $X$, we define the expectation $\mathbb{E}[X]$ as follows:
-$$\mathbb{E}[X]=\int xdf=\int x f(x)dx$$ 
+$$\mathbb{E}[X]=\int xdF=\int x f(x)dx$$ 
 
-( $f$ is the PDF of $X$ so $df=f(x)dx$)
+( $f$ is the PDF of $X$ so $dF=f(x)dx$)
 
 **Definition 4.7 (Independence):** We call two random variables $X,Y$ independent when $Pr[X\in A \wedge Y\in B]=Pr[X\in A]Pr[Y\in B]$ for all measurable $A,B \subseteq \mathbb{R}$.
 
