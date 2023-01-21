@@ -8,35 +8,82 @@
 - Homework must be typed, but using LaTeX is optional.
 - Office Hours will be posted soon. These office hours will be done primarily virtually, but in-person office hours are possible.
 
-# Fenchel Conjugacy
-**Definition 4.1 (Fenchel Conjugate):** Given a convex function $f: \mathbb{R}^n \rightarrow \mathbb{R}$, its Fenchel conjugate, or dual, $f^\*$ is defined as:
-$$f^\*(\theta) = \sup_{x\in Dom(f)}(\langle x, \theta \rangle - f(x))$$
-- Intuition: In a strictly convex function $f$, there is a unique mapping $f(x) \leftrightarrow \nabla f(x)$. The Fenchel conjugate maps from the gradient to the value. Note that a strictly convex function is one where, for all $0 < \alpha < 1$ and all $x, y \in Dom(f)$, $$f(\alpha x + (1 - \alpha) y) > \alpha f(x) + (1 - \alpha) y$$ that is, the linearization between any two points lies strictly above the function.
-- Note that $f^\*$ may have different units than $f$ - therefore, $\theta$ is used as the argument for $f^\*$ rather than $x$.
+# Fenchel Conjugates
+**Definition 4.1 - Fenchel Conjugate:** Given a convex function $f: \mathbb{R}^n \rightarrow \mathbb{R}$, its Fenchel conjugate, or dual, $f^\*$ is defined as:
+
+$$f^\*(\theta) = \sup_{x\in dom(f)}(\langle x, \theta \rangle - f(x))$$
+
+- Intuition: In a strictly convex function $f$, there is a unique mapping $x \leftrightarrow \nabla f(x)$. The Fenchel conjugate maps from the gradient back to the input of the function. 
+  - Note that a strictly convex function is one where the line segment connecting any two points on the function lies strictly above the function. You can think of this meaning that the function doesn't have any "flat" regions or that it is "curved a little bit everywhere"
+  - Mathematically, this means for all $\alpha\in[0,1]$ and $x,y\in dom(f)$:
+
+$$f(\alpha x + (1 - \alpha) y) < \alpha f(x) + (1 - \alpha)f(y)$$
+
+- Note that $f^\*$ may have a different domain than $f$ so we use $\theta$ as the argument for $f^\*$ rather than $x$ to avoid any confusion.
 
 **Examples:**
-- The dual of $f(x) = \frac{1}{2}(||x||_2)^2$ is $f^\*(\theta) = \frac{1}{2}(||\theta||_2)^2$.
-- The dual of $f(x) = \frac{1}{2}x^TMx$, where M is PSD, is $f^\*(\theta) = \frac{1}{2}\theta^TM^{-1}\theta$. The proof for a strictly positive definite matrix M is below.
-    - Begin with the definition of the Fenchel conjugate. Using $f(x) = \frac{1}{2}x^TMx$ gives $f^\*(x) = \sup_x(\langle x, \theta \rangle - \frac{1}{2}x^TMx)$. To find the supremum, take the derivative of the expression $\Phi = \langle x, \theta \rangle - \frac{1}{2}x^TMx$. $\frac{d\Phi}{dx} = \theta - Mx$.
-        - Intuitively, $\langle x, \theta \rangle$ is similar to $x\theta$, leading to the derivative $\theta$. Similarly, $\frac{1}{2}x^TMx$ is similar to $\frac{1}{2}Mx^2$, giving the derivative $Mx$. Proofs for these derivatives can be found [here](https://math.stackexchange.com/questions/3270789/partial-derivative-of-a-dot-product-with-respect-to-one-of-its-vectors) and [here](https://math.stackexchange.com/questions/482742/how-to-calculate-the-gradient-of-xt-a-x).
-    - Rearranging $Mx=\theta$ gives the result $x=M^{-1}\theta$ - this is valid because all PD matrices have strictly positive eigenvalues, and are therefore invertible. Plugging this result into the original expression results in $f^\*(\theta) = \frac{1}{2}\theta^TM^{-1}\theta$. (Note that the inverse of a PD matrix is also PD, since the eigenvalues of an inverse matrix are the reciprocals of the eigenvalues of the original matrix, and the inverse of a symmetric matrix is symmetric).
+1. The dual of $f(x) = \frac{1}{2}(||x||_2)^2$ is $f^\*(\theta) = \frac{1}{2}(||\theta||_2)^2$ (Try deriving this as an exercise).
+2. The dual of $f(x) = \frac{1}{2}x^TMx$, where M is PSD, is $f^\*(\theta) = \frac{1}{2}\theta^TM^{-1}\theta$. 
 
-**Facts about Fenchel Conjugacy**
+Proof of (2) for a **positive definite** matrix M:
+
+$$\begin{align*}
+f^\*(\theta) &= \sup_{x\in dom(f)}(\langle x,\theta\rangle - f(x)) & &\text{definition of Fenchel conjugate} \\ 
+&= \sup_{x\in dom(f)}(\langle x,\theta\rangle - \frac{1}{2}x^TMx) & &\text{substituting value for f(x)} \\
+\end{align*}$$
+
+To solve for the supremum, we let $\Phi(x) = \langle x,\theta\rangle - \frac{1}{2}x^TMx$ and see where $\nabla_x\Phi(x)=0$ 
+$$\nabla_x\Phi(x)=\theta-Mx=0 \Rightarrow\theta=Mx\Rightarrow x = M^{-1}\theta \text{\ \ \ (All positive matrices are invertible)}$$
+
+Proof for gradient of $\langle x,\theta\rangle$ can be found [here](https://math.stackexchange.com/questions/3270789/partial-derivative-of-a-dot-product-with-respect-to-one-of-its-vectors) and proof for gradient of $x^TMx$ can be found [here](https://math.stackexchange.com/questions/482742/how-to-calculate-the-gradient-of-xt-a-x).  
+
+Now we can just substitute the value we got for $x$ back into our original equation:
+
+$$
+\begin{align*}
+f^\*(\theta)&=\langle M^{-1}\theta,\theta\rangle - \frac{1}{2}(M^{-1}\theta)^TM(M^{-1}\theta) & &\text{substitute $x=M^{-1}\theta$ into original equation} \\
+f^\*(\theta)&=\theta^T(M^{-1})^T\theta - \frac{1}{2}\theta^T(M^{-1})^TMM^{-1}\theta & &\text{use $\langle a,b\rangle=a^Tb$ and $(Ab)^T=b^TA^T$} \\
+f^\*(\theta)&=\theta^TM^{-1}\theta - \frac{1}{2}\theta^TM^{-1}\theta & &\text{inverse of PD matrix is PD so $(M^{-1})^T=M^{-1}$} \\
+f^\*(\theta)&= \frac{1}{2}\theta^TM^{-1}\theta
+\end{align*}
+$$
+
+**Facts about Fenchel Conjugates**
 - If *f* is [closed](https://en.wikipedia.org/wiki/Closed_convex_function), then $(f^\*)^\* = f$.
-- If *f* is differentiable and strictly convex, then $\nabla f$ and $\nabla (f^\*)$ are inverse maps. That is, $\nabla f^\*(\nabla f(x)) = x$ and $\nabla f(\nabla f^\*(\theta)) = \theta$.
+- If *f* is differentiable and strictly convex, then $\nabla f$ and $\nabla (f^\*)$ are inverse maps. That is, $\nabla f^\*(\nabla f(x)) = x$ and $\nabla f(\nabla f^\*(\theta)) = \theta$ (think about how this relates to the intuition mentioned earlier).
 
-**Theorem 4.1 (Fenchel-Young Inequality):** Given a convex function *f*, $f(x) + f^\*(\theta) \geq \langle x, \theta \rangle$.
+**Theorem 4.1 - Fenchel-Young Inequality:** Given a convex function $f$, $f(x) + f^\*(\theta) \geq \langle x, \theta \rangle$.
 
-Proof: First, $f^\*(\theta) = \sup_{x'\in Dom(f)}(\langle x', \theta \rangle - f(x'))$. Note that this quantity is $\geq \langle x, \theta \rangle - f(x)$. Therefore, $f(x) + f^\*(\theta) \geq f(x) + \langle x, \theta \rangle - f(x)$. This gives the result $f(x) + f^\*(\theta) \geq \langle x, \theta \rangle$.
+Proof: 
+
+$$
+\begin{align*}
+f(x)+f^\*(\theta) &= f(x)+\sup_{x'\in dom(f)}(\langle x',\theta\rangle-f(x')) & &\text{using definition of supremum} \\
+&\geq f(x)+\langle x,\theta\rangle -f(x) & &\text{pick a specific $x$ instead of taking supremum} \\
+&= \langle x,\theta \rangle
+\end{align*} 
+$$
+
+This can actually be used to prove the result of Young's Inequality since the Fenchel Conjugate of $(\lVert\cdot\rVert_p)^p$ is $(\lVert\cdot\rVert_q)^q$ when $\frac{1}{p}+\frac{1}{q}=1$.
 
 # Bregman Divergence
-**Definition 4.2 (Bregman Divergence):** The Bregman divergence $D_f$ between $x, y \in Dom(f)$ is defined as follows: $$D_f(x, y) = f(x) - f(y) - \langle \nabla f(y), x - y \rangle$$
+**Definition 4.2 - Bregman Divergence:** For a convex, differentiable function $f$, the Bregman Divergence of $f$ between $x,y\in dom(f)$ is defined as:
 
-- Intuition: $D_f$ represents how far off $f(x)$ is from the linear approximation gathered using the derivative and value at $y$. Note that $f(y) + \langle \nabla f(y), x - y \rangle$ is the approximation of $f(x)$.
+$$D_f(x,y) = f(x)-f(y)-\langle\nabla f(y),x-y \rangle$$
+
+- Intuition: $D_f(x,y)$ represents how far off $f(x)$ is from the linear approximation gathered of $f(x)$ using the gradient and value at $y$. 
+  - This is easily seen in the following:
+
+$$\begin{align*}
+D_f(x,y) &= f(x)-f(y)-\langle\nabla f(y),x-y \rangle \\
+&=f(x)- (f(y)+\langle\nabla f(y),x-y \rangle)
+\end{align*}$$
+
+  - Note that $f(y) + \langle \nabla f(y), x - y \rangle$ is the linear approximation of $f(x)$ based off values at $y$.
 
 **Examples:**
-- If $f(x) = \frac{1}{2}(||x||_2)^2$, $D_f(x,y) = \frac{1}{2}(||x - y||_2)^2$.
-- If $f(p) = \sum p_i\log p_i$ (the negative [entropy function](https://en.wikipedia.org/wiki/Entropy_(information_theory))), $D_f(q, p) = \sum p_i\log\frac{p_i}{q_i}$ ([KL-Divergence](https://en.wikipedia.org/wiki/Kullback%E2%80%93Leibler_divergence))
+- If $f(x) = \frac{1}{2}(||x||_2)^2$, $D_f(x,y) = \frac{1}{2}(\lVert x - y\rVert_2)^2$.
+- If $f(p) = \sum p_i\log p_i$ (the negative [entropy function](https://en.wikipedia.org/wiki/Entropy_(information_theory))), $D_f(q,p) = \sum p_i\log\frac{p_i}{q_i}$ ([KL-Divergence](https://en.wikipedia.org/wiki/Kullback%E2%80%93Leibler_divergence))
 
 # Prob/Stats Review
 
