@@ -35,5 +35,22 @@ Proof: First, $f^\*(\theta) = \sup_{x'\in Dom(f)}(\langle x', \theta \rangle - f
 - Intuition: $D_f$ represents how far off $f(x)$ is from the linear approximation gathered using the derivative and value at $y$. Note that $f(y) + \langle \nabla f(y), x - y \rangle$ is the approximation of $f(x)$.
 
 **Examples:**
-- If $f(x) = \frac{1}{2}(||x||_2)^2$, $D_f = \frac{1}{2}(||x - y||_2)^2$.
+- If $f(x) = \frac{1}{2}(||x||_2)^2$, $D_f(x,y) = \frac{1}{2}(||x - y||_2)^2$.
 - If $f(p) = \sum p_i\log p_i$ (the negative [entropy function](https://en.wikipedia.org/wiki/Entropy_(information_theory))), $D_f(q, p) = \sum p_i\log\frac{p_i}{q_i}$ ([KL-Divergence](https://en.wikipedia.org/wiki/Kullback%E2%80%93Leibler_divergence))
+
+# Prob/Stats Review
+
+**Definition 4.3 (Random Variable):** A random variable $X$ is a function on some sample space $\Omega \rightarrow \mathbb{R}$.
+
+**Definition 4.4 (Cumulative Distribution Function):** Given a random variable $X$, cumulative distribution function (CDF) of $X$ is defined as $F(x)=Pr[X\leq x]$.
+
+**Definition 4.5 (Probability Density Function):** Given a random variable $X$ with a differentiable CDF $F(x)$, then the probability density function (PDF) of $X$ is defined as $f(x)=F'(x)$. Note it is possible to have a random variable without a PDF (when the CDF is not differentiable).
+
+**Definition 4.6 (Expectation):** Given a random variable $X$, we define the expectation $\mathbb{E}[X]$ as follows:
+$$\mathbb{E}[X]=\int xdf=\int x f(x)dx$$ 
+
+( $f$ is the PDF of $X$ so $df=f(x)dx$)
+
+**Definition 4.7 (Independence):** We call two random variables $X,Y$ independent when $Pr[X\in A \wedge Y\in B]=Pr[X\in A]Pr[Y\in B]$ for all measurable $A,B \subseteq \mathbb{R}$.
+
+Fact: When two random variables $X$ and $Y$ are independent, $E[XY]=E[X]E[Y]$
