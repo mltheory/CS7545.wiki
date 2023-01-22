@@ -14,7 +14,7 @@
 $$f^\*(\theta) = \sup_{x\in dom(f)}(\langle x, \theta \rangle - f(x))$$
 
 - Intuition: In a strictly convex function $f$, there is a unique mapping $x \leftrightarrow \nabla f(x)$. The Fenchel conjugate maps from the gradient back to the input of the function. 
-  - Note that a strictly convex function is one where the line segment connecting any two points on the function lies strictly above the function. You can think of this meaning that the function doesn't have any "flat" regions or that it is "curved a little bit everywhere"
+  - Note that a strictly convex function is one where the line segment connecting any two points on the function lies strictly above the function. You can think of this meaning that the function doesn't have any "flat" regions or that it is "curved up a little bit everywhere"
   - Mathematically, this means for all $\alpha\in[0,1]$ and $x,y\in dom(f)$:
 
 $$f(\alpha x + (1 - \alpha) y) < \alpha f(x) + (1 - \alpha)f(y)$$
