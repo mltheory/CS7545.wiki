@@ -33,7 +33,7 @@ f^\*(\theta) &= \sup_{x\in dom(f)}(\langle x,\theta\rangle - f(x)) & &\text{defi
 \end{align*}$$
 
 To solve for the supremum, we let $\Phi(x) = \langle x,\theta\rangle - \frac{1}{2}x^TMx$ and see where $\nabla_x\Phi(x)=0$ 
-$$\nabla_x\Phi(x)=\theta-Mx=0 \Rightarrow\theta=Mx\Rightarrow x = M^{-1}\theta \text{\ \ \ (All positive matrices are invertible)}$$
+$$\nabla_x\Phi(x)=\theta-Mx=0 \Rightarrow\theta=Mx\Rightarrow x = M^{-1}\theta \text{\ \ \ (All positive definite matrices are invertible)}$$
 
 Proof for gradient of $\langle x,\theta\rangle$ can be found [here](https://math.stackexchange.com/questions/3270789/partial-derivative-of-a-dot-product-with-respect-to-one-of-its-vectors) and proof for gradient of $x^TMx$ can be found [here](https://math.stackexchange.com/questions/482742/how-to-calculate-the-gradient-of-xt-a-x).  
 
