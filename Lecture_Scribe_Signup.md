@@ -23,7 +23,7 @@
 | 3/16/2023   |  Sriram Yenamandra |  Bo Yuan  |
 | 4/4/2023    |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
 | 4/6/2023    |  Hongjian Lan |  STUDENT_NAME_2  |
-| 4/11/2023   |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
+| 4/11/2023   |  Trenton Wong |  STUDENT_NAME_2  |
 | 4/13/2023   |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
 | 4/18/2023   |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
 | 4/20/2023   |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
