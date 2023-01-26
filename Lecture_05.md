@@ -22,25 +22,27 @@ $$
 
 **Theorem (Chebyshev's Inequality)**: For any random variable $X$, s.t., $\sigma^2=var(X)<\infty$ 
 $$P(|X-\mathbb{E}[X] \geq t\sigma)\leq \frac{1}{t^2} \ \ \forall \ \ t>0$$
-Proof:
+Proof: Consider the R.V. $Y=(X-\mathbb{E}[X])^2$, then using Markov's inequality for $Y$, we get:
 
 $$
 \begin{align*}
-\mathbb{E}[X]&=\int_{0}^\infty xf(x)dx\\
-&\geq \int_{t\mathbb{E}[X]}^\infty xf(x)dx\\
-&\geq t\mathbb{E}[X]\int_{t\mathbb{E}[X]}^\infty f(x)dx = t\mathbb{E}[X]P(X \geq t\mathbb{E}[X])\\
-\Rightarrow \frac{1}{t}&\geq P(X \geq t\mathbb{E}[X])
+P(Y \geq t^2\mathbb{E}[Y])&\leq \frac{1}{t^2}\\
+P((X-\mathbb{E}[X])^2 \geq t^2\mathbb{E}[(X-\mathbb{E}[X])^2)&\leq \frac{1}{t^2}\\
+P((X-\mathbb{E}[X])^2 \geq t^2\sigma^2)&\leq \frac{1}{t^2}\\
+\Rightarrow P(|X-\mathbb{E}[X]| \geq t\sigma)&\leq \frac{1}{t^2}  & &\text{since terms on both sides are positive we can take square root} \\
 \end{align*} 
 $$
 
 
-**Examples:**
- 1. Here is an example
- 1. Or another example
- 1. One last example
+**Definition 5.1 - $\sigma$-subgaussians R.V.s:** Let $X$ be R.V. with $\mathbb{E}[X]=0$ that satisfies, for all $\lambda$
+$$\mathbb{E}[e^{\lambda X}] \leq e^{\lambda^2\sigma^2/2}$$
+for some $\sigma>0$ then we say that $X$ is $\sigma$-subgaussians.
 
+**Example:** $X\sim\mathcal{N}(0,1)$ is 1-subgaussians.
 
-**Exercise:** Can you prove that $\sqrt{2}$ is irrational?
+**Fact (Hoeffding's Lemma, FML page 369):** For any R.V. $X \in [a,b]$ with $\mathbb{E}[X]=0$ we have:
+$$\mathbb{E}[e^{\lambda X}] \leq e^{\lambda^2(b-a)^2/2}$$
+i.e., $X$ is $\frac{|b-a|}{2}$-subgaussian.
 
 
 
