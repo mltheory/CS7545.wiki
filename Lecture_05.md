@@ -40,10 +40,12 @@ For any $\lambda \geq 0$, we have
  
 $$P(\sum_i X_i \geq t) = P(\exp(\lambda \sum_i X_i) \geq \exp(\lambda t))$$
 
-$$\leq \frac{\mathbb{E} [exp(\lamda \sum_i X_i)]}{\exp(\lambda t)}$$
+$$\leq \frac{\mathbb{E} [\exp(\lambda \sum_i X_i)]}{\exp(\lambda t)}$$
 
-$$\leq \frac{\mathbb{E} [\Pi_i exp(\lamda X_i)]}{\exp(\lambda t)}$$
+$$= \frac{\mathbb{E} [\Pi_i \exp(\lambda X_i)]}{\exp(\lambda t)}$$
 
-$$\leq \frac{\Pi_i \mathbb{E} [exp(\lamda X_i)]}{\exp(\lambda t)}$$
+$$= \frac{\Pi_i \mathbb{E} [\exp(\lambda X_i)]}{\exp(\lambda t)}$$
 
-$$\leq \frac{\Pi_i exp \left (\frac{\lambda^2(b_i - a_i)^2}{8} \right)}{\exp(\lambda t)}$$
+$$\leq \frac{\Pi_i \exp \left (\frac{\lambda^2(b_i - a_i)^2}{8} \right)}{\exp(\lambda t)}$$
+
+$$ \exp \left ( \frac{\lambda^2}{8} \sum_i (a_i-b_i)^2 - \lambda t \right ) $$
