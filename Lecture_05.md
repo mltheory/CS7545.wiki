@@ -38,6 +38,6 @@ Proof:- Uses Chernoff's Technique
 
 For any $\lambda \geq 0$, we have
  
-$$P(\sum_i X_i \geq t) &= P(\exp(\lambda \sum_i X_i) \geq \exp(\lambda t))$$
+$$P(\sum_i X_i \geq t) = P(\exp(\lambda \sum_i X_i) \geq \exp(\lambda t))$$
 $$\leq \frac{\mathbb{E} [exp(\lamda \sum_i X_i)]}{\exp(\lambda t)}$$
 $$\leq \frac{\mathbb{E} [\Pi_i exp(\lamda X_i)]}{\exp(\lambda t)}$$
