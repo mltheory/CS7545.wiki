@@ -43,3 +43,7 @@ $$P(\sum_i X_i \geq t) = P(\exp(\lambda \sum_i X_i) \geq \exp(\lambda t))$$
 $$\leq \frac{\mathbb{E} [exp(\lamda \sum_i X_i)]}{\exp(\lambda t)}$$
 
 $$\leq \frac{\mathbb{E} [\Pi_i exp(\lamda X_i)]}{\exp(\lambda t)}$$
+
+$$\leq \frac{\Pi_i \mathbb{E} [exp(\lamda X_i)]}{\exp(\lambda t)}$$
+
+$$\leq \frac{\Pi_i exp \left (\frac{\lambda^2(b_i - a_i)^2}{8} \right)}{\exp(\lambda t)}$$
