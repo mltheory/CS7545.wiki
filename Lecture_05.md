@@ -62,13 +62,13 @@ For any $\lambda \geq 0$ we have,
 
 $$P(\sum_i X_i \geq t) = P(\exp(\lambda \sum_i X_i) \geq \exp(\lambda t))$$
 
-$$\leq \frac{\mathbb{E} [\exp(\lamda \sum_i X_i)]}{\exp(\lambda t}}$$
+$$\leq \frac{\mathbb{E} [\exp(\lamda \sum_i X_i)]}{\exp(\lambda t}$$
 
-$$= \frac{\mathbb{E} [\Pi_i \exp(\lamda X_i)]}{\exp(\lambda t}}$$
+$$= \frac{\mathbb{E} [\Pi_i \exp(\lamda X_i)]}{\exp(\lambda t}$$
 
-$$= \frac{\Pi_i\mathbb{E} [ \exp(\lamda X_i)]}{\exp(\lambda t}}$$
+$$= \frac{\Pi_i\mathbb{E} [ \exp(\lamda X_i)]}{\exp(\lambda t}$$
 
-$$= \frac{\Pi_i \exp \left (\lambda^2(b-a)^2/8 \right )}{\exp(\lambda t}}$$
+$$= \frac{\Pi_i \exp \left (\lambda^2(b-a)^2/8 \right )}{\exp(\lambda t}$$
 
 $$= \exp \left (\frac{\lambda^2}{8}(b-a)^2 - \lambda t\right )$$
 
