@@ -9,10 +9,30 @@
 
 **Theorem (Markov's Inequality)**: For any non-negative random variable $X$, 
 $$P(X \geq t\mathbb{E}[X])\leq \frac{1}{t} \ \ \forall \ \ t>0$$
-*Proof:*  $$\begin{align*}
-\mathbb{E}[X]&=\int_{0}^\infty xf(x)dx
-\end{align*}$$
-$\square$
+Proof:
+
+$$
+\begin{align*}
+\mathbb{E}[X]&=\int_{0}^\infty xf(x)dx\\
+&\geq \int_{t\mathbb{E}[X]}^\infty xf(x)dx\\
+&\geq t\mathbb{E}[X]\int_{t\mathbb{E}[X]}^\infty f(x)dx = t\mathbb{E}[X]P(X \geq t\mathbb{E}[X])\\
+\Rightarrow \frac{1}{t}&\geq P(X \geq t\mathbb{E}[X])
+\end{align*} 
+$$
+
+**Theorem (Chebyshev's Inequality)**: For any random variable $X$, s.t., $\sigma^2=var(X)<\infty$ 
+$$P(|X-\mathbb{E}[X] \geq t\sigma)\leq \frac{1}{t^2} \ \ \forall \ \ t>0$$
+Proof:
+
+$$
+\begin{align*}
+\mathbb{E}[X]&=\int_{0}^\infty xf(x)dx\\
+&\geq \int_{t\mathbb{E}[X]}^\infty xf(x)dx\\
+&\geq t\mathbb{E}[X]\int_{t\mathbb{E}[X]}^\infty f(x)dx = t\mathbb{E}[X]P(X \geq t\mathbb{E}[X])\\
+\Rightarrow \frac{1}{t}&\geq P(X \geq t\mathbb{E}[X])
+\end{align*} 
+$$
+
 
 **Examples:**
  1. Here is an example
@@ -32,27 +52,8 @@ $\square$
 
 # Heoffding' Theorem
 Let any $X_1, \ldots X_n$ be independent and identically distributed random variables with $\mathbb{E}[X_i] = 0$ and $X_i \in [a_i,b_1]$. Then
-$$P \left (\sum_i^n X_i \geq t \right) \leq \exp \left ( \frac{-2t^2}{\sum_i (a_i-b_i)^2} \right )$$
+$$P \left (\sum_i^n X_i \geq t \right) \leq \exp \left(\frac{-2t^2}{\sum_i^n (a_i - b_i)^2} \right)$$
 
-Proof:- Uses Chernoff's Technique
+$$\begin{proof} Uses Chernoff's Technique
 
-For any $\lambda \geq 0$, we have
- 
-$$P(\sum_i X_i \geq t) = P(\exp(\lambda \sum_i X_i) \geq \exp(\lambda t))$$
-
-$$\leq \frac{\mathbb{E} [\exp(\lambda \sum_i X_i)]}{\exp(\lambda t)}$$
-
-$$= \frac{\mathbb{E} [\Pi_i \exp(\lambda X_i)]}{\exp(\lambda t)}$$
-
-$$= \frac{\Pi_i \mathbb{E} [\exp(\lambda X_i)]}{\exp(\lambda t)}$$
-
-$$\leq \frac{\Pi_i \exp \left (\frac{\lambda^2(b_i - a_i)^2}{8} \right)}{\exp(\lambda t)}$$
-
-$$= \exp \left ( \frac{\lambda^2}{8} \sum_i (a_i-b_i)^2 - \lambda t \right )$$
-
-$$\leq \exp \left ( \frac{-2t^2}{\sum_i (a_i-b_i)^2} \right )$$
-
-where the last inequality comes by minimizing the exponent in $\lambda$ 
-
-$$\lambda = \frac{4t}{\sum_i (a_i-b_i)^2}$$
-
+For any $\lambda \geq 0$, we have \end{proof}$$
