@@ -32,6 +32,6 @@ $\square$
 
 # Heoffding' Theorem
 Let any $X_1, \ldots X_n$ be independent and identically distributed random variables with $\mathbb{E}[X_i] = 0$ and $X_i \in [a_i,b_1]$. Then
-$$\begin{equation}
+$$
 P \left (\sum_i^n X_i \geq t \right) \leq \exp \left(\frac{-2t^2}{\sum_i-1^n (a_i - b_i)^2} \right)
-\end{equation}$$
+$$
