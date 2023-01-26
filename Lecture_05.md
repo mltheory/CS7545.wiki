@@ -21,7 +21,7 @@ $$
 $$
 
 **Theorem (Chebyshev's Inequality)**: For any random variable $X$, s.t., $\sigma^2=var(X)<\infty$ 
-$$P(|X-\mathbb{E}[X] \geq t\sigma)\leq \frac{1}{t^2} \ \ \forall \ \ t>0$$
+$$P(|X-\mathbb{E}[X]| \geq t\sigma)\leq \frac{1}{t^2} \ \ \forall \ \ t>0$$
 Proof: Consider the R.V. $Y=(X-\mathbb{E}[X])^2$, then using Markov's inequality for $Y$, we get:
 
 $$
