@@ -54,7 +54,7 @@ i.e., $X$ is $\frac{|b-a|}{2}$-subgaussian.
 
 # Heoffding's Theorem
 Let any $X_1, \ldots X_n$ be independent and identically distributed random variables with $\mathbb{E}[X_i] = 0$ and $X_i \in [a_i,b_1]$. Then
-$$P \left (\sum_i^n X_i \geq t \right) \leq \exp \left(\frac{-2t^2}{\sum_i^n(a_i - b_i)^2} \right)$$
+$$P \left (\sum_i^n X_i \geq t \right) \leq \exp \left(\frac{-2t^2}{\sum_i (a_i - b_i)^2} \right)$$
 
 Proof:- Uses Chernoff Technique
 
@@ -72,6 +72,6 @@ $$= \frac{\Pi_i \exp \left (\lambda^2(b-a)^2/8 \right )}{\exp(\lambda t}$$
 
 $$= \exp \left (\frac{\lambda^2}{8}(b-a)^2 - \lambda t\right )$$
 
-$$\leq \exp \left(\frac{-2t^2}{\sum_i^n(a_i - b_i)^2} \right)$$
+$$\leq \exp \left(\frac{-2t^2}{\sum_i (a_i - b_i)^2} \right)$$
 
 where the last inequality comes by minimizing the quadratic in $\lambda$ inside the exponent
