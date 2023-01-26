@@ -51,6 +51,8 @@ $$\leq \frac{\Pi_i \exp \left (\frac{\lambda^2(b_i - a_i)^2}{8} \right)}{\exp(\l
 $$= \exp \left ( \frac{\lambda^2}{8} \sum_i (a_i-b_i)^2 - \lambda t \right )$$
 
 $$\leq \exp \left ( \frac{-2t^2}{\sum_i (a_i-b_i)^2} \right )$$
+
 where the last inequality comes by minimizing the exponent in $\lambda$ 
+
 $$\lambda = \frac{4t}{\sum_i (a_i-b_i)^2}$$
 
