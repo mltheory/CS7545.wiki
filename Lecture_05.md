@@ -1,7 +1,7 @@
 <h1 align=center> CS 7545: Machine Learning Theory -- Spring 2023 </h1>
 <h4 align=center> Instructor: Jacob Abernethy </h4>
 <h2 align=center> Notes for Lecture 5 - Deviation Bounds</h2>
-<h3 align=center> January 34, 2023 </h3>
+<h3 align=center> January 24, 2023 </h3>
 <h4 align=center> Scribes: Shaan Ul Haque, Neelkamal Bhuyan</h4>
 
 
@@ -52,7 +52,7 @@ i.e., $X$ is $\frac{|b-a|}{2}$-subgaussian.
 
 
 
-# Heoffding' Theorem
+# Heoffding's Theorem
 Let any $X_1, \ldots X_n$ be independent and identically distributed random variables with $\mathbb{E}[X_i] = 0$ and $X_i \in [a_i,b_1]$. Then
 $$P \left (\sum_i^n X_i \geq t \right) \leq \exp \left(\frac{-2t^2}{\sum_i^n (a_i - b_i)^2} \right)$$
 
