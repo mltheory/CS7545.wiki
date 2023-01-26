@@ -37,6 +37,8 @@ $$P \left (\sum_i^n X_i \geq t \right) \leq \exp \left(\frac{-2t^2}{\sum_i^n (a_
 Proof:- Uses Chernoff's Technique
 
 For any $\lambda \geq 0$, we have
-\begin{align*} P(\sum_i X_i \geq t) &= P(\exp(\lambda \sum_i X_i) \geq \exp(\lambda t))\\
+\begin{align} 
+P(\sum_i X_i \geq t) &= P(\exp(\lambda \sum_i X_i) \geq \exp(\lambda t))\\
 & \leq \frac{\mathbb{E} [exp(\lamda \sum_i X_i)]}{\exp(\lambda t)}\\
-& \leq \frac{\mathbb{E} [\Pi_i exp(\lamda X_i)]}{\exp(\lambda t)}  \end{align*}
+& \leq \frac{\mathbb{E} [\Pi_i exp(\lamda X_i)]}{\exp(\lambda t)}  
+\end{align}
