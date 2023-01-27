@@ -115,9 +115,9 @@ Let's now suppose we have a training set $S=\lbrace (x_{i},y_{i})\rbrace_{i=1}^{
 
 **Definition**
 
-The <u>empirical error (or training error)</u> of $h$ on $S$ is $\hat{L}_{S}(h) = \frac{1}{m} \sum _{i=1}^{m}\mathbb{1}(h(x_{i}) \neq y_{i})$.
+The <u>empirical error (or training error)</u> of $h$ on $S$ is $$\hat{L}_ {S}(h) = \frac{1}{m} \sum_ {i=1} ^{m} \mathbb{1}(h(x_ {i}) \neq y_ {i})$$.
 
-Note that $L(h) = \mathbb{E}_{S \thicksim D^m} \hat{L}_{S}(h)$.
+Note that $L(h) = \mathbb{E}_ {S \thicksim D^m} \hat{L}_{S}(h)$.
 
 Ultimately, we want to bound $L(h) - L_{\text{Bayes}}$.
 
