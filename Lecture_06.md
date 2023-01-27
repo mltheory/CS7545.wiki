@@ -9,7 +9,7 @@
 
 **Definition**:
 
-<u>Generalization</u> is the ability of a model to extrapolate to unseen data from training distribution.
+<u>Generalization</u> is the ability of a model to extrapolate to unseen data from the training distribution.
 
 
 
@@ -37,21 +37,21 @@ Let $\chi$ be an input space, D a distribution on $\chi \times \lbrace -1,1 \rbr
 
 **Definition**:
 
-The <u>generalization error/risk</u> of h is $L(h) = Pr_{x,y\thicksim D}(h(x) \neq y)$.
+The <u>generalization error/risk</u> of h is $L(h) = Pr_{x,y\thicksim D}[h(x) \neq y]$.
 
 
 
-We want to find a hypothesis $h^{\*} : \chi \rightarrow \lbrace -1,1\rbrace$ such that $h^{\*} = argmin_{h}(L(h))$.
+We want to find $h^{\*} = \underset{h}{\arg \min} L(h)$.
 
 
 
 **Definition**:
 
-Let $\eta(x) = Pr(y=1|x)$.
+Let $\eta(x) = Pr[y=1|x]$.
 The <u>Bayes classifier</u> is 
 
 $$
-h_{Bayes}(x) =
+h_{\text{Bayes}}(x) =
 \begin{cases}
 1 & \text{if } \eta(x) \geq \frac{1}{2}\\
 -1 & \text{if } \eta(x) < \frac{1}{2}
@@ -60,7 +60,7 @@ $$
 
 **Fact**:
 
-$L_{Bayes} = L(h_{\text{Bayes}}) = min_{h}(L(h))$
+$L_{\text{Bayes}} = L(h_{\text{Bayes}}) = \underset{h}{\min}L(h)$
 
 
 
@@ -73,7 +73,7 @@ $$
 \mathbb{1}(x=y) =
 \begin{cases}
 1 & \text{if } x=y \\
--1 & \text{if } x \neq y
+0 & \text{if } x \neq y
 \end{cases}
 \end{align*} 
 $$
@@ -85,7 +85,7 @@ $$
 L(h)&=Pr_{x,y \thicksim D}[h(x) \neq y]\\
 &= \mathbb{E}_{x,y \thicksim D}[\mathbb{1}(h(x) \neq y)]\\
 &= \mathbb{E}_{x}\mathbb{E}_{y}[\mathbb{1}(h(x) \neq y) \mid x]\\
-&= \mathbb{E}_{x}[Pr(y=1|x)\mathbb{1}(h(x) \neq 1) + Pr(y=-1|x)\mathbb{1}(h(x) \neq -1)] && \text{Law of Total Expectation / Tower Rule} \\
+&= \mathbb{E}_{x}[Pr[y=1|x]\mathbb{1}(h(x) \neq 1) + Pr[y=-1|x]\mathbb{1}(h(x) \neq -1)] && \text{Law of Total Expectation / Tower Rule} \\
 &= \mathbb{E}_{x}[\eta(x)\mathbb{1}(h(x) = -1) + (1-\eta(x))\mathbb{1}(h(x) = 1)].
 \end{align*} 
 $$
@@ -107,7 +107,7 @@ h(x) =
 = h_{\text{Bayes}}(x).
 $$
 
-But in reality, we don't know $\eta(x)$ or $D$, and it might be computationally infeasible to compute $h$ even if we knew $D$.
+In practice, we cannot use $h_{\text{Bayes}}$ because we typically don't know $\eta(x)$ or $D$. It might be computationally infeasible to compute $h_{\text{Bayes}}$ even if we knew $D$.
 
 **Work hypothesis**:
 
@@ -115,7 +115,7 @@ Let's now suppose we have a training set $S=\lbrace (x_{i},y_{i})\rbrace_{i=1}^{
 
 **Definition**
 
-The <u>empirical error (or training error)</u> of $h$ on $S$ is $$\hat{L}_ {S}(h) = \frac{1}{m} \sum_ {i=1} ^{m} \mathbb{1}(h(x_ {i}) \neq y_ {i})$$.
+The <u>empirical error (or training error)</u> of $h$ on $S$ is $$\hat{L}_ {S}(h) = \frac{1}{m} \sum_ {i=1} ^{m} \mathbb{1}(h(x_ {i}) \neq y_ {i}).$$
 
 Note that $L(h) = \mathbb{E}_ {S \thicksim D^m} \hat{L}_{S}(h)$.
 
@@ -127,7 +127,7 @@ Ultimately, we want to bound $L(h) - L_{\text{Bayes}}$.
 
 The implication of this theorem is that additional assumptions or constraints are required to develop meaningful guarantees regarding generalization.
 
-Let $\mathcal{H}$ be a hypothesis class containing $h : \chi \to \lbrace -1, 1 \rbrace$. For example, $\mathcal{H}$ might be neural networks, linear classifiers, or polynomials. 
+Let $\mathcal{H}$ be a hypothesis class containing $h : \chi \to \lbrace -1, 1 \rbrace$. For example, $\mathcal{H}$ might be the set of all neural networks, linear classifiers, or polynomials. 
 Let $h^* = \underset{h \in \mathcal{H}}{\arg \min} L(h)$. Then,
 
 $$
@@ -136,7 +136,7 @@ L(h) - L_{\text{Bayes}} = (\underbrace{L(h) - L(h^{\*})}_\textrm{estimation erro
 \end{align*}
 $$
 
-where the estimation error measures how close we are to the best $h \in \mathcal{H}$ and the approximation error measures how good the class $\mathcal{H}$ is. This decomposition is illustrated below (green and orange denote estimation and approximation errors, respectively).
+where the estimation error measures how close we are to the best $h^{\*} \in \mathcal{H}$ and the approximation error measures how good the class $\mathcal{H}$ is. This decomposition is illustrated below (green and orange denote estimation and approximation errors, respectively).
 
 ![error1](https://user-images.githubusercontent.com/29242025/215144651-39f27460-db4d-4518-80ad-99825c840499.jpg)
 
