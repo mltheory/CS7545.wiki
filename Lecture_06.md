@@ -119,9 +119,10 @@ L(h) - L_{\text{Bayes}} = (\underbrace{L(h) - L(h^{\*})}_\textrm{estimation erro
 \end{align*}
 $$
 
-where the estimation error measures how close we are to the best $h \in \mathcal{H}$ and the approximation error measures how good the class $\mathcal{H}$ is. This decomposition is illustrated below (replace $F$ with $\mathcal{H}$, $f_n$ with $h$, and $f_F$ with $h^{\*}$).
+where the estimation error measures how close we are to the best $h \in \mathcal{H}$ and the approximation error measures how good the class $\mathcal{H}$ is. This decomposition is illustrated below (green and orange denote estimation and approximation errors, respectively).
 
-![error1](https://user-images.githubusercontent.com/29242025/215018821-cecdc867-def6-4660-9f1a-b0b5ce1614c8.jpg)
+![error1](https://user-images.githubusercontent.com/29242025/215144651-39f27460-db4d-4518-80ad-99825c840499.jpg)
+
 
 Increasing the size of $\mathcal{H}$ increases the estimation error and decreases the approximation error.
 
