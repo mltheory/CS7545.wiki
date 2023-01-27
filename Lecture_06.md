@@ -19,19 +19,19 @@ We want to study the link between training error and test error.
 
 
 
-**Why should we understand generalization ?**
+**Why should we understand generalization?**
 
 * To guarantee the model performance
 * To guide practical research
 * To better understand training dynamics
-* To better understand the distribution's shift
+* To better understand distribution shift
 * To guide data collection
 
 
 
 **Work hypothesis**:
 
-Let X be an input space, D a distribution on $X \times \lbrace -1,1 \rbrace$, and $h : X \rightarrow \lbrace -1,1\rbrace$ is a hypothesis.
+Let $\chi$ be an input space, D a distribution on $\chi \times \lbrace -1,1 \rbrace$, and $h : \chi \rightarrow \lbrace -1,1\rbrace$ a hypothesis.
 
 
 
@@ -41,7 +41,7 @@ The <u>generalization error/risk</u> of h is $L(h) = Pr_{x,y\thicksim D}(h(x) \n
 
 
 
-We want to find an hypothesis $h^{\*} : X \rightarrow \lbrace -1,1\rbrace$ such that $h^{\*} = argmin_{h}(L(h))$.
+We want to find a hypothesis $h^{\*} : \chi \rightarrow \lbrace -1,1\rbrace$ such that $h^{\*} = argmin_{h}(L(h))$.
 
 
 
@@ -53,26 +53,40 @@ The <u>Bayes classifier</u> is
 $$
 h_{Bayes}(x) =
 \begin{cases}
-1\quad \text{if}\quad  \eta(x) \geq \frac{1}{2}\\
--1\quad \text{if}\quad  \eta(x) < \frac{1}{2}
-\end{cases} 
+1 & \text{if } \eta(x) \geq \frac{1}{2}\\
+-1 & \text{if } \eta(x) < \frac{1}{2}
+\end{cases}
 $$
 
 **Fact**:
 
-$L_{Bayes} = min_{h}(L(h))$
+$L_{Bayes} = L(h_{\text{Bayes}}) = min_{h}(L(h))$
 
 
 
 **Proof**:
 
+Let $\mathbb{1}(x=y)$ be the indicator function, where
+
+$$
+\begin{align*} 
+\mathbb{1}(x=y) =
+\begin{cases}
+1 & \text{if } x=y \\
+-1 & \text{if } x \neq y
+\end{cases}
+\end{align*} 
+$$
+
+Then, 
+
 $$
 \begin{align*}
-L(h)&=Pr_{x,y \thicksim D}(h(x) \neq y)\\
-&= \mathbb{E}_{x,y \thicksim D}(\mathbb{1}(h(x) \neq y))\\
-&= \mathbb{E}_{x}\mathbb{E}_{y}(\mathbb{1}(h(x) \neq y))\\
-&= \mathbb{E}_{x}[Pr(y=1|x)\mathbb{1}(h(x) \neq 1) + Pr(y=0|x)\mathbb{1}(h(x) = 1)]\\
-&= \mathbb{E}_{x}[\eta(x)\mathbb{1}(h(x) \neq 1) + (1-\eta(x))\mathbb{1}(h(x) = 1)]
+L(h)&=Pr_{x,y \thicksim D}[h(x) \neq y]\\
+&= \mathbb{E}_{x,y \thicksim D}[\mathbb{1}(h(x) \neq y)]\\
+&= \mathbb{E}_{x}\mathbb{E}_{y}[\mathbb{1}(h(x) \neq y) \mid x]\\
+&= \mathbb{E}_{x}[Pr(y=1|x)\mathbb{1}(h(x) \neq 1) + Pr(y=-1|x)\mathbb{1}(h(x) \neq -1)] && \text{Law of Total Expectation / Tower Rule} \\
+&= \mathbb{E}_{x}[\eta(x)\mathbb{1}(h(x) = -1) + (1-\eta(x))\mathbb{1}(h(x) = 1)].
 \end{align*} 
 $$
 
@@ -81,26 +95,29 @@ To minimize the expression, we choose
 $$
 h(x) =
 \begin{cases}
-1\quad \text{if}\quad  \eta(x) \geq 1-\eta(x)\\
--1\quad \text{if}\quad  \eta(x) < 1-\eta(x)
+1 & \text{if } \eta(x) \geq 1-\eta(x)\\
+-1 & \text{if } \eta(x) < 1-\eta(x)
 \end{cases}
 \quad i.e.\quad
 h(x) =
 \begin{cases}
-1\quad \text{if}\quad  \eta(x) \geq \frac{1}{2}\\
--1\quad \text{if}\quad  \eta(x) < \frac{1}{2}
+1 & \text{if } \eta(x) \geq \frac{1}{2}\\
+-1 & \text{if } \eta(x) < \frac{1}{2}
 \end{cases}
+= h_{\text{Bayes}}(x).
 $$
 
-But in reality, we don't know $\eta(x)$ or $D$ and we could not compute $h$ even if we knew $D$.
+But in reality, we don't know $\eta(x)$ or $D$, and it might be computationally infeasible to compute $h$ even if we knew $D$.
 
 **Work hypothesis**:
 
-Let's now suppose we have $S=\lbrace (x_{i},y_{i})\rbrace_{i=1}^{m} \sim D^{m}$.
+Let's now suppose we have a training set $S=\lbrace (x_{i},y_{i})\rbrace_{i=1}^{m} \sim D^{m}$.
 
 **Definition**
 
-The <u>empirical error (or training error)</u> of $h$ on $S$ is $\hat{L}_{S}(h) = \frac{1}{m} \sum_{i=1}^{m}\mathbb{1}(h(x_{i}) \neq y_{i}$.
+The <u>empirical error (or training error)</u> of $h$ on $S$ is $\hat{L}_{S}(h) = \frac{1}{m} \sum _{i=1}^{m}\mathbb{1}(h(x_{i}) \neq y_{i})$.
+
+Note that $L(h) = \mathbb{E}_{S \thicksim D^m} \hat{L}_{S}(h)$.
 
 Ultimately, we want to bound $L(h) - L_{\text{Bayes}}$.
 
