@@ -101,3 +101,31 @@ Let's now suppose we have $S=\lbrace (x_{i},y_{i})\rbrace_{i=1}^{m} \sim D^{m}$.
 **Definition**
 
 The <u>empirical error (or training error)</u> of $h$ on $S$ is $\hat{L}_{S}(h) = \frac{1}{m} \sum_{i=1}^{m}\mathbb{1}(h(x_{i}) \neq y_{i}$.
+
+Ultimately, we want to bound $L(h) - L_{\text{Bayes}}$.
+
+## No Free Lunch Theorem & Implications
+
+**No Free Lunch Theorem**: For any $h$, $m$, and $\epsilon > 0$, there exists a distribution $D$ such that $L_{\text{Bayes}} = 0$ and $L(h) = \mathbb{E} _{S \thicksim D^m}\hat{L}_S(h) \geq \frac{1}{2} - \epsilon$.
+
+The implication of this theorem is that additional assumptions or constraints are required to develop meaningful guarantees regarding generalization.
+
+Let $\mathcal{H}$ be a hypothesis class containing $h : \chi \to \lbrace -1, 1 \rbrace$. For example, $\mathcal{H}$ might be neural networks, linear classifiers, or polynomials. 
+Let $h^* = \underset{h \in \mathcal{H}}{\arg \min} L(h)$. Then,
+
+$$
+\begin{align*}
+L(h) - L_{\text{Bayes}} = (\underbrace{L(h) - L(h^{\*})}_\textrm{estimation error}) + (\underbrace{L(h^{\*}) - L_{\text{Bayes}}}_\textrm{approximation error})
+\end{align*}
+$$
+
+where the estimation error measures how close we are to the best $h \in \mathcal{H}$ and the approximation error measures how good the class $\mathcal{H}$ is. This decomposition is illustrated below (replace $F$ with $\mathcal{H}$, $f_n$ with $h$, and $f_F$ with $h^{\*}$).
+
+![error1](https://user-images.githubusercontent.com/29242025/215018821-cecdc867-def6-4660-9f1a-b0b5ce1614c8.jpg)
+
+Increasing the size of $\mathcal{H}$ increases the estimation error and decreases the approximation error.
+
+## Bias-Variance Tradeoff
+We want to pick $\mathcal{H}$ that minimizes the total error. The relationship between estimation, approximation, and total errors is illustrated below. For intuition, see [Occam's Razor](https://en.wikipedia.org/wiki/Occam%27s_razor).
+
+![error2](https://user-images.githubusercontent.com/29242025/215019203-45c668b6-d61a-426c-8c45-32e75175b49c.jpg)
