@@ -123,9 +123,9 @@ Ultimately, we want to bound $L(h) - L_{\text{Bayes}}$.
 
 ## No Free Lunch Theorem & Implications
 
-**No Free Lunch Theorem**: For any $h$, $m$, and $\epsilon > 0$, there exists a distribution $D$ such that $L_{\text{Bayes}} = 0$ and $L(h) = \mathbb{E} _{S \thicksim D^m}\hat{L}_S(h) \geq \frac{1}{2} - \epsilon$.
+**No Free Lunch Theorem**: For any algorithm $A$ mapping from samples to hypotheses, any $m\in \mathbb{N}$, and any $\epsilon > 0$, there exists a distribution $D$ such that $L_{\text{Bayes}} = 0$ and $\mathbb{E} _{S \thicksim D^m}\hat{L}_S(A(S)) \geq \frac{1}{2} - \epsilon$.
 
-The implication of this theorem is that additional assumptions or constraints are required to develop meaningful guarantees regarding generalization.
+The implication of this theorem is there is no universal learning algorithm. Additionally, additional assumptions or constraints are required to develop meaningful guarantees regarding generalization.
 
 Let $\mathcal{H}$ be a hypothesis class containing $h : \chi \to \lbrace -1, 1 \rbrace$. For example, $\mathcal{H}$ might be the set of all neural networks, linear classifiers, or polynomials. 
 Let $h^* = \underset{h \in \mathcal{H}}{\arg \min} L(h)$. Then,
