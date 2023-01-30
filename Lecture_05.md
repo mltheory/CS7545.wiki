@@ -75,3 +75,27 @@ $$= \exp \left (\frac{\lambda^2}{8}(b-a)^2 - \lambda t\right )$$
 $$\leq \exp \left(\frac{-2t^2}{\sum_i (a_i - b_i)^2} \right)$$
 
 where the last inequality comes by minimizing the quadratic in $\lambda$ inside the exponent
+
+## Combining Hoeffding and Union Bound
+
+It is very common that we want to use Hoeffding's Inequality combined with a Union Bound in order to show that large deviations are very unlikely even when the experiment is run a number of times. For example, let's say we have a fair coin (lands heads with probability 1/2) and we toss the coin $n$ times. What is the probability that the coin comes up tails less than 25% of the time? Let's call this a "bad event." We can bound this probability using Hoeffding. Let $X_i = 0/1$ be the i-th coin toss, where 1 means heads and 0 means tails. Then
+
+$$
+\begin{align*}
+\text{Pr}(\text{num. heads } \geq 3n/4) &= \text{Pr}(\sum_{i=1}^n (X_i - 1/2) \geq n/4) \\
+&\leq \exp( - 2 (n/2)^2 / n ) = \exp(-n/2)
+\end{align*}
+$$
+
+OK great, that's an exponentially small probability! But what if we repeat this experiment 1000 times, which means tossing the coin $1000n$
+times? What's the likelihood that this bad event occurs at least one time? Here, we can use the **Union Bound** in addition to Hoeffding! This, by the way, is an incredibly common trick, and we will use this many times in the course. Let the experiment number be $j$, so $j \in [1000]$, and let $X_i^j = 0/1$ be the i-th coin toss on the j-th experiment. Now let's bound the probability that the bad event occurs once:
+
+$$
+\begin{align*}
+\text{Pr}(\text{num. heads } \geq 3n/4 \text{ for some } j \in [1000]) &= \text{Pr}(\exists j \in [1000] : \sum_{i=1}^n (X_i^j - 1/2) \geq n/4) \\
+&\leq \sum_{j=1}^{1000} \text{Pr}(\sum_{i=1}^n (X_i^j - 1/2) \geq n/4) \\
+&= \sum_{j=1}^{1000} \exp( - 2 (n/2)^2 / n ) = 1000 \exp(-n/2)
+\end{align*}
+$$ 
+
+Notice how we used the union bound: it let us convert the "exists a j" to a sum over j. This may be a loose bound! But as long as the individual probabilities are very small (I.e. exp(-n/2)) then this is actually a very useful probability bounding technique.
