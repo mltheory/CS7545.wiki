@@ -66,8 +66,8 @@ Given a norm $||\cdot||$, the dual norm $||\cdot||_ {\*}$ is defined as $||y||_ 
 **Exercise:** Prove that iff $M$ is Positive Definite then $M^{-1}$ is Positive Definite
 
 # Theorems and Proofs:
-### Theorem 2.1 (Cauchy-Schwartz Inequality)
-Cauchy-Schwartz states that for any $x,y \in \mathbb{R}^{n}$,  $\langle \vec{x},\vec{y} \rangle \leq ||x||_ {2}||y||_ {2}$
+### Theorem 2.1 (Cauchy-Schwarz Inequality)
+Cauchy-Schwarz states that for any $x,y \in \mathbb{R}^{n}$,  $\langle \vec{x},\vec{y} \rangle \leq ||x||_ {2}||y||_ {2}$
 
 ### Theorem 2.2 (Young's Inequality)
 Young's Inequality states that if $p,q \in (1,\infty)$ with $\frac{1}{p} + \frac{1}{q} = 1$ and $a,b \in \mathbb{R}_{\geq 0}$, then 
@@ -83,7 +83,7 @@ $$\begin{align*}
 \end{align*}$$
 
 ### Theorem 2.3 (Holder's Inequality for p-Norms)
-Holder's Inequality for p-Norms states that iff $\frac{1}{p} + \frac{1}{q} = 1$, $\langle \vec{x},\vec{y}\rangle \leq ||x||_ {p}||y||_ {q}$
+Holder's Inequality for p-Norms states that if $\frac{1}{p} + \frac{1}{q} = 1$, $\langle \vec{x},\vec{y}\rangle \leq ||x||_ {p}||y||_ {q}$
 
 **Proof:**
 
