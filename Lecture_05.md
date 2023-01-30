@@ -78,6 +78,8 @@ where the last inequality comes by minimizing the quadratic in $\lambda$ inside 
 
 ## Combining Hoeffding and Union Bound
 
+*(NOTE: below was added after lecture by Prof. Abernethy)*
+
 It is very common that we want to use Hoeffding's Inequality combined with a Union Bound in order to show that large deviations are very unlikely even when the experiment is run a number of times. For example, let's say we have a fair coin (lands heads with probability 1/2) and we toss the coin $n$ times. What is the probability that the coin comes up tails less than 25% of the time? Let's call this a "bad event." We can bound this probability using Hoeffding. Let $X_i = 0/1$ be the i-th coin toss, where 1 means heads and 0 means tails. Then
 
 $$
@@ -88,7 +90,7 @@ $$
 $$
 
 OK great, that's an exponentially small probability! But what if we repeat this experiment 1000 times, which means tossing the coin $1000n$
-times? What's the likelihood that this bad event occurs at least one time? Here, we can use the **Union Bound** in addition to Hoeffding! This, by the way, is an incredibly common trick, and we will use this many times in the course. Let the experiment number be $j$, so $j \in [1000]$, and let $X_i^j = 0/1$ be the i-th coin toss on the j-th experiment. Now let's bound the probability that the bad event occurs once:
+times? What's the likelihood that this bad event occurs at least one time? Here, we can use the [**Union Bound**](https://en.wikipedia.org/wiki/Boole%27s_inequality) in addition to Hoeffding! This, by the way, is an incredibly common trick, and we will use this many times in the course. Let the experiment number be $j$, so $j \in [1000]$, and let $X_i^j = 0/1$ be the i-th coin toss on the j-th experiment. Now let's bound the probability that the bad event occurs once:
 
 $$
 \begin{align*}
