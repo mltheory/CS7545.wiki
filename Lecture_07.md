@@ -17,5 +17,25 @@
  1. One last example
 
 
-**Exercise:** Can you prove that $\sqrt{2}$ is irrational?
+**Prop**
+Let $\hat h$ be an ERM hypothesis on $S$. Then,
+$$ L(\hat h) - L(h^*) \le 2\sup_{h\in H} |L(h)-\hat {L}_s(h)| $$
+
+**Proof**
+$$ L(\hat h) - L(h^*) \le L(\hat h) - L(h) + \hat L_s(h^*) -  \hat{L}_s(\hat h)$$
+Note that the last two terms are nonnegative because we choose the empirical error to be negative
+$$ \le |L(\hat h) - \hat L_s(\hat h)| + |\hat L_s(h^*) -  \hat{L}_s(\hat h)| \\
+   \le 2 \sup_{h \in H} |L(h) - \hat L_s(h)|.
+$$
+
+RHS small if $\hat L_s(h)$ are close to $L(h)$ for all $h\in H$. The following are different:
+1. There exists an $M$ such that
+that with probability $1-\delta$ 
+
+
+
+
+
+
+
 
