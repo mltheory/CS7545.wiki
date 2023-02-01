@@ -25,6 +25,6 @@
 | 4/6/2023    |  Hongjian Lan |  Akash Harapanahalli  |
 | 4/11/2023   |  Trenton Wong |  Shikun Liu  |
 | 4/13/2023   |  Mustafa Hussain |  Duncan Bohannon  |
-| 4/18/2023   |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
+| 4/18/2023   |  Kevin Rojas |  STUDENT_NAME_2  |
 | 4/20/2023   |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
 | 4/25/2023   |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
