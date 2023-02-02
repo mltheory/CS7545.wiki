@@ -29,7 +29,13 @@ Where the term $(L(h) - L(h^{\*}))$ is our *estimation error* and $(L(h^{\*})- L
 # Empirical Risk Minimization (ERM)
 ERM is employed to select a hypothesis. We want to choose $\hat{h}$ which lies in the minimizers of the empirical $H$.
 $$\hat{h} \in argmin_{h\in H} \hat{L}_s(h)$$
-However, with the possibility of infinitely many hypothesis in $H$, this problem might NP hard to compute.
+However, with the possibility of infinitely many hypothesis in $H$, this problem might NP hard to compute. We limit the cardinality of the search space $H$, but this introduces bias.
+
+## Note on Inductive Bias
+We normally restrict the search space of the ERM learner by searching over a finite set of hypothesis class $H$. By doing so, we are introducing a source of bias, and such restrictions are often called *Inductive Bias*. However, this also helps tackle overfitting. To quote from the [textbook](https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf):
+"Intuitively, choosing a more restricted hypothesis class better protects us
+against overfitting but at the same time might cause us a stronger inductive
+bias." (Chapter 2.3, page 36)
 
 ## Proposition 7.1
 **Prop**
