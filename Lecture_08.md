@@ -74,3 +74,62 @@ We see now that the inner portion of the expectation asks: "Given a partition $\
 $$\hat{R}_S(\mathcal{F}) = \frac{1}{m} \mathbb{E}\left[\sup_{f \in \mathcal{F}} \langle \sigma, \vec{f} \rangle\right]$$
 
 where we are trying to maximize the correlation between a random vector $\sigma$ and $\vec{f}$. Regardless of interpretation, the keypoing here is that as $\hat{R}_S(\mathcal{F})$ increases, so too does the complexity of the function class $\mathcal{F}$.
+
+### Examples
+
+**Example 8.1** Suppose we define a function $f$ such that
+
+$$f(x) = \begin{cases}
+\\;\\;\\, 1 & x \ge 1 \\
+-1 & \text{else}
+\end{cases}$$
+
+Then, let our function class $\mathcal{F} = \lbrace f \rbrace$, and let our training sample $S = \lbrace (0, 1), (1, -1) \rbrace$. The Empirical Rademacher Complexity is therefore
+
+$$\begin{align*}
+    \hat{R}_S(\mathcal{F}) &= \frac{1}{2} \sum_{\sigma} \left( \frac{1}{4} \sum_{i = 1}^2 \sigma_i f(x_i) \right) \\
+                           &= \frac{1}{8} ((f(0) + f(1)) + (f(0) - f(1)) + (-f(0) + f(1)) + (-f(0) - f(1))) \\
+                           &= \frac{1}{8} (0 + (-2) + 2 + 0) = 0
+\end{align*}$$
+
+**Example 8.2** Now suppose we define an additional function $g$ such that
+
+$$g(x) = \begin{cases}
+\\;\\;\\, 1 & x \ge 0 \\
+-1 & \text{else}
+\end{cases}$$
+
+Then, let our function class $\mathcal{G} = \lbrace f, g \rbrace$ while keeping our training sample $S$ the same. Then the Empirical Rademacher Complexity is
+
+$$\begin{align*}
+    \hat{R}_S(\mathcal{G}) &= \frac{1}{8} ((g(0) + g(1)) + (g(0) - g(1)) + (-f(0) + f(1)) + (-f(0) - f(1))) \\
+                           &= \frac{1}{8} (2 + 0 + 2 + 0) = \frac{1}{2}
+\end{align*}$$
+
+This shows that the function class $\mathcal{G}$ is more complex than the function class $\mathcal{F}$, which intuitively seems true.
+
+## Rademacher Complexity for Infinite Classes
+
+Let an infinite function class be defined as such:
+
+$$ \mathcal{F} = \\{ x \mapsto \langle w, x \rangle : \\|w\\|_2 \le B \\} $$
+
+where for all $1 \le i \le m, x_i \in \mathbb{R}^n$, $\\|x_i\\|_2 \le C$
+
+**Proposition 8.1** $\hat{R}_S(\mathcal{F}) \le \frac{BC}{\sqrt{m}}$
+
+*Proof*
+
+$$\begin{align*}
+    \hat{R}_S(\mathcal{F}) &= \underset{\sigma}{\mathbb{E}}\left[ \sup_{f \in \mathcal{F}} \frac{1}{m} \sum_{i = 1}^m \sigma_if(x_i) \right] \\
+                           &= \frac{1}{m} \underset{\sigma}{\mathbb{E}}\left[ \sup_{w : \\|w\\|_2 \le B} \sum_{i = 1}^m \sigma_i \langle w_i, x_i \rangle \right] \\
+                           &\le \frac{1}{m} \underset{\sigma}{\mathbb{E}}\left[ \sup_{w : \\|w\\|_2 \le B} \\|w\\|_2 \left\\|\sum_{i = 1}^m \sigma_i x_i \right\\|_2 \right] && \text{by the Cauchy-Schwarz Inequality} \\
+                           &\le \frac{B}{m} \underset{\sigma}{\mathbb{E}}\left[\left\\|\sum_{i = 1}^m \sigma_i x_i \right\\|_2 \right] && \text{by taking the supremum} \\
+                           &= \frac{B}{m} \underset{\sigma}{\mathbb{E}}\left[\left(\left\\|\sum_{i = 1}^m \sigma_i x_i \right\\|_2\right)^{\frac{1}{2}} \right] \\
+                           &\le \frac{B}{m} \left(\underset{\sigma}{\mathbb{E}}\left[\left\\|\sum_{i = 1}^m \sigma_i x_i \right\\|_2 \right]\right)^{\frac{1}{2}} && \text{Jensen's Inequality for concave functions (i.e $\sqrt{\cdot}$) } \\
+                           &= \frac{B}{m} \left(\underset{\sigma}{\mathbb{E}}\left[\sum_{i,j} \langle \sigma_i x_i , \sigma_i x_i \rangle \right]\right)^{\frac{1}{2}} \\
+                           &= \frac{B}{m} \left(\sum_{i,j} \langle x_i, x_j \rangle \underset{\sigma}{\mathbb{E}} \left[ \sigma_i \sigma_j \right]\right)^{\frac{1}{2}} \\
+                           &= \frac{B}{m} \left(\sum_{i \ne j} \langle x_i, x_j \rangle \underbrace{\underset{\sigma}{\mathbb{E}} \left[ \sigma_i \sigma_j \right]}_{= \\; 0} + \sum_{i = j} \langle x_i, x_j \rangle \underbrace{\underset{\sigma}{\mathbb{E}} \left[ \sigma_i \sigma_j \right]}_{= \\; 1}\right)^{\frac{1}{2}} \\
+                           &= \frac{B}{m} \left(\sum_{i = j} \langle x_i, x_j \rangle\right)^{\frac{1}{2}} \\
+                           &= \frac{B}{m} \left(\sum_{i = 1}^m x_i \right)^{\frac 1 2}
+\end{align*}$$
