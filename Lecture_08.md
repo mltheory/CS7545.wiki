@@ -132,4 +132,5 @@ $$\begin{align*}
                            &= \frac{B}{m} \left(\sum_{i \ne j} \langle x_i, x_j \rangle \underbrace{\underset{\sigma}{\mathbb{E}} \left[ \sigma_i \sigma_j \right]}_{= \\; 0} + \sum_{i = j} \langle x_i, x_j \rangle \underbrace{\underset{\sigma}{\mathbb{E}} \left[ \sigma_i \sigma_j \right]}_{= \\; 1}\right)^{\frac{1}{2}} \\
                            &= \frac{B}{m} \left(\sum_{i = j} \langle x_i, x_j \rangle\right)^{\frac{1}{2}} \\
                            &= \frac{B}{m} \left(\sum_{i = 1}^m x_i \right)^{\frac 1 2}
+                           &\le \frac{B\sqrt{mC^2}}{m} = \frac{BC}{\sqrt{m}}
 \end{align*}$$
