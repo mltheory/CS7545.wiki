@@ -11,7 +11,7 @@ We first revisit a key result regarding hypothesis classes:
 
 **Theorem 8.1** Let $\mathcal{H}$ be a *finite* hypothesis class. Then for any $\delta > 0$ with probability $1 - \delta$ over a sample $S \sim D^n$, the following holds for all $h \in \mathcal{H}$
 
-$$L(h) \le \hat{L}_S(h) + \sqrt{\frac{\log{|H|} + \log{\frac{1}{\delta}}}{2m}}$$
+$$L(h) \le \hat{L}_S(h) + \sqrt{\frac{\log{|\mathcal{H}|} + \log{\frac{1}{\delta}}}{2m}}$$
 
 *Proof* Refer to [Lecture 07](https://github.com/mltheory/CS7545/wiki/Lecture_07#proof-using-hoeffding)
 
