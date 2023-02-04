@@ -136,7 +136,7 @@ $$\begin{align*}
 **Remark 8.1** Jensen's Inequality states that for convex $\phi$, $\phi(\mathbb{E}[X]) \le \mathbb{E}[\phi(X)]$. In the same way, for convex $\psi$, $\mathbb{E}[\psi(X)] \le \psi(\mathbb{E}[X])$.
 
 $$\begin{align*}
-    \hat{R}_S(\mathcal{F}) &\le \frac{B}{m} \left(\underset{\sigma}{\mathbb{E}}\left[\left\\|\sum_{i = 1}^m \sigma_i x_i \right\\|_2 \right]\right)^{\frac{1}{2}} && \text{Jensen's Inequality for concave functions (i.e $\sqrt{\cdot}$) } \\
+    \hat{R}_S(\mathcal{F}) &\le \frac{B}{m} \left(\underset{\sigma}{\mathbb{E}}\left[\left\\|\sum_{i = 1}^m \sigma_i x_i \right\\|_2 \right]\right)^{\frac{1}{2}} && \text{Jensen's Inequality for concave functions (e.g $\sqrt{\cdot}$) } \\
                            &= \frac{B}{m} \left(\underset{\sigma}{\mathbb{E}}\left[\sum_{i,j} \langle \sigma_i x_i , \sigma_i x_i \rangle \right]\right)^{\frac{1}{2}} \\
                            &= \frac{B}{m} \left(\sum_{i,j} \langle x_i, x_j \rangle \underset{\sigma}{\mathbb{E}} \left[ \sigma_i \sigma_j \right]\right)^{\frac{1}{2}} && \text{By the linearity of expectation}
 \end{align*}$$
