@@ -5,7 +5,7 @@
 <h4 align=center> Scribes: Rahul Aggarwal, Ignat </h4>
 
 
-# Generalization Bounds for Finite Sets
+# Generalization Error Bounds for Finite Sets
 
 We first revisit a key result regarding hypothesis classes:
 
