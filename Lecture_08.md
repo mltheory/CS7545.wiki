@@ -58,3 +58,19 @@ $$\hat{R}_S(\mathcal{F}) = \mathbb{E}\left[\sup_{f \in \mathcal{F}} \frac{1}{m} 
 
 **Definition 8.4:** Given a distribution $D^m$, the Rademacher complexity of $\mathcal{F}$ with respect to $D^m$ is 
 $$\underset{S \sim D^m}{\mathbb{E}}\left[\hat{R}_S(\mathcal{F})\right]$$
+
+### Interpretations of Rademacher Complexity
+
+There are two key interpretations of Rademacher Complexity:
+
+1. We can think of $\sigma$ (the Rademacher random vector) as a partition of the training sample $S$. We know that $\sigma_i \in \lbrace -1, 1 \rbrace$, which means that $\sigma$ partitions function values of $f$ into two groups. With this in mind, we can rewrite (8.3) as
+ 
+$$\hat{R}_S(\mathcal{F}) = \frac{1}{m} \mathbb{E}\left[\sup_{f \in \mathcal{F}} \left(\sum_{\sigma_i=1} f(x_i) - \sum_{\sigma_j=-1}f(x_j)\right)\right]$$
+
+We see now that the inner portion of the expectation asks: "Given a partition $\sigma$, find the maximum difference between groups of function values".
+
+2. The second interpretation starts with writing $\vec{f} = (f(x_i), \ldots, f(x_m))$. Then, we can rewrite (8.3) as
+
+$$\hat{R}_S(\mathcal{F}) = \frac{1}{m} \mathbb{E}\left[\sup_{f \in \mathcal{F}} \langle \sigma, \vec{f} \rangle\right]$$
+
+where we are trying to maximize the correlation between a random vector $\sigma$ and $\vec{f}$. Regardless of interpretation, the keypoing here is that as $\hat{R}_S(\mathcal{F})$ increases, so too does the complexity of the function class $\mathcal{F}$.
