@@ -123,14 +123,28 @@ where for all $1 \le i \le m, x_i \in \mathbb{R}^n$, $\\|x_i\\|_2 \le C$
 $$\begin{align*}
     \hat{R}_S(\mathcal{F}) &= \underset{\sigma}{\mathbb{E}}\left[ \sup_{f \in \mathcal{F}} \frac{1}{m} \sum_{i = 1}^m \sigma_if(x_i) \right] \\
                            &= \frac{1}{m} \underset{\sigma}{\mathbb{E}}\left[ \sup_{w : \\|w\\|_2 \le B} \sum_{i = 1}^m \sigma_i \langle w_i, x_i \rangle \right] \\
-                           &\le \frac{1}{m} \underset{\sigma}{\mathbb{E}}\left[ \sup_{w : \\|w\\|_2 \le B} \\|w\\|_2 \left\\|\sum_{i = 1}^m \sigma_i x_i \right\\|_2 \right] && \text{by the Cauchy-Schwarz Inequality} \\
-                           &\le \frac{B}{m} \underset{\sigma}{\mathbb{E}}\left[\left\\|\sum_{i = 1}^m \sigma_i x_i \right\\|_2 \right] && \text{by taking the supremum} \\
-                           &= \frac{B}{m} \underset{\sigma}{\mathbb{E}}\left[\left(\left\\|\sum_{i = 1}^m \sigma_i x_i \right\\|_2\right)^{\frac{1}{2}} \right] \\
-                           &\le \frac{B}{m} \left(\underset{\sigma}{\mathbb{E}}\left[\left\\|\sum_{i = 1}^m \sigma_i x_i \right\\|_2 \right]\right)^{\frac{1}{2}} && \text{Jensen's Inequality for concave functions (i.e $\sqrt{\cdot}$) } \\
+                           &\le \frac{1}{m} \underset{\sigma}{\mathbb{E}}\left[ \sup_{w : \\|w\\|_2 \le B} \\|w\\|_2 \left\\|\sum_{i = 1}^m \sigma_i x_i \right\\|_2 \right] && \text{by the Cauchy-Schwarz Inequality}
+\end{align*}$$
+
+Because we are taking the supremum over $w$, and we know that $\\|w\\|_2$ is upper bounded by $B$, we can upper bound our quantity as well.
+
+$$\begin{align*}
+    \hat{R}_S(\mathcal{F}) &\le \frac{B}{m} \underset{\sigma}{\mathbb{E}}\left[\left\\|\sum_{i = 1}^m \sigma_i x_i \right\\|_2 \right] && \text{by taking the supremum} \\
+                           &= \frac{B}{m} \underset{\sigma}{\mathbb{E}}\left[\left(\left\\|\sum_{i = 1}^m \sigma_i x_i \right\\|_2\right)^{\frac{1}{2}} \right]
+\end{align*}$$
+
+**Remark 8.1** Jensen's Inequality states that for convex $\phi$, $\phi(\mathbb{E}[X]) \le \mathbb{E}[\phi(X)]$. In the same way, for convex $\psi$, $\mathbb{E}[\psi(X)] \le \psi(\mathbb{E}[X])$.
+
+$$\begin{align*}
+    \hat{R}_S(\mathcal{F}) &\le \frac{B}{m} \left(\underset{\sigma}{\mathbb{E}}\left[\left\\|\sum_{i = 1}^m \sigma_i x_i \right\\|_2 \right]\right)^{\frac{1}{2}} && \text{Jensen's Inequality for concave functions (i.e $\sqrt{\cdot}$) } \\
                            &= \frac{B}{m} \left(\underset{\sigma}{\mathbb{E}}\left[\sum_{i,j} \langle \sigma_i x_i , \sigma_i x_i \rangle \right]\right)^{\frac{1}{2}} \\
-                           &= \frac{B}{m} \left(\sum_{i,j} \langle x_i, x_j \rangle \underset{\sigma}{\mathbb{E}} \left[ \sigma_i \sigma_j \right]\right)^{\frac{1}{2}} \\
-                           &= \frac{B}{m} \left(\sum_{i \ne j} \langle x_i, x_j \rangle \underbrace{\underset{\sigma}{\mathbb{E}} \left[ \sigma_i \sigma_j \right]}_{= \\; 0} + \sum_{i = j} \langle x_i, x_j \rangle \underbrace{\underset{\sigma}{\mathbb{E}} \left[ \sigma_i \sigma_j \right]}_{= \\; 1}\right)^{\frac{1}{2}} \\
-                           &= \frac{B}{m} \left(\sum_{i = j} \langle x_i, x_j \rangle\right)^{\frac{1}{2}} \\
-                           &= \frac{B}{m} \left(\sum_{i = 1}^m x_i \right)^{\frac 1 2}
+                           &= \frac{B}{m} \left(\sum_{i,j} \langle x_i, x_j \rangle \underset{\sigma}{\mathbb{E}} \left[ \sigma_i \sigma_j \right]\right)^{\frac{1}{2}} && \text{By the linearity of expectation}
+\end{align*}$$
+
+We notice that because $\sigma$ is a Rademacher random variable (symmetric), when $i \ne j$, $\underset{\sigma}{\mathbb{E}}[\sigma_i \sigma_j] = 0$, and when $i = j$, $\underset{\sigma}{\mathbb{E}}[\sigma_i \sigma_j] = \underset{\sigma}{\mathbb{E}}[\sigma_i^2] = 1$. Therefore, 
+
+$$\begin{align*}
+    \hat{R}_S(\mathcal{F}) &\le \frac{B}{m} \left(\sum_{i \ne j} \langle x_i, x_j \rangle \underbrace{\underset{\sigma}{\mathbb{E}} \left[ \sigma_i \sigma_j \right]}_{= \\; 0} + \sum_{i = j} \langle x_i, x_j \rangle \underbrace{\underset{\sigma}{\mathbb{E}} \left[ \sigma_i \sigma_j \right]}_{= \\; 1}\right)^{\frac{1}{2}} \\
+                           &= \frac{B}{m} \left(\sum_{i = j} \langle x_i, x_j \rangle\right)^{\frac{1}{2}} = \frac{B}{m} \left(\sum_{i}^m \\|x_i\\|_2^2 \right)^{\frac{1}{2}} \\
                            &\le \frac{B\sqrt{mC^2}}{m} = \frac{BC}{\sqrt{m}}
 \end{align*}$$
