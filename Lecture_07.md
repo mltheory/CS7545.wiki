@@ -16,14 +16,14 @@ Lets revisit a few definitions:
 $$\hat{L}_s(h)= \frac{1}{m} \sum _{i=1}^m \mathbf{1} (h(x_i)\neq y_i)$$
 where $m$ is the number of data points
 
-Given this we want to user our emperical errors to get:
+Given this we want to use our emperical errors to get:
 $$L(h_{bayes}) = \min_h L(h)$$
-If $h^{\*}$ is our best in class hypothesis, it minimizes our empirical errors:
+If $h^{\*}$ is our best in class hypothesis, it minimizes our generalization errors:
 $$L(h^{\*}) =\min_ {h\in H} L(h)$$ 
 
 ## Error Decomposition
 We can decompose our errors as:
-$$L(h)- L_{bayes} =L(h) - L(h^{\*}))+(L(h^{\*})- L_{bayes})$$
+$$L(h)- L_{bayes} =(L(h) - L(h^{\*}))+(L(h^{\*})- L_{bayes})$$
 Where the term $(L(h) - L(h^{\*}))$ is our *estimation error* and $(L(h^{\*})- L(H_{bayes}))$ is our *approximation error*. For more details on this, visit the *No Free Lunch Theorem* section in Lecture 6.
 
 # Empirical Risk Minimization (ERM)
