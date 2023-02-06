@@ -80,7 +80,7 @@ L(h) \le \hat L_s(h) + \sqrt{ \frac{\ln(|H|)+\ln(\delta^{-1})}{2m} }
 
 In our case, $x_i = \mathbf{1} (h(x_i) \ne y_i)$ Bounded in $[0,1]$ for all $i$. 
 ```math
-  P\bigg[E [\sum_i^n x_i] - \sum_i^m x_i \ge \varepsilon \bigg]\le \exp\left( - \frac{2\varepsilon^2}{m} \right) 
+  P\bigg[E [\sum_i^m x_i] - \sum_i^m x_i \ge \varepsilon \bigg]\le \exp\left( - \frac{2\varepsilon^2}{m} \right) 
 ```
 We want to quantify the failure probability. To connect this result to the empirical expectation, we divide this equation by $m$ and define a new $\epsilon = \epsilon' m$, which leads to
 ```math
