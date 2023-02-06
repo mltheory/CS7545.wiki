@@ -84,7 +84,7 @@ In our case, $x_i = \mathbf{1} (h(x_i) \ne y_i)$ Bounded in $[0,1]$ for all $i$.
 ```
 We want to quantify the failure probability. To connect this result to the empirical expectation, we divide this equation by $m$ and define a new $\epsilon = \frac{\epsilon'}{m}$, which leads to
 ```math
-  P[L(h) - \hat L_s(h) \ge \varepsilon] = P\bigg[E [\frac{1}{m}\sum_i^n x_i] - \frac{1}{m}\sum_i^m x_i \ge \frac{1}{m}\varepsilon m \bigg]\le \exp\left( - \frac{2(\varepsilon m)^2}{m} \right) 
+  P[L(h) - \hat L_s(h) \ge \varepsilon] = P\bigg[E [\frac{1}{m}\sum_i^m x_i] - \frac{1}{m}\sum_i^m x_i \ge \frac{1}{m}\varepsilon m \bigg]\le \exp\left( - \frac{2(\varepsilon m)^2}{m} \right) 
 
   = \exp\left( -2 m \varepsilon^2 \right) 
 ```
@@ -93,7 +93,7 @@ Notice how the $m$ moves from the denominator to the numerator of the exponent t
 
 To bound multiple failure cases, we can use **Union Bounds**. This is a simple statement: 
 ```math
-P[\bigcup_{i=1}^n U] \leq \sum_{i=1}^n P[X_i]
+P[\bigcup_{i=1}^n X_i] \leq \sum_{i=1}^n P[X_i]
 ```
 
 Our probability of failure now becomes:
