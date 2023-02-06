@@ -143,7 +143,7 @@ $$\begin{align*}
                            &= \frac{B}{m} \left(\sum_{i,j} \langle x_i, x_j \rangle \underset{\sigma}{\mathbb{E}} \left[ \sigma_i \sigma_j \right]\right)^{\frac{1}{2}} && \text{By the linearity of expectation}
 \end{align*}$$
 
-**Remark 8.1** Jensen's Inequality states that for convex $\phi$, $\phi(\mathbb{E}[X]) \le \mathbb{E}[\phi(X)]$. In the same way, for convex $\psi$, $\mathbb{E}[\psi(X)] \le \psi(\mathbb{E}[X])$. This is what we used above for the concave square root.
+**Remark 8.1** Jensen's Inequality states that for convex $\phi$, $\phi(\mathbb{E}[X]) \le \mathbb{E}[\phi(X)]$. In the same way, for concave $\psi$, $\mathbb{E}[\psi(X)] \le \psi(\mathbb{E}[X])$. This is what we used above for the concave square root.
 
 We notice that because $\sigma$ is a Rademacher random variable (symmetric), when $i \ne j$, $\underset{\sigma}{\mathbb{E}}[\sigma_i \sigma_j] = 0$, and when $i = j$, $\underset{\sigma}{\mathbb{E}}[\sigma_i \sigma_j] = \underset{\sigma}{\mathbb{E}}[\sigma_i^2] = 1$. Therefore, 
 
