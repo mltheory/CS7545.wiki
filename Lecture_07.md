@@ -50,7 +50,7 @@ Note that the last two terms are nonnegative because $\hat h$ is the minimizer o
 ```math
 \leq |L(\hat{h}) - \hat{L}_s(\hat{h})| + | L(h^{*}) - \hat{L}_s(h^*)|
 ```
-These are two hypothesis, so the difference can't be bigger than the minimum
+These are two hypothesis, so the difference can't be bigger than the maximum
 $$\leq 2 sup_{h\in H} |L(h) - \hat{L}_s(h)|$$
 
 RHS small if the empirical errors $\hat L_s(h)$ are close to the generalization errors $L(h)$ for all $h\in H$. 
