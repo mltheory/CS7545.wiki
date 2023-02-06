@@ -46,9 +46,9 @@ Our $L(\hat{h})$ is any hypothesis, whereas $L(h^{\*})$ is our best hypothesis. 
 **Proof**
 $$L(\hat h) - L(h^{\*}) \le L(\hat{h}) - L(h^{\*}) + \hat L_s(h^{\*}) - \hat{L}_s(\hat h)$$
 
-Note that the last two terms are nonnegative because we choose the empirical error to be negative
+Note that the last two terms are nonnegative because $\hat h$ is the minimizer of $\hat L_s$.
 ```math
-\leq |L(\hat{h}) - \hat{L}_s(\hat{h})| + | L_s(h^{*}) - \hat{L}_s(\hat{h})|
+\leq |L(\hat{h}) - \hat{L}_s(\hat{h})| + | L(h^{*}) - \hat{L}_s(h^*)|
 ```
 These are two hypothesis, so the difference can't be bigger than the minimum
 $$\leq 2 sup_{h\in H} |L(h) - \hat{L}_s(h)|$$
