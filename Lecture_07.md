@@ -57,7 +57,7 @@ RHS small if the empirical errors $\hat L_s(h)$ are close to the generalization 
 
 ## Proposition 7.2
 
-Before moving on o the next proposition, notice how the following two statements are different:
+Before moving on the next proposition, notice how the following two statements are different:
 1. There exists an $m$ such that for every $h\in H$, with probability $1-\delta$, $|L(h) - \hat{L}_s(h)| \le \varepsilon$
 2. There exists an $m$ such that with probability $1-\delta$, for every $h\in H$, $|L(h) - \hat{L}_s(h)| \le \varepsilon$ 
 
