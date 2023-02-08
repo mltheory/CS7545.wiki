@@ -1,6 +1,4 @@
 ---
-author:
-- Sachit Kuhar
 title: CS7545 Lecture 9
 ---
 
