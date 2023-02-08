@@ -1,7 +1,3 @@
----
-title: CS7545 Lecture 9
----
-
 # Rademacher complexity
 ![Screen Shot 2023-02-07 at 7 49 05 PM](https://user-images.githubusercontent.com/27565537/217400403-11b03b01-d87d-4bee-8c0f-75d6e91c0c08.png)
 
