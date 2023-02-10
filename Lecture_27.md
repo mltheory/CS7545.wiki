@@ -24,4 +24,6 @@ We want to study $L(f) - \hat{L}_{S}(f)$, which is difficult because we do not k
 
 2. Symmetrization
 
-$$\mathbb{E} [\sup_{f \in \mathcal{F}} \frac{1}{m} \sum_{i=1}^{m} (f({x'}_i) - f(x_i))] $$
+$$\mathbb{E}_{S, S'} [\sup_{f \in \mathcal{F}} \frac{1}{m} \sum_{i=1}^{m} (f({x'}_i) - f(x_i))] $$
+
+$$= \mathbb{E}_{S, S', \sigma} [\sup_{f \in \mathcal{F}} \frac{1}{m} \sum_{i=1}^{m} \sigma (f({x'}_i) - f(x_i))] $$
