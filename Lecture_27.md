@@ -7,7 +7,7 @@ Then $\mathbb{E}_{S \sim D^m} \sup_{f \in \mathcal{F}} L(f) - \hat{L_S(f)} \leq 
 
 $R(y) = \mathbb{E}_{S \sim D^m} \mathbb{E}_{\sigma} \sup_{f \in \mathcal{F} \frac{1}{m} \sum_{i=1}^{m} \sigma_{i} f(x_i) $
 
-
+If $\mathcal{F} \subseteq {X \rightarrow [0,1]}$. 
 
 
 
