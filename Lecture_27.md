@@ -28,4 +28,14 @@ $$\mathbb{E}_{S, S'} [\sup_{f \in \mathcal{F}} \frac{1}{m} \sum_{i=1}^{m} (f({x'
 
 $$= \mathbb{E}_{S, S', \sigma} [\sup_{f \in \mathcal{F}} \frac{1}{m} \sum_{i=1}^{m} \sigma (f({x'}_i) - f(x_i))] $$
 
-If $\sigma_i=1$, summand does not change. If $\sigma_i=-1$, $f({x'}_i-f(x)) \rightarrow f(x_i) - f({x'}_i)$
+If $\sigma_i=1$, summand does not change. If $\sigma_i=-1$, $f({x'}_i)-f(x) \rightarrow f(x_i) - f({x'}_i)$, therefore this does not change the value because of expectation over $S,S' \sim D^m$ (sum over all possibilities).
+
+$$S = {x_1, ..., x_m}$$
+
+$$S' = {{x'}_1, ..., {x'}_m}$$
+
+there exists another draw 
+
+$$S' = {x_1, ..., x_m}$$
+
+$$S = {{x'}_1, ..., {x'}_m}$$
