@@ -14,5 +14,12 @@ $$R(y) = \mathbb{E}_{S \sim D^m} \mathbb{E}_{\sigma} \sup_{f \in \mathcal{F} \fr
 If $\mathcal{F} \subseteq {X \rightarrow [0,1]}$, there exists a lower bound within a $- \frac{1}{\sqrt{m}} \text{factor}$
 
 
+*Proof*
 
-*Proof* Refer to [Lecture 07](https://github.com/mltheory/CS7545/wiki/Lecture_07#proof-using-hoeffding)
+We use two key ideas:
+
+1. Ghost Sample
+
+We want to study $L(f) - \hat{L}_{S}(f)$, which is difficult because we do not know the true distribution of data. Replace $L(f) by \hat{L}_{S} = \mathbb{E}_{S' \sim D^m}\hat{L}_{S'}(f)$. $S'$ is called ghost sample.
+
+2. Symmetrization
