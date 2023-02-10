@@ -23,3 +23,5 @@ We use two key ideas:
 We want to study $L(f) - \hat{L}_{S}(f)$, which is difficult because we do not know the true distribution of data. Replace $L(f) by \hat{L}_{S} = \mathbb{E}_{S' \sim D^m}\hat{L}_{S'}(f)$. $S'$ is called ghost sample.
 
 2. Symmetrization
+
+$$\mathbb{E} [\sup_{f \in mathcal{F}} \frac{1}{m} \sum_{i=1}^{m} (f({x'}_i) - f(x_i))] $$
