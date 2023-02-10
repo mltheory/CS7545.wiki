@@ -24,20 +24,38 @@ To generalise this notion, we analyse our new hypothesis class $\mathcal F \subs
 
 *Proof* Refer to [Lecture 07](https://github.com/mltheory/CS7545/wiki/Lecture_07#proof-using-hoeffding)
 
+[@Jay]
+
 # Mapping
 
 In fact, let's consider a more specific case where the function class maps onto the interval $[0,1]$ (which occurs naturally in losses like logistic loss), and we can see that we can obtain more results.
 
 **Theorem 2**. Suppose $\mathcal F \subseteq \{ \mathcal X \mapsto [0, 1] \}$. Then, for any $0 < \delta < 1$, with probability $\geq 1-\delta$ over sample $S\sim D^m$, then for all $f\in \mathcal F$, we have that:
-1. $L(f) \leq \hat L_S(f) + 2 \mathcal R (\mathcal F) + \sqrt{\frac{\log \frac{1}{\delta}}{2m}}$
-2. $L(f) \leq \hat L_S(f) + 2 \hat{\mathcal R}_S (\mathcal F) + 3\sqrt{\frac{\log \frac{1}{\delta}}{2m}}$
+1. $L(f) \leq \hat L_S(f) + 2 \mathfrak R (\mathcal F) + \sqrt{\frac{\log \frac{1}{\delta}}{2m}}$
+2. $L(f) \leq \hat L_S(f) + 2 \hat{\mathfrak R}_S (\mathcal F) + 3\sqrt{\frac{\log \frac{1}{\delta}}{2m}}$
 
 The results we obtain from this theorem are many. For one, we obtain a bound on the generalisation error in terms of the empirical risk, Rademacher complexity and up to a constant defined by how tight we want our bound to be. Although the first result is theoretically interesting, it is often difficult to obtain the actual quantity in practice, due to the difficulty of calculating the Rademacher complexity. Hence, the second result is practically interesting, because we can calculate the empirical Rademacher complexity. Not only that, but using the empirical Rademacher complexity only changes our bound by up to a constant term!
 
 The proof of this theorem will start at the end of these notes, and will continue next lecture. For now, we are more interested to see how this theorem implies a cute corollary about our previous hypothesis class for classification, $\mathcal H \subseteq \{\mathcal X \mapsto \{-1, 1\}\}$.
 
 **Corollary**. Suppose $\mathcal H \subseteq \{ \mathcal X \mapsto \{-1, 1\} \}$. Then, for any $0 < \delta < 1$, with probability $\geq 1-\delta$ over sample $S\sim D^m$, then for all $h\in \mathcal H$, we have that:
-1. $L(h) \leq \hat L_S(h) + \mathcal R (\mathcal H) + \sqrt{\frac{\log \frac{1}{\delta}}{2m}}$
-2. $L(h) \leq \hat L_S(h) + \hat{\mathcal R}_S (\mathcal H) + 3\sqrt{\frac{\log \frac{1}{\delta}}{2m}}$
+1. $L(h) \leq \hat L_S(h) + \mathfrak R (\mathcal H) + \sqrt{\frac{\log \frac{1}{\delta}}{2m}}$
+2. $L(h) \leq \hat L_S(h) + \hat{\mathfrak R}_S (\mathcal H) + 3\sqrt{\frac{\log \frac{1}{\delta}}{2m}}$
 
-From the corollary, we can see that we have obtained the result that we wanted at the start of lecture; we have obtained a bound on the generalisation error with Rademacher complexity for a general hypothesis class that does classification, $\mathcal H \subseteq \{\mathcal X \mapsto \{-1, 1\}\}$. We will not prove this corollary, but the proof idea is the following. Let $\mathcal F = \{ \mathcal X \mapsto \mathbb{1}\{h(x)\neq y\}: h\in \mathcal H\}. Then, transforming our range from $\{0, 1\}$ to $\{-1, 1\}$, we obtain that $\frac{1}{2}\hat {\mathcal{R}}_S(\mathcal F) =\hat {\mathcal{R}}_S(\mathcal H)$.
+From the corollary, we can see that we have obtained the result that we wanted at the start of lecture; we have obtained a bound on the generalisation error with Rademacher complexity for a general hypothesis class that does classification, $\mathcal H \subseteq \{\mathcal X \mapsto \{-1, 1\}\}$. We will not prove this corollary, but the proof idea is the following. Let $\mathcal F = \{ \mathcal X \mapsto \mathbb{1}\{h(x)\neq y\}: h\in \mathcal H\}$. Then, transforming our range from $\{0, 1\}$ to $\{-1, 1\}$, we obtain that $\hat {\mathfrak{R}}_S(\mathcal F) =\frac{1}{2}\hat {\mathfrak{R}}_S(\mathcal H)$.
+
+Before we start with the proof of theorem 2, we first need the ... theorem [@Jay]
+
+Now, we will start with the proof of theorem 2:
+Let $g(S) := \sup_{f\in \mathcal F} [L(f) - \hat L_S(f)]$. Then,
+
+
+```math
+g(S') - g(S)
+&= \sup_{f\in \mathcal F} [L(f) - \hat L_{S'}(f)] - \sup_{f\in \mathcal F} [L(f) - \hat L_{S}(f)]  & \text{by subaddivity} 
+&\leq \sup_{f\in \mathcal F} [L(f) - \hat L_{S'}(f) - (L(f) - \hat L_{S}(f))] 
+&= \sup_{f\in \mathcal F} [L(f) - \hat L_{S'}(f) - L(f) + \hat L_{S}(f)] 
+&= \sup_{f\in \mathcal F} [\hat L_{S}(f) - \hat L_{S'}(f) ] 
+&= \sup_{f\in \mathcal F} [\sum_{i=1}^m  \frac{f(x_i) - f(x_i')}{m} ] 
+&\leq \frac{1}{m}
+```
