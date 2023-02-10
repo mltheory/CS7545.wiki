@@ -29,16 +29,26 @@ $$
 & \phi_{1}, \phi_{2}, \ldots, \phi_{m}: \mathbb{R} \rightarrow \mathbb{R} \\
 & \phi (a)= (\phi_{1} (a_{1} ), \phi_{2} (a_{2} ), \ldots, \phi_{m} (a_{m} ) ) \\
 & \phi_{1}=\phi \\
-& \phi_{i}=\text {Identity, } z \leqslant i \leqslant m
+& \phi_{i}=\text {Identity, } 2 \leqslant i \leqslant m
 \end{aligned}
-$$
+$$ 
 
-Since $\phi$ is 1-Lipschitz, we have 
+Observe that
 
 $$
 \begin{aligned}
- \psi (a_{1})-\phi (a_{1}^{\prime}) &\leqslant a_{1}-a_{1}^{\prime}\\
-&\leqslant \frac{1}{2} \mathbb{E}_{\sigma_{2}, \dots,\sigma_{m}} [\sup _ { a, a ^ { \prime } \in A }  (a_{1}-a_{1}^{\prime}+\sum_{i=2}^{m} \sigma_{i} a_{i}^{\prime} +\sum_{i=2}^{m} \sigma_{i} a_{i})]\\
+mR (A_{1} )&=\mathbb{E}_{\sigma} [\sup _{a\in A_{1}}\sum_{i=1}^{m} \sigma_{i} a_{i} ] \\
+&=\mathbb{E}_{\sigma} [\sup _{a\in A}(\sigma_1\phi(a_1)+\sum_{i=2}^{m} \sigma_{i} a_{i} )] \\
+& =\frac{1}{2} \mathbb{E} _{\sigma_{2}, \dots,\sigma_{m}}[\sup _{a\in A}(\phi (a_{1} )+\sum_{i=2}^{m} \sigma_{i} a_{i} ) +\sup _{a \in A} (-\phi (a_{1} )+\sum_{i=2}^{m} \sigma_{i} a_{i} ) ]\\
+& \leqslant\frac{1}{2} \mathbb{E} _{\sigma_{2}, \dots,\sigma_{m}}[\sup _{a,a'\in A}(\phi(a_i)-\phi(a'_1)+\sum_{i=2}^{m} \sigma_{i} a_{i}+\sum_{i=2}^{m} \sigma_{i} a'_{i} ) ]
+\end{aligned}
+$$
+
+Since $\phi$ is 1-Lipschitz, we have $\phi (a_{1})-\phi (a_{1}^{\prime})\leqslant a_{1}-a_{1}^{\prime}$. So, we get 
+
+$$
+\begin{aligned}
+mR (A_{1} )&\leqslant \frac{1}{2} \mathbb{E}_{\sigma_{2}, \dots,\sigma_{m}} [\sup _ { a, a ^ { \prime } \in A }  (a_{1}-a_{1}^{\prime}+\sum_{i=2}^{m} \sigma_{i} a_{i}^{\prime} +\sum_{i=2}^{m} \sigma_{i} a_{i})]\\
 &=\frac{1}{2}\mathbb{E}_{\sigma_{2},\dots,\sigma_{m}} [\sup _{a \in A} (a_{1}+\sum_{i=2}^{m} \sigma_{i} a_{i})+\sup _{a \in A} (-a_{1}+\sum_{i=2}^{m} \sigma_{i} a_{i})] .\\
 &=\mathbb{E}_{\sigma} [\sup _{a \in A} (\sum_{i=1}^{m} \sigma_{i} a_{i})]\\
 &=mR(A).
