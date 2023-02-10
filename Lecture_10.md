@@ -11,3 +11,10 @@ $$\sup_{h\in \mathcal H} |L(h) - \hat L_S(h)|$$
 (note: for ease of computation, we will be ignoring the absolute value $|\cdot |$ for the rest of this lecture.)
 
 We have seen Rademacher complexity for finite hypothesis classes, but how do we obtain a bound for an infinite hypothesis class (ie. $|\mathcal H| =\infty$)? In this lecture, we consider a generalised hypothesis class that maps from our feature space to the real values, $\mathcal F \subseteq \{\mathcal X \to \mathbb R\}$. For instance, this generalised hypothesis class $\mathcal F$ can be a "loss" class that maps features to loss values.
+
+
+
+
+**Theorem** Symmetrization. Suppose $\mathcal{F} \subseteq {X \rightarrow \mathbb{R}}$. Then \E_{S~D^m}[\sup){f \in \mathcal{F}}]
+
+*Proof* Refer to [Lecture 07](https://github.com/mltheory/CS7545/wiki/Lecture_07#proof-using-hoeffding)
