@@ -27,3 +27,5 @@ We want to study $L(f) - \hat{L}_{S}(f)$, which is difficult because we do not k
 $$\mathbb{E}_{S, S'} [\sup_{f \in \mathcal{F}} \frac{1}{m} \sum_{i=1}^{m} (f({x'}_i) - f(x_i))] $$
 
 $$= \mathbb{E}_{S, S', \sigma} [\sup_{f \in \mathcal{F}} \frac{1}{m} \sum_{i=1}^{m} \sigma (f({x'}_i) - f(x_i))] $$
+
+If $\sigma_i=1$, summand does not change. If $\sigma_i=-1$, $f({x'}_i-f(x)) \rightarrow f(x_i) - f({x'}_i)$
