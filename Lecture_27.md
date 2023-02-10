@@ -9,7 +9,7 @@ $$\mathbb{E}_{S \sim D^m} \sup_{f \in \mathcal{F}} L(f) - \hat{L_S(f)} \leq 2R(\
 
 where
 
-$$R(y) = \mathbb{E}_{S \sim D^m} \mathbb{E}_{\sigma} \sup_{f \in \mathcal{F} \frac{1}{m} \sum_{i=1}^{m} \sigma_{i} f(x_i)$$
+$$R(y) = \mathbb{E}_{S \sim D^m} \mathbb{E_{\sigma}} \sup_{f \in \mathcal{F} \frac{1}{m} \sum_{i=1}^{m} \sigma_{i} f(x_i)$$
 
 If $\mathcal{F} \subseteq {X \rightarrow [0,1]}$, there exists a lower bound within a $- \frac{1}{\sqrt{m}} \text{factor}$
 
@@ -20,7 +20,7 @@ We use two key ideas:
 
 1. Ghost Sample
 
-We want to study $L(f) - \hat{L_{S}}(f)$, which is difficult because we do not know the true distribution of data. Replace $L(f) by \hat{L}_{S} = \mathbb{E}_{S' \sim D^m}\hat{L}_{S'}(f)$. $S'$ is called ghost sample.
+We want to study $L(f) - \hat{L_{S}}(f)$, which is difficult because we do not know the true distribution of data. Replace $L(f) by \hat{L}_{S} = \mathbb{E}_{S' \sim D^m}\hat{L_{S'}}(f)$. $S'$ is called ghost sample.
 
 2. Symmetrization
 
