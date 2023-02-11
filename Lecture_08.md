@@ -61,7 +61,7 @@ Note: We also refer to these as random labels
 $$\hat{R}_S(\mathcal{F}) = \underset{\sigma}{\mathbb{E}}\left[\sup_{f \in \mathcal{F}} \frac{1}{m} \sum_{i=1}^m \sigma_i f(x_i)\right]$$
 
 **Definition 8.4:** Given a distribution $D^m$, the Rademacher complexity of $\mathcal{F}$ with respect to $D^m$ is 
-$$\underset{S \sim D^m}{\mathbb{E}}\left[\hat{R}_S(\mathcal{F})\right]$$
+$$R_m(\mathcal{F}) = \underset{S \sim D^m}{\mathbb{E}}\left[\hat{R}_S(\mathcal{F})\right]$$
 
 ### Interpretations of Rademacher Complexity
 
