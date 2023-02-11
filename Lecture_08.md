@@ -9,7 +9,7 @@
 
 We first revisit a key result regarding hypothesis classes:
 
-**Theorem 8.1** Let $\mathcal{H}$ be a *finite* hypothesis class. Then for any $\delta > 0$ with probability $1 - \delta$ over a sample $S \sim D^n$, the following holds for all $h \in \mathcal{H}$
+**Theorem 8.1** Let $\mathcal{H}$ be a *finite* hypothesis class. Then for any $\delta > 0$ with probability $1 - \delta$ over a sample $S \sim D^m$, the following holds for all $h \in \mathcal{H}$
 
 $$L(h) \le \hat{L}_S(h) + \sqrt{\frac{\log{|\mathcal{H}|} + \log{\frac{1}{\delta}}}{2m}}$$
 
@@ -33,7 +33,7 @@ All these ideas are important, but we focus on (2) and (4).
 
 ## Rademacher Complexity
 
-The Rademacher complexity of a class of functions measures how expressive the class is by measuring how well the class can fit random noise. To formally define this notion, say we have an infinite hypothesis class $\mathcal{H}$, a training sample $S$, and a class of functions $\mathcal{F}$ such that$
+The Rademacher complexity of a class of functions measures how expressive the class is by measuring how well the class can fit random noise. To formally define this notion, say we have an infinite hypothesis class $\mathcal{H}$, a training sample $S$, and a class of functions $\mathcal{F}$ such that
 
 $$\begin{align*}
     \mathcal{H} &\subseteq \lbrace h : \mathcal{X} \to \lbrace -1, 1 \rbrace \rbrace \\
