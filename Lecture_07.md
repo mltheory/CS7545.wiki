@@ -16,7 +16,7 @@ Lets revisit a few definitions:
 $$\hat{L}_s(h)= \frac{1}{m} \sum _{i=1}^m \mathbf{1} (h(x_i)\neq y_i)$$
 where $m$ is the number of data points
 
-Given this we want to use our emperical errors to get:
+Given this we want to use our empirical errors to get:
 $$L(h_{bayes}) = \min_h L(h)$$
 If $h^{\*}$ is our best in class hypothesis, it minimizes our generalization errors:
 $$L(h^{\*}) =\min_ {h\in H} L(h)$$ 
