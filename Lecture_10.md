@@ -50,13 +50,14 @@ Now, we will start with the proof of theorem 2:
 Let $g(S) := \sup_{f\in \mathcal F} [L(f) - \hat L_S(f)]$. Then,
 
 
-$$\begin{align}
+$$
+\begin{align}
 g(S') - g(S)
-&= \sup_{f\in \mathcal F} [L(f) - \hat L_{S'}(f)] - \sup_{f\in \mathcal F} [L(f) - \hat L_{S}(f)]  & \text{by subaddivity} 
-&\leq \sup_{f\in \mathcal F} [L(f) - \hat L_{S'}(f) - (L(f) - \hat L_{S}(f))] 
-&= \sup_{f\in \mathcal F} [L(f) - \hat L_{S'}(f) - L(f) + \hat L_{S}(f)] 
-&= \sup_{f\in \mathcal F} [\hat L_{S}(f) - \hat L_{S'}(f) ] 
-&= \sup_{f\in \mathcal F} [ \frac{f(x_i) - f(x_i')}{m} ]  &\text{since $S$ and $S'$ differ only in the $i^{th}$ component}
-&\leq \frac{1}{m}
+&= \sup_{f\in \mathcal F} [L(f) - \hat L_{S'}(f)] - \sup_{f\in \mathcal F} [L(f) - \hat L_{S}(f)]  & \text{by subaddivity} \\
+&\leq \sup_{f\in \mathcal F} [L(f) - \hat L_{S'}(f) - (L(f) - \hat L_{S}(f))] \\
+&= \sup_{f\in \mathcal F} [L(f) - \hat L_{S'}(f) - L(f) + \hat L_{S}(f)] \\
+&= \sup_{f\in \mathcal F} [\hat L_{S}(f) - \hat L_{S'}(f) ] \\
+&= \sup_{f\in \mathcal F} [ \frac{f(x_i) - f(x_i')}{m} ]  &\text{since $S$ and $S'$ differ only in the $i^{th}$ component}\\
+&\leq \frac{1}{m}\\
 \end{align}
 $$
