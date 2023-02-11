@@ -61,3 +61,5 @@ g(S') - g(S)
 &\leq \frac{1}{m}\\
 \end{align}
 $$
+
+The proof will be continued in the next lecture.
