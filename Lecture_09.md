@@ -40,7 +40,7 @@ $$
 mR (A_{1} )&=\mathbb{E}_{\sigma} [\sup _{a\in A_{1}}\sum_{i=1}^{m} \sigma_{i} a_{i} ] \\
 &=\mathbb{E}_{\sigma} [\sup _{a\in A}(\sigma_1\phi(a_1)+\sum_{i=2}^{m} \sigma_{i} a_{i} )] \\
 & =\frac{1}{2} \mathbb{E} _{\sigma_{2}, \dots,\sigma_{m}}[\sup _{a\in A}(\phi (a_{1} )+\sum_{i=2}^{m} \sigma_{i} a_{i} ) +\sup _{a \in A} (-\phi (a_{1} )+\sum_{i=2}^{m} \sigma_{i} a_{i} ) ]\\
-& \leqslant\frac{1}{2} \mathbb{E} _{\sigma_{2}, \dots,\sigma_{m}}[\sup _{a,a'\in A}(\phi(a_i)-\phi(a'_1)+\sum_{i=2}^{m} \sigma_{i} a_{i}+\sum_{i=2}^{m} \sigma_{i} a'_{i} ) ]
+& =\frac{1}{2} \mathbb{E} _{\sigma_{2}, \dots,\sigma_{m}}[\sup _{a,a'\in A}(\phi(a_i)-\phi(a'_1)+\sum_{i=2}^{m} \sigma_{i} a_{i}+\sum_{i=2}^{m} \sigma_{i} a'_{i} ) ]
 \end{aligned}
 $$
 
