@@ -15,10 +15,8 @@ Earlier in the class, we have seen Rademacher complexity for finite hypothesis c
 ## Recap
 
 Last time, we analysed hypothesis class $\mathcal H \subseteq \{\mathcal X \mapsto \{-1, 1\}\}$, where our generalisation error (risk) is defined as $L(h) := \mathbb P_{x, y \sim D} [h(x) \neq y]$ and the empirical error / risk is defined as 
-$$\hat L_S(h) := \frac{1}{m} \sum_{i=1}^{m} \mathbb{1} \{ h(x_i) \neq y_i \}$$ 
-for hypothesis $h\in \mathcal H$.
-
-To generalise this notion, we analyse our new hypothesis class $\mathcal F \subseteq \{\mathcal X \mapsto \mathbb R\}$, where our generalisation error (risk) is defined as $L(f) := \mathbb P_{x, y \sim D} [h(x) \neq y]$ and the empirical error / risk is defined as $\hat L_S(f) := \frac{1}{m} \sum_{i=1}^m \mathbb{1} \{ h(x_i) \neq y_i \}$ for hypothesis $f\in \mathcal F$.
+$$\hat L_S(h) := \frac{1}{m} \sum_{i=1}^{m} \mathbb{1} [\{ h(x_i) \neq y_i \}]$$ 
+for hypothesis $h\in \mathcal H$. To generalise this notion, we analyse our new hypothesis class $\mathcal F \subseteq \{\mathcal X \mapsto \mathbb R\}$, where our generalisation error (risk) is defined as $L(f) := \mathbb P_{x, y \sim D} [h(x) \neq y]$ and the empirical error / risk is defined as $\hat L_S(f) := \frac{1}{m} \sum_{i=1}^m \mathbb{1} \{ h(x_i) \neq y_i \}$ for hypothesis $f\in \mathcal F$.
 
 # Symmetrisation
 
