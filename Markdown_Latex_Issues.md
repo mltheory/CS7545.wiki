@@ -9,7 +9,7 @@ The following table is an ongoing list of known difficulties with combining Late
 | Use of `_` in Latex equations | Github Markdown uses underscores for italics; This takes precedence over parsing latex for subscripts| Either escape the character as "\_" or include a trailing space if you are writing in latex. For example, `$\|\|x\|\|\_2$` should instead be `$\|\|x\|\|\_2$` or `$\|\|x\|\|_ 2$` |
 | Use of `*` in Latex equations | Github Markdown uses `*` for italics and bold; This takes precedence over parsing latex equations. | Escape the character using `\*`
 | Latex blocks wrapped within a display equation | Github Markdown requires latex to be enclosed either with `$` for inline equations or `$$` for display equations.| If you use latex environments (for example align or equation blocks), remember to enclose them in `$$` when converting to markdown. |
-| Cannot display curly braces `{` and `}` | Tried `\$\${` with `\$\$}`, but nothing is appearing | |
+| Cannot display curly braces `{` and `}` | Tried `$\{$` with `$\}$`, but nothing is appearing | **PLEASE HELP** |
 
 ## Resources and References:
 The following table is designated to be a list of resources to help resolve future questions.
