@@ -34,7 +34,9 @@ where
 
 $$R(y) = \mathbb{E_{S \sim D^m}} \mathbb{E_{\sigma}} \sup_{f \in \mathcal{F}} \frac{1}{m} \sum_{i=1}^{m} \sigma_{i} f(x_i)$$
 
-If $\mathcal{F} \subseteq {X \rightarrow [0,1]}$, there exists a lower bound within a $- \frac{1}{\sqrt{m}} \text{factor}$
+If $\mathcal{F} \subseteq {X \rightarrow [0,1]}$, there exists a lower bound within a $- \frac{1}{\sqrt{m}} \cdot \text{factor}$
+
+@ref: https://www.cs.cmu.edu/~ninamf/ML11/lect1117.pdf
 
 *Proof*
 
