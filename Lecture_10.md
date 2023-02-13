@@ -102,10 +102,23 @@ From the corollary, we can see that we have obtained the result that we wanted a
 
 Before we start with the proof of theorem 2, we first need McDiarmid's inequality.
 
-**Theorem 3** McDiarmid's inequality (aka bounded differences). Suppose $g: X^m \rightarrow \mathbb{R}$ and $\exist C_i$, $1 \geq i \geq m$ s.t. $\forall s, s'$ differing in $i$-th component,
+**Theorem 3** McDiarmid's inequality (aka bounded differences). Suppose $g: X^m \rightarrow \mathbb{R}$ and $\exists C_i$, $1 \geq i \geq m$ s.t. $\forall s, s'$ differing in $i$-th component,
 
 $$|g(s) - g(s')| \leq C_i $$
 
+What does it mean?
+
+Suppose,
+
+$$s = (x_1, x_2, ..., x_i, x_{i+1}, ..., x_m) $$
+
+$$s = (x_1, x_2, ..., {x_i}', x_{i+1}, ..., x_m) $$
+
+If I change one data dimension then there would not be a lot of change in function value.
+
+Then, $\forall \epsilon \geq 0$, 
+
+$$Pr_{S \sim D^m} [g(s) = \mathbb{E}_{S \sim D^m} g(s) \geq \epsilon ] \leq 2 \exp{\frac{-2\epsilon^2}{\sum_{i=1}^{m} {C_i}^2 }}$$
 
 
 Now, we will start with the proof of theorem 2:
