@@ -80,7 +80,13 @@ by using the fact that
 
 $$\sup \sum x_i \leq \sum \sup x_i $$
 
-$$$$
+Then,
+
+$$\mathbb{E}_{S,S' \sim D^m} [\sup_{f \in \mathcal{F}} \hat{L}_{S'}(f) - \hat{L}_{S}(f)]$$
+
+$$= \mathbb{E}_{S,S' \sim D^m} [\sup_{f \in \mathcal{F}} \frac{1}{m} \sum_{i=1}^{m} (f({x_i}') - f(x_i))] $$
+
+$$= \mathbb{E}_{S,S' \sim D^m, \sigma} [\sup_{f \in \mathcal{F}} \frac{1}{m} \sum_{i=1}^{m} \sigma_i (f({x_i}') - f(x_i))] $$
 
 # Mapping
 
