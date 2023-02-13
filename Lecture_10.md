@@ -70,6 +70,10 @@ where
 
 $$ L(f) = \mathbb{E}_{S' \sim D^m} \hat{L}_{S'} (f)$$
 
+Therefore, 
+$$\mathbb{E}_{S \sim D^m} [\sup_{f \in \mathcal{F}} \mathbb{E}_{S' \sim D^m}[\hat{L}_{S'}(f) - \hat{L}_{S}(f)]  ] \leq 
+\mathbb{E}_{S,S' \sim D^m} [\sup_{f \in \mathcal{F}} \hat{L}_{S'}(f) - \hat{L}_{S}(f) ]$$
+
 # Mapping
 
 In fact, let's consider a more specific case where the function class maps onto the interval $[0,1]$ (which occurs naturally in losses like logistic loss), and we can see that we can obtain more results.
