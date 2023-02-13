@@ -118,7 +118,7 @@ If I change one data dimension then there would not be a lot of change in functi
 
 Then, $\forall \epsilon \geq 0$, 
 
-$$Pr_{S \sim D^m} [g(s) = \mathbb{E}_{S \sim D^m} g(s) \geq \epsilon ] \leq 2 \exp{\frac{-2\epsilon^2}{\sum_{i=1}^{m} {C_i}^2 }}$$
+$$Pr_{S \sim D^m} [g(s) = \mathbb{E}_{S \sim D^m} g(s) \geq \epsilon ] \leq 2 \exp{\frac{-2\epsilon^2}{\sum_{i=1}^{m}{C_i}^2}}$$
 
 
 Now, we will start with the proof of theorem 2:
