@@ -76,6 +76,12 @@ $$\mathbb{E}_{S \sim D^m} [\sup_{f \in \mathcal{F}} \mathbb{E}_{S' \sim D^m}[\ha
 
 $$\leq \mathbb{E}_{S,S' \sim D^m} [\sup_{f \in \mathcal{F}} \hat{L}_{S'}(f) - \hat{L}_{S}(f)]$$
 
+by using the fact that
+
+$$\sup \sum x_i \leq \sum \sup x_i $$
+
+$$$$
+
 # Mapping
 
 In fact, let's consider a more specific case where the function class maps onto the interval $[0,1]$ (which occurs naturally in losses like logistic loss), and we can see that we can obtain more results.
@@ -94,7 +100,13 @@ The proof of this theorem will start at the end of these notes, and will continu
 
 From the corollary, we can see that we have obtained the result that we wanted at the start of lecture; we have obtained a bound on the generalisation error with Rademacher complexity for a general hypothesis class that does classification, $\mathcal H \subseteq \{\mathcal X \mapsto \{-1, 1\}\}$. We will not prove this corollary, but the proof idea is the following. Let $\mathcal F = \{ \mathcal X \mapsto \mathbb{1}\{h(x)\neq y\}: h\in \mathcal H\}$. Then, transforming our range from $\{0, 1\}$ to $\{-1, 1\}$, we obtain that $\hat {\mathfrak{R}}_S(\mathcal F) =\frac{1}{2}\hat {\mathfrak{R}}_S(\mathcal H)$.
 
-Before we start with the proof of theorem 2, we first need the ... theorem [@Jay]
+Before we start with the proof of theorem 2, we first need McDiarmid's inequality.
+
+**Theorem 3** McDiarmid's inequality (aka bounded differences). Suppose $g: X^m \rightarrow \mathbb{R}$ and $\exist C_i$, $1 \geq i \geq m$ s.t. $\forall s, s'$ differing in $i$-th component,
+
+$$|g(s) - g(s')| \leq C_i $$
+
+
 
 Now, we will start with the proof of theorem 2:
 Let $g(S) := \sup_{f\in \mathcal F} [L(f) - \hat L_S(f)]$. Then,
