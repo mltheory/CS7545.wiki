@@ -42,7 +42,7 @@ We use two key ideas:
 
 1. Ghost Sample
 
-We want to study $L(f) - \hat{L_{S}}(f)$, which is difficult because we do not know the true distribution of data. Replace $L(f) by \hat{L}_{S} = \mathbb{E}_{S' \sim D^m}\hat{L_{S'}}(f)$. $S'$ is called ghost sample.
+We want to study $L(f) - \hat{L_{S}}(f)$, which is difficult because we do not know the true distribution of data. Replace $L(f) by \hat{L_{S}} = \mathbb{E_{S' \sim D^m}}\hat{L_{S'}}(f)$. $S'$ is called ghost sample.
 
 2. Symmetrization
 
