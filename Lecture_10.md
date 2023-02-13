@@ -88,9 +88,11 @@ $$= \mathbb{E}_{S,S' \sim D^m} [\sup_{f \in \mathcal{F}} \frac{1}{m} \sum_{i=1}^
 
 $$= \mathbb{E}_{S,S' \sim D^m, \sigma} [\sup_{f \in \mathcal{F}} \frac{1}{m} \sum_{i=1}^{m} \sigma_i (f({x_i}') - f(x_i))] $$
 
-$$= \mathbb{E}_{S,S',\sigma} [\sup_{f \in \mathcal{F}} \frac{1}{m} \sum_{i=1}^{m} \sigma_i f({x_i}' + \sup_{f \in \mathcal{F}} \frac{1}{m} \sum_{i=1}^{m} - \sigma_i f(x_i) ] $$
+$$\leq \mathbb{E}_{S,S',\sigma} [\sup_{f \in \mathcal{F}} \frac{1}{m} \sum_{i=1}^{m} \sigma_i f({x_i}') + \sup_{f \in \mathcal{F}} \frac{1}{m} \sum_{i=1}^{m} - \sigma_i f(x_i) ] $$
 
+$$= \mathbb{E}_{S',\sigma} [\sup_{f \in \mathcal{F}} \frac{1}{m} \sum_{i=1}^{m} \sigma_i f({x_i}')] + \mathbb{E}_{S,\sigma} [\sup_{f \in \mathcal{F}} \frac{1}{m} \sum_{i=1}^{m} (-\sigma_i) f({x_i}')]$$
 
+Above holds because: $\sigma_i$ and $-\sigma_i$ have the same distribution. $S$ and $S'$ have the same distribution.
 
 # Mapping
 
