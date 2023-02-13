@@ -71,7 +71,10 @@ where
 $$ L(f) = \mathbb{E}_{S' \sim D^m} \hat{L}_{S'} (f)$$
 
 Therefore, 
-$$\mathbb{E}_{S \sim D^m} [\sup_{f \in \mathcal{F}} \mathbb{E}_{S' \sim D^m}[\hat{L}_{S'}(f) - \hat{L}_{S}(f)]  ] \leq \mathbb{E}_{S,S' \sim D^m} [\sup_{f \in \mathcal{F}} \hat{L}_{S'}(f) - \hat{L}_{S}(f) ]$$
+
+$$\mathbb{E}_{S \sim D^m} [\sup_{f \in \mathcal{F}} \mathbb{E}_{S' \sim D^m}[\hat{L}_{S'}(f) - \hat{L}_{S}(f)]] $$
+
+\leq \mathbb{E}_{S,S' \sim D^m} [\sup_{f \in \mathcal{F}} \hat{L}_{S'}(f) - \hat{L}_{S}(f)]
 
 # Mapping
 
