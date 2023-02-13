@@ -44,7 +44,7 @@ We use two key ideas:
 
 1. Ghost Sample
 
-We want to study $L(f) - \hat{L_{S}}(f)$, which is difficult because we do not know the true distribution of data. Replace $L(f) by \hat{L_{S}} = \mathbb{E_{S' \sim D^m}}\hat{L_{S'}}(f)$. $S'$ is called ghost sample.
+We want to study $L(f) - \hat{L_{S}}(f)$, which is difficult because we do not know the true distribution of data. Replace $L(f)$ by $\hat{L_{S}} = \mathbb{E_{S' \sim D^m}}\hat{L_{S'}}(f)$. $S'$ is called ghost sample.
 
 2. Symmetrization
 
@@ -63,6 +63,12 @@ there exists another draw
 $$S' = {x_1, ..., x_m}$$
 
 $$S = {{x'}_1, ..., {x'}_m}$$
+
+$$\mathbb{E}_{S \sim D^m} [\sup_{f \in \mathcal{F}} L(f) - \hat{L}_S (f)] $$ 
+
+where
+
+$$ L(f) = \mathbb{E}_{S' \sim D^m} \hat{L}_{S'} (f)$$
 
 # Mapping
 
