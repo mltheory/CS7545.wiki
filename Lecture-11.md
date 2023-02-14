@@ -18,7 +18,33 @@ Besides being two very different ways of measuring the "complexity" of function 
 
 Now, let's get into the actual definitions for VC Dimension.
 
-**Theorem A**: Here is a theorem.
+**Definition**: The **restriction** of
+
+```math
+\mathcal H \subseteq \left\{n: \mathcal X \rightarrow \{-1, 1\}\right\}$
+```
+
+to a set
+
+```math
+S = \{x_1, \dots, x_m\}
+```
+
+is
+
+```math
+\left.\mathcal H\right|_s = \left\{(h(x_1), \dots, h(x_m)) : h \in \mathcal H\right\}
+```
+
+or in other words, all possible labelings of $S$ via $\mathcal H$.
+
+Here is one example: If $m = 2$, that is, we have 2 points. $h(x_1)$ is always $-1$, and $h(x_2)$ can be $-1$ or $1$. The restriction,
+
+```math
+\left.\mathcal H\right|_s = \{(-1, 1), (-1, -1)\}
+```
+
+Now, the astute among you may say, "Wait a minute, this is still data dependent! Didn't we say VC Dimension is data independent?" Well, you are correct, we will make it independent momentarily. 
 
 *Proof:* And here is a proof! $\square$
 
