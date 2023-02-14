@@ -37,7 +37,7 @@ We could set $A=\\{(f(x_1), \ldots, f(x_m)), f \in F\\}$
     $\operatorname{conv}(A)=\\{\sum w_i a_i, \quad \sum w_i=1 \text{ and } w_i>=0 \\}$.
 
 5.  Massart's Lemma: If $|A|<\infty$,
-    $R(A)=\max _{a \in A}\\|a\\|_2\frac{\sqrt{2 \log |A|}}{m .}$
+    $R(A)\leq\max _{a \in A}\\|a\\|_2\frac{\sqrt{2 \log |A|}}{m .}$
 
 6.  Talagrad's contraction lemma: If
     $\phi: \mathbb{R} \rightarrow \mathbb{R}$ is L-Lipschitz, then
