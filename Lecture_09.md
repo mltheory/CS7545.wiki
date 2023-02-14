@@ -2,7 +2,11 @@
 ![Screen Shot 2023-02-07 at 7 49 05 PM](https://user-images.githubusercontent.com/27565537/217400403-11b03b01-d87d-4bee-8c0f-75d6e91c0c08.png)
 
 # Why Rademacher complexity?
-![Screen Shot 2023-02-07 at 8 01 19 PM](https://user-images.githubusercontent.com/27565537/217401901-6411c480-d36f-4c59-8a08-ce49b8e45775.png)
+1.  Nice properties / lemmas \"Rademacher calculus\"
+
+2.  Nearly tight bound on
+    $\sup _{f \in F}\left|L(f)-\hat{L}_s(f)\right|$
+
 
 # Properties of Rademacher complexity?
 ![Screen Shot 2023-02-07 at 7 49 45 PM](https://user-images.githubusercontent.com/27565537/217400496-8371ee02-8b78-4566-ba2f-94f76ece8b0f.png)
