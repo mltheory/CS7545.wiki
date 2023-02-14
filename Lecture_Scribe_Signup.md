@@ -12,7 +12,7 @@
 | 2/7/2023    |  Yitong Li |  Sachit Kuhar  |
 | 2/9/2023    |  Matthew Lau |  Jay Lee |
 | 2/14/2023   |  Tianle Huang |  Joshua Hsu  |
-| 2/16/2023   |  Raj Srivastava |   |
+| 2/16/2023   |  Raj Srivastava |  Anastasiia Alokhina |
 | 2/21/2023   |  Paul Horton |  Nazal Mohamed  |
 | 2/23/2023   |  Zheyi Zhang |  Chunhao Zou  |
 | 2/28/2023   |  John Collins Hill |  Victor Coleman  |
