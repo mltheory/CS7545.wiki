@@ -4,7 +4,7 @@ Let $F=\\{f: x \rightarrow \mathbb{R}\\}$ and $s=\\{(x_i, y_i)\\}_{i-1}^{m} \sim
  
 Rademacher complexity is 
 ```math
-\hat{\mathbb{R}}_s(F)=\underset{\sigma}{E}[\sup _{f \in F} \frac{1}{m} \sum_{i=1}^m r f(x_i)]
+\hat{\mathbb{R}}_s(F)=\underset{\sigma}{E}[\sup _{f \in F} \frac{1}{m} \sum_{i=1}^m \sigma_i f(x_i)]
 ```
 
 Definition for a set of vectors $A \subseteq \mathbb{R}^m$, and
