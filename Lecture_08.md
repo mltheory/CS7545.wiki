@@ -139,7 +139,7 @@ $$\begin{align*}
     \hat{R}_S(\mathcal{F}) &\le \frac{B}{m} \underset{\sigma}{\mathbb{E}}\left[\left\\|\sum_{i = 1}^m \sigma_i x_i \right\\|_2 \right] && \text{by taking the supremum} \\
                            &= \frac{B}{m} \underset{\sigma}{\mathbb{E}}\left[\left(\left\\|\sum_{i = 1}^m \sigma_i x_i \right\\|_2^2\right)^{\frac{1}{2}} \right] \\
     &\le \frac{B}{m} \left(\underset{\sigma}{\mathbb{E}}\left[\left\\|\sum_{i = 1}^m \sigma_i x_i \right\\|_2^2 \right]\right)^{\frac{1}{2}} && \text{Jensen's Inequality for concave functions} \\
-                           &= \frac{B}{m} \left(\underset{\sigma}{\mathbb{E}}\left[\sum_{i,j} \langle \sigma_i x_i , \sigma_i x_i \rangle \right]\right)^{\frac{1}{2}} \\
+                           &= \frac{B}{m} \left(\underset{\sigma}{\mathbb{E}}\left[\sum_{i,j} \langle \sigma_i x_i , \sigma_j x_j \rangle \right]\right)^{\frac{1}{2}} \\
                            &= \frac{B}{m} \left(\sum_{i,j} \langle x_i, x_j \rangle \underset{\sigma}{\mathbb{E}} \left[ \sigma_i \sigma_j \right]\right)^{\frac{1}{2}} && \text{By the linearity of expectation}
 \end{align*}$$
 
