@@ -10,14 +10,14 @@ Why do we care about Rademacher complexity? For one, Rademacher complexity will 
 $$\sup_{h\in \mathcal H} |L(h) - \hat L_S(h)|$$
 (note: for ease of computation, we will be ignoring the absolute value $|\cdot |$ for the rest of this lecture.)
 
-Earlier in the class, we have seen Rademacher complexity for finite hypothesis classes, but how do we obtain a bound for an infinite hypothesis class (ie. $|\mathcal H| =\infty$)? In this lecture, we consider a generalised hypothesis class that maps from our feature space to the real values, $\mathcal F \subseteq \{\mathcal X \mapsto \mathbb R\}$. For instance, this generalised hypothesis class $\mathcal F$ can be a "loss" class that maps features to loss values.
+Earlier in the class, we have seen Rademacher complexity for finite hypothesis classes, but how do we obtain a bound for an infinite hypothesis class (ie. $|\mathcal H| =\infty$)? In this lecture, we consider a generalised hypothesis class that maps from our feature space to the real values, $\mathcal F \subseteq \\{\mathcal X \mapsto \mathbb R\\}$. For instance, this generalised hypothesis class $\mathcal F$ can be a "loss" class that maps features to loss values.
 
 ## Recap
 
-Last time, we analysed hypothesis class $\mathcal H \subseteq \{\mathcal X \mapsto \{-1, 1\}\}$, where our generalisation error (risk) is defined as $L(h) := \mathbb P_{x, y \sim D} [h(x) \neq y]$ and the empirical error / risk is defined as 
-$$\hat L_S(h) := \frac{1}{m} \sum_{i=1}^{m} \mathbb{1} [\{ h(x_i) \neq y_i \}]$$ 
-for hypothesis $h\in \mathcal H$. To generalise this notion, we analyse our new hypothesis class $\mathcal F \subseteq \{\mathcal X \mapsto \mathbb R\}$, where our generalisation error (risk) is defined as $L(f) := \mathbb P_{x, y \sim D} [h(x) \neq y]$ and the empirical error / risk is defined as 
-$$\hat L_S(f) := \frac{1}{m} \sum_{i=1}^m \mathbb{1} [\{ h(x_i) \neq y_i \}]$$ 
+Last time, we analysed hypothesis class $\mathcal H \subseteq \\{\mathcal X \mapsto \\{-1, 1\\}\\}$, where our generalisation error (risk) is defined as $L(h) := \mathbb P_{x, y \sim D} [h(x) \neq y]$ and the empirical error / risk is defined as 
+$$\hat L_S(h) := \frac{1}{m} \sum_{i=1}^{m} \mathbb{1} [\\{ h(x_i) \neq y_i \\}]$$ 
+for hypothesis $h\in \mathcal H$. To generalise this notion, we analyse our new hypothesis class $\mathcal F \subseteq \\{\mathcal X \mapsto \mathbb R\\}$, where our generalisation error (risk) is defined as $L(f) := \mathbb P_{x, y \sim D} [h(x) \neq y]$ and the empirical error / risk is defined as 
+$$\hat L_S(f) := \frac{1}{m} \sum_{i=1}^m \mathbb{1} [\\{h(x_i) \neq y_i \\}]$$ 
 for hypothesis $f\in \mathcal F$.
 
 How do we relate uniform convergence to Rademacher complexity? "Symmetrization"
@@ -76,7 +76,7 @@ $$\mathbb{E}_{S \sim D^m} [\sup_{f \in \mathcal{F}} \mathbb{E}_{S' \sim D^m}[\ha
 
 $$\leq \mathbb{E}_{S,S' \sim D^m} [\sup_{f \in \mathcal{F}} \hat{L}_{S'}(f) - \hat{L}_{S}(f)]$$
 
-by using the fact that
+by using the fact (subadditivity) that
 
 $$\sup \sum x_i \leq \sum \sup x_i $$
 
@@ -98,23 +98,23 @@ Above holds because: $\sigma_i$ and $-\sigma_i$ have the same distribution. $S$ 
 
 In fact, let's consider a more specific case where the function class maps onto the interval $[0,1]$ (which occurs naturally in losses like logistic loss), and we can see that we can obtain more results.
 
-**Theorem 2**. Suppose $\mathcal F \subseteq \{ \mathcal X \mapsto [0, 1] \}$. Then, for any $0 < \delta < 1$, with probability $\geq 1-\delta$ over sample $S\sim D^m$, then for all $f\in \mathcal F$, we have that:
+**Theorem 2**. Suppose $\mathcal F \subseteq \\{ \mathcal X \mapsto [0, 1] \\}$. Then, for any $0 < \delta < 1$, with probability $\geq 1-\delta$ over sample $S\sim D^m$, then for all $f\in \mathcal F$, we have that:
 1. $L(f) \leq \hat L_S(f) + 2 \mathfrak R (\mathcal F) + \sqrt{\frac{\log \frac{1}{\delta}}{2m}}$
 2. $L(f) \leq \hat L_S(f) + 2 \hat{\mathfrak R}_S (\mathcal F) + 3\sqrt{\frac{\log \frac{1}{\delta}}{2m}}$
 
 The results we obtain from this theorem are many. For one, we obtain a bound on the generalisation error in terms of the empirical risk, Rademacher complexity and up to a constant defined by how tight we want our bound to be. Although the first result is theoretically interesting, it is often difficult to obtain the actual quantity in practice, due to the difficulty of calculating the Rademacher complexity. Hence, the second result is practically interesting, because we can calculate the empirical Rademacher complexity. Not only that, but using the empirical Rademacher complexity only changes our bound by up to a constant term!
 
-The proof of this theorem will start at the end of these notes, and will continue next lecture. For now, we are more interested to see how this theorem implies a cute corollary about our previous hypothesis class for classification, $\mathcal H \subseteq \{\mathcal X \mapsto \{-1, 1\}\}$.
+The proof of this theorem will start at the end of these notes, and will continue next lecture. For now, we are more interested to see how this theorem implies a cute corollary about our previous hypothesis class for classification, $\mathcal H \subseteq \\{\mathcal X \mapsto \\{-1, 1\\}\\}$.
 
-**Corollary**. Suppose $\mathcal H \subseteq \{ \mathcal X \mapsto \{-1, 1\} \}$. Then, for any $0 < \delta < 1$, with probability $\geq 1-\delta$ over sample $S\sim D^m$, then for all $h\in \mathcal H$, we have that:
+**Corollary**. Suppose $\mathcal H \subseteq \\{ \mathcal X \mapsto \\{-1, 1\\} \\}$. Then, for any $0 < \delta < 1$, with probability $\geq 1-\delta$ over sample $S\sim D^m$, then for all $h\in \mathcal H$, we have that:
 1. $L(h) \leq \hat L_S(h) + \mathfrak R (\mathcal H) + \sqrt{\frac{\log \frac{1}{\delta}}{2m}}$
 2. $L(h) \leq \hat L_S(h) + \hat{\mathfrak R}_S (\mathcal H) + 3\sqrt{\frac{\log \frac{1}{\delta}}{2m}}$
 
-From the corollary, we can see that we have obtained the result that we wanted at the start of lecture; we have obtained a bound on the generalisation error with Rademacher complexity for a general hypothesis class that does classification, $\mathcal H \subseteq \{\mathcal X \mapsto \{-1, 1\}\}$. We will not prove this corollary, but the proof idea is the following. Let $\mathcal F = \{ \mathcal X \mapsto \mathbb{1}\{h(x)\neq y\}: h\in \mathcal H\}$. Then, transforming our range from $\{0, 1\}$ to $\{-1, 1\}$, we obtain that $\hat {\mathfrak{R}}_S(\mathcal F) =\frac{1}{2}\hat {\mathfrak{R}}_S(\mathcal H)$.
+From the corollary, we can see that we have obtained the result that we wanted at the start of lecture; we have obtained a bound on the generalisation error with Rademacher complexity for a general hypothesis class that does classification, $\mathcal H \subseteq \\{\mathcal X \mapsto \\{-1, 1\\}\\}$. We will not prove this corollary, but the proof idea is the following. Let $\mathcal F = \\{ \mathcal X \mapsto \mathbb{1}\\{h(x)\neq y\\}: h\in \mathcal H\\}$. Then, transforming our range from $\\{0, 1\\}$ to $\\{-1, 1\\}$, we obtain that $\hat {\mathfrak{R}}_S(\mathcal F) =\frac{1}{2}\hat {\mathfrak{R}}_S(\mathcal H)$.
 
 Before we start with the proof of theorem 2, we first need McDiarmid's inequality.
 
-**Theorem 3** McDiarmid's inequality (aka bounded differences). Suppose $g: X^m \rightarrow \mathbb{R}$ and $\exists C_i$, $1 \geq i \geq m$ s.t. $\forall s, s'$ differing in $i$-th component,
+**Theorem 3**. McDiarmid's inequality (aka bounded differences). Suppose $g: X^m \rightarrow \mathbb{R}$ and $\exists C_i$, $1 \geq i \geq m$ s.t. $\forall s, s'$ differing in $i$-th component,
 
 $$|g(s) - g(s')| \leq C_i $$
 
@@ -135,13 +135,11 @@ $$Pr_{S \sim D^m} [g(s) = \mathbb{E}_{S \sim D^m} g(s) \geq \epsilon ] \leq 2 \e
 
 Now, we will start with the proof of theorem 2:
 Let $g(S) := \sup_{f\in \mathcal F} [L(f) - \hat L_S(f)]$. Then,
-
-
 $$
 \begin{align}
 g(S') - g(S)
-&= \sup_{f\in \mathcal F} [L(f) - \hat L_{S'}(f)] - \sup_{f\in \mathcal F} [L(f) - \hat L_{S}(f)]  & \text{by subaddivity} \\
-&\leq \sup_{f\in \mathcal F} [L(f) - \hat L_{S'}(f) - (L(f) - \hat L_{S}(f))] & \text{by subaddivity} \\
+&= \sup_{f\in \mathcal F} [L(f) - \hat L_{S'}(f)] - \sup_{f\in \mathcal F} [L(f) - \hat L_{S}(f)]   \\
+&\leq \sup_{f\in \mathcal F} [L(f) - \hat L_{S'}(f) - (L(f) - \hat L_{S}(f))] & \text{by subadditivity} \\
 &= \sup_{f\in \mathcal F} [L(f) - \hat L_{S'}(f) - L(f) + \hat L_{S}(f)] \\
 &= \sup_{f\in \mathcal F} [\hat L_{S}(f) - \hat L_{S'}(f) ] \\
 &= \sup_{f\in \mathcal F} \left [ \frac{f(x_i) - f(x_i')}{m} \right ]  &\text{since $S$ and $S'$ differ only in the $i^{th}$ component}\\
