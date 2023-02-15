@@ -5,8 +5,104 @@
 <h4 align=center> Scribes: Tianle Huang, Joshua Hsu</h4>
 
 # Finishing Last Proof
+The first part of this lecture was dedicated to prove the following theorem:
+
+**Theorem 2**. Suppose $\mathcal F \subseteq \{ \mathcal X \mapsto [0, 1] \}$. Then, for any $0 < \delta < 1$, with probability $\geq 1-\delta$ over sample $S\sim D^m$, then for all $f\in \mathcal F$, we have that:
+1. $L(f) \leq \hat L_S(f) + 2 \mathfrak R (\mathcal F) + \sqrt{\frac{\log \frac{1}{\delta}}{2m}}$
+2. $L(f) \leq \hat L_S(f) + 2 \hat{\mathfrak R}_S (\mathcal F) + 3\sqrt{\frac{\log \frac{1}{\delta}}{2m}}$
+
+We need to utilize McDiarmid's inequality in this proof.
+
+McDiarmid's inequality (aka bounded differences). Suppose $g: X^m \rightarrow \mathbb{R}$ and $\exists C_i$, $1 \geq i \geq m$ s.t. $\forall s, s'$ differing in $i$-th component,
+
+$$|g(s) - g(s')| \leq C_i $$
+
+What does it mean?
+
+Suppose,
+
+$$s = (x_1, x_2, ..., x_i, x_{i+1}, ..., x_m) $$
+
+$$s = (x_1, x_2, ..., {x_i}', x_{i+1}, ..., x_m) $$
+
+If I change one data dimension then there would not be a lot of change in function value.
+
+Then, $\forall \epsilon \geq 0$, 
+
+$$Pr_{S \sim D^m} [g(s) = \mathbb{E}_{S \sim D^m} g(s) \geq \epsilon ] \leq 2 \exp{\frac{-2\epsilon^2}{\sum_{i=1}^{m}{C_i}^2}}$$
+
+Going back to the original proof:
+
+Let $g(s) := \sup_{f\in \mathcal F} [L(f) - \hat L_S(f)]$. Then,
 
 
+$$
+\begin{align}
+g(S') - g(S)
+&= \sup_{f\in \mathcal F} [L(f) - \hat L_{S'}(f)] - \sup_{f\in \mathcal F} [L(f) - \hat L_{S}(f)]  & \text{by subaddivity} \\
+&\leq \sup_{f\in \mathcal F} [L(f) - \hat L_{S'}(f) - (L(f) - \hat L_{S}(f))] \\
+&= \sup_{f\in \mathcal F} [L(f) - \hat L_{S'}(f) - L(f) + \hat L_{S}(f)] \\
+&= \sup_{f\in \mathcal F} [\hat L_{S}(f) - \hat L_{S'}(f) ] \\
+&= \sup_{f\in \mathcal F} \left [ \frac{f(x_i) - f(x_i')}{m} \right ]  &\text{since $S$ and $S'$ differ only in the $i^{th}$ component}\\
+&\leq \frac{1}{m}\\
+\end{align}
+$$
+
+From McDiarmid's inequality, we can write the following:
+```math
+Pr_{S \sim D^m}[g(s)-\mathbb{E}_{S \sim D^m} g(s') \geq \epsilon] \leq exp(-2m\epsilon^2)
+```
+Now if we consider:
+```math
+exp(-2m\epsilon^2)=\delta
+```
+And solve for $\epsilon$:
+```math
+\epsilon=\sqrt{\frac{log\frac{1}{\delta}}{2m}}
+```
+
+Now let's rewrite the result from before in terms of $\delta$:
+```math
+Pr_{S \sim D^m}\left [g(s)-\mathbb{E}_{S \sim D^m} g(s') \geq \sqrt{\frac{log\frac{1}{\delta}}{2m}}\right ] \leq \delta
+```
+
+If we consider the complement, $1-\delta$ we can switch the direction of the inequalities:
+
+```math
+Pr_{S \sim D^m}\left [g(s)-\mathbb{E}_{S \sim D^m} g(s') \leq \sqrt{\frac{log\frac{1}{\delta}}{2m}}\right ] \geq 1-\delta
+```
+
+Let's consider 
+```math
+\star=g(s)-\mathbb{E}_{S \sim D^m} g(s') \leq \sqrt{\frac{log\frac{1}{\delta}}{2m}}
+```
+Where $\star$ is just the value inside $Pr_{S \sim D^m}$ in the previous part.
+
+For the next portion of this proof, we will be utilizing symmetrization. This was covered in the last lecture, so for more details on symmetrization, please refer to Lecture 10.
+
+Using symmetrization, we can write:
+```math
+\mathbb{E}_{S \sim D^m} \sup_{f \in \mathcal{F}} L(f) - \hat{L_S(f)} \leq 2\mathfrak R(\mathcal{F})
+```
+
+As you can see, the left side of the above equation is equivalent to $\mathbb{E}_{S \sim D^m}g(s)$.
+
+This means that the following is true:
+```math
+ \mathbb{E}_{S \sim D^m}g(s)\leq 2\mathfrak R(\mathcal{F})
+```
+
+If we use this result in $\star$ while also substituting the definition of $g(s)$, we get the following:
+```math
+\sup_{f \in \mathcal{F}} L(f) - \hat{L_S(f)} \leq 2\mathfrak R(\mathcal{F})+\sqrt{\frac{log\frac{1}{\delta}}{2m}}
+```
+
+If we consider this result for all $f\epsilon \mathcal F$ simultaneously, we can drop the supremum, which yields:
+```math
+L(f) \leq \hat L_S(f) + 2 \mathfrak R (\mathcal F) + \sqrt{\frac{\log \frac{1}{\delta}}{2m}}
+```
+
+This matches the original inequality given in the theorem statement, thus proving the theorem.
 # VC Dimensions
 
 > **Some extremely important background information that will definitely show up in the exam:**
