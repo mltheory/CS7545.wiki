@@ -95,8 +95,8 @@ Let function class $\mathcal H$ be defined as:
 
 ```math
 \mathcal H = \left\{h = \begin{cases}
-  1 & \text{if } x\in [a, b] \\
-  \text{-}1 & \text{otherwise}
+  \text{+}1 & \text{if } x\in [a, b] \\
+  \text{−}1 & \text{otherwise}
 \end{cases}: a, b \in \mathbb R\right\}
 ```
 
@@ -112,11 +112,47 @@ Can it shatter 2 points? Well yes!
 
 ![image](https://user-images.githubusercontent.com/13428807/218911270-fad320f1-b1e3-4b8a-925c-889623b0a4c4.png)
 
-Note that, for the same set of points, we must check if it possible to achieve every combination of labels, before we declare it can be shattered.
+Note that, for the same set of points, we must check if it is possible to achieve every combination of labels, before we declare it can be shattered.
 
 Now, let's look at the case with 3 points. If we try to check every combination like above, we soon run into issues. Specifically, with the labels $(+1, -1, +1)$ for points from left to right. In particular, we must start the interval before the first point, so it can be labeled as $+1$. However, we must end the interval before the second point, to assign it $-1$. Nevertheless, the problem arises with the third point, as we can no longer include it in our interval.
 
 ![image](https://user-images.githubusercontent.com/13428807/218911667-fdf6cd87-34a9-444b-9b0e-77dca10ef783.png)
 
+Since we can shatter 2 points but not 3, we can declare the VC dimension of $\mathcal H$ is 2.
 
+**Example 2**:
 
+For the second example, let's consider the function class $\mathcal H$, which is defined as following:
+
+```math
+\mathcal H = \left\{h = \begin{cases}
+  \text{+}1 & \text{if } x\in [a, b] \text{ and } y\in [c, d] \\
+  \text{−}1 & \text{otherwise}
+\end{cases}: a, b, c, d \in \mathbb R\right\}
+```
+
+In other words, it represents all rectangular regions in $\mathbb R^2$.
+
+![image](https://user-images.githubusercontent.com/13428807/218912599-3b59501d-a3b7-4a43-818a-ead9af2259ed.png)
+
+Now, can this new function class shatter 3 points? Well, for example, if we line up those 3 points on the same "level", we will soon run into the same issue as with the $\mathbb R$ interval case:
+
+![image](https://user-images.githubusercontent.com/13428807/218913050-e5d14f5e-d5fe-4fce-b673-a7ebdf32dc0f.png)
+
+Does that mean the VC dimension is also 2? Well, no. Because we don't need to shatter every set of $d$ points. We just need to shatter any one set.
+
+The following, for example, works:
+
+![image](https://user-images.githubusercontent.com/13428807/218913295-990965f9-623b-48a3-833b-b45c90644292.png)
+
+You can check if it is indeed possible to get every combination. (Spoiler alert, it is possible.)
+
+How about 4 points?
+
+Actually, yes! It is possible, as long as you arrange those 4 points in a "cross formation":
+
+![image](https://user-images.githubusercontent.com/13428807/218913557-c9fd86d9-0f1d-4df8-9df1-1e427026e4af.png)
+
+How about 5 points?
+
+Well, you have to wait until next lecture to find out. :)
