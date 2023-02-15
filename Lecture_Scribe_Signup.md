@@ -27,4 +27,4 @@
 | 4/13/2023   |  Mustafa Hussain |  Duncan Bohannon  |
 | 4/18/2023   |  Kevin Rojas |  Xuhan Zhao  |
 | 4/20/2023   |  Rishi Banerjee |  STUDENT_NAME_2  |
-| 4/25/2023   |  STUDENT_NAME_1 |  STUDENT_NAME_2  |
+| 4/25/2023   |  Zhaoyu Xu |  Mian Wu  |
