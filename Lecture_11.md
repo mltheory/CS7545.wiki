@@ -2,9 +2,11 @@
 <h4 align=center> Instructor: Jacob Abernethy </h4>
 <h2 align=center> Notes for Lecture 11</h2>
 <h3 align=center> February 14, 2023 </h3>
-<h4 align=center> Scribes: Tianle Huang, NAME2</h4>
+<h4 align=center> Scribes: Tianle Huang, Joshua Hsu</h4>
 
 # Finishing Last Proof
+
+
 # VC Dimensions
 
 > **Some extremely important background information that will definitely show up in the exam:**
