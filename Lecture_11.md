@@ -18,7 +18,7 @@ Besides being two very different ways of measuring the "complexity" of function 
 
 Now, let's get into the actual definitions for VC Dimension.
 
-**Definition**: The **restriction** of
+**Definition**: The *restriction* of
 
 ```math
 \mathcal H \subseteq \left\{n: \mathcal X \rightarrow \{-1, 1\}\right\}$
@@ -30,7 +30,7 @@ to a set
 S = \{x_1, \dots, x_m\}
 ```
 
-is
+is defined as
 
 ```math
 \left.\mathcal H\right|_s = \left\{(h(x_1), \dots, h(x_m)) : h \in \mathcal H\right\}
@@ -46,7 +46,7 @@ Here is one example: If $m = 2$, that is, we have 2 points. $h(x_1)$ is always $
 
 Now, the astute among you may say, "Wait a minute, this is still data dependent! Didn't we say VC Dimension is data independent?" Well, you are correct, we will make it independent momentarily. 
 
-**Definition**: The **growth function** $\Pi_{\mathcal H} : \mathbb N \rightarrow \mathbb N$ (Where $\mathbb N$ is the set of natural numbers, including 0) is defined as:
+**Definition**: The *growth function* $\Pi_{\mathcal H} : \mathbb N \rightarrow \mathbb N$ (Where $\mathbb N$ is the set of natural numbers, including 0) is defined as:
 
 ```math
 \Pi_{\mathcal H}(m) = \underset{S \subseteq \mathcal X, |S| = m}{\text{max}}\big|\left.\mathcal H\right|_s\big|
@@ -56,15 +56,33 @@ i.e. the $m$-sized data set that can maximize the number of possible labelings. 
 
 Also note $\Pi_{\mathcal H}(m) \le 2^m$ as even if every labeling is possible, each data point can only be labeled as $-1$ or $1$. Since there are $m$ data points, we can have at maximum $2^m$ labelings.
 
+Whenever we have something nice happen in mathematics, we will name it, which leads to the next definition.
 
+**Definition**: A set of $m \ge 1$ points is *shattered* if
 
-*Proof:* And here is a proof! $\square$
+```math
+\Pi_{\mathcal H}(m) = 2^m
+```
 
-**Examples:**
- 1. Here is an example
- 1. Or another example
- 1. One last example
+or equivalently
 
+```math
+\big|\left.\mathcal H\right|_s\big| = 2^m
+```
 
-**Exercise:** Can you prove that $\sqrt{2}$ is irrational?
+In other words, a set of points is shattered if every possible of labeling is achievable with the function class.
 
+Now, we can finally introduce the definition of VC Dimension.
+
+**Definition**: The *VC Dimension* of function class $\mathcal H$ is the size of the largest set which is shattered by $\mathcal H$. Or, in mathematical notations:
+
+```math
+\text{VC-dim}(\mathcal H) = \text{max}\left\{m: \Pi_{\mathcal H}(m) = 2^m\right\}
+```
+
+**Important**: For $\text{VC-dim}(\mathcal H) = d$, the following two things must both happen:
+
+1. There exists *some* set of $d$ points shattered by $\mathcal H$, AND
+2. There does not exist any set of $d + 1$ points shattered by $\mathcal H$.
+
+(Note, if there are no $d+1$ points shattered by $\mathcal H$, there cannot be a set $A$ of $\ge d+1$ points shattered by $\mathcal H$, since if otherwise, removing random points from $A$ until the size of $A'$ is $d+1$ will give you a set of $d+1$ points shattered by $\mathcal H$, hence contradiction.)
