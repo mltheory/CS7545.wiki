@@ -108,3 +108,15 @@ Now, let's see if $\mathcal H$ can shatter 1 point. For some point, we can eithe
 
 ![image](https://user-images.githubusercontent.com/13428807/218911053-2e17c4ba-ad59-41cb-a167-70eeb93aecf3.png)
 
+Can it shatter 2 points? Well yes!
+
+![image](https://user-images.githubusercontent.com/13428807/218911270-fad320f1-b1e3-4b8a-925c-889623b0a4c4.png)
+
+Note that, for the same set of points, we must check if it possible to achieve every combination of labels, before we declare it can be shattered.
+
+Now, let's look at the case with 3 points. If we try to check every combination like above, we soon run into issues. Specifically, with the labels $(+1, -1, +1)$ for points from left to right. In particular, we must start the interval before the first point, so it can be labeled as $+1$. However, we must end the interval before the second point, to assign it $-1$. Nevertheless, the problem arises with the third point, as we can no longer include it in our interval.
+
+![image](https://user-images.githubusercontent.com/13428807/218911667-fdf6cd87-34a9-444b-9b0e-77dca10ef783.png)
+
+
+
