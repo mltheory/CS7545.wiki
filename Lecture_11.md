@@ -52,7 +52,7 @@ Now, the astute among you may say, "Wait a minute, this is still data dependent!
 \Pi_{\mathcal H}(m) = \underset{S \subseteq \mathcal X, |S| = m}{\text{max}}\big|\left.\mathcal H\right|_s\big|
 ```
 
-i.e. the $m$-sized data set that can maximize the number of possible labelings. Note, by taking the maximum, we have removed the data dependency.
+i.e. the max size of restriction of a function class with respect to all possible data set of size $m$. Note, by taking the maximum, we have removed the data dependency.
 
 Also note $\Pi_{\mathcal H}(m) \le 2^m$ as even if every labeling is possible, each data point can only be labeled as $-1$ or $1$. Since there are $m$ data points, we can have at maximum $2^m$ labelings.
 
