@@ -86,3 +86,25 @@ Now, we can finally introduce the definition of VC Dimension.
 2. There does not exist any set of $d + 1$ points shattered by $\mathcal H$.
 
 (Note, if there are no $d+1$ points shattered by $\mathcal H$, there cannot be a set $A$ of $\ge d+1$ points shattered by $\mathcal H$, since if otherwise, removing random points from $A$ until the size of $A'$ is $d+1$ will give you a set of $d+1$ points shattered by $\mathcal H$, hence contradiction.)
+
+Now let's see some examples.
+
+**Example 1**:
+
+Let function class $\mathcal H$ be defined as:
+
+```math
+\mathcal H = \left\{h = \begin{cases}
+  1 & \text{if } x\in [a, b] \\
+  \text{-}1 & \text{otherwise}
+\end{cases}: a, b \in \mathbb R\right\}
+```
+
+Or in other words, $\mathcal H$ is all closed intervals in $\mathbb R$.
+
+![image](https://user-images.githubusercontent.com/13428807/218910903-29d4e0e9-a0e0-4b71-8cf9-f8c7d3bc7d59.png)
+
+Now, let's see if $\mathcal H$ can shatter 1 point. For some point, we can either include it in the interval, or we don't. Therefore, it can indeed shatter 1 point. To see it graphically:
+
+![image](https://user-images.githubusercontent.com/13428807/218911053-2e17c4ba-ad59-41cb-a167-70eeb93aecf3.png)
+
