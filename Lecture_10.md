@@ -135,6 +135,7 @@ $$Pr_{S \sim D^m} [g(s) = \mathbb{E}_{S \sim D^m} g(s) \geq \epsilon ] \leq 2 \e
 
 Now, we will start with the proof of theorem 2:
 Let $g(S) := \sup_{f\in \mathcal F} [L(f) - \hat L_S(f)]$. Then,
+
 $$
 \begin{align}
 g(S') - g(S)
