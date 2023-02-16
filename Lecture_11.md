@@ -4,7 +4,7 @@
 <h3 align=center> February 14, 2023 </h3>
 <h4 align=center> Scribes: Tianle Huang, Joshua Hsu</h4>
 
-# Finishing Last Proof
+# Finishing Last Lecture's Proof
 The first part of this lecture was dedicated to prove the following theorem:
 
 **Theorem 2**. Suppose $\mathcal F \subseteq \{ \mathcal X \mapsto [0, 1] \}$. Then, for any $0 < \delta < 1$, with probability $\geq 1-\delta$ over sample $S\sim D^m$, then for all $f\in \mathcal F$, we have that:
