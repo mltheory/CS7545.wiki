@@ -82,7 +82,7 @@ For the next portion of this proof, we will be utilizing symmetrization. This wa
 
 Using symmetrization, we can write:
 ```math
-\mathbb{E}_{S \sim D^m} \sup_{f \in \mathcal{F}} L(f) - \hat{L_S(f)} \leq 2\mathfrak R(\mathcal{F})
+\mathbb{E}_{S \sim D^m} \sup_{f \in \mathcal{F}} L(f) - \hat L_S(f) \leq 2\mathfrak R(\mathcal{F})
 ```
 
 As you can see, the left side of the above equation is equivalent to $\mathbb{E}_{S \sim D^m}g(s)$.
@@ -94,7 +94,7 @@ This means that the following is true:
 
 If we use this result in $\star$ while also substituting the definition of $g(s)$, we get the following:
 ```math
-\sup_{f \in \mathcal{F}} L(f) - \hat{L_S(f)} \leq 2\mathfrak R(\mathcal{F})+\sqrt{\frac{log\frac{1}{\delta}}{2m}}
+\sup_{f \in \mathcal{F}} L(f) - \hat L_S(f) \leq 2\mathfrak R(\mathcal{F})+\sqrt{\frac{log\frac{1}{\delta}}{2m}}
 ```
 
 If we consider this result for all $f\epsilon \mathcal F$ simultaneously, we can drop the supremum, which yields:
