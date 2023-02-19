@@ -114,7 +114,7 @@ From the corollary, we can see that we have obtained the result that we wanted a
 
 Before we start with the proof of theorem 2, we first need McDiarmid's inequality.
 
-**Theorem 3**. McDiarmid's inequality (aka bounded differences). Suppose $g: X^m \rightarrow \mathbb{R}$ and $\exists C_i$, $1 \geq i \geq m$ s.t. $\forall s, s'$ differing in $i$-th component,
+**Theorem 3**. McDiarmid's inequality (aka bounded differences). Suppose $g: X^m \rightarrow \mathbb{R}$ and $\exists C_i$, $1 \leq i \leq m$ s.t. $\forall s, s'$ differing in $i$-th component,
 
 $$|g(s) - g(s')| \leq C_i $$
 
