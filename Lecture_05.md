@@ -53,24 +53,24 @@ i.e., $X$ is $\frac{|b-a|}{2}$-subgaussian.
 
 
 # Heoffding's Theorem
-Let any $X_1, \ldots X_n$ be independent and identically distributed random variables with $\mathbb{E}[X_i] = 0$ and $X_i \in [a_i,b_1]$. Then
+Let any $X_1, \ldots X_n$ be independent random variables with $\mathbb{E}[X_i] = 0$ and $X_i \in [a_i,b_i]$. Then
 $$P \left (\sum_i^n X_i \geq t \right) \leq \exp \left(\frac{-2t^2}{\sum_i (a_i - b_i)^2} \right)$$
 
 Proof:- Uses Chernoff Technique
 
 For any $\lambda \geq 0$ we have,
 
-$$P(\sum_i X_i \geq t) = P(\exp(\lambda \sum_i X_i) \geq \exp(\lambda t))$$
+$$P\left(\sum_i X_i - \mathbb{E}[\sum_i X_i] \geq t\right) = P\left(\exp\left(\lambda \left(\sum_i X_i - \mathbb{E}[\sum_i X_i]\right)\right) \geq \exp(\lambda t)\right)$$
 
-$$\leq \frac{\mathbb{E} [\exp(\lambda \sum_i X_i)]}{\exp(\lambda t)}$$
+$$\leq \frac{\mathbb{E} \left[\exp\left(\lambda \left(\sum_i X_i - \mathbb{E}[\sum_i X_i]\right)\right)\right)]}{\exp(\lambda t)}$$
 
-$$= \frac{\mathbb{E} [\Pi_i \exp(\lambda X_i)]}{\exp(\lambda t)}$$
+$$= \frac{\mathbb{E} [\Pi_i \exp\left(\lambda \left(X_i - \mathbb{E} X_i\right)\right)]}{\exp(\lambda t)}$$
 
-$$= \frac{\Pi_i\mathbb{E} [ \exp(\lambda X_i)]}{\exp(\lambda t)}$$
+$$= \frac{\Pi_i\mathbb{E} [ \exp\left(\lambda \left(X_i - \mathbb{E} X_i\right)\right)]}{\exp(\lambda t)}\quad\quad(\text{Independence})$$
 
-$$= \frac{\Pi_i \exp \left (\lambda^2(b-a)^2/8 \right )}{\exp(\lambda t)}$$
+$$= \frac{\Pi_i \exp \left (\lambda^2(b_i-a_i)^2/8 \right )}{\exp(\lambda t)}\quad\quad(\text{Heoffding's Lemma})$$
 
-$$= \exp \left (\frac{\lambda^2}{8}(b-a)^2 - \lambda t\right )$$
+$$= \exp \left (\frac{\lambda^2}{8}\sum_i (b_i-a_i)^2 - \lambda t\right )$$
 
 $$\leq \exp \left(\frac{-2t^2}{\sum_i (a_i - b_i)^2} \right)$$
 
