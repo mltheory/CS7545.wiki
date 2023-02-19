@@ -13,7 +13,7 @@ The first part of this lecture was dedicated to prove the following theorem:
 
 We need to utilize McDiarmid's inequality in this proof.
 
-McDiarmid's inequality (aka bounded differences). Suppose $g: X^m \rightarrow \mathbb{R}$ and $\exists C_i$, $1 \geq i \geq m$ s.t. $\forall s, s'$ differing in $i$-th component,
+McDiarmid's inequality (aka bounded differences). Suppose $g: X^m \rightarrow \mathbb{R}$ and $\exists C_i$, $1 \leq i \leq m$ s.t. $\forall s, s'$ differing in $i$-th component,
 
 $$|g(s) - g(s')| \leq C_i $$
 
@@ -29,7 +29,7 @@ If I change one data dimension then there would not be a lot of change in functi
 
 Then, $\forall \epsilon \geq 0$, 
 
-$$Pr_{S \sim D^m} [g(s) = \mathbb{E}_{S \sim D^m} g(s) \geq \epsilon ] \leq 2 \exp{\frac{-2\epsilon^2}{\sum_{i=1}^{m}{C_i}^2}}$$
+$$Pr_{S \sim D^m} [|g(s) - \mathbb{E}_{S \sim D^m} g(s)| \geq \epsilon ] \leq 2 \exp{\frac{-2\epsilon^2}{\sum_{i=1}^{m}{C_i}^2}}$$
 
 Going back to the original proof:
 
