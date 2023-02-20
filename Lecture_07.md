@@ -41,7 +41,7 @@ bias." (Chapter 2.3, page 36)
 **Prop**
 Let $\hat h$ be an ERM hypothesis on $S$. Then,
 $$L(\hat{h})- L(h^{\*}) \leq 2 sup_{h\in H}|L(h)-\hat{L}_s(h)|$$
-Our $L(\hat{h})$ is any hypothesis, whereas $L(h^{\*})$ is our best hypothesis. This proposition states that the difference between the two of them is bounded by a property of the class.
+Our $L(\hat{h})$ is the generalization error of the Empirical Risk Minimizer over the training set $S$, whereas $L(h^{\*})$ is the generalization error of our best hypothesis. This proposition states that the difference between the two of them is bounded by a property of the class.
 
 **Proof**
 $$L(\hat h) - L(h^{\*}) \le L(\hat{h}) - L(h^{\*}) + \hat L_s(h^{\*}) - \hat{L}_s(\hat h)$$
