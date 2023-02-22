@@ -57,6 +57,7 @@ An axis-aligned rectangle can't shatter any set of 5 points: If you set the maxi
 ![image](https://user-images.githubusercontent.com/71134634/220504853-aa01964a-3ec8-44ce-baa3-ab4614e0fb3e.png)
 
 **Theorem (Radon's)**: Let X be a set of n+2 points in $R^n$, then X can be particitioned into $x_1 \cup x_2 = x$ such that $conv(x_1) \cap conv(x_2) \neq \emptyset $
+
 ![image](https://user-images.githubusercontent.com/71134634/220506639-c8215fc9-4b7f-48d2-a529-4d85f8e23a8d.png)
 
  3. Halfspace in $R^N$:
@@ -66,3 +67,7 @@ Can shatter the set $S = origin \cup  \{e_i\}_{i=1}^n$ where $e_i = (0,0,...,1,.
 ```math
 \mathcal H = \left\{ \text{all convex polygons in }R^2 \right\} \text{has }VC_{dim} = \infty
 ```
+![image](https://user-images.githubusercontent.com/71134634/220507518-977ae486-a43f-4a79-900f-2ac8ffb2343f.png)
+
+![image](https://user-images.githubusercontent.com/71134634/220507563-3c4a7998-f372-4abc-9a6f-c9bd2b653479.png)
+
