@@ -5,11 +5,41 @@
 <h4 align=center> Scribes: Nazal Mohamed, Paul Horton</h4>
 
 
-# Section 1
+# Review from last lecture:
 
-**Theorem A**: Here is a theorem.
+Given a set:
+```math
+S = \left\{(x_i, y_i)\right\}_{i=1}^m \sim D^m
+```
+```math
+x_i \in X
+```
+```math
+y_i \in \{-1,1\}
+```
+```math
+\mathcal H \subseteq \left\{h:X \rightarrow \left\{-1,1 \right\}\right\} $$
+```
+<u>**Definition**:</u> The restriction of $\mathcal H$ to $S$ $\mathcal H|_s = \{ (h(x_1),...,h(x_m)):h \in \mathcal H\}$
 
-*Proof:* And here is a proof! $\square$
+
+<u>**Definition**:</u> The growth function $\Pi_{\mathcal H}(m) = \max_{S \subseteq X, |S| = m} |\mathcal H|_s|$
+
+The growth function is bounded by $\Pi_{\mathcal H}(m) \leq 2^m$ for a binary function.
+
+<u>**Definition**:</u> A set of $S$ of size $m$ is shattered by $\mathcal H$ if $|\mathcal H|_s| = 2^m$
+
+$$\iff \Pi_{\mathcal H}(m) = 2^m$$
+
+<u>**Definition**:</u> The VC-dimension 
+```math 
+VC_{dim}(\mathcal H) = \max \left\{m: \Pi_{\mathcal H}(m) = 2^m \right\} 
+```
+This is the largest set shattered by $\mathcal H$.
+
+*Note:* If the $VC_{dim}(\mathcal H) = d$, Then:
+ 1. There exists a shattered set of size d.
+ 1. There does not exist a shattered set of size d+1.
 
 **Examples:**
  1. Here is an example
