@@ -44,9 +44,19 @@ This is the largest set shattered by $\mathcal H$.
 *Remark:* For any finite length hypothesis set $\mathcal H < \infty$:
 
 $$VC_{dim}(\mathcal H) \leq \log_2(|\mathcal H|) $$
+
 ![](https://github.com/phorton9/phorton9.github.io/blob/master/images/Finite_Infinite.png)
 
 *VC Dimension Examples:*
- 1. Axis-aligned rectangles in $R^2$
+ 1. <u>Axis-aligned rectangles in $R^2$ :</u> Even though you can't shatter the configuration with three in a line, this is not an issue because all you need is to show there exists a configuration of three points that can be shattered. 
 ![](https://github.com/phorton9/phorton9.github.io/blob/master/images/Rectangles.png)
- 1. There does not exist a shattered set of size d+1.
+An axis-aligned rectangle can't shatter any set of 5 points: If you set the maximum (positive and negative) for each axis as a positive with the remaining as a negative can't be shattered.
+![image](https://user-images.githubusercontent.com/71134634/220505620-d76c3d24-09e3-4089-bc99-4cc84a8806bb.png)
+
+ 2. <u> Halfspace in $R^2$ :
+![image](https://user-images.githubusercontent.com/71134634/220504853-aa01964a-3ec8-44ce-baa3-ab4614e0fb3e.png)
+
+**Theorem (Radon's)**: Let X be a set of n+2 points in $R^n$, then X can be particitioned into $x_1 \cup x_2 = x$ such that $conv(x_1) \cap conv(x_2) \neq \emptyset $
+
+ 3. <u>Halfspace in $R^N$ :<\u>
+Can shatter the set $S = origin \cup  \{e_i\}_{i=1}^n$ where $e_i = (0,0,...,1,...,0)$. Take the origin and each point (0,0,1), (0,1,0), and (1,0,0). No set of size N+2 can be shattered which is proved using Radon's Theorem.
