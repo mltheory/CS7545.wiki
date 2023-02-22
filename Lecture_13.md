@@ -44,7 +44,9 @@ This is the largest set shattered by $\mathcal H$.
 *Remark:* For any finite length hypothesis set $\mathcal H < \infty$:
 
 $$VC_{dim}(\mathcal H) \leq \log_2(|\mathcal H|) $$
+![](https://github.com/phorton9/phorton9.github.io/blob/master/images/Finite_Infinite.png)
 
 *VC Dimension Examples:*
  1. Axis-aligned rectangles in $R^2$
+![](https://github.com/phorton9/phorton9.github.io/blob/master/images/Rectangles.png)
  1. There does not exist a shattered set of size d+1.
