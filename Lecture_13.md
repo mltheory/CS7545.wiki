@@ -62,7 +62,7 @@ Points on one side of the line is labeled $+$ while points on the other side are
 
 ![image](https://user-images.githubusercontent.com/71134634/220652886-f05d51f1-30f3-43d7-be06-d0dd80e43bc8.png)
 
-**Theorem (Radon's)**: Let X be a set of n+2 points in $R^n$, then X can be particitioned into $x_1 \cup x_2 = x$ such that $conv(x_1) \cap conv(x_2) \neq \emptyset $
+**Theorem** (_Radon's_): Any set $X$ of $n+2$ points in $R^n$ can be partitioned into two subsets $X_1$ and $X_2$ such that $Conv(X_1) \cap Conv(X_2) \neq \emptyset$.
 
 ![image](https://user-images.githubusercontent.com/71134634/220506639-c8215fc9-4b7f-48d2-a529-4d85f8e23a8d.png)
 
