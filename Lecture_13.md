@@ -45,16 +45,22 @@ This is the largest set shattered by $\mathcal H$.
 
 $$VC_{dim}(\mathcal H) \leq \log_2(|\mathcal H|) $$
 
-![](https://github.com/phorton9/phorton9.github.io/blob/master/images/Finite_Infinite.png)
+![image](https://user-images.githubusercontent.com/71134634/220650251-d0bad822-681f-4a2c-857b-b878b04dadf8.png)
 
-*VC Dimension Examples:*
- 1. Axis-aligned rectangles in $R^2$ : Even though you can't shatter the configuration with three in a line, this is not an issue because all you need is to show there exists a configuration of three points that can be shattered. 
+### *VC Dimension Examples:*
+ 1. Axis-aligned rectangles in $R^2$ : Points within the rectangle are labeled $+$ while points outside are $-$. Even though you can't shatter the configuration with three in a line, this is not an issue because all you need is to show there exists a configuration of three points that can be shattered. Configuring the four points into the shape of a diamond allows all configurations.
+
 ![](https://github.com/phorton9/phorton9.github.io/blob/master/images/Rectangles.png)
-An axis-aligned rectangle can't shatter any set of 5 points: If you set the maximum (positive and negative) for each axis as a positive with the remaining as a negative can't be shattered.
-![image](https://user-images.githubusercontent.com/71134634/220505620-d76c3d24-09e3-4089-bc99-4cc84a8806bb.png)
+
+An axis-aligned rectangle can't shatter any set of 5 points. If you set the maximum (positive and negative) for each axis as a positive with the remaining as a negative can't be shattered.
+
+![image](https://user-images.githubusercontent.com/71134634/220647647-b089c004-bb03-4c28-b88b-f4bc5e784877.png)
+
 
  2. Halfspace in $R^2$ :
-![image](https://user-images.githubusercontent.com/71134634/220504853-aa01964a-3ec8-44ce-baa3-ab4614e0fb3e.png)
+Points on one side of the line is labeled $+$ while points on the other side are labeled as $-$. No set of four points can be shattered by a halfspace so the $VC_{dim} = 3$. If you set the points onto the edge of a circle, there is no halfspace that can shatter.
+
+![image](https://user-images.githubusercontent.com/71134634/220652886-f05d51f1-30f3-43d7-be06-d0dd80e43bc8.png)
 
 **Theorem (Radon's)**: Let X be a set of n+2 points in $R^n$, then X can be particitioned into $x_1 \cup x_2 = x$ such that $conv(x_1) \cap conv(x_2) \neq \emptyset $
 
@@ -67,7 +73,9 @@ Can shatter the set $S = origin \cup  \{e_i\}_{i=1}^n$ where $e_i = (0,0,...,1,.
 ```math
 \mathcal H = \left\{ \text{all convex polygons in }R^2 \right\} \text{has }VC_{dim} = \infty
 ```
-![image](https://user-images.githubusercontent.com/71134634/220507518-977ae486-a43f-4a79-900f-2ac8ffb2343f.png)
+![image](https://user-images.githubusercontent.com/71134634/220649944-0fc05e36-47e7-4510-bea4-e0a5087b3a92.png)
 
-![image](https://user-images.githubusercontent.com/71134634/220507563-3c4a7998-f372-4abc-9a6f-c9bd2b653479.png)
+
+![image](https://user-images.githubusercontent.com/71134634/220650056-4b86bc62-6d14-4c0f-ae1c-d16174f71674.png)
+
 
