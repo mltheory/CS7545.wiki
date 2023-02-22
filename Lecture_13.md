@@ -5,7 +5,7 @@
 <h4 align=center> Scribes: Nazal Mohamed, Paul Horton</h4>
 
 
-# Review from last lecture:
+# VC Dimension:
 
 Given a set:
 ```math
@@ -41,10 +41,10 @@ This is the largest set shattered by $\mathcal H$.
  1. There exists a shattered set of size d.
  1. There does not exist a shattered set of size d+1.
 
-**Examples:**
- 1. Here is an example
- 1. Or another example
- 1. One last example
+*Remark:* For any finite length hypothesis set $\mathcal H < \infty$:
 
+$$VC_{dim}(\mathcal H) \leq \log_2(|\mathcal H|) $$
 
-**Exercise:** Can you prove that $\sqrt{2}$ is irrational?
+*VC Dimension Examples:*
+ 1. Axis-aligned rectangles in $R^2$
+ 1. There does not exist a shattered set of size d+1.
