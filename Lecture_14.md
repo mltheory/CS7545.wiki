@@ -1,11 +1,19 @@
 <h1 align=center> CS 7545: Machine Learning Theory -- Spring 2023 </h1>
 <h4 align=center> Instructor: Jacob Abernethy </h4>
-<h2 align=center> Notes for Lecture XX</h2>
-<h3 align=center> January YY, 2023 </h3>
+<h2 align=center> Notes for Lecture 14</h2>
+<h3 align=center> February 23, 2023 </h3>
 <h4 align=center> Scribes: Chunhao Zou, Zheyi Zhang </h4>
 
+This is the final lecture on VC-Dimension, where we will discuss the properties of the growth function, specifically how fast it grows. Furthermore, we want to integrate the properties of the growth function with Rademacher Complexity to derive a generalization error bound for a hypothesis class.
 
-# Section 1
+# Recap: Growth Function
+
+# Sauer-Shelah Lemma
+
+# Relationship Between Rademacher Complexity and VC-Dimension
+
+# Rerivation of a Generalization Error Upper Bound w.r.t. VC-Dimension
+
 
 **Theorem A**: Here is a theorem.
 
