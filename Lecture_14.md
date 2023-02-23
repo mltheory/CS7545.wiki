@@ -6,7 +6,7 @@
 
 This is the final lecture on VC-Dimension, where we will discuss the properties of the growth function, specifically how fast it grows. Furthermore, we want to integrate the properties of the growth function with Rademacher Complexity to derive a generalization error bound for a hypothesis class.
 
-# Recap: Growth Function
+# Recap
 
 # Sauer-Shelah Lemma
 
