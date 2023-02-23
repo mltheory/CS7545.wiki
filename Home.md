@@ -30,8 +30,6 @@ Lecture notes should be written in a combination of Markdown, for English writin
 
 | Date | Lecture | 
 | :------------: |:-------------: |
-| 2/16/2023   | [Lecture 12](Lecture_12) |
-| 2/21/2023   | [Lecture 13](Lecture_13) |
 | 2/23/2023   | [Lecture 14](Lecture_14) |
 | 2/28/2023   | [Lecture 15](Lecture_15) |
 | 3/2/2023    | [Lecture 16](Lecture_16) |
