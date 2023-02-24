@@ -69,9 +69,9 @@ Q.E.D.
 
 # Relationship Between Rademacher Complexity and VC-Dimension
 
-**Proposition:** $\mathfrak{R}(\mathcal{H}) \le \sqrt{\frac{2\log\Pi_\mathfrak{H}(m)}{m}}$
+**Proposition:** $\mathfrak{R}(\mathcal{H}) \le \sqrt{\frac{2\log\Pi_\mathcal{H}(m)}{m}}$
 
-**Proof:** xxx
+**Proof:** The proof used Massart's Lemma: $\mathfrak{A} = \frac{1}{m}\mathbb{E}_\sigma\sup_{a\in A}\sum_{i=1}^m \sigma_i a_i \le $
 
 # Rerivation of a Generalization Error Upper Bound w.r.t. VC-Dimension
 
