@@ -1,4 +1,3 @@
-
 <h1 align=center> CS 7545: Machine Learning Theory -- Spring 2023 </h1>
 <h4 align=center> Instructor: Jacob Abernethy </h4>
 <h2 align=center> Notes for Lecture 14</h2>
@@ -20,6 +19,8 @@ However, we still haven't analyzed the behavior of our growth function: how fast
 **Binomial Theorem:** $(a+b)^m = \Sigma_{i=0}^{m}\binom{m}{i}a^{m-i}b^i$
 
 Special case: $(1+x)^m = \Sigma_{i=0}^{m}\binom{m}{i}x^i$.
+
+**Massart's Lemma:** If $|A|<\infty$, $R(A)\leq\max _{a \in A}\|a\|_2\frac{\sqrt{2 \log |A|}}{m .}$
 
 # Sauer-Shelah Lemma
 
@@ -95,7 +96,7 @@ $$
 $$
 
 
-# Rerivation of a Generalization Error Upper Bound w.r.t. VC-Dimension
+# Derivation of a Generalization Error Upper Bound w.r.t. VC-Dimension
 
 **Theorem:** Let $\mathcal{H}\subset \{h: \mathcal{X}\to \{-1,+1\}\}$ be a class of hypotheses, with VC-Dimension $VC_{dim}(\mathcal{H}) = d$, then $\forall \delta >0$, with probability $\ge 1-\delta$ over $S\sim D^m, \forall h\in \mathcal{H}$, we have 
 $$L(h)\le \hat{L}_S(h)+\sqrt{\frac{2d\log\frac{em}{d}}{m}} + \sqrt{\frac{\log(1/\delta)}{2m}}$$
@@ -107,7 +108,7 @@ with probability $\ge 1-\delta$,
 
 $$
 \begin{align*}
-L(h) &\le \hat{L}_S(h) + \mathfrak{R}(\mathcal{H}) + \sqrt{\frac{\log(1/\delta)}{2m}} \\
+L(h) &\le \hat{L}_S(h) + \mathfrak{R}(\mathcal{H}) + \sqrt{\frac{\log(1/\delta)}{2m}} &&\text{Theorem 2 from Lecture 10}\\\\
 &\le \hat{L}_S(h) + \sqrt{\frac{2\log\Pi_\mathcal{H}(m)}{m}} + \sqrt{\frac{\log(1/\delta)}{2m}} &&\text{using the last Theorem}\\
 &\le \hat{L}_S(h) + \sqrt{\frac{2\log(\frac{em}{d})^d}{m}} + \sqrt{\frac{\log(1/\delta)}{2m}} && \text{using Sauer-Shelah Lemma}\\
 &= \hat{L}_S(h) + \sqrt{\frac{2d\log\frac{em}{d}}{m}} + \sqrt{\frac{\log(1/\delta)}{2m}}
@@ -121,10 +122,20 @@ This tighter bound is:
 $$L(h)\leq \hat L_s (h)+O\left(\sqrt\frac{d}{m}\right)$$
 
 **Interpretation of Fact:** 
-when $d\ge m$, this bound is vacuous(useless) as we already have $L(h)\le 1$; when $d\lt m$, that is, when VC-Dimension of the hypotheses class is less than number of data points we have, this bound is nonvacuous(useful). Therefore, for higher VC-Dimension, more data are needed. In the special case $d=\infty$, we have $d>m$ for any $m$, which means this bound is always vacuous no matter how many data we have. In other words, however many data we give, the model always overfit.
+when $d\ge m$, this bound is vacuous(useless) as we already have $L(h)\le 1$; when $d\lt m$, that is, when VC-Dimension of the hypotheses class is less than number of data points we have, this bound is nonvacuous(useful). Therefore, for higher VC-Dimension, more data are needed. In the special case $d=\infty$, we have $d>m$ for any $m$, which means this bound is always vacuous no matter how many data we have. In other words, however many data we give, the model always overfits.
 
 **Implications on ML Model Selection:**
-Given a fixed dataset(and thus a fixed $m$), we want to choose a hypotheses class $\mathcal{H}$ with $VC_{dim}(\mathcal{H}) \le m$. Moreover, we want to pick a hypothesis $h\in\mathcal{H}$ that minimizes $\hat{L}_S(h) + O(\frac{d}{m})$. In other words, we want to find a simple enough class of models that is still to give a decently small empirical error.
+Given a fixed dataset(and thus a fixed $m$), we want to choose a hypotheses class $\mathcal{H}$ with $VC_{dim}(\mathcal{H}) \le m$. Moreover, we want to pick a hypothesis $h\in\mathcal{H}$ that minimizes $\hat{L}_S(h) + O(\frac{d}{m})$. In other words, we want to find a simple enough class of models that is still to give a decently small empirical error. This relates to the Bias-Variance Trade-off we discussed in lecture 6.
 
-**Implications on Rademacher-Complexity-based Regularization and Choice of Loss Function During Training of ML Model:** yyy
+![error2](https://user-images.githubusercontent.com/29242025/215019203-45c668b6-d61a-426c-8c45-32e75175b49c.jpg)
+
+**Rademacher Complexity and Regularization**
+
+Scribe's Note: This section exists because a student asked a question about regularization in class. The content here would fit more naturally in lecture 10 and 11, where we proved that $L(h) \le \hat{L}_S(h) + \mathfrak{R}(\mathcal{H}) + \sqrt{\frac{\log(1/\delta)}{2m}}$. We see that real generalization risk of a function, which is its true performance, is bounded by a combination of the empirical "error rate" the Rademacher Complexity, and a constant.
+
+Suppose we have m samples, and for all $1 \le i \le m, x_i \in \mathbb{R}^n$, $\|x_i\|_2 \le C$. In lecture 8, we have shown that $\hat{R}_S(\mathcal{F}) \le \frac{BC}{\sqrt{m}}=O(B)$ for $ \mathcal{F} = \{ x \mapsto \langle w, x \rangle : \|w\|_2 \le B \} $.
+
+Here, we clearly see the theoretical foundation of regularization. Restricting the norm of weight would give us a "simpler" hypothesis class with smaller Rademacher Complexity, even if it might hurt $\hat{L}_S(h)$. Again, this relates to the Bias-Variance Trade-off we discussed in lecture 6.
+
+This is also why we choose the loss function to be a combination of empirical error and the norm of weight. Rather than minimizing $\hat L_s(h)$, we are actually minimizing an upper bound for $L(h)$!
 
