@@ -12,7 +12,7 @@
 | 2/7/2023    |  Yitong Li |  Sachit Kuhar  |
 | 2/9/2023    |  Matthew Lau |  Jay Lee |
 | 2/14/2023   |  Tianle Huang |  Joshua Hsu  |
-| 2/16/2023   |  Raj Srivastava |  Anastasiia Alokhina |
+| 2/16/2023   |  Raj Srivastava |   |
 | 2/21/2023   |  Paul Horton |  Nazal Mohamed  |
 | 2/23/2023   |  Zheyi Zhang |  Chunhao Zou  |
 | 2/28/2023   |  John Collins Hill |  Victor Coleman  |
@@ -26,5 +26,5 @@
 | 4/11/2023   |  Trenton Wong |  Shikun Liu  |
 | 4/13/2023   |  Mustafa Hussain |  Duncan Bohannon  |
 | 4/18/2023   |  Kevin Rojas |  Xuhan Zhao  |
-| 4/20/2023   |  Rishi Banerjee |  STUDENT_NAME_2  |
+| 4/20/2023   |  Rishi Banerjee |  Anastasiia Alokhina  |
 | 4/25/2023   |  Zhaoyu Xu |  Mian Wu  |
