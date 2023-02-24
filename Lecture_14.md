@@ -16,9 +16,9 @@ We saw earlier that the growth function is bounded by $\Pi_{\mathcal H}(m) \leq 
 
 However, we still haven't analyzed the behavior of our growth function: how fast does it grow? What can we know about the growth function of a hypothesis class if we know its VC-Dimension, and vice versa?
 
-**Binomial Theorem:** $(a+b)^m = \sum_{i=0}^{m}\binom{m}{i}a^{m-i}b^i$
+**Binomial Theorem:** $(a+b)^m = \Sigma_{i=0}^{m}\binom{m}{i}a^{m-i}b^i$
 
-Special case: $(1+x)^m = \sum_{i=0}^{m}\binom{m}{i}x^i$.
+Special case: $(1+x)^m = \Sigma_{i=0}^{m}\binom{m}{i}x^i$.
 
 # Sauer-Shelah Lemma
 
