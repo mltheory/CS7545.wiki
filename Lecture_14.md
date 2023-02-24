@@ -114,7 +114,9 @@ $$L(h)\leq \hat L_s (h)+O\left(\sqrt\frac{d}{m}\right)$$
 
 **Interpretation of Fact:** 
 when $d\ge m$, this bound is vacuous(useless) as we already have $L(h)\le 1$;
+
 when $d<m$, that is, when VC-Dimension of the hypotheses class is less than number of data points we have, this bound is nonvacuous(useful). Therefore, for higher VC-Dimension, more data are needed. 
+
 In the special case $d=\infty$, we have $d>m$ for any $m$, which means this bound is always vacuous no matter how many data we have. In other words, however many data we give, the model always overfit.
 
 **Implications on ML Model Selection:**
