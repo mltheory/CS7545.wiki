@@ -78,7 +78,11 @@ $$\mathfrak{R}(A) = \frac{1}{m}\mathbb{E}_\sigma\sup_{a\in A}\sum_{i=1}^m \sigma
 
 Recall $\mathcal{H}|_S = \{(h(x_1), h(x_2), \dots, h(x_m)) : h\in \mathcal{H}\}$
 
-We have $\max_{u\in \mathcal{H}|_S} \|u\|_2 = \max_{h\in \mathcal{H}} \| (h(x_1), h(x_2), \dots, h(x_m))\|_2 = \sqrt{m}$, since $h(x_i)$ is always either $+1/-1$. In other words, any element in this set can reach this maximum.
+We have 
+
+$$\max_{u\in \mathcal{H}|_S} \|u\|_2 = \max_{h\in \mathcal{H}} \| (h(x_1), h(x_2), \dots, h(x_m))\|_2 = \sqrt{m}$$
+
+, since $h(x_i)$ is always either $+1/-1$. In other words, any element in this set can reach this maximum.
 
 
 $$
