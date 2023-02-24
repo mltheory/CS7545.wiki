@@ -69,7 +69,7 @@ Q.E.D.
 
 # Relationship Between Rademacher Complexity and VC-Dimension
 
-**Proposition: ** xxx
+**Proposition:** xxx
 
 **Proof:** xxx
 
@@ -87,9 +87,9 @@ This tighter bound is:
 
 $$L(h)\leq \hat L_s (h)+O\left(\sqrt\frac{d}{m}\right)$$.
 
-**Interpretation of Fact:** xxx
+**Interpretation of Fact:** yyy
 
-**Implications on ML Model Selection: **xxx
+**Implications on ML Model Selection:** yyy
 
-**Implications on Rademacher-Complexity-based Regularization and Choice of Loss Function During Training of ML Model**: xxx
+**Implications on Rademacher-Complexity-based Regularization and Choice of Loss Function During Training of ML Model:** yyy
 
