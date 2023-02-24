@@ -113,7 +113,7 @@ This tighter bound is:
 $$L(h)\leq \hat L_s (h)+O\left(\sqrt\frac{d}{m}\right)$$
 
 **Interpretation of Fact:** 
-when $d\ge m$, this bound is vacuous(useless) as we already have $L(h)\le 1$; when $d<m$, that is, when VC-Dimension of the hypotheses class is less than number of data points we have, this bound is nonvacuous(useful). Therefore, for higher VC-Dimension, more data are needed. In the special case $d=\infty$, we have $d>m$ for any $m$, which means this bound is always vacuous no matter how many data we have. In other words, however many data we give, the model always overfit.
+when $d\ge m$, this bound is vacuous(useless) as we already have $L(h)\le 1$; when $d\lt m$, that is, when VC-Dimension of the hypotheses class is less than number of data points we have, this bound is nonvacuous(useful). Therefore, for higher VC-Dimension, more data are needed. In the special case $d=\infty$, we have $d>m$ for any $m$, which means this bound is always vacuous no matter how many data we have. In other words, however many data we give, the model always overfit.
 
 **Implications on ML Model Selection:**
 Given a fixed dataset(and thus a fixed $m$), we want to choose a hypotheses class $\mathcal{H}$ with $VC_{dim}(\mathcal{H}) \le m$. Moreover, we want to pick a hypothesis $h\in\mathcal{H}$ that minimizes $\hat{L}_S(h) + O(\frac{d}{m})$. In other words, we want to find a simple enough class of models that is still to give a decently small empirical error.
