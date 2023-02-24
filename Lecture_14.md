@@ -95,6 +95,8 @@ $$L(h)\le \hat{L}_S(h)+\sqrt{\frac{2d\log\frac{em}{d}}{m}} + \sqrt{\frac{\log(1/
 **Proof:**
 
 with probability $\ge 1-\delta$,
+
+
 $$
 \begin{align*}
 L(h) &\le \hat{L}_S(h) + \mathfrak{R}(\mathcal{H}) + \sqrt{\frac{\log(1/\delta)}{2m}} \\
