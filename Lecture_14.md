@@ -69,20 +69,27 @@ Q.E.D.
 
 # Relationship Between Rademacher Complexity and VC-Dimension
 
+**Proposition: ** xxx
 
+**Proof:** xxx
 
 # Rerivation of a Generalization Error Upper Bound w.r.t. VC-Dimension
 
+**Theorem:** xxx
 
-**Theorem A**: Here is a theorem.
+**Proof: (Note to Zheyi: Even though we proved it at the end of the lecture, I think it is better that we show the proof here. The discussions on model selection and regularization are centered around a tighter bound that we didn't prove in class)**
 
-*Proof:* And here is a proof! $\square$
+xxx
 
-**Examples:**
+**Fact:** During the lecture, we demonstrated the existence of a one-sided upper generalization error bound. However, there is an even stricter bound with respect to $d$, the VC-Dimension of a hypothesis class, that makes error approximation more precise and convenient. (We won't be presenting the proof in this lecture. Nevertheless, for those who are keen to delve deeper, feel free to explore the topic on your own.)
 
- 1. Here is an example
- 1. Or another example
- 1. One last example
+This tighter bound is: 
 
-**Exercise:** Can you prove that $\sqrt{2}$ is irrational?
+$$L(h)\leq \hat L_s (h)+O\left(\sqrt\frac{d}{m}\right)$$.
+
+**Interpretation of Fact:** xxx
+
+**Implications on ML Model Selection: **xxx
+
+**Implications on Rademacher-Complexity-based Regularization and Choice of Loss Function During Training of ML Model**: xxx
 
