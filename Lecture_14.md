@@ -69,7 +69,7 @@ Q.E.D.
 
 # Relationship Between Rademacher Complexity and VC-Dimension
 
-**Proposition:** xxx
+**Proposition:** $\mathfrak{R}(\mathcal{H}) \le \sqrt{\frac{2\log\Pi_\mathfrak{H}(m)}{m}}$
 
 **Proof:** xxx
 
