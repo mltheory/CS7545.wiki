@@ -77,6 +77,7 @@ Q.E.D.
 $$\mathfrak{R}(A) = \frac{1}{m}\mathbb{E}_\sigma\sup_{a\in A}\sum_{i=1}^m \sigma_i a_i \le \max_{a\in A} \|a\|_2 \frac{\sqrt{2\log|A|}}{m}$$
 
 Recall $\mathcal{H}|_S = \{(h(x_1), h(x_2), \dots, h(x_m)) : h\in \mathcal{H}\}$
+
 We have $\max_{u\in \mathcal{H}|_S} \|u\|_2 = \max_{h\in \mathcal{H}} \| (h(x_1), h(x_2), \dots, h(x_m))\|_2 = \sqrt{m}$, since $h(x_i)$ is always either $+1/-1$. In other words, any element in this set can reach this maximum.
 
 
