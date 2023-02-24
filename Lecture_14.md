@@ -45,9 +45,9 @@ The growth function has two behaviors.
 1. If $VC_{dim}(\mathcal H)=\infty$, then $\Pi_\mathcal H(m) = 2^m$.
 2. If $VC_{dim}(\mathcal H)=d < \infty$, then $\Pi_\mathcal H(m) = 2^m$ for $m< d$, $\Pi_\mathcal H(m) = O(m^d)$ for $m\geq d$.
 
-Previously, we only know from the definition of growth function that $\Pi_\mathcal H(m) = 2^m$ for $m<d$. However, Sauer-Shelah Lemma tells us what the growth function is like for a value of m that is greater than d! In a few seconds, we will give the proof that the growth function increases  polynomially (or in more rigorous terms, bound by a polynomial) when $m\geq d$.
+Previously, we only know from the definition of growth function that $\Pi_\mathcal H(m) = 2^m$ for $m < d$. However, Sauer-Shelah Lemma tells us what the growth function is like for a value of m that is greater than d! In a few seconds, we will give the proof that the growth function increases polynomially (or in more rigorous terms, bound by a polynomial) when $m\geq d$.
 
-Another interpretation of the corollary is that a hypothesis class with finite VC-Dimension can fit polynomial number of samples; a hypothesis class with infinite VC-Dimension can fit exponential number of samples. Only hypothesis classes with finite VC-Dimensions can be trained with polynomial number of samples, otherwise, if a hypothesis classes has infinite VC-Dimension, you need exponential number of samples to train it.
+Another interpretation of the corollary is that a hypothesis class with finite VC-Dimension can fit a polynomial number of samples; a hypothesis class with infinite VC-Dimension can fit an exponential number of samples. Only hypothesis classes with finite VC-Dimensions can be trained with a polynomial number of samples, otherwise, if a hypothesis class has infinite VC-Dimension, you need an exponential number of samples to train it.
 
 **Proof of Corollary:**
 
