@@ -1,3 +1,4 @@
+
 <h1 align=center> CS 7545: Machine Learning Theory -- Spring 2023 </h1>
 <h4 align=center> Instructor: Jacob Abernethy </h4>
 <h2 align=center> Notes for Lecture 14</h2>
@@ -71,25 +72,51 @@ Q.E.D.
 
 **Proposition:** $\mathfrak{R}(\mathcal{H}) \le \sqrt{\frac{2\log\Pi_\mathcal{H}(m)}{m}}$
 
-**Proof:** The proof used Massart's Lemma: $\mathfrak{A} = \frac{1}{m}\mathbb{E}_\sigma\sup_{a\in A}\sum_{i=1}^m \sigma_i a_i \le $
+**Proof:** The proof used Massart's Lemma: $$\mathfrak{R}(A) = \frac{1}{m}\mathbb{E}_\sigma\sup_{a\in A}\sum_{i=1}^m \sigma_i a_i \le \max_{a\in A} \|a\|_2 \frac{\sqrt{2\log|A|}}{m}$$
+Recall $\mathcal{H}|_S = \{(h(x_1), h(x_2), \dots, h(x_m)) : h\in \mathcal{H}\}$
+We have $\max_{u\in \mathcal{H}|_S} \|u\|_2 = \max_{h\in \mathcal{H}} \| (h(x_1), h(x_2), \dots, h(x_m))\|_2 = \sqrt{m}$, since $h(x_i)$ is always either $+1/-1$. In other words, any element in this set can reach this maximum.
+
+
+$$
+\begin{align*}
+	\mathfrak{R}(\mathcal{H}) &= \mathbb{E}_{S\sim D^m} \mathbb{E}_\sigma \left[ \sup_{h\in\mathcal{H} }\frac{1}{m}\sum_{i=1}^m \sigma_i h(x_i) \right] \\
+	&= \mathbb{E}_{S\sim D^m} \mathbb{E}_\sigma \left[ \sup_{u\in\mathcal{H}|_S }\frac{1}{m}\sum_{i=1}^m \sigma_i u_i \right] \\
+	&\le \mathbb{E}_{S\sim D^m} \sqrt{\frac{2\log|\mathcal{H}|_S|}{m}} && \text{using Massart's Lemma} \\
+	&\le \sqrt{\frac{2\log\Pi_\mathcal{H}(m)}{m}}  && \forall S, |\mathcal{H}|_S| \le \Pi_\mathcal{H}(m)
+\end{align*}
+$$
+
 
 # Rerivation of a Generalization Error Upper Bound w.r.t. VC-Dimension
 
-**Theorem:** xxx
+**Theorem:** Let $\mathcal{H}\subset \{h: \mathcal{X}\to \{-1,+1\}\}$ be a class of hypotheses, with VC-Dimension $VC_{dim}(\mathcal{H}) = d$, then $\forall \delta >0$, with probability $\ge 1-\delta$ over $S\sim D^m, \forall h\in \mathcal{H}$, we have 
+$$L(h)\le \hat{L}_S(h)+\sqrt{\frac{2d\log\frac{em}{d}}{m}} + \sqrt{\frac{\log(1/\delta)}{2m}}$$
 
-**Proof: (Note to Zheyi: Even though we proved it at the end of the lecture, I think it is better that we show the proof here. The discussions on model selection and regularization are centered around a tighter bound that we didn't prove in class)**
+**Proof:**
 
-xxx
+with probability $\ge 1-\delta$,
+$$
+\begin{align*}
+L(h) &\le \hat{L}_S(h) + \mathfrak{R}(\mathcal{H}) + \sqrt{\frac{\log(1/\delta)}{2m}} \\
+&\le \hat{L}_S(h) + \sqrt{\frac{2\log\Pi_\mathcal{H}(m)}{m}} + \sqrt{\frac{\log(1/\delta)}{2m}} &&\text{using the last Theorem}\\
+&\le \hat{L}_S(h) + \sqrt{\frac{2\log(\frac{em}{d})^d}{m}} + \sqrt{\frac{\log(1/\delta)}{2m}} && \text{using Sauer-Shelah Lemma}\\
+&= \hat{L}_S(h) + \sqrt{\frac{2d\log\frac{em}{d}}{m}} + \sqrt{\frac{\log(1/\delta)}{2m}}
+\end{align*}
+$$
 
 **Fact:** During the lecture, we demonstrated the existence of a one-sided upper generalization error bound. However, there is an even stricter bound with respect to $d$, the VC-Dimension of a hypothesis class, that makes error approximation more precise and convenient. (We won't be presenting the proof in this lecture. Nevertheless, for those who are keen to delve deeper, feel free to explore the topic on your own.)
 
 This tighter bound is: 
 
-$$L(h)\leq \hat L_s (h)+O\left(\sqrt\frac{d}{m}\right)$$.
+$$L(h)\leq \hat L_s (h)+O\left(\sqrt\frac{d}{m}\right)$$
 
-**Interpretation of Fact:** yyy
+**Interpretation of Fact:** 
+when $d\ge m$, this bound is vacuous(useless) as we already have $L(h)\le 1$;
+when $d<m$, that is, when VC-Dimension of the hypotheses class is less than number of data points we have, this bound is nonvacuous(useful). Therefore, for higher VC-Dimension, more data are needed. 
+In the special case $d=\infty$, we have $d>m$ for any $m$, which means this bound is always vacuous no matter how many data we have. In other words, however many data we give, the model always overfit.
 
-**Implications on ML Model Selection:** yyy
+**Implications on ML Model Selection:**
+Given a fixed dataset(and thus a fixed $m$), we want to choose a hypotheses class $\mathcal{H}$ with $VC_{dim}(\mathcal{H}) \le m$. Moreover, we want to pick a hypothesis $h\in\mathcal{H}$ that minimizes $\hat{L}_S(h) + O(\frac{d}{m})$. In other words, we want to find a simple enough class of models that is still to give a decently small empirical error.
 
 **Implications on Rademacher-Complexity-based Regularization and Choice of Loss Function During Training of ML Model:** yyy
 
