@@ -105,9 +105,7 @@ L(f) \leq \hat L_S(f) + 2 \mathfrak R (\mathcal F) + \sqrt{\frac{\log \frac{1}{\
 This matches the original inequality given in the theorem statement, thus proving the theorem.
 # VC Dimensions
 
-> **Some extremely important background information that will definitely show up in the exam:**
->
-> While Rademacher Complexity was invented in the 90's, VC Dimension was invented in the 60's by two Russians, Vapnik and Chervonenkis, and hence the name. In a sense, VC Dimensions are simpler than Rademacher Complexities, because it has some sort of "geometric meaning". So if you are already tired of Rademacher Complexities, you will probably like VC Dimensions.
+While Rademacher Complexity was invented in the 90's, VC Dimension was invented in the 60's by two Russians, Vapnik and Chervonenkis, and hence the name. In a sense, VC Dimensions are simpler than Rademacher Complexities, because it has some sort of "geometric meaning". So if you are already tired of Rademacher Complexities, you will probably like VC Dimensions.
 
 Besides being two very different ways of measuring the "complexity" of function classes, there are two important distinctions between Rademacher Complexities:
 
