@@ -1,3 +1,11 @@
+<h1 align=center> CS 7545: Machine Learning Theory -- Spring 2023 </h1>
+<h4 align=center> Instructor: Jacob Abernethy </h4>
+<h2 align=center> Notes for Lecture 15</h2>
+<h3 align=center> February 28, 2023 </h3>
+<h4 align=center> Scribes: John Hill, Victor Coleman </h4>
+
+This is the introductory lecture on Online Learning. We begin with a recap of our last topic: statistical learning theory, then introduce the topic of Online Learning. We discuss several common examples and conclude by talking about Online Convex Optimization.
+
 # Online-Learning (OL)
 
 ## Recap: Statistical Learning Theory
