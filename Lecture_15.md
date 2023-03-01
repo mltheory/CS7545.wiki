@@ -114,7 +114,7 @@ The important takeaway from this theorem is there is linear bound for a convex f
 
 * Performance Measure: Regret
     - Difference in between the cumulative loss between our decisions and the best possible: 
-$Reg_T^A := sum_{t=1}^T f_t(w_t) - \min_{w \in W} \sum_{t=1}^T f_t(w)$ 
+$Reg_T^A := \Sigma_{t=1}^T f_t(w_t) - \min_{w \in W} \Sigma_{t=1}^T f_t(w)$ 
     - It is an extension of excess risk:
 $L(h) - \min_{h^* \in \mathcal{H}} L(h^*)$
     - It adds a benchmark to cumulative loss.
