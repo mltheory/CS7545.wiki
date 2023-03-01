@@ -122,7 +122,7 @@ $L(h) - \min_{h^* \in \mathcal{H}} L(h^*)$
 $\text{Reg}_T^A = o(T)$
         * e.g. $O(\sqrt{T})$, $O(\log T)$, etc.
     - With sub-linear regret we have:
-$$\textbf{Hannon Consistency:} \lim_{T \rightarrow \infty}$$
+$$\textbf{Hannon Consistency:} \lim_{T \rightarrow \infty} \frac{1}{T} Reg_{T}^A \rightarrow 0$$
 
 
  
