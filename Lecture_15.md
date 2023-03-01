@@ -99,7 +99,7 @@ $$\min \sum_{t=1}^T f_t(w_t)$$
 
 **Assumption:** $W \subseteq \mathbb{R}^d$ is a convex set and $\forall t \in [T]$, $f_t \in W \rightarrow \mathbb{R}$ is convex.
 
-**First order Condition of Convexity:**
+**First Order Condition of Convexity:**
 
 $\quad$ For differentiable function $f: W \rightarrow \mathbb{R}$, $f$ is convex if and only if
 
