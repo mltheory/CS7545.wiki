@@ -49,7 +49,7 @@ For t = 1, 2, ..., T do:
     Learner suffer loss f_t(w_t) and then updates w_t
 End For
 ```
-*Goal: Minimize the cumulative loss*
+**Goal: Minimize the cumulative loss**
 
 $$\min \sum_{t=1}^T f_t(w_t)$$ 
 
