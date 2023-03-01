@@ -6,7 +6,9 @@
 
 $$ \min_{h \in \mathcal{H}} L(h) = \mathbb{E}_{(x, y) \sim D} [\ell (h(x), y)]$$
 
-In the real world, we rarely know the true distribution that our data comes from. For this reason, we have to take a sample, $$S = \{ (x_i , y_i) \}_{i=1}^m \sim D^m$$ and minimize the empirical risk: $$\hat{L}(h) = \frac{1}{m} \sum_{i=1}^m \ell (h(x), y)$$
+In the real world, we rarely know the true distribution that our data comes from. For this reason, we have to take a sample, $$S = \{ (x_i , y_i) \}_{i=1}^m \sim D^m$$ and minimize the empirical risk: 
+
+$$\hat{L}(h) = \frac{1}{m} \sum_{i=1}^m \ell (h(x), y)$$
 
 
 
