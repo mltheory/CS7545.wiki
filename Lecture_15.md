@@ -24,7 +24,9 @@ $$L(h) - \hat{L}(h) \leq \sqrt{\frac{\log \frac{1}{\delta} + \log |\mathcal{H}| 
 
 ### Limitations of the Statistical Learning Theory Framework
 
-1. Relies 
+1. Relies on the iid assumption
+ - Counterexamples:
+  * Distribution shift
 
 
 ## Framework
