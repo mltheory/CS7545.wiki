@@ -104,3 +104,12 @@ $$\min \sum_{t=1}^T f_t(w_t)$$
 $\quad$ For differentiable function $f: W \rightarrow \mathbb{R}$, $f$ is convex if and only if
 
 $$\forall x, y \in W, f(y) \geq f(x) + \nabla f(x)^\top (y-x)$$ 
+
+The important takeaway from this theorem is there is linear bound for a convex function at every point.
+
+* Why convexity?
+    1. Many real-world problems are convex.
+    2. Convexity defines a tractable case for optimization (we cannot solve optimization efficiently in general).
+    3. We can use convexity as a tool for understanding why algorithms work. We often use assumptions like local convexity to understand the non-convex case.
+
+ 
