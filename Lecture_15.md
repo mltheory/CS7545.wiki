@@ -74,7 +74,10 @@ $$\min \sum_{t=1}^T f_t(w_t)$$
         * Let $w_t \in \Delta^N$ (simplex) be the expert distribution. We will update our distribution over time according to the loss we observe and sample our chosen expert $h^* \sim w_t$ according to distribution $w_t$.
 
     3. Video Recommendation:
-        * Let $M = \\{ 1,2, ..., k \\}$ be a finite catalogue 
+        * Let $M = \\{ 1,2, ..., k \\}$ be a finite catalogue of videos.
+        * In each round $t$:
+            - We pick $i_t \in M$
+            - Suffer loss $f_t(i_t)$, $f_t : M \righarrow \mathbb{R}$
 
 
 ## Examples
