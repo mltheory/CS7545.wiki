@@ -18,7 +18,9 @@ In class, we previously showed the following generalization bound for finite hyp
 
 **Theorem**:
 
-    $\forall h \in \mathcal{H}$ , with probability 
+$\forall h \in \mathcal{H}$ , with probability $1-\delta$,
+
+$$L(h) - \hat{L}(h) \leq \sqrt{\frac{\log \frac{1}{\delta} + \log |\mathcal{H}| }{2m}}$$
 
 
 ## Framework
