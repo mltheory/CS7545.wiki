@@ -73,6 +73,9 @@ $$\min \sum_{t=1}^T f_t(w_t)$$
         * We can also maintain a distribution over our experts instead of picking just one.
         * Let $w_t \in \Delta^N$ (simplex) be the expert distribution. We will update our distribution over time according to the loss we observe and sample our chosen expert $h^* \sim w_t$ according to distribution $w_t$.
 
+    3. Video Recommendation:
+        * $M = \\{ 1,2, ..., k \\}$
+
 
 ## Examples
 
