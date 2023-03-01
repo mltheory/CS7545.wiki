@@ -52,6 +52,8 @@ For t = 1, 2, ..., T do:
 End For
 ```
 
+
+
 ## Examples
 
 ## Types of Online Learning
