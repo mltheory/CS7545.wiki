@@ -31,6 +31,16 @@ The assumption that our training set is sampled iid from a unchanging underlying
         * Time series data (The past influences the present)
         * Adversarial environments
 
+2. Computationally inefficient (Offline)
+    - Real world:
+        * Data comes sequentially
+    - As we get new data we would like to be able to update our model incrementally. In the offline learning framework, if we want to update our model we need to train it again from scratch using all of our data.
+
+3. Memory inefficient
+    - Since we need to re-train any new models from scratch we are required to keep all of our previous data stored in memory.
+
+
+
 
 ## Framework
 
