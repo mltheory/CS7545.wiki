@@ -1,4 +1,10 @@
 # Online-Learning (OL)
+
+## Recap: Statistical Learning Theory
+
+### Goal: Minimize the generalization error
+
+
 ## Framework
 
 ## Examples
