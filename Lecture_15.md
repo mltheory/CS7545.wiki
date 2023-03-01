@@ -44,8 +44,10 @@ $$L(h) - \hat{L}(h) \leq \sqrt{\frac{\log \frac{1}{\delta} + \log |\mathcal{H}| 
 
 1. Framework:
 
-`For t = 1, 2, ..., T do:`
+```
+For t = 1, 2, ..., T do:`
     Learner picks a decision $w_t \in W$
+```
 
 ## Examples
 
