@@ -117,12 +117,12 @@ The important takeaway from this theorem is there is linear bound for a convex f
 $Reg_T^A := \Sigma_{t=1}^T f_t(w_t) - \min_{w \in W} \Sigma_{t=1}^T f_t(w)$ 
     - It is an extension of excess risk:
 $L(h) - \min_{h^* \in \mathcal{H}} L(h^*)$
-    - It adds a benchmark to cumulative loss.
+    - It adds a benchmark to cumulative loss:
         * We want our regret to be sub-linear.
 $\text{Reg}_T^A = o(T)$
         * e.g. $O(\sqrt{T})$, $O(\log T)$, etc.
     - With sub-linear regret we have:
-$\textbf{Hannon Consistency:}$
+$$\textbf{Hannon Consistency:} \lim_{T \rightarrow \infty}$$
 
 
  
