@@ -64,7 +64,7 @@ $$\min \sum_{t=1}^T f_t(w_t)$$
             - Note that the loss function changes over time since we observe new data in each time step.
 
     2. Prediction with expert advice:
-        * We have a finite hypothesis set $\mathcal{H} = \{ h_1, h_2, ..., h_N \}$
+        * We have a finite hypothesis set $\mathcal{H} = \\{ h_1, h_2, ..., h_N \\}$
 
 
 ## Examples
