@@ -77,7 +77,7 @@ $$\min \sum_{t=1}^T f_t(w_t)$$
         * Let $M = \\{ 1,2, ..., k \\}$ be a finite catalogue of videos.
         * In each round $t$:
             - We pick $i_t \in M$
-            - Suffer loss $f_t(i_t)$, $f_t : M \righarrow \mathbb{R}$
+            - Suffer loss $f_t(i_t)$, $f_t : M \rightarrow \mathbb{R}$
 
 
 ## Examples
