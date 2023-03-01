@@ -18,7 +18,7 @@ In class, we previously showed the following generalization bound for finite hyp
 
 ### Theorem:
 
-$ \forall h \in \mathcal{H} $, with probability 
+$$ \forall h \in \mathcal{H} $$, with probability 
 
 
 ## Framework
