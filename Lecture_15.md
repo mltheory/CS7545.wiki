@@ -60,7 +60,7 @@ $$\min \sum_{t=1}^T f_t(w_t)$$
         * In each round $t$: 
             - Output a classifier $w_t \in \mathbb{R}^d$
             - Observe $(x_t, y_t)$, $x_t \in \mathbb{R}^d$, $y_t \in \\{ +1, -1 \\}$
-            - Suffers loss $\ell (w_t ; (x_t, y_t))$ (e.g. $(w_t^\top x_t - y_t)^2 = f_t (w_t)$)
+            - Suffers loss $\ell (w_t ; (x_t, y_t))$ (e.g. $(w_t^T x_t - y_t)^2 = f_t (w_t)$)
             
 
 
