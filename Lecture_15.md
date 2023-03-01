@@ -59,7 +59,7 @@ $$\min \sum_{t=1}^T f_t(w_t)$$
     1. Online Linear Classification:
         * In each round $t$: 
             - Output a classifier $w_t \in \mathbb{R}^d$
-            - Observe $(x_t, y_t)$, $x_t \in \mathbb{R}^d$, $y_t \in \textleftbrace +1, -1 \textrightbrace$
+            - Observe $(x_t, y_t)$, $x_t \in \mathbb{R}^d$, $y_t \in { +1, -1 }$
 
 
 ## Examples
