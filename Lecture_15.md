@@ -25,8 +25,11 @@ $$L(h) - \hat{L}(h) \leq \sqrt{\frac{\log \frac{1}{\delta} + \log |\mathcal{H}| 
 ### Limitations of the Statistical Learning Theory Framework
 
 1. Relies on the iid assumption
+The assumption that our training set is sampled iid from a unchanging underlying distribution is often not true in practice.
     - Counterexamples:
-        * Distribution shift
+        * Distribution shift (e.g. recommendations - peoples' taste change over time)
+        * Time series data (The past influences the present)
+        * Adversarial environments
 
 
 ## Framework
