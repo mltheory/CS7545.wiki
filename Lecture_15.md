@@ -17,6 +17,7 @@ $$\hat{L}(h) = \frac{1}{m} \sum_{i=1}^m \ell (h(x), y)$$
 In class, we previously showed the following generalization bound for finite hypothesis classes.
 
 **Theorem**:
+
     $\forall h \in \mathcal{H}$ , with probability 
 
 
