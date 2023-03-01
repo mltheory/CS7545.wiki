@@ -46,14 +46,19 @@ $$L(h) - \hat{L}(h) \leq \sqrt{\frac{\log \frac{1}{\delta} + \log |\mathcal{H}| 
 
 ```
 For t = 1, 2, ..., T do:
-    Learner picks a decision w from a set W
-    Environment chooses a loss function f which maps from the decision set to the reals
-    Learner suffer loss f(w) and then updates w
+    Learner picks a decision w_t from a set W
+    Environment chooses a loss function f_t which maps from the decision set to the reals
+    Learner suffer loss f_t(w_t) and then updates w_t
 End For
 ```
 2. Goal: Minimize the cumulative loss
 
 $$\min \sum_{t=1}^T f_t(w_t)$$ 
+
+3. Examples:
+    1. Online Linear Classification:
+        * In each round $t$: 
+            - Output a classifier $w_t \in \mathbb{R}^d$
 
 
 ## Examples
