@@ -2,7 +2,11 @@
 
 ## Recap: Statistical Learning Theory
 
-### Goal: Minimize the generalization error
+### Goal: Minimize the generalization error:
+
+$$ \min_{h \in \mathcal{H}} $$
+
+
 
 
 ## Framework
