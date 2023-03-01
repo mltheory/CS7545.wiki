@@ -83,4 +83,14 @@ $$\min \sum_{t=1}^T f_t(w_t)$$
 
 1. Feedback model: Bandit/Full-information Online Learning
 
+2. Adversary: iid/ Oblivious/ Non-oblivious Adversary 
+    - iid: Adversarial distribution is fixed in advance and we sample data iid from this distribution
+    - Oblivious: Adversary can change their plan over time, but they do not have access to your past decisions.
+    - Non-oblivious: Adversary can change their plan over time AND they have access to your past decisions.
+
+3. Specific Problems:
+    - Online Convex Optimization
+    - Prediction with Expert Advice
+    - Multi-armed Bandits (MAB), Linear Bandits
+
 ## Online Convex Optimization
