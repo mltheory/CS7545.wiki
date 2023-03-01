@@ -4,7 +4,7 @@
 
 ### Goal: Minimize the generalization error:
 
-$$ \min_{h \in \mathcal{H}} L(h) = \mathds{E}_{(x, y) \sim D}$$
+$$ \min_{h \in \mathcal{H}} L(h) = \mathbf{E}_{(x, y) \sim D}$$
 
 
 
