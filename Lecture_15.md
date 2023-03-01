@@ -78,6 +78,10 @@ $$\min \sum_{t=1}^T f_t(w_t)$$
         * In each round $t$:
             - We pick $i_t \in M$
             - Suffer loss $f_t(i_t)$, $f_t : M \rightarrow \mathbb{R}$
+        * In the example, we only get feedback for the the video recommendation that we actually made. This differs from example two where we got feedback for every potential decision during each time step.
+
+4. Types of Online Learning:
+    1. Feedback model: Bandit/Full-information Online Learning
 
 
 ## Examples
