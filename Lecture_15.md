@@ -94,3 +94,8 @@ $$\min \sum_{t=1}^T f_t(w_t)$$
     - Multi-armed Bandits (MAB), Linear Bandits
 
 ## Online Convex Optimization
+
+* An instance of full information online learning.
+
+**Assumption:**
+$W \subseteq \mathbb{R}^d$ is a convex set and $\forall t \in [T]$, $f_t \in W \rightarrow \mathbb{R}$ is convex. 
