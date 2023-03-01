@@ -64,7 +64,14 @@ $$\min \sum_{t=1}^T f_t(w_t)$$
             - Note that the loss function changes over time since we observe new data in each time step.
 
     2. Prediction with expert advice:
-        * We have a finite hypothesis set $\mathcal{H} = \\{ h_1, h_2, ..., h_N \\}$
+        * We have a finite hypothesis set $\mathcal{H} = \\{ h_1, h_2, ..., h_N \\}$.
+        * In each round $t$:
+            - Pick $h_t \in \mathcal{H}$
+            - Observe loss vector $p_t \in [0, 1]^N$
+                - Notice that we get a loss value for all of our $N$ predictors during each time step.
+        * Think of the set $\mathcal{H}$ as a set of $N$ experts. During each time step we get to see the loss values for all of our experts. 
+        * We can also maintain a distribution over our experts instead of picking just one.
+        * Let $w_t \in \Delta^N$ (simplex) be the expert distribution. We will update our distribution over time according to the loss we observe and sample our chosen expert $h^* \sim w_t$ according to distribution $w_t$.
 
 
 ## Examples
