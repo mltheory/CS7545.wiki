@@ -42,8 +42,6 @@ $$L(h) - \hat{L}(h) \leq \sqrt{\frac{\log \frac{1}{\delta} + \log |\mathcal{H}| 
 
 ## Framework
 
-1. Framework:
-
 ```
 For t = 1, 2, ..., T do:
     Learner picks a decision w_t from a set W
@@ -51,41 +49,38 @@ For t = 1, 2, ..., T do:
     Learner suffer loss f_t(w_t) and then updates w_t
 End For
 ```
-2. Goal: Minimize the cumulative loss
+*Goal: Minimize the cumulative loss*
 
 $$\min \sum_{t=1}^T f_t(w_t)$$ 
 
-3. Examples:
-    1. Online Linear Classification:
-        * In each round $t$: 
-            - Output a classifier $w_t \in \mathbb{R}^d$
-            - Observe $(x_t, y_t)$, $x_t \in \mathbb{R}^d$, $y_t \in \\{ +1, -1 \\}$
-            - Suffers loss $\ell (w_t ; (x_t, y_t))$ (e.g. $(w_t^\top x_t-y_t)^2=f_t(w_t)$ )
-            - Note that the loss function changes over time since we observe new data in each time step.
-
-    2. Prediction with expert advice:
-        * We have a finite hypothesis set $\mathcal{H} = \\{ h_1, h_2, ..., h_N \\}$.
-        * In each round $t$:
-            - Pick $h_t \in \mathcal{H}$
-            - Observe loss vector $p_t \in [0, 1]^N$
-                - Notice that we get a loss value for all of our $N$ predictors during each time step.
-        * Think of the set $\mathcal{H}$ as a set of $N$ experts. During each time step we get to see the loss values for all of our experts. 
-        * We can also maintain a distribution over our experts instead of picking just one.
-        * Let $w_t \in \Delta^N$ (simplex) be the expert distribution. We will update our distribution over time according to the loss we observe and sample our chosen expert $h^* \sim w_t$ according to distribution $w_t$.
-
-    3. Video Recommendation:
-        * Let $M = \\{ 1,2, ..., k \\}$ be a finite catalogue of videos.
-        * In each round $t$:
-            - We pick $i_t \in M$
-            - Suffer loss $f_t(i_t)$, $f_t : M \rightarrow \mathbb{R}$
-        * In the example, we only get feedback for the the video recommendation that we actually made. This differs from example two where we got feedback for every potential decision during each time step.
-
-4. Types of Online Learning:
-    1. Feedback model: Bandit/Full-information Online Learning
-
-
 ## Examples
 
+1. Online Linear Classification:
+    * In each round $t$: 
+        - Output a classifier $w_t \in \mathbb{R}^d$
+        - Observe $(x_t, y_t)$, $x_t \in \mathbb{R}^d$, $y_t \in \\{ +1, -1 \\}$
+        - Suffers loss $\ell (w_t ; (x_t, y_t))$ (e.g. $(w_t^\top x_t-y_t)^2=f_t(w_t)$ )
+        - Note that the loss function changes over time since we observe new data in each time step.
+
+2. Prediction with expert advice:
+    * We have a finite hypothesis set $\mathcal{H} = \\{ h_1, h_2, ..., h_N \\}$.
+    * In each round $t$:
+        - Pick $h_t \in \mathcal{H}$
+        - Observe loss vector $p_t \in [0, 1]^N$
+            - Notice that we get a loss value for all of our $N$ predictors during each time step.
+    * Think of the set $\mathcal{H}$ as a set of $N$ experts. During each time step we get to see the loss values for all of our experts. 
+    * We can also maintain a distribution over our experts instead of picking just one.
+    * Let $w_t \in \Delta^N$ (simplex) be the expert distribution. We will update our distribution over time according to the loss we observe and sample our chosen expert $h^* \sim w_t$ according to distribution $w_t$.
+
+3. Video Recommendation:
+    * Let $M = \\{ 1,2, ..., k \\}$ be a finite catalogue of videos.
+    * In each round $t$:
+        - We pick $i_t \in M$
+        - Suffer loss $f_t(i_t)$, $f_t : M \rightarrow \mathbb{R}$
+    * In the example, we only get feedback for the the video recommendation that we actually made. This differs from example two where we got feedback for every potential decision during each time step.
+
 ## Types of Online Learning
+
+1. Feedback model: Bandit/Full-information Online Learning
 
 ## Online Convex Optimization
