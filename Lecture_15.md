@@ -40,10 +40,11 @@ $$L(h) - \hat{L}(h) \leq \sqrt{\frac{\log \frac{1}{\delta} + \log |\mathcal{H}| 
 3. Memory inefficient
     - Since we need to re-train any new models from scratch we are required to keep all of our previous data stored in memory.
 
-
-
-
 ## Framework
+
+1. Framework:
+
+'For t = 1, 2, ..., T do:'
 
 ## Examples
 
