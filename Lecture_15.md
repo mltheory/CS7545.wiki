@@ -20,7 +20,7 @@ $$S = \{ (x_i , y_i) \}_{i=1}^m \sim D^m$$
 
 and minimize the empirical risk: 
 
-$$\hat{L}(h) = \frac{1}{m} \sum_{i=1}^m \ell (h(x), y)$$
+$$\widehat{L}(h) = \frac{1}{m} \sum_{i=1}^m \ell (h(x), y)$$
 
 In class, we previously showed the following generalization bound for finite hypothesis classes.
 
@@ -28,7 +28,7 @@ In class, we previously showed the following generalization bound for finite hyp
 
 $\forall h \in \mathcal{H}$ , with probability $1-\delta$,
 
-$$L(h) - \hat{L}(h) \leq \sqrt{\frac{\log \frac{1}{\delta} + \log |\mathcal{H}| }{2m}}$$
+$$L(h) - \widehat{L}(h) \leq \sqrt{\frac{\log \frac{1}{\delta} + \log |\mathcal{H}| }{2m}}$$
 
 ### Limitations of the Statistical Learning Theory Framework
 
@@ -53,8 +53,8 @@ $$L(h) - \hat{L}(h) \leq \sqrt{\frac{\log \frac{1}{\delta} + \log |\mathcal{H}| 
 ```
 For t = 1, 2, ..., T do:
     Learner picks a decision w_t from a set W
-    Environment chooses a loss function f_t which maps from the decision set to the reals
-    Learner suffer loss f_t(w_t) and then updates w_t
+    Simultaneously, environment chooses a loss function f_t which maps from the decision set to the reals
+    Then, learner suffer loss f_t(w_t) and then updates w_t
 End For
 ```
 **Goal: Minimize the cumulative loss**
