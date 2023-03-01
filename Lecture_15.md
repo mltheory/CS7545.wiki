@@ -101,6 +101,6 @@ $$\min \sum_{t=1}^T f_t(w_t)$$
 
 **First order Condition of Convexity:**
 
-\quad For differentiable function $f: W \rightarrow \mathbb{R}$, $f$ is convex if and only if
+$\quad$ For differentiable function $f: W \rightarrow \mathbb{R}$, $f$ is convex if and only if
 
 $$\forall x, y \in W, f(y) \geq f(x) + \nabla f(x)^\top (y-x)$$ 
