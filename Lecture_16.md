@@ -20,7 +20,7 @@ End For
 **Definition:** For an algorithm A, the regret is:
 
 $$
-\mathrm{Reg}_T^A = \sum_{t=1}^T f_t(w_t) - \sum_{t=1}^Tf_t(w^*)
+Reg_T^A = \sum_{t=1}^T f_t(w_t) - \sum_{t=1}^Tf_t(w^*)
 $$
 
 where $$w^* = \arg \min_{w\in K}\left( \sum_{t=1}^Tf_t(w) \right)$$
@@ -28,11 +28,11 @@ where $$w^* = \arg \min_{w\in K}\left( \sum_{t=1}^Tf_t(w) \right)$$
 **Goal:** We want to design an algorithm that gives:
 
 $$
-\mathrm{Reg}_T^A = o(T) \qquad \text{  for example: $O\left(\sqrt{T}\right)$ or $O(\log T)$}
+Reg_T^A = o(T) \qquad \text{  for example: $O\left(\sqrt{T}\right)$ or $O(\log T)$}
 $$
 so that:
 $$
-\lim_{T \to \infty}\frac{1}{T}\mathrm{Reg}_T^A = 0
+\lim_{T \to \infty}\frac{1}{T}Reg_T^A = 0
 $$
 
 ## More standard assumptions
@@ -80,18 +80,20 @@ End For
 Suppose assumption 1 and 2 hold, then OGD with $\eta_t = \frac{D}{G\sqrt{T}}$ achieves the following regret bound:
 
 $$
-\mathrm{Reg}_T^{OGD} \le \frac{3}{2}GD\sqrt{T}
+Reg_T^{OGD} \le \frac{3}{2}GD\sqrt{T}
 $$
 
 ### Proof
 
-**Goal:** $\mathrm{Reg}_T^{OGD} = \sum_{t=1}^T\big(f_t(w_t) - f_t(w^*\big) \le \frac{3}{2}GD\sqrt{T}$
+**Goal:** 
+
+$$Reg_T^{OGD} = \sum_{t=1}^T \left( f_t(w_t) - f_t( w^* ) \right) \leq \frac{3}{2}GD\sqrt{T}$$
 
 **Proof idea:** Split this into two steps as follows:
 
 * Step 1: $\forall t \in [|1, T|], f_t(w_t) - f_t(w^*) \leq g(t)$
 
-* Step 2: $\mathrm{Reg}_T^{OGD} \leq \sum_{t=1}^Tg(t) \le \frac{3}{2}GD\sqrt{T}$
+* Step 2: $Reg_T^{OGD} \leq \sum_{t=1}^T g(t) \leq \frac{3}{2}GD\sqrt{T}$
 
 with $g$ a function of $t$.
 
@@ -115,7 +117,7 @@ $$
 
 $$
 \begin{align*}
-\mathrm{Reg}_T^{OGD} &\leq \sum_{t=1}^T \frac{\eta_t}{2}G^2 + \sum_{t=1}^T \frac{(\| w_t - w^* \|_2)^2 - (\| w_{t+1} - w^* \|_2)^2}{2\eta_t} \\
+Reg_T^{OGD} &\leq \sum_{t=1}^T \frac{\eta_t}{2}G^2 + \sum_{t=1}^T \frac{(\| w_t - w^* \|_2)^2 - (\| w_{t+1} - w^* \|_2)^2}{2\eta_t} \\
 &\leq \frac{T G^2 \eta}{2} + \frac{(\| w_1 - w^* \|_2)^2 - (\| w_{T+1} - w^* \|_2)^2}{2\eta_t} \\
 &\leq \frac{T G^2 \eta}{2} + \frac{D^2}{2\eta}
 \end{align*}
