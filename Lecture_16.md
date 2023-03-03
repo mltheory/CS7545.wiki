@@ -99,17 +99,16 @@ with $g$ a function of $t$.
 
 **Step 1:**
 
-$ \forall t \in [|1, T|]: $
 
 $$
 \begin{align*}
 f_t(w_t) - f_t( w^* ) &\leq \nabla f_t^T ( w_t - w^* ) \\
 &\leq \frac{1}{\eta_t} (w_t - w_{t+1}) \\
-&\leq \frac{1}{2\eta_t} \left[ (\| w_t - w_{t+1}' \|_2)^2 + (\| w_t - w^* \|_2)^2  - (\| w_{t+1}' - w^* \|_2)^2 \right] \\
-&\leq \frac{1}{2\eta_t} \left[ (\| w_t - w_{t+1} \|_2)^2 + (\| w_t - w^* \|_2)^2  - (\| w_{t+1} - w^* \|_2)^2 \right] \\
-&\leq \frac{1}{2\eta_t} \left[ (\| \eta_t \nabla f_t(w_t) \|_2)^2 + (\| w_t - w^* \|_2)^2 - (\| w_{t+1} - w^* \|_2)^2 \right] \\
-&\leq \frac{\eta_t}{2} (\| \nabla f_t(w_t) \|_2)^2 + \frac{(\| w_t - w^* \|_2)^2 - (\| w_{t+1} - w^* \|_2)^2}{2\eta_t} \\
-&\leq \frac{\eta_t G^2}{2}\frac{(\| w_t - w^* \|_2)^2 - (\| w_{t+1} - w^* \|_2)^2}{2\eta_t}
+&\leq \frac{1}{2\eta_t} \left[ (\Vert w_t - w_{t+1}' \Vert_2)^2 + (\Vert w_t - w^* \Vert_2)^2  - (\Vert w_{t+1}' - w^* \Vert_2)^2 \right] \\
+&\leq \frac{1}{2\eta_t} \left[ (\Vert w_t - w_{t+1} \Vert_2)^2 + (\Vert w_t - w^* \Vert_2)^2  - (\Vert w_{t+1} - w^* \Vert_2)^2 \right] \\
+&\leq \frac{1}{2\eta_t} \left[ (\Vert \eta_t \nabla f_t(w_t) \Vert_2)^2 + (\Vert w_t - w^* \Vert_2)^2 - (\Vert w_{t+1} - w^* \Vert_2)^2 \right] \\
+&\leq \frac{\eta_t}{2} (\Vert \nabla f_t(w_t) \Vert_2)^2 + \frac{(\Vert w_t - w^* \Vert_2)^2 - (\Vert w_{t+1} - w^* \Vert_2)^2}{2\eta_t} \\
+&\leq \frac{\eta_t G^2}{2}\frac{(\Vert w_t - w^* \Vert_2)^2 - (\Vert w_{t+1} - w^* \Vert_2)^2}{2\eta_t}
 \end{align*}
 $$
 
@@ -117,18 +116,18 @@ $$
 
 $$
 \begin{align*}
-Reg_T^{OGD} &\leq \sum_{t=1}^T \frac{\eta_t}{2}G^2 + \sum_{t=1}^T \frac{(\| w_t - w^* \|_2)^2 - (\| w_{t+1} - w^* \|_2)^2}{2\eta_t} \\
-&\leq \frac{T G^2 \eta}{2} + \frac{(\| w_1 - w^* \|_2)^2 - (\| w_{T+1} - w^* \|_2)^2}{2\eta_t} \\
+Reg_T^{OGD} &\leq \sum_{t=1}^T \frac{\eta_t}{2}G^2 + \sum_{t=1}^T \frac{(\Vert w_t - w^* \Vert_2)^2 - (\Vert w_{t+1} - w^* \Vert_2)^2}{2\eta_t} \\
+&\leq \frac{T G^2 \eta}{2} + \frac{(\Vert w_1 - w^* \Vert_2)^2 - (\Vert w_{T+1} - w^* \Vert_2)^2}{2\eta_t} \\
 &\leq \frac{T G^2 \eta}{2} + \frac{D^2}{2\eta}
 \end{align*}
 $$
 
-Then substitute $\eta$.
+Then substitute $\eta = \frac{D}{G\sqrt{T}}$.
 
 **Note:**
 
-OGD with $\eta_t = \frac{D}{G \sqrt{t}}$ also leads to:
+OGD with $\eta_t = \frac{D}{G \sqrt{t}}$ also leads to a bound:
 
 $$
-a \frac{3}{2}DG\sqrt{T} \qquad \text{"timeless algo"}
+\frac{3}{2}DG\sqrt{T} \qquad \text{"timeless algo"}
 $$
