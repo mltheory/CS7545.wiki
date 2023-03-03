@@ -2,7 +2,7 @@
 <h4 align=center> Instructor: Jacob Abernethy, Guanghui Wang </h4>
 <h2 align=center> Notes for Lecture 16</h2>
 <h3 align=center> March 02, 2023 </h3>
-<h4 align=center> Scribes: Chaewon Park, NAME2 </h4>
+<h4 align=center> Scribes: Chaewon Park, Dunstan Becht </h4>
 
 # Online Learning  (cont'd)
 ## Recap: Online Convex Optimization
@@ -10,34 +10,34 @@
 
 For t = 1, 2, ..., T do:
 
-1. Learner picks a decision $w_t$ from a convex set $K \subset \mathbb{R}^d$.
-    Simultaneously, environment chooses a convex loss function $f_t: \mathcal{K} \mapsto \mathbb{R}^d$
-2. Learner observes $f_t$, suffers $f_t(w_t)$, and updates $w_t$
+1. Learner picks a decision $w_t$ from a convex set $K \subseteq \mathbb{R}^d$.
+    Simultaneously, environment chooses a convex loss function $f_t: \mathcal{K} \rightarrow \mathbb{R}^d$.
+2. Learner observes $f_t$, suffers $f_t(w_t)$, and updates $w_t$.
 
 End For
 
 ## Performance Measure: Regret
-**Definition:** For an algorithm A, the regret is
+**Definition:** For an algorithm A, the regret is:
 
 $$
-Reg_T^A = \sum_{t=1}^T f_t(w_t) - \sum_{t=1}^Tf_t(w^*)
-$$ 
-
-where $$w^* = \arg \min_{w\in K}( \sum_{t=1}^Tf_t(w))$$
-
-**Goal:** We want to design an algorithm that gives 
-
-$$
-Reg_T^A = O(T)  \text{  (e.g., $O(\sqrt{T}, O(\log T)$)}
+\mathrm{Reg}_T^A = \sum_{t=1}^T f_t(w_t) - \sum_{t=1}^Tf_t(w^*)
 $$
 
+where $$w^* = \arg \min_{w\in K}\left( \sum_{t=1}^Tf_t(w) \right)$$
+
+**Goal:** We want to design an algorithm that gives:
+
 $$
-\lim_{T \to \infty}\frac{1}{T}Reg_T^A = 0
+\mathrm{Reg}_T^A = o(T) \qquad \text{  for example: $O\left(\sqrt{T}\right)$ or $O(\log T)$}
+$$
+so that:
+$$
+\lim_{T \to \infty}\frac{1}{T}\mathrm{Reg}_T^A = 0
 $$
 
 ## More standard assumptions
-1. Assumption 1: $\forall w, w' \in K, \Vert w- w'\Vert_2 \le D$ where D is a constant value. 
-2. Asuumption 2: $\forall t \in [1, T], \Vert \nabla f_t(w) \Vert_2 \le G$ where G is another constant value.
+* **Assumption 1**: $\forall w, w' \in K, \Vert w- w'\Vert_2 \le D$ where $D$ is a constant value.
+* **Assumption 2**: $\forall t \in [|1, T|], \Vert \nabla f_t(w) \Vert_2 \le G$ where $G$ is another constant value.
 
 # Online Gradient Descent (OGD)
 $$
@@ -45,7 +45,7 @@ OGD(idea): w_{t+1} \leftarrow w_t - \eta_t\nabla f_t(w_t)
 $$
 
 ## Projection Operator
-**Definition:** $\forall K \subset \mathbb{R}^d, \forall w \in \mathbb{R}^d$,
+**Definition:** $\forall K \subseteq \mathbb{R}^d, \forall w \in \mathbb{R}^d$,
 
 $$
 \Pi_K(w) = \arg\min_{y\in K} \Vert y-w\Vert_2
@@ -57,7 +57,7 @@ Note: If $w$ is already in $K$, $\Pi_K(w)$ is $w$ itself.
 
 ## Lemma 1
 
-Let $K \subset \mathbb{R}^d$ be a convext set, and $w\in K$. Then, let $z \in \mathbb{R}^d, z' = \Pi_K(z)$. Then the following inequality holds. 
+Let $K \subseteq \mathbb{R}^d$ be a convext set, and $w\in K$. Then, let $z \in \mathbb{R}^d, z' = \Pi_K(z)$. Then the following inequality holds:
 
 $$
 \Vert z-w \Vert_2 \ge \Vert z' - w\Vert_2
@@ -77,21 +77,23 @@ For t = 1, 2, ..., T do:
 End For
 
 ## Theorem
-Suppose assumption 1&2 hold, then OGD $\eta_t = \frac{D}{G\sqrt{T}}$ achieves the following regret bound.
+Suppose assumption 1 and 2 hold, then OGD with $\eta_t = \frac{D}{G\sqrt{T}}$ achieves the following regret bound:
 
 $$
-Reg_T^{OGD} \le \frac{3}{2}GD\sqrt{T}
+\mathrm{Reg}_T^{OGD} \le \frac{3}{2}GD\sqrt{T}
 $$
 
 ### Proof
 
-**Goal:** $Reg_T^{OGD} = \sum_{t=1}^T\big(f_t(w_t) - f_t(w^*\big) \le \frac{3}{2}GD\sqrt{T}$
+**Goal:** $\mathrm{Reg}_T^{OGD} = \sum_{t=1}^T\big(f_t(w_t) - f_t(w^*\big) \le \frac{3}{2}GD\sqrt{T}$
 
-**Proof idea:** Split this into two steps as follows.
+**Proof idea:** Split this into two steps as follows:
 
-* Step 1: $\forall r \in [1, T], f_t(w_t) - f_t(w^*) \le g(t)$
+* Step 1: $\forall t \in [|1, T|], f_t(w_t) - f_t(w^*) \leq g(t)$
 
-* Step 2: $Reg_T^{OGD} = \sum_{t=1}^T(g(t)) \le \frac{3}{2}GD\sqrt{T}$
+* Step 2: $\mathrm{Reg}_T^{OGD} \leq \sum_{t=1}^Tg(t) \le \frac{3}{2}GD\sqrt{T}$
+
+with $g$ a function of $t$.
 
 **Step 1**
 
