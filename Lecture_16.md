@@ -95,23 +95,35 @@ $$
 
 with $g$ a function of $t$.
 
-**Step 1**
+**Step 1:**
 
-$\forall t \in [1, T]$,
+$ \forall t \in [|1, T|]: $
 $$
+\begin{align*}
+\ f_t(w_t) - f_t(w^*) &\leq \nabla f_t^T (w_t - w^*)
+\\ &\leq \frac{1}{\eta_t} (w_t - w_{t+1})
+\\ &\leq \frac{1}{2\eta_t} \left[ (\| w_t - w_{t+1}' \|_2)^2 + (\| w_t - w^* \|_2)^2  - (\| w_{t+1}' - w^* \|_2)^2 \right]
+\\ &\leq \frac{1}{2\eta_t} \left[ (\| w_t - w_{t+1} \|_2)^2 + (\| w_t - w^* \|_2)^2  - (\| w_{t+1} - w^* \|_2)^2 \right]
+\\ &\leq \frac{1}{2\eta_t} \left[ (\| \eta_t \nabla f_t(w_t) \|_2)^2 + (\|w_t - w^*\|_2)^2 - (\|w_{t+1}-w^*\|_2)^2 \right]
+\\ &\leq \frac{\eta_t}{2} (\| \nabla f_t(w_t) \|_2)^2 + \frac{(\|w_t - w^*\|_2)^2 - (\|w_{t+1} - w^*\|_2)^2}{2\eta_t}
+\\ &\leq \frac{\eta_t G^2}{2}\frac{(\|w_t-w^*\|_2)^2 - (\|w_{t+1}-w^*\|_2)^2}{2\eta_t}
+\end{align*}
 $$
 
+**Step 2:**
 
-# Section 1
+$$
+\begin{align*}
+\mathrm{Reg}_T^{OGD} &\leq \sum_{t=1}^T \frac{\eta_t}{2}G^2 + \sum_{t=1}^T \frac{(\|w_t-w^*\|_2)^2 - (\|w_{t+1}-w^*\|_2)^2}{2\eta_t}
+\\ &\leq \frac{T G^2 \eta}{2} + \frac{(\|w_1-w^*\|_2)^2 - (\|w_{T+1}-w^*\|_2)^2}{2\eta_t}
+\\ &\leq \frac{T G^2 \eta}{2} + \frac{D^2}{2\eta}
+\end{align*}
+$$
+Then substitute $\eta$.
 
-**Theorem A**: Here is a theorem.
+**Note:**
 
-*Proof:* And here is a proof! $\square$
-
-**Examples:**
- 1. Here is an example
- 1. Or another example
- 1. One last example
-
-
-**Exercise:** Can you prove that $\sqrt{2}$ is irrational?
+OGD with $\eta_t = \frac{D}{G \sqrt{t}}$ also leads to:
+$$
+a \frac{3}{2}DG\sqrt{T} \qquad \text{"timeless algo"}
+$$
