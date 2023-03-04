@@ -5,6 +5,19 @@
 <h4 align=center> Scribes: Chaewon Park, Dunstan Becht </h4>
 
 
+# Announcements
+1. Updates on Final project
+   - List of 20-40 papers(topics) will be given for you to choose from, but if you find something related but not in the list, that's also fine
+   - Pick 1-2 papers, summarize and do analysis (e.g., How does this class apply to modern researches)
+   - Two (or may be three) people can work together
+   - No presentation
+2. Homework 3
+   - Likely to be due before Spring break but give grace period until the end of Spring break
+   - No office hours over the break!
+3. Exam
+   - Will cover topics in HW1~HW3
+   - Exam will be within the bounds of HWs and it will test the same thing but in different language
+   - As long as you understand HW solutions perfectly, you will be fine on the exam
 
 # Online Learning  (cont'd)
 ## Recap: Online Convex Optimization
