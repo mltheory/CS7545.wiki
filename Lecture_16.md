@@ -78,7 +78,8 @@ $$
 \Vert z-w \Vert_2 \ge \Vert z' - w\Vert_2
 $$
 
-### Proof: Coming soon
+### Proof
+See Homework 3 Question 3(b) solution [here](https://mltheory.github.io/CS7545/hw/CS7545_HW1_sol.pdf)
 
 ## OGD(real)
 
