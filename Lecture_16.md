@@ -79,7 +79,7 @@ $$
 $$
 
 ### Proof
-See Homework 3 Question 3(b) solution [here](https://mltheory.github.io/CS7545/hw/CS7545_HW1_sol.pdf)
+See Homework 1 Question 3(b) solution [here](https://mltheory.github.io/CS7545/hw/CS7545_HW1_sol.pdf)
 
 ## OGD(real)
 
