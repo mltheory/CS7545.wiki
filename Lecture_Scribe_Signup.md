@@ -18,8 +18,8 @@
 | 2/28/2023   |  John Collins Hill |  Victor Coleman  |
 | 3/2/2023    |  Chaewon Park |  Dunstan Becht  |
 | 3/7/2023    |  Aman Singh |  Junchen Lu  |
-| 3/9/2023    |  Leyan Pan |  Yifan Wang  |
-| 3/14/2023   |  Chen Lin |  Brook Eyob  |
+| 3/9/2023    |  Leyan Pan |  Chen Lin  |
+| 3/14/2023   |  Yifan Wang |  Brook Eyob  |
 | 3/16/2023   |  Sriram Yenamandra |  Bo Yuan  |
 | 4/4/2023    |  Aditya Vikram |  Darryl Cherian Jacob  |
 | 4/6/2023    |  Hongjian Lan |  Akash Harapanahalli  |
