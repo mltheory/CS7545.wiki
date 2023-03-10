@@ -26,6 +26,7 @@ Lecture notes should be written in a combination of Markdown, for English writin
 | 2/23/2023   | [Lecture 14](Lecture_14) |
 | 2/28/2023   | [Lecture 15](Lecture_15) |
 | 3/2/2023    | [Lecture 16](Lecture_16) |
+| 3/9/2023    | [Lecture 18](Lecture_18) |
 
 ## Future lectures
 
@@ -34,7 +35,6 @@ Lecture notes should be written in a combination of Markdown, for English writin
 | Date | Lecture | 
 | :------------: |:-------------: |
 | 3/7/2023    | [Lecture 17](Lecture_17) |
-| 3/9/2023    | [Lecture 18](Lecture_18) |
 | 3/14/2023   | [Lecture 19](Lecture_19) |
 | 3/16/2023   | [Lecture 20](Lecture_20) |
 | 4/4/2023    | [Lecture 21](Lecture_21) |
