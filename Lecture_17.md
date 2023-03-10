@@ -1,0 +1,109 @@
+<h1 align=center> CS 7545: Machine Learning Theory -- Spring 2023 </h1>
+<h4 align=center> Instructor: Jacob Abernethy </h4>
+<h2 align=center> Notes for Lecture 17</h2>
+<h3 align=center> March 7, 2023 </h3>
+<h4 align=center> Scribes: Junchen Lu, NAME2 </h4>
+
+
+# Recap
+## **Online Convex Optimization**
+
+For t = 1,2,...,T do:
+  1. Learner picks a decision $w_t$ from a convex set $K \subseteq \mathbb{R}^d$.
+  2. Simultaneously, environment chooses a convex loss function $f_t: \mathcal{K} \rightarrow \mathbb{R}^d$.
+  2. Learner observes $f_t$, suffers $f_t(w_t)$, and updates $w_t$.
+End For
+
+## **Regret**
+
+$$
+Reg_T^A = \sum_{t=1}^T f_t(w_t) - \sum_{t=1}^Tf_t(w^*)
+$$
+
+$$w^* = \arg \min_{w\in K}\left( \sum_{t=1}^Tf_t(w) \right)$$
+
+**Assumption 1**: $\forall w,w' \in K, ||w-w'||_2 \leq D $
+
+**Assumption 2**: $\forall t \in [T], ||\nabla f_t(w_t)||_2 \leq G $
+
+## OGD
+
+Base case: $w_1$ is any point in $K$
+
+For t = 1, 2, ..., T do:
+
+1. $w_{t+1}' = w_t - \eta_t \nabla f_t(w_t)$
+2. $w_{t+1} = \Pi_K(w_{t+1}')$
+
+End For
+
+
+**Theorem**: OGD with $\eta_t = \frac{D}{G \sqrt{t}}$ also leads to a bound $\frac{3}{2}DG\sqrt{T}$.
+
+# Lower bound of OGD for convex functions
+
+**Theorem**: For any algorithm $A$, there exists an OCO problem which satisfies Assumption 1 and 2, such that the regret of $A$ on this problem is $Reg_T^A = \frac{1}{2} D G \sqrt{T}$
+
+*Proof:* 
+
+Consider an online linear optimization problem:
+
+In each round t:
+1. Learner picks a decision $w_T \in K \in \mathbb{R}^d$
+
+   Let $K = \\{w \vert \Vert w \Vert_2 \leq \frac{D}{2} \\}$
+2. Environment chosses $l_t \in \mathbb{R^d}$
+
+   Let $\Vert l_t \Vert_2 = g$, $l_t \perp w_t$, $l_t \perp \sum_{i=1}^{t-1} l_i$
+3. Learner observes $l_t$ and suffers a loss
+   $$f_t(w_t)=w_t^T l_t$$
+   $$Regret^A_T = \sum_{t=1}^T w_t^T l_t - \min_{w \in K} \sum_{t=1}^T w^T l_t$$
+   
+   Since $l_t \perp w_t$, we have:
+
+   $$\sum_{t=1}^T w_t^T l_t = 0$$
+
+   Now we look at the second term:
+
+  $$
+  \begin{align*}
+  {-}\min_{w \in K} \sum_{t=1}^T w^T l_t & = {-}\min_{w \in K} w^T \sum_{t=1}^T l_t \\
+  & = \max_{w \in K} w^T (- \sum_{t=1}^T l_t)  \\
+  & = \Vert \sum_{t=1}^T l_t \Vert_2 \frac{D}{2} && \text{maximum is achieved at $w^* = \frac{D}{2} \frac{- \sum_{t=1}^{T} l_t}{\Vert \sum_{t=1}^{T} l_t\Vert_2}$} \\
+  \end{align*}
+  $$
+
+  Thus,
+ 
+  $$
+  \begin{align*}
+  Regret_T^A & = \frac{D}{2} \Vert \sum_{t=1}^T l_t \Vert_2 \\
+  & = \frac{D}{2} \Vert \sum_{t=1}^{T-1} l_t + l_T\Vert_2 \\
+  \end{align*}
+  $$
+  
+  Consider $\Vert \sum_{t=1}^T l_t \Vert_2^2$ and we have the following:
+
+  $$
+  \begin{align*}
+  \Vert \sum_{t=1}^T l_t \Vert_2^2 & = \Vert \sum_{t=1}^{T-1} l_t l_T \Vert_2^2 \\
+  & = \Vert \sum_{t=1}^{T-1} l_t \Vert_2^2 + 2 l_T^T (\sum_{t=1}^{T-1} l_t) + \Vert l_T \Vert_2^2 \\
+  & = \Vert \sum_{t=1}^{T-1} l_t \Vert_2^2 + \Vert l_T \Vert_2^2 && l_t \perp \sum_{i=1}^{t-1} l_i \\
+  & \ldots \\
+  & = \sum_{t=1}^T \Vert l_t \Vert_2^2 && \text{By induction} \\
+  & = TG^2 \\
+  \end{align*}
+  $$ 
+  
+  We then have:
+  $$\sqrt{\Vert \sum_{t=1}^T l_t \Vert_2^2} = \Vert \sum_{t=1}^T l_t \Vert_2 = \sqrt{T}G$$ 
+
+  and thus $Regret_T^A = \frac{D}{2} \sqrt{T}G$.
+
+  
+
+
+**Examples:**
+ 1. Here is an example
+ 1. Or another example
+ 1. One last example
