@@ -100,10 +100,20 @@ In each round t:
 
   and thus $Regret_T^A = \frac{D}{2} \sqrt{T}G$.
 
-  
+# Upper bound of OGD for strongly convex functions
+## More assumptions
+
+**Assumption 1**: Strong convexity
+
+Recall that if $f: K \mapsto \mathbb{R}$ is $\lambda-SC$, then $\forall x,y \in K$,
+
+$$f(y) \geq f(x) + \nabla f(x)^T (y-x) + \frac{\lambda}{2} \Vert y-x\Vert_2^2$$
+
+**Theorem**:
+Suppose Assumption 2 holds and all loss functions is $\lambda-SC$, then OGD with $\eta_t = \frac{1}{x_t}$ achieves $Reg_T^A = \frac{G^2}{\lambda} \log (T+1)$
+
+*Proof*:
+
+**Step 1**: $\forall t \in [T]$, find upper bound for $f_t(w_t) - f_t(w^*)$
 
 
-**Examples:**
- 1. Here is an example
- 1. Or another example
- 1. One last example
