@@ -148,5 +148,5 @@ Then substitute $\eta = \frac{D}{G\sqrt{T}}$.
 OGD with $\eta_t = \frac{D}{G \sqrt{t}}$ also leads to a bound:
 
 $$
-\frac{3}{2}DG\sqrt{T} \qquad \text{"timeless algo"}
+DG\sqrt{T} \leq \frac{3}{2}DG\sqrt{T} \qquad \text{"timeless algo"}
 $$
