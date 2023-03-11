@@ -72,7 +72,7 @@ Note: If $w$ is already in $K$, $\Pi_K(w)$ is $w$ itself.
 
 ## Lemma 1
 
-Let $K \subseteq \mathbb{R}^d$ be a convext set, and $w\in K$. Then, let $z \in \mathbb{R}^d, z' = \Pi_K(z)$. Then the following inequality holds:
+Let $K \subseteq \mathbb{R}^d$ be a convex set, and $w\in K$. Then, let $z \in \mathbb{R}^d, z' = \Pi_K(z)$. Then the following inequality holds:
 
 $$
 \Vert z-w \Vert_2 \ge \Vert z' - w\Vert_2
