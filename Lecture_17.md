@@ -52,7 +52,7 @@ In each round t:
 1. Learner picks a decision $w_T \in K \in \mathbb{R}^d$
 
    Let $K = \\{w \vert \Vert w \Vert_2 \leq \frac{D}{2} \\}$
-2. Environment chosses $l_t \in \mathbb{R^d}$
+2. Environment chooses $l_t \in \mathbb{R^d}$
 
    Let $\Vert l_t \Vert_2 = g$, $l_t \perp w_t$, $l_t \perp \sum_{i=1}^{t-1} l_i$
 3. Learner observes $l_t$ and suffers a loss
@@ -86,7 +86,7 @@ In each round t:
 
   $$
   \begin{align*}
-  \Vert \sum_{t=1}^T l_t \Vert_2^2 & = \Vert \sum_{t=1}^{T-1} l_t l_T \Vert_2^2 \\
+  \Vert \sum_{t=1}^T l_t \Vert_2^2 & = \Vert \sum_{t=1}^{T-1} l_t + l_T \Vert_2^2 \\
   & = \Vert \sum_{t=1}^{T-1} l_t \Vert_2^2 + 2 l_T^T (\sum_{t=1}^{T-1} l_t) + \Vert l_T \Vert_2^2 \\
   & = \Vert \sum_{t=1}^{T-1} l_t \Vert_2^2 + \Vert l_T \Vert_2^2 && l_t \perp \sum_{i=1}^{t-1} l_i \\
   & \ldots \\
