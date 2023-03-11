@@ -60,7 +60,7 @@ In each round $t$:
 2) Market returns a price ratio vector $\theta_t\in\mathbf{R}^d$.
 3) Wealth after iteration $t$: $M_{t+1}=M_t\cdot(\theta_t^\top w_t)$.
 
-Note: For (2), we have $\theta_{t,i}=\frac{\text{price of the }i^{\text{th}}\text{ stock at round }t}{\text{price of the }i^{\text{th}}\text{ stock at round }t+1}$.
+Note: For (2), we have $\theta_{t,i}=\frac{\text{price of the }i^{\text{th}}\text{ stock at round }t+1}{\text{price of the }i^{\text{th}}\text{ stock at round }t}$.
 
 For (3), by recursion, we have $\displaystyle M_{T+1}=M_1\cdot\prod_{t=1}^T \theta_t^\top w_t.$
 
