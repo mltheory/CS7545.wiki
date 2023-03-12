@@ -121,7 +121,7 @@ $$
 f_t(w_t) - f_t( w^* ) &\leq \nabla f_t^T ( w_t - w^* )  && \text{(First-order condition for convexity)} \\
 & = \frac{1}{\eta_t} (w_t - w_{t+1}')^T ( w_t - w^* ) && \text{Line 1 of OGD(real)}  \\
 & = \frac{1}{2\eta_t} \left[ (\Vert w_t - w_{t+1}' \Vert_2)^2 + (\Vert w_t - w^* \Vert_2)^2  - (\Vert w_{t+1}' - w^* \Vert_2)^2 \right] && \text{(\*)}  \\
-&\leq \frac{1}{2\eta_t} \left[ (\Vert w_t - w_{t+1} \Vert_2)^2 + (\Vert w_t - w^* \Vert_2)^2  - (\Vert w_{t+1} - w^* \Vert_2)^2 \right] && \text{(Lemma 1)} \\
+&\leq \frac{1}{2\eta_t} \left[ (\Vert w_t - w_{t+1}' \Vert_2)^2 + (\Vert w_t - w^* \Vert_2)^2  - (\Vert w_{t+1} - w^* \Vert_2)^2 \right] && \text{(Lemma 1)} \\
 &= \frac{1}{2\eta_t} \left[ (\Vert \eta_t \nabla f_t(w_t) \Vert_2)^2 + (\Vert w_t - w^* \Vert_2)^2 - (\Vert w_{t+1} - w^* \Vert_2)^2 \right] \\
 &\leq \frac{\eta_t}{2} (\Vert \nabla f_t(w_t) \Vert_2)^2 + \frac{(\Vert w_t - w^* \Vert_2)^2 - (\Vert w_{t+1} - w^* \Vert_2)^2}{2\eta_t} \\
 &\leq \frac{\eta_t G^2}{2} + \frac{(\Vert w_t - w^* \Vert_2)^2 - (\Vert w_{t+1} - w^* \Vert_2)^2}{2\eta_t} && \text{(Assumption 2)}
