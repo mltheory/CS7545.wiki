@@ -100,6 +100,8 @@ In each round t:
 
   and thus $Regret_T^A = \frac{D}{2} \sqrt{T}G$.
 
+  Reading section 4.2 of [this paper](https://ambujtewari.github.io/research/abernethy08optimal.pdf) for more details.
+
 # Upper bound of OGD for strongly convex functions
 ## More assumptions
 
@@ -110,10 +112,31 @@ Recall that if $f: K \mapsto \mathbb{R}$ is $\lambda-SC$, then $\forall x,y \in 
 $$f(y) \geq f(x) + \nabla f(x)^T (y-x) + \frac{\lambda}{2} \Vert y-x\Vert_2^2$$
 
 **Theorem**:
-Suppose Assumption 2 holds and all loss functions is $\lambda-SC$, then OGD with $\eta_t = \frac{1}{x_t}$ achieves $Reg_T^A = \frac{G^2}{\lambda} \log (T+1)$
+Suppose Assumption 2 holds and all loss functions is $\lambda-SC$, then OGD with $\eta_t = \frac{1}{x_t}$ achieves $Reg_T^A \leq \frac{G^2}{\lambda}(1+ \log T)$
 
 *Proof*:
 
 **Step 1**: $\forall t \in [T]$, find upper bound for $f_t(w_t) - f_t(w^*)$
 
+$$
+\begin{align}
+f_t(w_t) - f_t(w^{*}) & \leq \nabla f_t(w_t)^T (w_t - w^\ast) - \frac{\lambda}{2} \Vert w_t - w^\ast \Vert^2_2 \\
+& \leq \frac{\Vert w_t - w^\ast \Vert^2_2 - \Vert w_{t+1} - w^\ast \Vert^2_2}{2 \eta_t} + \frac{\eta_t}{2}G^2 - \frac{\lambda}{2} \Vert w_t - w^\ast \Vert^2_2 \\
+\end{align}
+$$
+
+**Step 2:** find $Reg^{\text{OGD}}_T$
+
+$$
+\begin{align}
+\text{Reg}_T^{\text{OGD}} & = \sum_{t=1}^T (f_t(w_t) - f_t(w^*)) \\
+& = \sum_{t=1}^T ( \frac{\Vert w_t - w^\ast \Vert^2_2 - \Vert w_{t+1} - w^\ast \Vert^2_2}{2 \eta_t} + \frac{\eta_t}{2}G^2 - \frac{\lambda}{2} \Vert w_t - w^\ast \Vert^2_2 ) \\
+& = \sum_{t=2} \Vert w_t - w^\ast \Vert_2^2 (\frac{1}{2\eta_t} - \frac{1}{2\eta_{t-1}}) + \Vert w_1 - w^\ast \Vert_2^2 \frac{1}{2\eta_1} - \Vert w_{T+1} - w^\ast \Vert_2^2 \frac{1}{2\eta_T} + G^2\sum_{t=1}^T \frac{\eta_t}{2} - \sum_{t=1}^T \frac{\lambda}{2} \Vert w_t - w^\ast \Vert^2_2 ) \\
+& \leq \sum_{t=2} \Vert w_t - w^\ast \Vert_2^2 + \Vert w_1 - w^\ast\Vert \frac{\lambda}{2} + G^2\sum_{t=1}^T \frac{\eta_t}{2} - \sum_{t=1}^T \frac{\lambda}{2} \Vert w_t - w^\ast \Vert^2_2 ) \\
+& = G^2\sum_{t=1}^T \frac{\eta_t}{2} \\
+& \leq \frac{G^2}{\lambda} (1+\log T) \\
+\end{align}
+$$
+
+Read section 3.3 of [this book](https://arxiv.org/abs/1909.05207) for more.
 
