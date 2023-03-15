@@ -85,7 +85,7 @@ Follow Theorem 2, we have
 **Corollary 3** By carefully choosing the parameter $\eta$, 
 
 $$
-\text{Reg}_T^{EWA} = L_T^{EWA} - L_T^{i^*} \leq \log N + \sqrt{2L_T^{i^*} \log N} = O(\sqrt{T \log N}).
+\text{Reg}_T^{EWA} = L_T^{EWA} - L_T^{i^{\star}} \leq \log N + \sqrt{2L_T^{i^{\star}} \log N} = O(\sqrt{T \log N}).
 $$
 
 
