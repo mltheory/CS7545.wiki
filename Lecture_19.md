@@ -69,7 +69,18 @@ Initialization: $w_1 = [1,\dots,1]$
 For t = $1,\dots,T$ do
 
 1. Each expert predicts $z_t^i \in [0,1]$
-2. Learner plays $\hat y_t := \sum_{i=1}^{N}\frac{w_{t}^{i}}{\sum_{j=1}^{N}w_{t}^{j}} \cdot z_{t}^{i}$
+2. Define 
+
+$$
+W_t := \sum_{j=1}^{N}w_{t}^{j}.
+$$
+
+ Learner plays 
+
+$$
+\hat y_t := \sum_{i=1}^{N}\frac{w_{t}^{i}}{W_t} \cdot z_{t}^{i}.
+$$
+
 3. Learner observes $y_t\in[0,1]$ and updates $w_{t+1}^{i} = w_{t}^{i} \cdot \exp(-\eta \ell(z_{t}^{i},y^{t}))$ for all $i \in [N]$.
 
 
@@ -97,7 +108,7 @@ Now we prove Theorem 2:
 **Proof of Theore 2.** Define potential function 
 
 $$
-\Phi(T) := -\log \big(\sum_{i = 1}^N w_t^i\big).
+\Phi(t) := -\log W_t = -\log \big(\sum_{i = 1}^N w_t^i\big).
 $$
 
 The key idea of the proof is the following claim:
@@ -108,7 +119,7 @@ $$
 l(\hat y_t, y_t) \leq(\Phi(t+1) - \Phi(t)) \cdot \frac{1}{1 - \exp(-\eta)}.
 $$
 
-Assume Claim 3 is true. Then summing Eq.(7) for all $t \in [T]$, we have
+Assume Claim 3 is true. Then summing the inequality above for all $t \in [T]$, we have
 
 $$
 \begin{aligned}
@@ -119,12 +130,11 @@ $$
 
 We will plug in the following and continue the proof
 
-$$-\Phi_1 = \log \left( \sum_{i=1}^{N}w_{1}^{i} \right)= \log{N}$$
-
-$$\Phi_{T+1} = \log \left( \sum_{i=1}^{N}w_{T+1}^{i} \right)  \leq \log{w_{T+1}^{i}}$$
 
 $$
 \begin{aligned}
+-\Phi_1 &= \log \left( \sum_{i=1}^{N}w_{1}^{i} \right)= \log{N} \\
+\Phi_{T+1} &= \log \left( \sum_{i=1}^{N}w_{T+1}^{i} \right)  \leq \log{w_{T+1}^{i}} \\
 L_T^{EWA} &\leq \frac{1}{1 - \exp(-\eta)} \cdot \left(\log N - \log\left(\sum_{j = 1}^N w_{T+1}^j\right) \right) \\
 & \leq \frac{1}{1 - \exp(-\eta)} \cdot \left(\log N - \log(w_{T+1}^i) \right) \\
 &= \frac{1}{1 - \exp(-\eta)} \cdot \left(\log N - \log\left(w_1^i \cdot \exp\left(-\eta \cdot \sum_{t = 1}^T l(z_t^i, y_t)\right)\right) \right) \\
@@ -141,10 +151,10 @@ Therefore, it only remains to prove Claim 3.
 
 $$
 \begin{aligned}
-\Phi(t+1) - \Phi(t) &= -\log \left(\frac{\sum_{i = 1}^N w_{t+1}^i}{\sum_{j = 1}^N w_{t}^j}\right) &&(\text{Def. of} \Phi) \\
-&= -\log \left(\frac{\sum_{i = 1}^N w_{t}^i \cdot \exp(-\eta \cdot l(z_t^i, y_t))}{\sum_{j = 1}^N w_{t}^j}\right) && (\text{Step 4 of EWA})\\
+\Phi(t+1) - \Phi(t) &= -\log \left(\frac{ W_{t+1}}{W_t}\right)  \\
+&= -\log \left(\sum_{i = 1}^N \frac{ w_{t}^i \cdot \exp(-\eta \cdot l(z_t^i, y_t))}{W_t}\right) && (\text{Step 3 of EWA})\\
 \\
-&= -\log \left(\sum_{i = 1}^N \frac{w_{t}^i}{\sum_{j = 1}^N w_{t}^j} \cdot \exp(-\eta \cdot l(z_t^i, y_t))\right).
+&= -\log \left(\sum_{i = 1}^N \frac{w_{t}^i}{W_t} \cdot \exp(-\eta \cdot l(z_t^i, y_t))\right).
 \end{aligned}
 $$
 
@@ -155,30 +165,30 @@ $$
 e^{sx} \leq x\cdot e^s + (1-x) \cdot e^0 = 1 + (e^s - 1) x,
 $$
 
-where the first inequality follows the convexity of the function $e^{sx}$. Now apply Eq.(10) to all $l(z_t^i, y_t)$ in Eq.(9), we have
+where the first inequality follows the convexity of the function $e^{sx}$. Now apply the inequality to all $l(z_t^i, y_t)$, we have
 
 $$
 \begin{aligned}
-\Phi(t+1) - \Phi(t) &= -\log \left(\sum_{i = 1}^N \frac{w_{t}^i}{\sum_{j = 1}^N w_{t}^j} \cdot \exp(-\eta \cdot l(z_t^i, y_t))\right) \\
+\Phi(t+1) - \Phi(t) &= -\log \left(\sum_{i = 1}^N \frac{w_{t}^i}{W_t} \cdot \exp(-\eta \cdot l(z_t^i, y_t))\right) \\
 \\
 & \geq  -\log \left(\sum_{i = 1}^N \frac{w_{t}^i}{\sum_{j = 1}^N w_{t}^j} \cdot \left(1 + (e^{-\eta} - 1) l(z_t^i, y_t)\right)\right) \\
 \\
-& = -\log \left(1 + (e^{-\eta} - 1) \cdot \sum_{i = 1}^N \frac{w_{t}^i}{\sum_{j = 1}^N w_{t}^j} \cdot  l(z_t^i, y_t)\right) \\
-& \geq (1 - e^{-\eta}) \cdot \sum_{i = 1}^N \frac{w_{t}^i}{\sum_{j = 1}^N w_{t}^j} \cdot  l(z_t^i, y_t) && (\log(1+x) \leq x) \\
-&\geq (1 - e^{-\eta}) \cdot  l\left(\sum_{i = 1}^N \frac{w_{t}^i}{\sum_{j = 1}^N w_{t}^j} \cdot z_t^i, y_t \right) &&(\text{Jensen's Inequality}) \\
+& = -\log \left(1 + (e^{-\eta} - 1) \cdot \sum_{i = 1}^N \frac{w_{t}^i}{W_t} \cdot  l(z_t^i, y_t)\right) \\
+& \geq (1 - e^{-\eta}) \cdot \sum_{i = 1}^N \frac{w_{t}^i}{W_t} \cdot  l(z_t^i, y_t) && (\log(1+x) \leq x) \\
+&\geq (1 - e^{-\eta}) \cdot  l\left(\sum_{i = 1}^N \frac{w_{t}^i}{W_t} \cdot z_t^i, y_t \right) &&(\text{Jensen's Inequality}) \\
 &= (1 - e^{-\eta})\cdot l(\hat y_t, y_t). 
 \end{aligned}
 $$
 
 
 
-**Remark.** In class we used a different way to prove Claim 3 by introducing the following claim without the proof: Given random variable $X \in [0, 1]$ and $s \in \mathbb{R}$, we have
+***Remark.*** In class we used a different way to prove Claim 3 by introducing the following claim without the proof: Given random variable $X \in [0, 1]$ and $s \in \mathbb{R}$, we have
 
 $$
 \log (\mathbb{E}[\exp(sX)]) \leq (e^s - 1) \cdot \mathbb{E}[X].
 $$
 
-In fact this inequality is implicitely proved by Eq.(10) and Eq.(11), but only for the sepcial random variable $X_t: X_t = l(z_t^i, y_t) ~~ w.p.~~ \frac{w_{t}^i}{\sum_{j = 1}^N w_{t}^j}$. Generalizing the procedure gives a formal proof for the claim above: For a random variable $X \in [0, 1]$ and $s \in \mathbb{R}$, Eq.(10) states
+In fact this inequality is implicitly proved in the lecture notes, but only for the special random variable $X_t: X_t = l(z_t^i, y_t) ~~ w.p.~~ \frac{w_{t}^i}{W_t}$. Generalizing the procedure gives a formal proof for the claim above: For a random variable $X \in [0, 1]$ and $s \in \mathbb{R}$, the convexity of $e^{sX}$ gives
 
 $$
 e^{sX} \leq 1 + (e^s - 1)X.
