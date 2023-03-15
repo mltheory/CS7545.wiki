@@ -113,13 +113,13 @@ $$
 
 The key idea of the proof is the following claim:
 
-**Claim 3** For all $t \in [T]$, we have 
+**Claim 4** For all $t \in [T]$, we have 
 
 $$
 l(\hat y_t, y_t) \leq(\Phi(t+1) - \Phi(t)) \cdot \frac{1}{1 - \exp(-\eta)}.
 $$
 
-Assume Claim 3 is true. Then summing the inequality above for all $t \in [T]$, we have
+Assume Claim 4 is true. Then summing the inequality above for all $t \in [T]$, we have
 
 $$
 \begin{aligned}
@@ -133,21 +133,27 @@ We will plug in the following and continue the proof
 
 $$
 \begin{aligned}
--\Phi_1 &= \log \left( \sum_{i=1}^{N}w_{1}^{i} \right)= \log{N} \\
-\Phi_{T+1} &= \log \left( \sum_{i=1}^{N}w_{T+1}^{i} \right)  \leq \log{w_{T+1}^{i}} \\
-L_T^{EWA} &\leq \frac{1}{1 - \exp(-\eta)} \cdot \left(\log N - \log\left(\sum_{j = 1}^N w_{T+1}^j\right) \right) \\
-& \leq \frac{1}{1 - \exp(-\eta)} \cdot \left(\log N - \log(w_{T+1}^i) \right) \\
+-\Phi_1 &= \log \left( \sum_{i=1}^{N}w_{1}^{i} \right)= \log{N}, \\
+\Phi_{T+1} &= \log \left( \sum_{i=1}^{N}w_{T+1}^{i} \right)  \leq \log{w_{T+1}^{i}}. \\
+\end{aligned}
+$$
+
+Then
+
+$$
+\begin{aligned}
+L_T^{EWA} &\leq  \frac{1}{1 - \exp(-\eta)} \cdot \left(\log N - \log(w_{T+1}^i) \right) \\
 &= \frac{1}{1 - \exp(-\eta)} \cdot \left(\log N - \log\left(w_1^i \cdot \exp\left(-\eta \cdot \sum_{t = 1}^T l(z_t^i, y_t)\right)\right) \right) \\
 &= \frac{\log N + \eta L_T^i}{1 - \exp(-\eta)}.
 \end{aligned}
 $$
 
 
-Therefore, it only remains to prove Claim 3.
+Therefore, it only remains to prove Claim 4.
 
 
 
-**Proof of Claim 3.** It's sufficient to show that $\Phi(t+1) - \Phi(t) \geq (1 - e^{-\eta}) \cdot l(\hat y_t, y_t)$. According to the definition of $\Phi(t)$, we have
+**Proof of Claim 4.** It's sufficient to show that $\Phi(t+1) - \Phi(t) \geq (1 - e^{-\eta}) \cdot l(\hat y_t, y_t)$. According to the definition of $\Phi(t)$, we have
 
 $$
 \begin{aligned}
@@ -182,7 +188,7 @@ $$
 
 
 
-***Remark.*** In class we used a different way to prove Claim 3 by introducing the following claim without the proof: Given random variable $X \in [0, 1]$ and $s \in \mathbb{R}$, we have
+***Remark.*** In class we used a different way to prove Claim 4 by introducing the following claim without the proof: Given random variable $X \in [0, 1]$ and $s \in \mathbb{R}$, we have
 
 $$
 \log (\mathbb{E}[\exp(sX)]) \leq (e^s - 1) \cdot \mathbb{E}[X].
