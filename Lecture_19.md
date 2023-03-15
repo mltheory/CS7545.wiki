@@ -83,6 +83,7 @@ $$L_T^{EWA} \leq \frac{\log N + \eta L_T^i}{1 - \exp(-\eta)}.$$
 Follow Theorem 2, we have
 
 **Corollary 3** By carefully choosing the parameter $\eta$, 
+
 $$
 \text{Reg}_T^{EWA} = L_T^{EWA} - L_T^{i^*} \leq \log N + \sqrt{2L_T^{i^*} \log N} = O(\sqrt{T \log N}).
 $$
@@ -90,12 +91,15 @@ $$
 
 
 
+
 Now we prove Theorem 2:
 
 **Proof of Theore 2.** Define potential function 
+
 $$
 \Phi(T) := -\log \big(\sum_{i = 1}^N w_t^i\big).
 $$
+
 The key idea of the proof is the following claim:
 
 **Claim 3** For all $t \in [T]$, we have 
