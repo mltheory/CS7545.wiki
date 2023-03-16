@@ -63,19 +63,20 @@ Follow-the-leader is unstable since it is a greedy algorithm and is sensitive to
 ### Exponential Weights Algorithm (EWA)
 EWA is less sensitive to changes in leader and provides sub-linear regret. We first introduce the algorithm:
 
-**EWA Algorithm**:
-
-Initialization: $w_1 = [1,\dots,1]$
-For t = $1,\dots,T$ do
-
-1. Each expert predicts $z_t^i \in [0,1]$
-2. Define 
+Define 
 
 $$
 W_t := \sum_{j=1}^{N}w_{t}^{j}.
 $$
 
- Learner plays 
+**EWA Algorithm**:
+
+Initialization: $w_1 = [1,\dots,1]$
+
+For t = $1,\dots,T$ do
+
+1. Each expert predicts $z_t^i \in [0,1]$
+2. Learner plays 
 
 $$
 \hat y_t := \sum_{i=1}^{N}\frac{w_{t}^{i}}{W_t} \cdot z_{t}^{i}.
@@ -83,7 +84,7 @@ $$
 
 3. Learner observes $y_t\in[0,1]$ and updates $w_{t+1}^{i} = w_{t}^{i} \cdot \exp(-\eta \ell(z_{t}^{i},y^{t}))$ for all $i \in [N]$.
 
-
+End For
 
 Now we show that the EWA algorithm has good performance:
 
