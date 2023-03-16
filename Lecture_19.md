@@ -87,7 +87,7 @@ $$
 End For
 
 The last update can be applied recursively to obtain
-$$w_{t+1}^{i} = w_{1}^{i} \cdot \exp\left(-\eta \sum_{j=1}^{t}\ell(z_{i}^{i},y^{t}) \right)$$ 
+$$w_{t+1}^{i} = w_{1}^{i} \cdot \exp\left(-\eta \sum_{j=1}^{t}\ell(z_{j}^{i},y^{t}) \right)$$ 
 
 Now we show that the EWA algorithm has good performance:
 
@@ -137,8 +137,8 @@ We will plug in the following and continue the proof
 
 $$
 \begin{aligned}
--\Phi_1 &= \log \left( \sum_{i=1}^{N}w_{1}^{i} \right)= \log{N}, \\
-\Phi_{T+1} &= -\log \left( \sum_{i=1}^{N}w_{T+1}^{i} \right)  \leq -\log{w_{T+1}^{i}}. \\
+-\Phi(1) &= \log \left( \sum_{i=1}^{N}w_{1}^{i} \right)= \log{N}, \\
+\Phi(T+1) &= -\log \left( \sum_{i=1}^{N}w_{T+1}^{i} \right)  \leq -\log{w_{T+1}^{i}}. \\
 \end{aligned}
 $$
 
