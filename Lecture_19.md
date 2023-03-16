@@ -106,7 +106,7 @@ $$
 
 Now we prove Theorem 2:
 
-**Proof of Theore 2.** Define potential function 
+**Proof of Theorem 2.** Define potential function 
 
 $$
 \Phi(t) := -\log W_t = -\log \big(\sum_{i = 1}^N w_t^i\big).
@@ -135,7 +135,7 @@ We will plug in the following and continue the proof
 $$
 \begin{aligned}
 -\Phi_1 &= \log \left( \sum_{i=1}^{N}w_{1}^{i} \right)= \log{N}, \\
-\Phi_{T+1} &= \log \left( \sum_{i=1}^{N}w_{T+1}^{i} \right)  \leq \log{w_{T+1}^{i}}. \\
+\Phi_{T+1} &= -\log \left( \sum_{i=1}^{N}w_{T+1}^{i} \right)  \leq -\log{w_{T+1}^{i}}. \\
 \end{aligned}
 $$
 
