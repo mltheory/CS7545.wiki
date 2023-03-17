@@ -5,17 +5,20 @@
 <h4 align=center> Scribes: Sriram Yenamandra, Bo Yuan </h4>
 
 
-# Section 1
+# Announcements
+# Lecture
+## Original Experts Problem
 
-**Theorem A**: Here is a theorem.
+### Halving algorithm
 
-*Proof:* And here is a proof! $\square$
+## Game Theory
 
-**Examples:**
- 1. Here is an example
- 1. Or another example
- 1. One last example
+### Von Neumann's Minimax Theorem
+**Zero-sum game**
 
+**Example: Rock-paper-scissors**
 
-**Exercise:** Can you prove that $\sqrt{2}$ is irrational?
+**Minimax Theorem**
+
+**Hedge Setting**
 
