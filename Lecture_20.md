@@ -6,6 +6,12 @@
 
 
 # Announcements
+* Students who were not able to act as scribes might be asked to review and edit the lecture notes utilising tools such as ChatGPT.
+* In case you require extra office hours, please select your preferred time slot through the Piazza poll.
+* An exam guide with practice problems will be released next week.
+* A guide for the exam containing practice problems will be posted next week.
+* The exam is scheduled for March 30th (Thursday) and will be held in-class. There will be a preparation session on March 28th (Tuesday).
+
 # Lecture
 ## Original Experts Problem
 
