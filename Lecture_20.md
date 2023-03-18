@@ -79,7 +79,7 @@ For any matrix $M \in \mathbb{R}^{n \times m}$, one has $\min_{\textbf{p} \in \D
 
 *Proof*:
 1. It is trivial to show $\min_{\textbf{p} \in \Delta_n}\max_{\textbf{q}  \in \Delta_m}\textbf{p}^T M \textbf{q} \geq \max_{\textbf{q}  \in \Delta_m}\min_{\textbf{p}  \in \Delta_n}\textbf{p}^T M \textbf{q}$. This is known as the weak duality.
-2. The opposite direction can be proved by the EWA algorithm.
+2. The opposite direction can be proved by the Hedge algorithm's guarantees. More details will be provided later.
 
 **Hedge Setting**
 
@@ -110,7 +110,7 @@ where $$L_{\star}^T = \min_{i \in [n]}\sum_{t=1}^T \ell^t_i.$$
 
 The proof is exactly the same as the proof of EMA, except for Jensen's inequality.
 
-By definition, $L^T_* \leq T$. Then \eta$ can be tuned such that $L^T_* \leq T$ results in $\frac{Regret_T}{T} \rightarrow 0$.
+By definition, $L^T_* \leq T$. Then $\eta$ can be tuned such that $L^T_* \leq T$ results in $\frac{Regret_T}{T} \rightarrow 0$.
 
 
 
