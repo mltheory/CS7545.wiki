@@ -31,7 +31,7 @@ Let $C_t$ denote the set of experts that are considered *reliable* on day $t$.
 1. Initially, we consider all experts to be reliable: $C_1 = \[n\]$.
 2. Next on day $t$, we make predictions using a majority vote on the current set of reliable experts: $\hat{y^t} = round\left(\frac{1}{|C_t|} \sum_{i\in C_t} {z_i}^t \right)$.
 3. Stop considering the experts who make incorrect predictions on current day: $C_{t + 1} \leftarrow C_{t} \setminus \\{i: {z_i}^t \neq y^t\\}$.
-4. Repeat 1 and 2.
+4. Repeat 2 and 3.
 
 The above algorithm results in at most $\log_2{n}$ errors in predictions.
 
@@ -110,6 +110,7 @@ where $$L_{\star}^T = \min_{i \in [n]}\sum_{t=1}^T \ell^t_i.$$
 
 The proof is exactly the same as the proof of EMA, except for Jensen's inequality.
 
+By definition, $L^T_* \leq T$. Then \eta$ can be tuned such that $L^T_* \leq T$ results in $\frac{Regret_T}{T} \rightarrow 0$.
 
 
 
