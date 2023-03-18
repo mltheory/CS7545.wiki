@@ -24,14 +24,54 @@ We discuss the "Halving algorithm" that guarantees that the number of errors mad
 
 ### Halving algorithm
 
-The Halving algorithm starts by assuming all experts to be reliable and makes predictions based on a majority vote among these experts. At each step, the algorithm removes the experts who made incorrect predictions from the list of reliable experts and only considers the remaining experts for future predictions.
+The Halving algorithm starts by assuming all experts to be *reliable* and makes predictions based on a majority vote among these experts. On each day, the algorithm removes the experts who made incorrect predictions from the list of reliable experts and only considers the remaining experts for future predictions.
+
+Let $C_t$ denote the set of experts that are considered *reliable* on day $t$.
+
+1. Initially, we consider all experts to be reliable: $C_1 = \[n\]$.
+2. Next on day $t$, we make predictions using a majority vote on the current set of reliable experts: $\hat{y^t} = round\left(\frac{1}{|C_t|} \sum_{i\in C_t} {z_i}^t \right)$.
+3. Stop considering the experts who make incorrect predictions on current day: $C_{t + 1} \leftarrow C_{t} \setminus \\{i: {z_i}^t \neq y^t\\}$.
+4. Repeat 1 and 2.
+
+The above algorithm results in at most $\log_2{n}$ errors in predictions.
+
+**Claim:**
+1. $|C_t| \geq 1$.
+2. $|\\{t: \hat{y^t} \neq y^t \\}| \leq \log_2{n}$.
+
+*Proof*:
+1. This follows from the *perfect expert assumption*: there is at least one expert that makes the correct predictions on all days.
+2. Consider a day $t$ where the algorithm mispredicts: $\hat{y^t} \neq y^t$. This implies that on the day $t$, the majority of the experts in $C_t$ mispredict, *i.e.* $|\\{z_i^t \neq y^t\\}| \geq \frac{|C_t|}{2}$. This would mean that the algorithm would drop at least $\frac{|C_t|}{2}$ experts: $|C_{t + 1}| \leq |C_{t}| - \frac{|C_{t}|}{2} = \frac{|C_{t}|}{2}$.
+Thus, every time the algorithm mispredicts the number of experts reduces by half. But from (1), the number of experts can't go below 1. Thus, the algorithm would mispredict at most $\log_2{n}$ times.
+
 
 ## Game Theory
 
 ### Von Neumann's Minimax Theorem
 **Zero-sum game**
 
+A two-player zero-sum game is specified by a matrix $M \in \mathbb{R}^{n \times m}$. Here, we have two players competing in a game by taking actions. The first player can select from a set of $n$ actions and the second player can select from a set of $m$ actions.
+
+For $i \in [n]$ and $j \in [m]$, $M_{ij} \leftarrow$ the loss to player 1 and reward to player 2, if player 1 plays $i$ and player 2 plays $j$.
+
+
 **Example: Rock-paper-scissors**
+
+Consider the example of the classic "Rock-Paper-Scissors" game. Here both players can select from a set of 3 actions {*rock* ($R$), *paper* ($P$), *scissors* ($S$)} in each round. This game would be specified using the following matrix:
+
+$$\begin{bmatrix}0 & 1 & -1\\
+-1 & 0 & 1\\
+1 & -1 & 0
+\end{bmatrix}$$
+
+Here, the rows and columns are ordered using the following order of actions: $P \rightarrow S \rightarrow R$.
+
+
+**Mixed strategy profile**
+
+A mixed strategy profile is a pair of distributions $\textbf{p}\in\Delta_n$ and $\textbf{q}\in \Delta_m$.
+
+The expected loss to player 1 given $\textbf{p}$, $\textbf{q}$ is $\textbf{p}^T M \textbf{q}$ (or $\sum_{i, j} p_i q_j M_{ij}$).
 
 **Minimax Theorem**
 
