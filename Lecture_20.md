@@ -14,6 +14,13 @@
 
 # Lecture
 ## Original Experts Problem
+Assume you have $n$ friends (***experts***) making predictions on each day $t \in \\{1, 2, \dots\\}$. On the $t^{th}$, let the $i^{th}$ make a prediction ${z_i}^t \in \\{0, 1\\}$.
+
+Suppose that the correct prediction for each day is denoted by $y^t$. The performance here is measured by the number of errors you make over time: $|\\{t: \hat{y^t} \neq y^t\\}|$
+
+Additionally, assume that one of the experts is always correct (referred to as the "perfect expert assumption"). Without prior knowledge of who the perfect expert is, what approach would you adopt to minimize the number of errors in your predictions?
+
+Next, we discuss the "Halving algorithm" that guarantees that the number of errors made in the predictions is at most $\log_2{n}$ errors.
 
 ### Halving algorithm
 
