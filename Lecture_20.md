@@ -42,7 +42,7 @@ The above algorithm results in at most $\log_2{n}$ errors in predictions.
 *Proof*:
 1. This follows from the *perfect expert assumption*: there is at least one expert that makes the correct predictions on all days.
 2. Consider a day $t$ where the algorithm mispredicts: $\hat{y^t} \neq y^t$. This implies that on the day $t$, the majority of the experts in $C_t$ mispredict, *i.e.* $|\\{z_i^t \neq y^t\\}| \geq \frac{|C_t|}{2}$. This would mean that the algorithm would drop at least $\frac{|C_t|}{2}$ experts: $|C_{t + 1}| \leq |C_{t}| - \frac{|C_{t}|}{2} = \frac{|C_{t}|}{2}$.
-Thus, every time the algorithm mispredicts the number of experts reduces by half. But from (1), the number of experts can't go below 1. Thus, the algorithm would mispredict at most $\log_2{n}$ times.
+Thus, every day the algorithm makes an error the number of experts reduces by half. But from (1), the number of experts can't go below 1. Thus, the algorithm would make an error at most $\log_2{n}$ times.
 
 
 ## Game Theory
@@ -108,7 +108,7 @@ where $$L_{\star}^T = \min_{i \in [n]}\sum_{t=1}^T \ell^t_i.$$
 
 *Proof*:
 
-The proof is exactly the same as the proof of EMA, except for Jensen's inequality.
+The proof is exactly the same as the proof of EWA, except for Jensen's inequality.
 
 By definition, $L^T_* \leq T$. Then $\eta$ can be tuned such that $L^T_* \leq T$ results in $\frac{Regret_T}{T} \rightarrow 0$.
 
