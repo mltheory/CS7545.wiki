@@ -75,5 +75,41 @@ The expected loss to player 1 given $\textbf{p}$, $\textbf{q}$ is $\textbf{p}^T 
 
 **Minimax Theorem**
 
+For any matrix $M \in \mathbb{R}^{n \times m}$, one has $\min_{\textbf{p} \in \Delta_n}\max_{\textbf{q}  \in \Delta_m}\textbf{p}^T M \textbf{q} = \max_{\textbf{q}  \in \Delta_m}\min_{\textbf{p}  \in \Delta_n}\textbf{p}^T M \textbf{q}$.
+
+*Proof*:
+1. It is trivial to show $\min_{\textbf{p} \in \Delta_n}\max_{\textbf{q}  \in \Delta_m}\textbf{p}^T M \textbf{q} \geq \max_{\textbf{q}  \in \Delta_m}\min_{\textbf{p}  \in \Delta_n}\textbf{p}^T M \textbf{q}$. This is known as the weak duality.
+2. The opposite direction can be proved by the EWA algorithm.
+
 **Hedge Setting**
+
+There are $n$ actions.
+
+For $t = 1,\dots,T$ do
+
+1. The algorithm chooses $p^t \in \Delta_n$
+2. Nature chooses $\ell^t \in [0,1]^n$, where $\ell^t_i$ is the loss of action $i$ at $t$
+3. The algorithm suffers $\langle p^t,\ell^t \rangle $
+
+End for
+
+The regret is $$Regret_T = \sum_{t=1}^T \langle p^t,\ell^t \rangle -\min_{i \in [n]}\sum_{t=1}^T \ell^t_i.$$
+
+**Hedge Algorithm**
+
+At $t$, $$w_i^t = \exp(-\eta \sum_{s=1}^{t-1} \ell_i^s)$$ and $$p^t = \frac{w^t}{\sum_i w^t_i}.$$
+Note that equivalently, $w_i^t = w_i^{t-1}\exp(-\eta \ell_i^{t-1})$.
+
+**Theorem**
+
+The Hedge algorithm guarantees that 
+$$Regret_T \leq \frac{\eta L_{\star}^T + \log N}{1-e^{-\eta}}$$
+where $$L_{\star}^T = \min_{i \in [n]}\sum_{t=1}^T \ell^t_i.$$
+
+*Proof*:
+
+The proof is exactly the same as the proof of EMA, except for Jensen's inequality.
+
+
+
 
