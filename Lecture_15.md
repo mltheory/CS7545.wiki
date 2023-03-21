@@ -116,7 +116,7 @@ $\quad$ For differentiable function $f: \mathcal{W} \rightarrow \mathbb{R}$, $f$
 
 $$\forall x, y \in \mathcal{W}, ~ f(y) \geq f(x) + \nabla f(x)^\top (y-x).$$ 
 
-The important takeaway from this theorem is there is linear bound for a convex function at every point.
+The important takeaway from this theorem is that there is a linear lower bound for a convex function at every point in the domain.
 
 * Why convexity?
     1. Many real-world problems are convex.
