@@ -181,7 +181,7 @@ $$
 \begin{aligned}
 \Phi(t+1) - \Phi(t) &= -\log \left(\sum_{i = 1}^N \frac{w_{t}^i}{W_t} \cdot \exp(-\eta \cdot l(z_t^i, y_t))\right) \\
 \\
-& \geq  -\log \left(\sum_{i = 1}^N \frac{w_{t}^i}{\sum_{j = 1}^N w_{t}^j} \cdot \left(1 + (e^{-\eta} - 1) l(z_t^i, y_t)\right)\right) \\
+& \geq  -\log \left(\sum_{i = 1}^N \frac{w_{t}^i}{W_t} \cdot \left(1 + (e^{-\eta} - 1) l(z_t^i, y_t)\right)\right) \\
 \\
 & = -\log \left(1 + (e^{-\eta} - 1) \cdot \sum_{i = 1}^N \frac{w_{t}^i}{W_t} \cdot  l(z_t^i, y_t)\right) \\
 & \geq (1 - e^{-\eta}) \cdot \sum_{i = 1}^N \frac{w_{t}^i}{W_t} \cdot  l(z_t^i, y_t) && (\log(1+x) \leq x) \\
