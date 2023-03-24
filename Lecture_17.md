@@ -132,11 +132,15 @@ $$
 \text{Reg}_T^{\text{OGD}} & = \sum_{t=1}^T (f_t(w_t) - f_t(w^*)) \\
 & = \sum_{t=1}^T ( \frac{\Vert w_t - w^\ast \Vert^2_2 - \Vert w_{t+1} - w^\ast \Vert^2_2}{2 \eta_t} + \frac{\eta_t}{2}G^2 - \frac{\lambda}{2} \Vert w_t - w^\ast \Vert^2_2 ) \\
 & = \sum_{t=2} \Vert w_t - w^\ast \Vert_2^2 (\frac{1}{2\eta_t} - \frac{1}{2\eta_{t-1}}) + \Vert w_1 - w^\ast \Vert_2^2 \frac{1}{2\eta_1} - \Vert w_{T+1} - w^\ast \Vert_2^2 \frac{1}{2\eta_T} + G^2\sum_{t=1}^T \frac{\eta_t}{2} - \sum_{t=1}^T \frac{\lambda}{2} \Vert w_t - w^\ast \Vert^2_2  \\
-& = \sum_{t=2} \Vert w_t - w^\ast \Vert_2^2 (\frac{1}{2\eta_t} - \frac{1}{2\eta_{t-1}}-\frac{\lambda}{2}) + \Vert w_1 - w^\ast \Vert_2^2 \frac{1}{2\eta_1} - \Vert w_{T+1} - w^\ast \Vert_2^2 \frac{1}{2\eta_T} + G^2\sum_{t=1}^T \frac{\eta_t}{2} -\frac{\lambda}{2}\Vert w_1 - w^\ast \Vert^2_2\\
-& = G^2\sum_{t=1}^T \frac{\eta_t}{2} \\
-& \leq \frac{G^2}{\lambda} (1+\log T) \\
+& = \sum_{t=2} \Vert w_t - w^\ast \Vert_2^2 (\frac{1}{2\eta_t} - \frac{1}{2\eta_{t-1}}-\frac{\lambda}{2}) + \Vert w_1 - w^\ast \Vert_2^2 \frac{1}{2\eta_1} - \Vert w_{T+1} - w^\ast \Vert_2^2 \frac{1}{2\eta_T} + G^2\sum_{t=1}^T \frac{\eta_t}{2} -\frac{\lambda}{2}\Vert w_1 - w^\ast \Vert^2_2
 \end{align}
 $$
-
+Note that $\eta_t = 1/(\lambda t)$. Thus, $\frac{1}{2\eta_t}-\frac{1}{2\eta_{t-1}}-\frac{\lambda}{2}=(\lambda t - \lambda (t-1) -\lambda)/2=0.$ Moreover, $\frac{1}{2\eta_1}-\frac{\lambda}{2}=0.$ Thus, we get 
+$$
+\begin{align}
+\text{Reg}_T^{\text{OGD}} & = \sum_{t=1}^T (f_t(w_t) - f_t(w^*)) \\
+& \leq G^2\sum_{t=1}^T\frac{\eta_t}{2}=\frac{G^2\lambda}{2}\sum_{t=1}^T\leq \frac{G^2}{\lambda}(\log T+1). 
+\end{align}
+$$
 Read section 3.3 of [this book](https://arxiv.org/abs/1909.05207) for more.
 
