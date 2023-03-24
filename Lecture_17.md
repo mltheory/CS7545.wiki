@@ -112,7 +112,7 @@ Recall that if $f: K \mapsto \mathbb{R}$ is $\lambda-SC$, then $\forall x,y \in 
 $$f(y) \geq f(x) + \nabla f(x)^T (y-x) + \frac{\lambda}{2} \Vert y-x\Vert_2^2$$
 
 **Theorem**:
-Suppose Assumption 2 holds and all loss functions is $\lambda-SC$, then OGD with $\eta_t = \frac{1}{x_t}$ achieves $Reg_T^A \leq \frac{G^2}{\lambda}(1+ \log T)$
+Suppose Assumption 2 holds and all loss functions is $\lambda-SC$, then OGD with $\eta_t = \frac{1}{\lambda t}$ achieves $Reg_T^A \leq \frac{G^2}{\lambda}(1+ \log T)$
 
 *Proof*:
 
