@@ -134,7 +134,7 @@ $L(h) - \min_{h^* \in \mathcal{H}} L(h^*)$
 $\operatorname{Reg}_T^{\mathcal{A}} = o(T)$
         * e.g. $O(\sqrt{T})$, $O(\log T)$, etc.
     - With sub-linear regret we have:
-$$\textbf{Hannon Consistency:} \lim_{T \rightarrow \infty} \frac{1}{T} \operatorname{Reg}_{T}^{\mathcal{A}} \rightarrow 0$$
+$$\textbf{Hannan Consistency:} \lim_{T \rightarrow \infty} \frac{1}{T} \operatorname{Reg}_{T}^{\mathcal{A}} \rightarrow 0$$
 
 
  
