@@ -141,7 +141,7 @@ Note that $\eta_t = 1/(\lambda t)$. Thus, $\frac{1}{2\eta_t}-\frac{1}{2\eta_{t-1
 $$
 \begin{align}
 \text{Reg}_T^{\text{OGD}} & = \sum_{t=1}^T (f_t(w_t) - f_t(w^*)) \\
-& \leq G^2\sum_{t=1}^T\frac{\eta_t}{2}=\frac{G^2\lambda}{2}\sum_{t=1}^T\leq \frac{G^2}{\lambda}(\log T+1). 
+& \leq G^2\sum_{t=1}^T\frac{\eta_t}{2}=\frac{G^2\lambda}{2}\sum_{t=1}^T\frac{1}{t}\leq \frac{G^2}{\lambda}(\log T+1). 
 \end{align}
 $$
 
