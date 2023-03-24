@@ -145,8 +145,4 @@ Then substitute $\eta = \frac{D}{G\sqrt{T}}$.
 
 **Note:**
 
-OGD with $\eta_t = \frac{D}{G \sqrt{t}}$ also leads to a bound:
-
-$$
-DG\sqrt{T} \leq DG\sqrt{T} \qquad \text{"timeless algo"}
-$$
+OGD with $\eta_t = \frac{D}{G \sqrt{t}}$ also leads to an O(DG\sqrt{T}) regret bound.
