@@ -38,9 +38,9 @@ For t = 1, 2, ..., T do:
 End For
 
 
-**Theorem**: OGD with $\eta_t = \frac{D}{G \sqrt{t}}$ also leads to a bound $\frac{3}{2}DG\sqrt{T}$.
+**Theorem**: OGD with $\eta_t = \frac{D}{G \sqrt{t}}$ also leads to a bound $DG\sqrt{T}$.
 
-# Lower bound of OGD for convex functions
+# Lower bound of OCO
 
 **Theorem**: For any algorithm $A$, there exists an OCO problem which satisfies Assumption 1 and 2, such that the regret of $A$ on this problem is $Reg_T^A = \frac{1}{2} D G \sqrt{T}$
 
