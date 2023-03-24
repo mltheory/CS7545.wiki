@@ -96,20 +96,20 @@ End For
 Suppose assumption 1 and 2 hold, then OGD with $\eta_t = \frac{D}{G\sqrt{T}}$ achieves the following regret bound:
 
 $$
-Reg_T^{OGD} \le \frac{3}{2}GD\sqrt{T}
+Reg_T^{OGD} \le GD\sqrt{T}
 $$
 
 ### Proof
 
 **Goal:** 
 
-$$Reg_T^{OGD} = \sum_{t=1}^T \left( f_t(w_t) - f_t( w^* ) \right) \leq \frac{3}{2}GD\sqrt{T}$$
+$$Reg_T^{OGD} = \sum_{t=1}^T \left( f_t(w_t) - f_t( w^* ) \right) \leq GD\sqrt{T}$$
 
 **Proof idea:** Split this into two steps as follows:
 
 * Step 1: $\forall t \in [|1, T|], f_t(w_t) - f_t(w^*) \leq g(t)$
 
-* Step 2: $Reg_T^{OGD} \leq \sum_{t=1}^T g(t) \leq \frac{3}{2}GD\sqrt{T}$
+* Step 2: $Reg_T^{OGD} \leq \sum_{t=1}^T g(t) \leq GD\sqrt{T}$
 
 with $g$ a function of $t$.
 
@@ -148,5 +148,5 @@ Then substitute $\eta = \frac{D}{G\sqrt{T}}$.
 OGD with $\eta_t = \frac{D}{G \sqrt{t}}$ also leads to a bound:
 
 $$
-DG\sqrt{T} \leq \frac{3}{2}DG\sqrt{T} \qquad \text{"timeless algo"}
+DG\sqrt{T} \leq DG\sqrt{T} \qquad \text{"timeless algo"}
 $$
