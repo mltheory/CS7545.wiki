@@ -133,6 +133,7 @@ $$
 
 **Step 2:**
 Note the we set $\eta_t$ as time-invariant. Let $\eta_t=\eta$ for all $t\in[T]$. We have 
+
 $$
 \begin{align*}
 Reg_T^{OGD} &\leq \sum_{t=1}^T \frac{\eta}{2}G^2 + \sum_{t=1}^T \frac{(\Vert w_t - w^* \Vert_2)^2 - (\Vert w_{t+1} - w^* \Vert_2)^2}{2\eta} \\
