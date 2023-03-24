@@ -132,10 +132,10 @@ $$
 
 
 **Step 2:**
-
+Note the we set $\eta_t$ as time-invariant. Let $\eta_t=\eta$ for all $t\in[T]$. We have 
 $$
 \begin{align*}
-Reg_T^{OGD} &\leq \sum_{t=1}^T \frac{\eta_t}{2}G^2 + \sum_{t=1}^T \frac{(\Vert w_t - w^* \Vert_2)^2 - (\Vert w_{t+1} - w^* \Vert_2)^2}{2\eta_t} \\
+Reg_T^{OGD} &\leq \sum_{t=1}^T \frac{\eta}{2}G^2 + \sum_{t=1}^T \frac{(\Vert w_t - w^* \Vert_2)^2 - (\Vert w_{t+1} - w^* \Vert_2)^2}{2\eta} \\
 &\leq \frac{T G^2 \eta}{2} + \frac{(\Vert w_1 - w^* \Vert_2)^2 - (\Vert w_{T+1} - w^* \Vert_2)^2}{2\eta_t} && \text{(Telescoping sum)} \\
 &\leq \frac{T G^2 \eta}{2} + \frac{D^2}{2\eta} && \text{(Assumption 1)}
 \end{align*}
