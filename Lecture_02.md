@@ -21,7 +21,7 @@ A symmetric matrix has the following equivalent properties
 ### Definition 2.2 (Positive Semi-Definite)
 A symmetric matrix $M \in \mathbb{R}^{n\times n}$ is described as positive semi-definite (or PSD) iff $\forall x \in \mathbb{R}^{n}$, $x^{\top}Mx \geq 0$. Sometimes, this is also denoted $M \succeq 0$
 
-**Note:** $\vec{x}^{\top}M\vec{x}$ can also be computed as $\sum\limits_{i=0}^{n}\sum\limits_{i=0}^{n}x_{i}x_{j}M_{ij}$
+**Note:** $\vec{x}^{\top}M\vec{x}$ can also be computed as $\sum\limits_{i=0}^{n}\sum\limits_{j=0}^{n}x_{i}x_{j}M_{ij}$
 
 ### Definition 2.3 (Positive Definite)
 A symmetric matrix $M \in \mathbb{R}^{n\times n}$ is further described as positive definite (or PD) if it is positive semi-definite and $\vec{x}^{\top}M\vec{x} = 0$ implies $\vec{x} = \vec{0}$.
