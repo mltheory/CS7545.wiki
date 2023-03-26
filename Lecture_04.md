@@ -83,7 +83,7 @@ D_f(x,y) &= f(x)-f(y)-\langle\nabla f(y),x-y \rangle \\
 
 **Examples:**
 - If $f(x) = \frac{1}{2}(||x||_2)^2$, $D_f(x,y) = \frac{1}{2}(\lVert x - y\rVert_2)^2$.
-- If $f(p) = \sum p_i\log p_i$ (the negative [entropy function](https://en.wikipedia.org/wiki/Entropy_(information_theory))), $D_f(q,p) = \sum p_i\log\frac{p_i}{q_i}$ ([KL-Divergence](https://en.wikipedia.org/wiki/Kullback%E2%80%93Leibler_divergence))
+- If $f(p) = \sum p_i\log p_i$ (the negative [entropy function](https://en.wikipedia.org/wiki/Entropy_(information_theory))), $D_f(p,q) = \sum p_i\log\frac{p_i}{q_i}$ ([KL-Divergence](https://en.wikipedia.org/wiki/Kullback%E2%80%93Leibler_divergence))
 
 # Prob/Stats Review
 
