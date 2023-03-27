@@ -38,7 +38,7 @@ For t = 1, 2, ..., T do:
 End For
 
 
-**Theorem**: OGD with $\eta_t = \frac{D}{G \sqrt{t}}$ also leads to a bound $DG\sqrt{T}$.
+**Theorem**: OGD with $\eta_t = \frac{D}{G \sqrt{T}}$ also leads to a bound $DG\sqrt{T}$.
 
 # Lower bound of OCO
 
