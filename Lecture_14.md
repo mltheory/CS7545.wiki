@@ -20,7 +20,7 @@ However, we still haven't analyzed the behavior of our growth function: how fast
 
 Special case: $(1+x)^m = \Sigma_{i=0}^{m}\binom{m}{i}x^i$.
 
-**Massart's Lemma:** If $|A|<\infty$, $R(A)\leq\max _{a \in A}\|a\|_2\frac{\sqrt{2 \log |A|}}{m .}$
+**Massart's Lemma:** If $|A|<\infty$, $R(A)\leq\max _{a \in A}\|\|a\|\|_2\frac{\sqrt{2 \log |A|}}{m}$.
 
 # Sauer-Shelah Lemma
 
