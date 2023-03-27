@@ -146,4 +146,4 @@ Then substitute $\eta = \frac{D}{G\sqrt{T}}$.
 
 **Note:**
 
-OGD with $\eta_t = \frac{D}{G \sqrt{t}}$ also leads to an $O(DG\sqrt{T})$ regret bound. This algorithm is "timeless" as it does not need to know $T$ in advance.
+OGD with $\eta_t = \frac{D}{G \sqrt{T}}$ also leads to an $O(DG\sqrt{T})$ regret bound. This algorithm is "timeless" as it does not need to know $T$ in advance.
