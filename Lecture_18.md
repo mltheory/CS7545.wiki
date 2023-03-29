@@ -112,7 +112,7 @@ To summarize the online convex optimization so far:
 
 |   | Algorithm  | Upper Bound   | Lower Bound  |
 |---|---|---|---|
-| Convex   |  OGD with $\eta_t=\mathcal{O}\left(\frac{1}{\sqrt{t}}\right)$  | $\mathcal{O}(\sqrt{T})$  | $\Omega(\sqrt{T})$  |
+| Convex   |  OGD with $\eta_t=\mathcal{O}\left(\frac{1}{\sqrt{T}}\right)$  | $\mathcal{O}(\sqrt{T})$  | $\Omega(\sqrt{T})$  |
 |  $\alpha$-exp-concave | ONS  | $\mathcal{O}\left(\frac{d\log{T}}{\alpha}\right)$  | $\Omega\left(\frac{d\log{T}}{\alpha}\right)$  |
 | $\lambda$-SC  | OGD with $\eta_t=\mathcal{O}\left(\frac{1}{\lambda_t}\right)$  | $\mathcal{O}\left(\frac{\log T}{\lambda}\right)$  | $\Omega\left(\frac{\log T}{\lambda}\right)$  |
 
@@ -145,5 +145,5 @@ $$w_{t+1}=\underset{w\in\mathcal{K}}{\operatorname{argmin}}\sum_{i=1}^Tf_i(w)$$
 
 ** Follow the regularized leader (FTRL): At each step pick $\displaystyle\underset{w\in\mathcal{K}}{\operatorname{argmin}}\sum_{t=1}^T f_i(w)+R(w)$ with $R(w)=\lambda\Vert w\Vert_2^2$ for all previous steps. Achieves $\mathcal{O}(\sqrt{T})$ regret.
 
-** Follow the Purturbed Leader
+** Follow the Perturbed Leader
 
