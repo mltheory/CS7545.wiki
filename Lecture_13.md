@@ -71,7 +71,7 @@ In [Lecture 11](https://github.com/mltheory/CS7545/wiki/Lecture_11), we saw that
 
 3. $\mathcal H = \lbrace h : \text{Halfspace in }\mathbb R^2 \rbrace$: $VC-dim(\mathcal H) = 3$.
  
-Halfspaces in $\mathbb R^2$ are lines. The separating line should be such that points on one side of the line should be labeled $+$ while points on the other side should be labeled as $-$. For a set of three points, irrespective of the configuration of the points, this can be easily achieved by the line separating the two points with the identical label from the other point. No set of four points can be shattered by a line. If you arrange the points on a circle and label them as shown in the figure below, it can be seen that no line can separate them.
+Halfspaces in $\mathbb R^2$ are lines. The separating line should be such that points on one side of the line should be labeled $+$ while points on the other side should be labeled as $-$. For a set of three points which are not collinear, irrespective of the labeling of the points, this can be easily achieved by the line separating the two points with the identical label from the other point. No set of four points can be shattered by a line. If you arrange the points on a circle and label them as shown in the figure below, it can be seen that no line can separate them.
 
 ![image](https://user-images.githubusercontent.com/71134634/220652886-f05d51f1-30f3-43d7-be06-d0dd80e43bc8.png)
 
