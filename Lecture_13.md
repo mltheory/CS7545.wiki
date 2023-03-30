@@ -79,7 +79,7 @@ Halfspaces in $\mathbb R^2$ are lines. The separating line should be such that p
 
 We can find a set of $n+1$ points in $\mathbb R^n$ and construct a hyperplane that separates them irrespective of their label. Let $x_0, x_1, \ldots, x_{n}$ be a set of points in $\mathbb R^n$ such that $x_0$ is the origin and $x_i$ has 1 in the $i^{th}$ coordinate. Let $y_0, \cdots, y_{n}$ be an arbitrary set of labels for these points (i.e, $y_i \in \lbrace -1,1 \rbrace$). Let $a^Tx + b$ be the hyperplane that separates these points with $a^Tx_i + b \ge 0$ if $y_i = 1$ and $a^Tx_i + b < 0$ if $y_i = -1$. Plugging in the chosen coordinates $x_1, \cdots, x_{n+1}$, we get that $a_i + b \ge 0$ if $y_i = 1$ and $a_i + b < 0$ if $y_i = -1$. In the case of $x_0$, $b \ge 0$ if $y_0 = 1$ and $b < 0$ if $y_0 = -1$. The most obvious choice of such $a$ and $b$ are $a = (y_0, y_1, \cdots, y_n)^T$ and $b = \frac{y_0}{2}$ satisfies these requirements. Thus, we got a hyperplane that separates the chosen $n+1$ points irrespective of their labels in $\mathbb R^n$. 
 
-In the next step, we use _Radon's theorem_ to show that a no set of $n+2$ points can be shattered in $\mathbb R^n$. 
+In the next step, we use _Radon's theorem_ to show that no set of $n+2$ points can be shattered in $\mathbb R^n$. 
 
 **Theorem** (_Radon's_): Any set $X$ of $n+2$ points in $R^n$ can be partitioned into two subsets $X_1$ and $X_2$ such that $Conv(X_1) \cap Conv(X_2) \neq \emptyset$.
 
