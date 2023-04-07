@@ -2,7 +2,7 @@
 <h4 align=center> Instructor: Jacob Abernethy </h4>
 <h2 align=center> Notes for Lecture 22</h2>
 <h3 align=center> April 6, 2023 </h3>
-<h4 align=center> Scribes: Akash Harapanahalli, NAME2 </h4>
+<h4 align=center> Scribes: Akash Harapanahalli, Hongjian Lan </h4>
 
 
 # Start of Lecture
