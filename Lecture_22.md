@@ -26,3 +26,61 @@ For a particular player, the Nash equilibrium is not always optimal when the oth
 
 Another thing to note is that the Nash equilibrium may not be unique.
 
+# Online Learning to Compute $\epsilon$-equilibrium
+
+For $t=1,\dots,T$:
+  1. Row player chooses $p_t\in \Delta_n$
+  2. Column player chooses $q_t\in \Delta_m$
+  3. Row player observes $l_t= Mq_t$
+  4. Column player observes $h_t= -M^Tp_t$
+  5. Two players update their information
+End For
+
+Note in this scheme, step 1 and 2 can happen simultaneously, and step 3 and 4 can happen simultaneously.
+
+An alternative scheme:
+
+For $t=1,\dots,T$:
+  1. Row player chooses $p_t\in \Delta_n$
+  2. Column player observes $h_t= -M^Tp_t$
+  3. Column player sets $q_t=argmin_{q\in \Delta_m}h_t^Tq=argmax_{q\in \Delta_m}p_t^TMq$
+  4. Row player receives $l_t= Mq_t$
+  5. Row player updates its information
+End For
+
+The $q_t$ in this scheme is called the best response. The best response can always be a deterministic action.
+
+Proof of convergence:
+
+  $$
+  \begin{align*}
+  \frac{1}{T}\sum_{t=1}^T p_t^TMq_t &\leq \dots \leq min_{p\in \Delta_n} p^TM(\frac{1}{T}\sum_{t=1}^Tq_t)+\epsilon_T^p \leq max_qmin_pp^TMq+\epsilon_T^p\\
+  \text{Also}\\
+  \frac{1}{T}\sum_{t=1}^T p_t^TMq_t&=\frac{1}{T}\sum_{t=1}^T(max_qp_t^TMq)\\
+  & \geq max_q(\frac{1}{T}\sum_{t=1}^Tp_t)^TMq &&\text{by Jensen's inequality} \\
+  & \geq min_pmax_qp^TMq \\
+  \end{align*}
+  $$ 
+
+Remember we have shown in the last lecture that 
+$$min_pmax_qp^TMq=max_qmin_pp^TMq$$
+Thus the convergence is proved.
+
+Claim: $\bar{p}_T= \frac{1}{T} \sum p_t$ and $\bar{q}_T=\frac{1}{T}\sum q_t$ are the $\epsilon_T^p$-equilibria for M.
+
+# Boosting
+
+Assume you have a "bad" hypothesis class $\mathcal{H}$. Maybe I can combine multiple h's in $\mathcal{H}$ to get a good hypothesis.
+
+Let $(x_1,y_1),\dots,(x_n,y_n)$ be a sample, $y_i\in \\{-1,1\\}$.
+
+Assume $\forall h\in \mathcal{H}$, $Pr_{i\in [n]}(h(x_i)=y_i)\leq 0.55$.
+
+Maybe $\exists h_1,\alpha_1,h_2,\alpha_2,\dots,h_k,\alpha_k$, $\alpha_i\in R_+$, such that
+$$Pr(h_{\bar{\alpha}}(x_i))\approx0.99 \,\text{or} =1 \ \text{for the training sample}$$
+$$h_{\bar{\alpha}}(x)=sign(\sum_j \alpha_jh_j(x))$$
+
+## Weak Learning Assumption
+
+For $\gamma >0$, $\forall p\in \Delta_n,\ \exists h\in \mathcal{H}$, such that
+$$Pr_{i\sim p}(h(x_i)=y_i)\geq\frac{1}{2}+\gamma$$
