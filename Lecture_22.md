@@ -26,6 +26,13 @@ For a particular player, the Nash equilibrium is not always optimal when the oth
 
 Another thing to note is that the Nash equilibrium may not be unique.
 
+## $\epsilon$-equilibrium
+
+$\hat{p},\hat{q}$ are an $\epsilon$-equilibrium of M if
+$$\hat{p}^TM\hat{q}\leq min_{p\in \Delta_n}p^TM\hat{q}+\epsilon$$
+$$\hat{p}^TM\hat{q}\geq max_{q\in \Delta_m}\hat{p}^TMq-\epsilon$$
+
+In the last lecture, we have shown that using online learning techniques can find $\epsilon$-equilibrium with $\epsilon=O(\sqrt{\frac{logmn}{T}})$ (from EWA bound) or $T=O(\frac{logn}{\epsilon^2})$.
 # Online Learning to Compute $\epsilon$-equilibrium
 
 For $t=1,\dots,T$:
