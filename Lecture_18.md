@@ -36,7 +36,7 @@ $$
 
 $$\text{Reg}_T^{\text{OGD}}
 \begin{cases}
-\mathcal{O}\left(\sqrt{T}\right),&\eta_t=\frac{D}{G\sqrt{t}},\quad\text{Convex}\\
+\mathcal{O}\left(\sqrt{T}\right),&\eta_t=\frac{D}{G\sqrt{T}},\quad\text{Convex}\\
 \mathcal{O}\left(\frac{\log T}{\lambda}\right),&\eta_t=\frac{1}{\lambda t},\quad\lambda\text{-SC}
 \end{cases}
 $$
