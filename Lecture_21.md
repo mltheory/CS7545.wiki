@@ -80,7 +80,7 @@ because
 
 $$\overline{q}_T = \frac{1}{T} \sum_{t=1}^T q_t \in \Delta_m$$
 
-,so the max over all $q\in \Delta_m$ can only be larger. Similarly, we can write the inequalities corresponding to $P_2$, and because $P_2$'s loss has a negative sign, all the inequalities would be reversed. We would get
+, so the max over all $q\in \Delta_m$ can only be larger. Similarly, we can write the inequalities corresponding to $P_2$, and because $P_2$'s loss has a negative sign, all the inequalities would be reversed. We would get
 
 $$V_T = \frac{1}{T} \sum_{t=1}^T p_t^\top M q_t \geq \cdots \geq \max_{q \in \Delta_m} \left(\frac{1}{T} \sum_{t=1}^T p_t\right)^\top M q - \epsilon_T^q \geq \min_{p \in \Delta_n} \max_{q \in \Delta_m} p^\top M q - \epsilon_T^q$$
 
