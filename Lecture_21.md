@@ -64,7 +64,7 @@ Both players update their probability distributions using a sublinear regret bou
 
 $$V_T = \frac{1}{T} \sum_{t=1}^T p_t^\top M q_t = \frac{1}{T} \sum_{t=1}^T p_t^\top l_t = \frac{1}{T} \min_{p \in \Delta_n} \sum_{t=1}^T p^\top l_t + \frac{1}{T}\text{Regret}_T^\mathcal{A}$$
 
-where the last equality comes from the definition of regret: $$\text{Regret}_T^\mathcal{A} = \sum_{t=1}^T p_t^\top l_t - \min_{p \in \Delta_n} \sum_{t=1}^T p^\top l_t$. Define $\epsilon_T^p := \frac{1}{T}\text{Regret}_T^\mathcal{A}$$. Under our assumption of a sublinear regret algorithm, $\epsilon_T^p \rightarrow 0$ as $T \rightarrow \infty$. Using this definition, the above equation becomes
+where the last equality comes from the definition of regret: $$\text{Regret}_T^\mathcal{A} = \sum_{t=1}^T p_t^\top l_t - \min_{p \in \Delta_n} \sum_{t=1}^T p^\top l_t$$. Define $\epsilon_T^p := \frac{1}{T}\text{Regret}_T^\mathcal{A}$. Under our assumption of a sublinear regret algorithm, $\epsilon_T^p \rightarrow 0$ as $T \rightarrow \infty$. Using this definition, the above equation becomes
 
 $$V_T = \frac{1}{T} \min_{p \in \Delta_n} \sum_{t=1}^T p^\top M q_t + \epsilon_T^p\quad(\text{Substituting }l_t = Mq_t)$$
 
