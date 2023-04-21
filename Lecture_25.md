@@ -12,7 +12,7 @@ $$ H |_S = \{ (h(x_1), \dots, h(x_m)) : h \in H \} $$
 
 ** Definition (Growth Function) ** We can define the growth function as : 
 
-$$ \Pi_H(m) = \max\limits_{\stack{|S| = m \\ S \subset X} | H|_S | $$
+$$ \Pi_H(m) = \max\limits_{\substack{|S| = m \\ S \subset X} | H|_S | $$
 
 ** Definition (Shattering) ** We say that a set $S \subset X$ is shattered if and only if: 
 
