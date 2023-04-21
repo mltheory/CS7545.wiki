@@ -60,7 +60,7 @@ We can set $H$ as the set of functions that can be computed by this model. It tu
 
 |$\phi$ | $\mathcal{O}(\mathop{VC-dim}(H))$ |
 |---|---|
-|Piecewise functions (ex. $sgn(x)$) | $W \log U$ | 
+|Piecewise functions (ex. sign of x) | $W \log U$ | 
 |Piecewise Linear (ex. Relu) | $WU, WD\log U$ |
 |Sigmoid | (WU)^2|
 |General | $\infty$ |
