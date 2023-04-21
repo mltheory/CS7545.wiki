@@ -62,7 +62,7 @@ We can set $H$ as the set of functions that can be computed by this model. It tu
 |---|---|
 |Piecewise functions (ex. sign of x) | $W \log U$ | 
 |Piecewise Linear (ex. Relu) | $WU, WD\log U$ |
-|Sigmoid | (WU)^2|
+|Sigmoid | $(WU)^2$|
 |General | $\infty$ |
 
 Where the last one can be achieved with an activation function $\phi(x) = \mathop{sigmoid}(x) + c \sin x$. Notice that this suggests VC dimension is not very good at explaining the complexity of NNs in practice as $W$ is usually very large. One of the main drawbacks is that this is a static formulation of complexity, but when we include optimization (usually bia gradient descent or stochastic gradient descent) we restrict ourselves to a subset of possible classifiers. 
