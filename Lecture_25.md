@@ -4,7 +4,25 @@
 <h3 align=center> April 18, 2023 </h3>
 <h4 align=center> Scribes: Kevin Rojas, Xuhan Zhao </h4>
 
-# Recap
+# Generalization and Complexity in Deep Learning
+
+Recall that if we have $H \subset \{ h : X \to \{-1,1\} \}$ a set of classifier functions and $S = \{x_i\}_{i=1}^m$ a set of samples. We can define:
+
+$$ H |_S = \{ (h(x_1), \dots, h(x_m)) : h \in H \} $$
+
+**Definition (Growth Function) ** We can define the growth function as : 
+
+$$ \Pi_H(m) = \max\limits_{\stack{|S| = m \\ S \subseteq X} | H|_S | $$
+
+**Definition (Shattering) ** We say that a set $S \subseteq X$ is shattered if and only if: 
+
+$$ | H|_S | = 2^m$$ 
+
+Or the same thing if $\Pi_H(m) = 2^m$. 
+
+**Definition(VC-Dimension)** We define the VC dimension as: 
+
+$$ \mathop{VC-dim}(H) = \max{m : \Pi_H(m) = 2^m} $$ 
 
 # Bounds for binary-valued activation networks
 
