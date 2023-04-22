@@ -64,8 +64,8 @@ The next theorem basically claims that if number of parameters is finite then th
 
 Let $h: \mathbb{R^{w}} \times \mathbb{R}^{n} \to \{-1,1\}$, which represents a parametrized neural network architecture with $w$ weights and $n$ inputs. Let the hypothesis class $H = \{x \to h(w,x), w \in \mathbb{R}^w \}$. Let the allowable operations for the function $h$ be only 
 
-* Arithmetic: $+ - \times \div$, 
-* Comparisons $> \geq < \leq = \ineq$,
+* Arithmetic: $+, - ,\times, \div$, 
+* Comparisons $> ,\geq , < , \leq , = , \noteq$,
 * Outputting -1 or 1. 
 
 If $h$ can be computed by Algorithm $A$ in a $t$ operations, it must be true that
