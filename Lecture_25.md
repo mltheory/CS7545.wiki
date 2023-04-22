@@ -135,7 +135,7 @@ We can perform affine scaling using the fact that $$\sum_{i=1}^U \frac{d_i}{d} =
 We then notice that: 
 
 $$\begin{align*}
-\sum_{i=1}^U d_i \log \left(\frac{em}{d_i}\right) &\leq \frac{1}{d} \sum_{i=1}^U d_i \log \left(\frac{em}{d_i}\right) + \log \left(\frac{d}{em} \right) \\
+&\frac{1}{d} \sum_{i=1}^U d_i \log \left(\frac{em}{d_i}\right) + \log \left(\frac{d}{em} \right) \\
 &= \sum_{i=1}^U \frac{d_i}{d} \log \left(\frac{em}{d_i}\right) + \sum_{i=1}^U \frac{d_i}{d} \log \left(\frac{d}{em} \right) \\
 &= \sum_{i=1}^U \frac{d_i}{d} \log \left(\frac{d}{d_i}\right)
 \end{align*}$$
