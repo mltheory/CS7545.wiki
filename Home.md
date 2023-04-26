@@ -30,7 +30,7 @@ Lecture notes should be written in a combination of Markdown, for English writin
 | 3/9/2023    | [Lecture 18](Lecture_18) |
 | 3/14/2023   | [Lecture 19](Lecture_19) |
 | 3/16/2023   | [Lecture 20](Lecture_20) |
-| 4/4/2023    | [Lecture 21](Lecture_21:-Minimax-Theorem) |
+| 4/4/2023    | [Lecture 21](Lecture_21) |
 | 4/6/2023    | [Lecture 22](Lecture_22) |
 | 4/11/2023   | [Lecture 23](Lecture_23) |
 | 4/18/2023   | [Lecture 25](Lecture_25) |
