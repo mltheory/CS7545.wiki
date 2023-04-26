@@ -36,8 +36,13 @@ How this fits into Rock-Paper-Scissors (RPS) from [last lecture](https://github.
 
 There are two statments we need to prove for the equality:
 
-1. $$\min_{p \in \Delta_n} \max_{q \in \Delta_m} p^\top M q \leq \max_{q \in \Delta_m} \min_{p \in \Delta_n} p^\top M q;$$
-2. $$\min_{p \in \Delta_n} \max_{q \in \Delta_m} p^\top M q \geq \max_{q \in \Delta_m} \min_{p \in \Delta_n} p^\top M q.$$
+1. 
+
+$$\min_{p \in \Delta_n} \max_{q \in \Delta_m} p^\top M q \leq \max_{q \in \Delta_m} \min_{p \in \Delta_n} p^\top M q;$$
+
+2. 
+
+$$\min_{p \in \Delta_n} \max_{q \in \Delta_m} p^\top M q \geq \max_{q \in \Delta_m} \min_{p \in \Delta_n} p^\top M q.$$
 
 (2) is called Weak Duality and is the easier statement to show:
 
