@@ -7,13 +7,17 @@
 # Finishing Last Lecture's Proof
 The first part of this lecture was dedicated to prove the following theorem:
 
-**Theorem 2**. Suppose $\mathcal F \subseteq \{ \mathcal X \mapsto [0, 1] \}$. Then, for any $0 < \delta < 1$, with probability $\geq 1-\delta$ over sample $S\sim D^m$, then for all $f\in \mathcal F$, we have that:
+**Theorem 2: Generalization bounds based on Rademacher Complexity**
+ 
+Suppose $\mathcal F \subseteq \{ \mathcal X \mapsto [0, 1] \}$. Then, for any $0 < \delta < 1$, with probability $\geq 1-\delta$ over sample $S\sim D^m$, then for all $f\in \mathcal F$, we have that:
 1. $L(f) \leq \hat L_S(f) + 2 \mathfrak R (\mathcal F) + \sqrt{\frac{\log \frac{1}{\delta}}{2m}}$
 2. $L(f) \leq \hat L_S(f) + 2 \hat{\mathfrak R}_S (\mathcal F) + 3\sqrt{\frac{\log \frac{1}{\delta}}{2m}}$
 
-We need to utilize McDiarmid's inequality in this proof.
+We need to utilize McDiarmid's Inequality in this proof:
 
-McDiarmid's inequality (aka bounded differences). Suppose $g: X^m \rightarrow \mathbb{R}$ and $\exists C_i$, $1 \leq i \leq m$ s.t. $\forall s, s'$ differing in $i$-th component,
+**[McDiarmid's Inequality](https://en.wikipedia.org/wiki/McDiarmid%27s_inequality) (aka bounded differences)**
+
+Suppose $g: X^m \rightarrow \mathbb{R}$ and $\exists C_i$, $1 \leq i \leq m$ s.t. $\forall s, s'$ differing in $i$-th component,
 
 $$|g(s) - g(s')| \leq C_i $$
 
@@ -29,7 +33,7 @@ If I change one data dimension then there would not be a lot of change in functi
 
 Then, $\forall \epsilon \geq 0$, 
 
-$$Pr_{S \sim D^m} [|g(s) - \mathbb{E}_{S \sim D^m} g(s)| \geq \epsilon ] \leq 2 \exp{\frac{-2\epsilon^2}{\sum_{i=1}^{m}{C_i}^2}}$$
+$$Pr_{S \sim D^m} [|g(s) - \mathbb{E}_{S \sim D^m} g(s)| \geq \epsilon ] \leq 2 \exp{\frac{-2\epsilon^2}{\sum\limits_{i=1}^{m}{C_i}^2}}$$
 
 Going back to the original proof:
 
@@ -78,7 +82,7 @@ Let's consider
 ```
 Where $\star$ is just the value inside $Pr_{S \sim D^m}$ in the previous part.
 
-For the next portion of this proof, we will be utilizing symmetrization. This was covered in the last lecture, so for more details on symmetrization, please refer to Lecture 10.
+For the next portion of this proof, we will be utilizing symmetrization. This was covered in the last lecture, so for more details on symmetrization, please refer to [Lecture 10](https://github.com/mltheory/CS7545/wiki/Lecture_10).
 
 Using symmetrization, we can write:
 ```math
