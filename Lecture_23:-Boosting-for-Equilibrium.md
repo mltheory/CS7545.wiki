@@ -100,7 +100,7 @@ The idea of the Adaboost algorithm is to pick an action that is better than some
 
 The final prediction is the majority vote of the answer which is equivalent to the $\bar q_T$.
 
-$$f_{h_1, \cdots, h_T (x)} = \text{sign}(\sum_{t=1}^\top  h_t(x))$$
+$$f_{h_1, \cdots, h_T (x)} = \text{sign}(\sum_{t=1}^T  h_t(x))$$
 
 **How do we set $T$ to get a good answer to Adaboost?**
 
