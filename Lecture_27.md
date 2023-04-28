@@ -32,13 +32,44 @@ then $\prod_{i=1}\left\|w_i\right\|_f$ could be large. We could use early stoppi
 
 **Note:** These bounds are not wrong, they are just quite loose for practical models.
 
-*Example*: Support Vector Machine(SVM), which calculate 
+*Example*: Support Vector Machine(SVM), which calculate ${||w_i||_2}^2$ that fit all the data.
 
 ![image](https://www.researchgate.net/publication/304611323/figure/fig8/AS:668377215406089@1536364954428/Classification-of-data-by-support-vector-machine-SVM.png)
 
+We showed that the Rademacher Complexity for 
+```math
+\mathcal{F}= \left\{x \mapsto \omega^{\top} x:\|\omega\|_2 \leq B\right\}$
+```
+is 
 
+$$ R(\mathcal{F})=O\left( \frac{B}{\sqrt m}\right) $$
 
+However, overparameterized Neural Networks do not need regularization to perform well.
 
+*Example*: Even improved accuracy, but without regularization also gets acceptable results.
+ 
+- CIFAR 10 dataset, inception:  with L2 regularization 86.03% accuracy, without L2 regularization 55.75% accuracy 
 
+- ImageNet dataset, inception:  with L2 regularization 67.18% accuracy, without L2 regularization 59.80% accuracy        
+
+Neural Network performance is nearly dependent on Optimization.
+
+* SVM (same solution for the following method) 
+   - Solve QP exactly 
+   - GD algorithm
+   - Coordinate descent
+* NNs trained using gradient descent
+   - No unique solution
+   - Way you train actually matters
+   - GD finds a low-complexity solution all by itself.
+* implicit regularization
+
+Bias-complexity trade-off
+
+![error2](https://user-images.githubusercontent.com/29242025/215019203-45c668b6-d61a-426c-8c45-32e75175b49c.jpg)
+
+Double/Multiple Descent
+
+![error](https://www.researchgate.net/publication/346651475/figure/fig1/AS:1024052793720839@1621164620919/The-double-descent-phenomenon-for-highly-overparametrized-networks.png)
 
 
