@@ -13,7 +13,7 @@
 * Rigorous mindset in the industry
 
 ## Review of VC-dimension of Neural Networks
-let \mathcal{F} be a real-valued function class for a feedforward Neural Network with ReLU activations.
+let $\mathcal{F}$ be a real-valued function class for a feedforward Neural Network with ReLU activations.
 Let $u$ be the number of computation nodes (so not including inputs nodes), $w$ be the number of parameters (weights and biases), $d$ be the depth (number of layers excluding input) of the neural network, and m be the data. We have:
 $\mathcal{H}=sgn \cdot y \quad f(x)=w_D \cdot \phi\left(w_{D-1} \cdot \phi(\cdots w, x)\right)$
 We have the following dimensions: 
