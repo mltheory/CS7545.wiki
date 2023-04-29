@@ -61,7 +61,7 @@ Study $A^{\prime}=\\{\lambda a : a \in A\\}, \lambda \in \mathbb{R}$
 ```math
 $$\begin{aligned}
 & m R(A^{\prime})={\mathbb{E}}_\sigma\left[\max _{a^{\prime} \in A^{\prime}} \sum_{i=1}^m \sigma_i a_i^{\prime}\right] \\
-& ={\mathbb{E}}_\sigma\left[\log \max _{a^{\prime} \in A^{\prime}} \exp (\sum_{i=1}^m \sigma_i a_i^{\prime})\right] \\
+& ={\mathbb{E}}_\sigma\left[\log \left(\max _{a^{\prime} \in A^{\prime}} \exp (\sum_{i=1}^m \sigma_i a_i^{\prime})\right)\right] \\
 & \leq {\mathbb{E}}_\sigma\left[\log \sum_{a^{\prime} \in A^{\prime}} \exp (\sum_{i=1}^m \sigma_i a_i^{\prime})\right] \\
 \end{aligned}$$
 ```
