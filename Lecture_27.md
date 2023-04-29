@@ -5,7 +5,7 @@
 <h3 align=center> April 25, 2023 </h3>
 <h4 align=center> Scribes: Zhaoyu Xu, Mian Wu </h4>
 
-# Nonvacuous generalization bound for neural networks
+# Nonvacuous Generalization Bound for Neural Networks
 A few reasons why it's important for us to study generalization bounds & complexity measures - 
 * Provide insight & prediction of model behavior (explain wierd things like the phenomenon of double descent, weaker performance when using distributed training, etc.)
 * Algorithms and regularization techniques
@@ -64,6 +64,8 @@ Neural Network performance is nearly dependent on Optimization.
    - No unique solution
    - The way you train actually matters
    - GD finds a low-complexity solution all by itself (implicit regularization)
+
+## The Double Descent Phenomenon
 
 Classical Bias-Variance Tradeoff Curve<sup>[1](https://arxiv.org/pdf/1812.11118.pdf)</sup>
 
