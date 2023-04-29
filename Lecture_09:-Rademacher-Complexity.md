@@ -96,7 +96,7 @@ By property 1, we have
 $R(A) =\frac{1}{\lambda} R\left(A^{\prime}\right)$. Therefore, we have
 ```math
 \begin{align*}
-R(A) & \leq \frac{\log \left|A^{\prime}\right|+\lambda^2 \max_{a \in A} \frac{\|a\|_2^2}{2}}{\lambda m} && \text{Substitute} \lambda a \text{for} a^\prime \\
+R(A) & \leq \frac{\log \left|A^{\prime}\right|+\lambda^2 \max_{a \in A} \frac{\|a\|_2^2}{2}}{\lambda m} && \text{Substitute } \lambda a \text{ for } a^\prime \\
 \text{Pick } & \lambda=\sqrt{\frac{2 \log |A|}{\max\|a\|^2}} \\
 R(A) & \leq \max_{a \in A}\|a\|_2 \frac{\sqrt{2 \log |A|}}{m .}
 \end{align*}
