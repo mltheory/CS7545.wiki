@@ -8,7 +8,7 @@
 # Nonvacuous generalization bound for neural networks
 * Insight + prediction of model behavior 
 * Algorithms and regularization techniques
-  1. Provable guarantees (Big O for some algorithms)
+  1. Provable guarantees (Big $O$ for some algorithms)
   2. Use complexity as a regularizer
 * Rigorous mindset in the industry
 
