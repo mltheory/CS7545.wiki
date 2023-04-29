@@ -24,7 +24,7 @@ $$ VC(\mathcal{H})=O(W D \log W)$$
 
 $$ R(\mathcal{F})=O\left(\frac{1}{\sqrt{m}} 2^D \prod_{i=1}^D ||w_i||_F \right) $$
 
-However, both are insufficient for modern Neural Networks, reason as follows:
+However, both are insufficient for modern Neural Networks, reasons are as follows:
 * For overparametrized network (i.e., W>>m), the VC-dim complexity term $\sqrt \frac{VC}{m} >> 1$
 
 * Modern NNs can be very deep, and its Rademacher complexity is exponential in D (>>1)
