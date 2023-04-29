@@ -50,9 +50,9 @@ However, it seems that overparameterized Neural Networks may not need regulariza
 
 *Example*: Although adding regularization could improve performances, but without regularization, NNs also get acceptable results [(Zhang, et al., 2017)](https://openreview.net/pdf?id=Sy8gdB9xx).
  
-- CIFAR 10 dataset, inception:  with weight decay (equivalent to $\ell_2$ regularizer on the weights) 86.03% accuracy, without weight decay 85.75% accuracy 
+- CIFAR 10 dataset, Inception:  with weight decay (equivalent to $\ell_2$ regularizer on the weights) 86.03% accuracy, without weight decay 85.75% accuracy 
 
-- ImageNet dataset, inception:  with weight decay 67.18% accuracy, without weight decay 59.80% accuracy        
+- ImageNet dataset, Inception:  with weight decay 67.18% accuracy, without weight decay 59.80% accuracy        
 
 Neural Network performance is nearly dependent on Optimization.
 
