@@ -45,7 +45,7 @@ is
 
 $$ R(\mathcal{F})=O\left( \frac{B}{\sqrt m}\right) $$
 
-However, overparameterized Neural Networks do not need regularization to perform well !(Zhang, et al., 2017)[https://openreview.net/pdf?id=Sy8gdB9xx].
+However, overparameterized Neural Networks do not need regularization to perform well [(Zhang, et al., 2017)](https://openreview.net/pdf?id=Sy8gdB9xx).
 
 *Example*: Even improved accuracy, but without regularization also gets acceptable results.
  
