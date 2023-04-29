@@ -65,12 +65,12 @@ Neural Network performance is nearly dependent on Optimization.
    - GD finds a low-complexity solution all by itself.
 * implicit regularization
 
-Bias-complexity trade-off
+Classical Bias-Variance Tradeoff Curve
 
-![Classical Bias-Variance Tradeoff Cruve](https://user-images.githubusercontent.com/58100803/235279554-b440205f-6a57-4bc6-bbf4-8d9e69187d25.png)
+![Classical Bias-Variance Tradeoff Curve](https://user-images.githubusercontent.com/58100803/235279554-b440205f-6a57-4bc6-bbf4-8d9e69187d25.png)
 
 
-Double/Multiple Descent
+Double Descent Risk Curve^[1](https://arxiv.org/pdf/1812.11118.pdf)
 
 ![Double Descent Risk Curve](https://user-images.githubusercontent.com/58100803/235279472-152460af-f066-434e-921d-a5952d527b10.png)
 
