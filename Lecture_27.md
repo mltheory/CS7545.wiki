@@ -18,23 +18,22 @@ Let $\mathcal{F}$ be a real-valued function class for a feedforward Neural Netwo
 Let $u$ be the number of computation nodes (so not including inputs nodes), $w$ be the number of parameters (weights and biases), $D$ be the depth (number of layers excluding input) of the neural network, and $m$ be the number of data. We then have:
 $$\mathcal{H}=\text{sgn} \circ y$$
 $$f(x)=w_D \cdot \phi\left(w_{D-1} \cdot \phi(\cdots w, x)\right)$$
-And we have shown previously that - 
+And we have previously seen that - 
 
 $$ VC(\mathcal{H})=O(W D \log W)$$
 
 $$ R(\mathcal{F})=O\left(\frac{1}{\sqrt{m}} 2^D \prod_{i=1}^D ||w_i||_F \right) $$
 
 However, both are insufficient for modern Neural Networks, reason as follows:
-* Overparametrization W>>m which lead VC-dim complexity term $\sqrt \frac{VC}{m} >> 1$
+* For overparametrized network (i.e., W>>m), the VC-dim complexity term $\sqrt \frac{VC}{m} >> 1$
 
-*  Modern NNs can be very deep. However, Rademacher complexity is exponential in D(>>1)
+* Modern NNs can be very deep, and its Rademacher complexity is exponential in D (>>1)
 
-* Gradient descent tends to increase $\|w_i\|$,  
-then $\prod_{i=1}\left\|w_i\right\|_F$ could be large. We could use early stopping-> Terminate model training before SGD convergence.
+* Gradient descent tends to increase $\|w_i\|$, then $\prod_{i=1}\left\|w_i\right\|_F$ could be large. We could use early stopping $\rightarrow$ Terminate model training before SGD convergence.
 
-**Note:** These bounds are not wrong, they are just quite loose for practical models.
+**Emphasize:** These bounds above are not wrong, they are just loose for practical models.
 
-*Example*: Support Vector Machine(SVM), which calculate ${||w_i||_2}^2$ that fit all the data.
+*Example*: Support Vector Machine(SVM), which tries to $\min{||w_i||_2}^2 \text{s.t. you fit all the data}$
 
 ![Classification-of-data-by-support-vector-machine-SVM](https://user-images.githubusercontent.com/91010486/235270966-3a04a29e-2ec3-452b-9254-c23e8b3c2bda.png)
 
