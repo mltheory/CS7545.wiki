@@ -27,7 +27,7 @@ $$ R(\mathcal{F})=O\left(\frac{1}{\sqrt{m}} 2^D \prod_{i=1}^D ||w_i||_F \right) 
 However, both are insufficient for modern Neural Networks, reasons are as follows:
 * For overparametrized network (i.e., $W \gg m$), the VC-dim complexity term $\sqrt \frac{VC}{m} \gg 1$
 
-* Modern NNs can be very deep, and the Rademacher complexity is exponential in D (>>1)
+* Modern NNs can be very deep, the Rademacher complexity is exponential in D (>>1)
 
 * Gradient descent tends to increase $\|w_i\|$, then $\prod_{i=1}\left\|w_i\right\|_F$ could be large. We could use early stopping $\rightarrow$ Terminate model training before SGD convergence.
 
