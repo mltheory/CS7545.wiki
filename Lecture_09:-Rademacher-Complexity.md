@@ -46,13 +46,13 @@ We could set $A=\\{(f(x_1), \ldots, f(x_m)), f \in F\\}$
     $R(A)\leq\max _{a \in A}\\|a\\|_2\frac{\sqrt{2 \log |A|}}{m .}$
 
 6.  **Talagrand's contraction Lemma:** If
-    $\phi: \mathbb{R} \rightarrow \mathbb{R}$ is L-Lipschitz, then
+    $\phi: \mathbb{R} \rightarrow \mathbb{R}$ is $L$-Lipschitz, then
     $R(\phi(A)) \leq L \cdot R(A)$
     
     where $\phi(A)=\{\phi(a): a \in A\}$ and
     $\phi(a)=(\phi_1(a_1), \phi_2(a_2), \ldots, \phi_m(a_m))$
     
-    and the definition of $\phi_i$ that is $L-L_{l i p s c h i t z}$ in
+    and the definition of $\phi_i$ that is $L$-Lipschitz in
     $R$ is $|\phi_i(x)-\phi_i(y)| \leqslant L|x-y|$
 
 **Proof of Massart’s Lemma**
