@@ -8,7 +8,7 @@
 
 Let $F=\\{f: x \rightarrow \mathbb{R}\\}$ and $s=\\{(x_i, y_i)\\}_{i-1}^{m} \sim D^m$. We assume $\sigma_i$ = $\\{1,-1\\}$ with equal probability.
  
-Rademacher complexity is 
+Rademacher complexity ([Lecture 08](https://github.com/mltheory/CS7545/wiki/Lecture_08:-Introduction-to-Rademacher-Complexity#rademacher-complexity)) is 
 ```math
 \hat{\mathbb{R}}_s(F)=\underset{\sigma}{E}\left[\sup _{f \in F} \frac{1}{m} \sum_{i=1}^m \sigma_i f(x_i)\right]
 ```
