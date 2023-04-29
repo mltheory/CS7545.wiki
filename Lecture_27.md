@@ -6,10 +6,10 @@
 <h4 align=center> Scribes: Zhaoyu Xu, Mian Wu </h4>
 
 # Nonvacuous generalization bound for neural networks
-A few reasons why it's important for us to study generalization bounds & complexity measures, etc. - 
-* Insight + prediction of model behavior 
+A few reasons why it's important for us to study generalization bounds & complexity measures - 
+* Provide insight & prediction of model behavior (explain wired things like the phenomenon of double descent, weaker performance when using distributed training, etc.)
 * Algorithms and regularization techniques
-  1. Provable guarantees (Big $O$ for some algorithms)
+  1. Provable guarantees on our algorithms (even before it's actually tested on test sets, for instance, models for airplanes/nuclear reactors)
   2. Use complexity as a regularizer
 * Rigorous mindset in the industry
 
