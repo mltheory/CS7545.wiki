@@ -14,7 +14,7 @@ A few reasons why it's important for us to study generalization bounds & complex
 * Rigorous mindset in the industry
 
 ## Review of Classical Complexity Measures for Neural Networks
-Let $\mathcal{F}$ be a real-valued function class for a feedforward Neural Network with ReLU activations, $W$ be the number of parameters, $u$ be the number of computation nodes, $D$ be the depth, $m$ be the number of data. We then have:
+Let $\mathcal{F}$ be a real-valued function class for a feedforward Neural Network with ReLU activations, $W$ be the number of parameters, $U$ be the number of computation nodes, $D$ be the depth, $m$ be the number of data, then we have:
 $$\mathcal{H}=\text{sgn} \circ y$$
 $$f(x)=w_D \cdot \phi\left(w_{D-1} \cdot \phi(\cdots w, x)\right)$$
 And we have previously seen that - 
