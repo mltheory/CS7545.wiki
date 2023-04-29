@@ -17,7 +17,7 @@ Definition for a set of vectors $A \subseteq \mathbb{R}^m$, and
 $a=\left(a_1, a_2, \ldots, a_m\right)$.
 The Rademacher complexity of $A$ is:
 ```math
-R(A)=\underset{\sigma}{E}[\sup _{a \in A} \frac{1}{m} \sum_{i=1}^m \sigma_i a_i] 
+R(A)=\underset{\sigma}{E}\left[\sup _{a \in A} \frac{1}{m} \sum_{i=1}^m \sigma_i a_i\right] 
 ```
 We could set $A=\\{(f(x_1), \ldots, f(x_m)), f \in F\\}$
 
@@ -60,18 +60,18 @@ Study $A^{\prime}=\\{\lambda a : a \in A\\}, \lambda \in \mathbb{R}$
 
 ```math
 $$\begin{aligned}
-& m R(A^{\prime})={\mathbb{E}}_\sigma[\max _{a^{\prime} \in A^{\prime}} \sum_{i=1}^m \sigma_i a_i^{\prime}] \\
-& ={\mathbb{E}}_\sigma[\log \max _{a^{\prime} \in A^{\prime}} \exp (\sum_{i=1}^m \sigma_i a_i^{\prime})] \\
-& \leq {\mathbb{E}}_\sigma[\log \sum_{a^{\prime} \in A^{\prime}} \exp (\sum_{i=1}^m \sigma_i a_i^{\prime})] \\
+& m R(A^{\prime})={\mathbb{E}}_\sigma\left[\max _{a^{\prime} \in A^{\prime}} \sum_{i=1}^m \sigma_i a_i^{\prime}\right] \\
+& ={\mathbb{E}}_\sigma\left[\log \max _{a^{\prime} \in A^{\prime}} \exp (\sum_{i=1}^m \sigma_i a_i^{\prime})\right] \\
+& \leq {\mathbb{E}}_\sigma\left[\log \sum_{a^{\prime} \in A^{\prime}} \exp (\sum_{i=1}^m \sigma_i a_i^{\prime})\right] \\
 \end{aligned}$$
 ```
 
 By Jensen's inequality, we have:
 ```math
 \begin{aligned}
-& \leqslant \log \mathbb{E}_\sigma[\sum_{a^{\prime} \in A^{\prime}} \exp (\sum_{i=1}^m \sigma_i a_i^{\prime})] \\
-& =\log \mathbb{E}_\sigma[\sum_{a^{\prime} \in A^{\prime}} \prod_{i=1}^m \exp (\sigma_i a_i^{\prime})] \\
-& =\log \sum_{a^{\prime} \in A^{\prime}} \prod_{i=1}^m \mathbb{E}_{\sigma_i}[\exp (\sigma_i, a_i^{\prime})] \\
+& \leqslant \log \mathbb{E}_\sigma\left[\sum_{a^{\prime} \in A^{\prime}} \exp (\sum_{i=1}^m \sigma_i a_i^{\prime})\right] \\
+& =\log \mathbb{E}_\sigma\left[\sum_{a^{\prime} \in A^{\prime}} \prod_{i=1}^m \exp (\sigma_i a_i^{\prime})\right] \\
+& =\log \sum_{a^{\prime} \in A^{\prime}} \prod_{i=1}^m \mathbb{E}_{\sigma_i}\left[\exp (\sigma_i, a_i^{\prime})\right] \\
 \end{aligned}
 ```
 
@@ -129,10 +129,10 @@ Observe that
 
 $$
 \begin{aligned}
-mR (A_{1} )&=\mathbb{E}_{\sigma} [\sup _{a\in A_{1}}\sum_{i=1}^{m} \sigma_{i} a_{i} ] \\
-&=\mathbb{E}_{\sigma} [\sup _{a\in A}(\sigma_1\phi(a_1)+\sum_{i=2}^{m} \sigma_{i} a_{i} )] \\
-& =\frac{1}{2} \mathbb{E} _{\sigma_{2}, \dots,\sigma_{m}}[\sup _{a\in A}(\phi (a_{1} )+\sum_{i=2}^{m} \sigma_{i} a_{i} ) +\sup _{a \in A} (-\phi (a_{1} )+\sum_{i=2}^{m} \sigma_{i} a_{i} ) ]\\
-& =\frac{1}{2} \mathbb{E} _{\sigma_{2}, \dots,\sigma_{m}}[\sup _{a,a'\in A}(\phi(a_1)-\phi(a'_1)+\sum_{i=2}^{m} \sigma_{i} a_{i}+\sum_{i=2}^{m} \sigma_{i} a'_{i} ) ]
+mR (A_{1} )&=\mathbb{E}_{\sigma} \left[\sup _{a\in A_{1}}\sum_{i=1}^{m} \sigma_{i} a_{i} \right] \\
+&=\mathbb{E}_{\sigma} \left[\sup _{a\in A}(\sigma_1\phi(a_1)+\sum_{i=2}^{m} \sigma_{i} a_{i} )\right] \\
+& =\frac{1}{2} \mathbb{E} _{\sigma_{2}, \dots,\sigma_{m}}\left[\sup _{a\in A}(\phi (a_{1} )+\sum_{i=2}^{m} \sigma_{i} a_{i} ) +\sup _{a \in A} (-\phi (a_{1} )+\sum_{i=2}^{m} \sigma_{i} a_{i} ) \right]\\
+& =\frac{1}{2} \mathbb{E} _{\sigma_{2}, \dots,\sigma_{m}}\left[\sup _{a,a'\in A}(\phi(a_1)-\phi(a'_1)+\sum_{i=2}^{m} \sigma_{i} a_{i}+\sum_{i=2}^{m} \sigma_{i} a'_{i} ) \right]
 \end{aligned}
 $$
 
@@ -140,9 +140,9 @@ Since $\phi$ is 1-Lipschitz, we have $\phi (a_{1})-\phi (a_{1}^{\prime})\leqslan
 
 $$
 \begin{aligned}
-mR (A_{1} )&\leqslant \frac{1}{2} \mathbb{E}_{\sigma_{2}, \dots,\sigma_{m}} [\sup _ { a, a ^ { \prime } \in A }  (a_{1}-a_{1}^{\prime}+\sum_{i=2}^{m} \sigma_{i} a_{i}^{\prime} +\sum_{i=2}^{m} \sigma_{i} a_{i})]\\
-&=\frac{1}{2}\mathbb{E}_{\sigma_{2},\dots,\sigma_{m}} [\sup _{a \in A} (a_{1}+\sum_{i=2}^{m} \sigma_{i} a_{i})+\sup _{a \in A} (-a_{1}+\sum_{i=2}^{m} \sigma_{i} a_{i})] .\\
-&=\mathbb{E}_{\sigma} [\sup _{a \in A} (\sum_{i=1}^{m} \sigma_{i} a_{i})]\\
+mR (A_{1} )&\leqslant \frac{1}{2} \mathbb{E}_{\sigma_{2}, \dots,\sigma_{m}} \left[\sup _ { a, a ^ { \prime } \in A }  (a_{1}-a_{1}^{\prime}+\sum_{i=2}^{m} \sigma_{i} a_{i}^{\prime} +\sum_{i=2}^{m} \sigma_{i} a_{i})\right]\\
+&=\frac{1}{2}\mathbb{E}_{\sigma_{2},\dots,\sigma_{m}} \left[\sup _{a \in A} (a_{1}+\sum_{i=2}^{m} \sigma_{i} a_{i})+\sup _{a \in A} (-a_{1}+\sum_{i=2}^{m} \sigma_{i} a_{i})\right] .\\
+&=\mathbb{E}_{\sigma} \left[\sup _{a \in A} (\sum_{i=1}^{m} \sigma_{i} a_{i})\right]\\
 &=mR(A).
 \end{aligned}
 $$
