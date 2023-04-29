@@ -10,7 +10,7 @@ Let $F=\\{f: x \rightarrow \mathbb{R}\\}$ and $s=\\{(x_i, y_i)\\}_{i-1}^{m} \sim
  
 Rademacher complexity is 
 ```math
-\hat{\mathbb{R}}_s(F)=\underset{\sigma}{E}[\sup _{f \in F} \frac{1}{m} \sum_{i=1}^m \sigma_i f(x_i)]
+\hat{\mathbb{R}}_s(F)=\underset{\sigma}{E}\left[\sup _{f \in F} \frac{1}{m} \sum_{i=1}^m \sigma_i f(x_i)\right]
 ```
 
 Definition for a set of vectors $A \subseteq \mathbb{R}^m$, and
@@ -40,14 +40,14 @@ We could set $A=\\{(f(x_1), \ldots, f(x_m)), f \in F\\}$
 4.  $R(\text{Conv}(A))=R(A)$
     
     $\text {where  Conv }(.) \text { is convex hull }$ and
-    $\text{conv}(A)=\\{\sum w_i a_i, \quad \sum w_i=1 \text{ and } w_i>=0 \\}$.
+    $\text{Conv}(A)=\\{\sum w_i a_i, \quad \sum w_i=1 \text{ and } w_i>=0 \\}$.
 
-5.  Massart's Lemma: If $|A|<\infty$,
+5.  **Massart's Lemma:** If $|A|<\infty$,
     $R(A)\leq\max _{a \in A}\\|a\\|_2\frac{\sqrt{2 \log |A|}}{m .}$
 
-6.  Talagrad's contraction lemma: If
+6.  **Talagrand's contraction Lemma:** If
     $\phi: \mathbb{R} \rightarrow \mathbb{R}$ is L-Lipschitz, then
-    $R(\phi(A)) \leq \text{LR}(A)$
+    $R(\phi(A)) \leq L \cdot R(A)$
     
     where $\phi(A)=\{\phi(a): a \in A\}$ and
     $\phi(a)=(\phi_1(a_1), \phi_2(a_2), \ldots, \phi_m(a_m))$
@@ -55,7 +55,7 @@ We could set $A=\\{(f(x_1), \ldots, f(x_m)), f \in F\\}$
     and the definition of $\phi_i$ that is $L-L_{l i p s c h i t z}$ in
     $R$ is $|\phi_i(x)-\phi_i(y)| \leqslant L|x-y|$
 
-# Proof of Massart’s Lemma
+**Proof of Massart’s Lemma**
 Study $A^{\prime}=\\{\lambda a : a \in A\\}, \lambda \in \mathbb{R}$
 
 ```math
