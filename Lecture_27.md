@@ -7,7 +7,7 @@
 
 # Nonvacuous Generalization Bound for Neural Networks
 A few reasons why it's important for us to study generalization bounds & complexity measures - 
-* Provide insight & prediction of model behavior (explain wierd things like the phenomenon of double descent, weaker performance when using distributed training, etc.)
+* Provide insight & prediction of model behavior (explain weird things like the phenomenon of double descent, weaker performance when using distributed training, etc.)
 * Algorithms and regularization techniques
   1. Provable guarantees on our algorithms (even before training or testing on real-life tests, for instance, models for airplanes/nuclear reactors)
   2. Use complexity measure as a regularizer (the ideas behind some oldest ML models are directly minimizing things like the Rademacher generalization bounds, if we can find some the right complexity measure for NNs, then theoretically speaking, we should get better performance set of optimizers)
