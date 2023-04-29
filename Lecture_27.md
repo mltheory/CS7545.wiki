@@ -67,14 +67,12 @@ Neural Network performance is nearly dependent on Optimization.
 
 Bias-complexity trade-off
 
-![bias-variance-tradeoff_1_orig](https://user-images.githubusercontent.com/91010486/235271886-0c4806b5-b474-4cc6-bea1-1357d10e994c.png)
-
-
+![Classical Bias-Variance Tradeoff Cruve](https://user-images.githubusercontent.com/58100803/235279554-b440205f-6a57-4bc6-bbf4-8d9e69187d25.png)
 
 
 Double/Multiple Descent
 
-![The-double-descent-phenomenon-for-highly-overparametrized-networks](https://user-images.githubusercontent.com/91010486/235270928-db2dd93c-c7fe-49f9-892c-149aa35d0b63.png)
+![Double Descent Risk Curve](https://user-images.githubusercontent.com/58100803/235279472-152460af-f066-434e-921d-a5952d527b10.png)
 
 **Note:** There leave a major research question: "What's on the x axis"
 
