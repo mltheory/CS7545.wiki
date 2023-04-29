@@ -21,15 +21,15 @@ And we have shown previously that -
 
 $$ VC(\mathcal{H})=O(W D \log W)$$
 
-$$ R(\mathcal{F})=O\left(\frac{1}{\sqrt{m}} 2^D \prod_{i=1}^D\left\|w_i\right\|_f\right) $$
+$$ R(\mathcal{F})=O\left(\frac{1}{\sqrt{m}} 2^D \prod_{i=1}^D\left\|w_i\right\|_F\right) $$
 
 However, both are insufficient for modern Neural Networks, reason as follows:
 * Overparametrization W>>m which lead VC-dim complexity term $\sqrt \frac{VC}{m} >> 1$
 
 *  Modern NNs can be very deep. However, Rademacher complexity is exponential in D(>>1)
 
-* Gradient descent tends to increase $|w_i|$,  
-then $\prod_{i=1}\left\|w_i\right\|_f$ could be large. We could use early stopping-> Terminate model training before SGD convergence.
+* Gradient descent tends to increase $\|w_i\|$,  
+then $\prod_{i=1}\left\|w_i\right\|_F$ could be large. We could use early stopping-> Terminate model training before SGD convergence.
 
 **Note:** These bounds are not wrong, they are just quite loose for practical models.
 
