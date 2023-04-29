@@ -48,7 +48,7 @@ $$ R(\mathcal{F})=O\left( \frac{B}{\sqrt m}\right) $$
 
 However, overparameterized Neural Networks do not need regularization to perform well.
 
-*Example*: Even improved accuracy, but without regularization also gets acceptable results [(Zhang, et al., 2017)](https://openreview.net/pdf?id=Sy8gdB9xx).
+*Example*: Although adding regularization could improve performances, but without regularization, NNs also get acceptable results [(Zhang, et al., 2017)](https://openreview.net/pdf?id=Sy8gdB9xx).
  
 - CIFAR 10 dataset, inception:  with weight decay (equivalent to $\ell_2$ regularizer on the weights) 86.03% accuracy, without weight decay 85.75% accuracy 
 
