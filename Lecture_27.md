@@ -56,15 +56,14 @@ However, overparameterized Neural Networks do not need regularization to perform
 
 Neural Network performance is nearly dependent on Optimization.
 
-* SVM (same solution for the following method) 
+* SVM (will obtain the same solution with the following methods) 
    - Solve QP exactly 
    - GD algorithm
    - Coordinate descent
 * NNs trained using gradient descent
    - No unique solution
-   - Way you train actually matters
-   - GD finds a low-complexity solution all by itself.
-* implicit regularization
+   - The way you train actually matters
+   - GD finds a low-complexity solution all by itself (implicit regularization)
 
 Classical Bias-Variance Tradeoff Curve<sup>[1](https://arxiv.org/pdf/1812.11118.pdf)</sup>
 
