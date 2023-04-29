@@ -34,7 +34,8 @@ then $\prod_{i=1}\left\|w_i\right\|_f$ could be large. We could use early stoppi
 
 *Example*: Support Vector Machine(SVM), which calculate ${||w_i||_2}^2$ that fit all the data.
 
-![image](https://www.researchgate.net/publication/304611323/figure/fig8/AS:668377215406089@1536364954428/Classification-of-data-by-support-vector-machine-SVM.png)
+![Classification-of-data-by-support-vector-machine-SVM](https://user-images.githubusercontent.com/91010486/235270966-3a04a29e-2ec3-452b-9254-c23e8b3c2bda.png)
+
 
 We showed that the Rademacher Complexity for 
 ```math
@@ -66,10 +67,14 @@ Neural Network performance is nearly dependent on Optimization.
 
 Bias-complexity trade-off
 
-![error2](https://user-images.githubusercontent.com/29242025/215019203-45c668b6-d61a-426c-8c45-32e75175b49c.jpg)
+![bias-variance-tradeoff_1_orig](https://user-images.githubusercontent.com/91010486/235271886-0c4806b5-b474-4cc6-bea1-1357d10e994c.png)
+
+
+
 
 Double/Multiple Descent
 
-![error](https://www.researchgate.net/publication/346651475/figure/fig1/AS:1024052793720839@1621164620919/The-double-descent-phenomenon-for-highly-overparametrized-networks.png)
+![The-double-descent-phenomenon-for-highly-overparametrized-networks](https://user-images.githubusercontent.com/91010486/235270928-db2dd93c-c7fe-49f9-892c-149aa35d0b63.png)
 
+**Note:** There leave a major research question: "What's on the x axis"
 
