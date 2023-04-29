@@ -29,11 +29,11 @@ However, both are insufficient for modern Neural Networks, reasons are as follow
 
 * Modern NNs can be very deep, the Rademacher complexity is exponential in D (>>1)
 
-* Gradient descent tends to increase $\|w_i\|$, then $\prod_{i=1}\left\|w_i\right\|_F$ could be large. We could use early stopping $\rightarrow$ Terminate model training before SGD convergence.
+* Gradient descent tends to increase $||w_i||$, then $\prod_{i=1}||w_i||_F$ could be large. We could use early stopping $\rightarrow$ Terminate model training before SGD convergence.
 
 **Emphasize:** These bounds above are not wrong, they are just loose for practical models.
 
-*Example*: Support Vector Machine(SVM), which tries to $\min{||w_i||_2}^2 \text{s.t. you fit all the data}$
+*Example*: Support Vector Machine(SVM), which tries to $\min{\frac{1}{2}||w_i||_2^2}$, s.t. you fit all the data.
 
 ![Classification-of-data-by-support-vector-machine-SVM](https://user-images.githubusercontent.com/91010486/235270966-3a04a29e-2ec3-452b-9254-c23e8b3c2bda.png)
 
