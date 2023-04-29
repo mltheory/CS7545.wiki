@@ -18,7 +18,8 @@ Let $u$ be the number of computation nodes (so not including inputs nodes), $w$ 
 $$\mathcal{H}=sgn \cdot y$$
 $$f(x)=w_D \cdot \phi\left(w_{D-1} \cdot \phi(\cdots w, x)\right)$$
 And we have shown previously that - 
-$$ V C(\mathcal{H})=O(W D \log W) \quad $$
+
+$$ VC(\mathcal{H})=O(W D \log W)$$
 
 $$ R(\mathcal{F})=O\left(\frac{1}{\sqrt{m}} 2^D \prod_{i=1}^D\left\|w_i\right\|_f\right) $$
 
