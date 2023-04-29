@@ -1,5 +1,5 @@
 <h1 align=center> CS 7545: Machine Learning Theory -- Spring 2023 </h1>
-<h4 align=center> Instructor: Jacob Abernethy </h4>
+<h4 align=center> Instructor: Tyler Labonte </h4>
 <h2 align=center> Notes for Lecture 08</h2>
 <h3 align=center> February 02, 2023 </h3>
 <h4 align=center> Scribes: Rahul Aggarwal, Ignat Georgiev </h4>
@@ -15,7 +15,7 @@ $$L(h) \le \hat{L}_S(h) + \sqrt{\frac{\log{|\mathcal{H}|} + \log{\frac{1}{\delta
 
 What we can read from this is that the bigger the hypothesis class, then the more difficult it is for it to converge.
 
-*Proof* Refer to [Lecture 07](https://github.com/mltheory/CS7545/wiki/Lecture_07#proof-using-hoeffding)
+**Proof** Refer to [Lecture 07](https://github.com/mltheory/CS7545/wiki/Lecture_07#proof-using-hoeffding)
 
 Note that, typically, finite classes are very rare in the real world and only commonly appear when we restrict the number of bits used to represent the parameters in our models. Therefore, we would like to apply **Uniform Convergence** to infinite hypothesis classes as well. To do this, we need to define another measure of complexity.
 
@@ -124,7 +124,7 @@ where for all $1 \le i \le m, x_i \in \mathbb{R}^n$, $\\|x_i\\|_2 \le C$
 
 Note: This is data-dependent but dimensionality independent!
 
-*Proof*
+**Proof**
 
 $$\begin{align*}
     \hat{R}_S(\mathcal{F}) &= \underset{\sigma}{\mathbb{E}}\left[ \sup_{f \in \mathcal{F}} \frac{1}{m} \sum_{i = 1}^m \sigma_if(x_i) \right] \\
