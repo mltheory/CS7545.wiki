@@ -1,3 +1,9 @@
+<h1 align=center> CS 7545: Machine Learning Theory -- Spring 2023 </h1>
+<h4 align=center> Instructor: Tyler Labonte </h4>
+<h2 align=center> Notes for Lecture 09</h2>
+<h3 align=center> February 07, 2023 </h3>
+<h4 align=center> Scribes: Yitong Li, Sachit Kuhar </h4>
+
 # Rademacher complexity
 
 Let $F=\\{f: x \rightarrow \mathbb{R}\\}$ and $s=\\{(x_i, y_i)\\}_{i-1}^{m} \sim D^m$. We assume $\sigma_i$ = $\\{1,-1\\}$ with equal probability.
