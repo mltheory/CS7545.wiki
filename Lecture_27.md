@@ -29,7 +29,7 @@ However, both are insufficient for modern Neural Networks, reasons are as follow
 
 * Modern NNs can be very deep, the Rademacher complexity is exponential in D (>>1)
 
-* Gradient descent tends to increase $||w_i||$, then $\prod_{i=1}||w_i||_F$ could be large. We could use early stopping $\rightarrow$ Terminate model training before SGD convergence.
+* Gradient descent tends to increase $||w_i||$, then $\prod||w_i||_F$ could be large. We could use early stopping $\rightarrow$ Terminate model training before SGD convergence.
 
 **Emphasize:** These bounds above are not wrong, they are just loose for practical models.
 
