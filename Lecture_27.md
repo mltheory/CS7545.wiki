@@ -75,4 +75,4 @@ Double Descent Risk Curve [(Belkin, et al., 2019)](https://arxiv.org/pdf/1812.11
 
 ![Double Descent Risk Curve](https://user-images.githubusercontent.com/58100803/235279472-152460af-f066-434e-921d-a5952d527b10.png)
 
-**Note:** This naturally leaves us with a question to be further investigated - from the "modern" perspective, "What should be on the x-axis?", i.e., what would be an appropriate approach to reason about generalization for these (deep) neural networks.
+**Note:** This naturally leaves us with a question to be further investigated - from the "modern" perspective, "What should be on the x-axis?", i.e., what would be an appropriate approach to reason about generalization for the (deep) neural networks.
