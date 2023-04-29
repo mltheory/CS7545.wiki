@@ -54,7 +54,7 @@ However, it seems that overparameterized Neural Networks may not need regulariza
 
 - ImageNet dataset, Inception:  with weight decay 67.18% accuracy, without weight decay 59.80% accuracy        
 
-Neural Network performance is nearly dependent on Optimization.
+Neural Network performance is nearly dependent on optimization.
 
 * SVM (will obtain the same solution with the following methods) 
    - Solve QP exactly 
