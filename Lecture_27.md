@@ -6,6 +6,7 @@
 <h4 align=center> Scribes: Zhaoyu Xu, Mian Wu </h4>
 
 # Nonvacuous generalization bound for neural networks
+A few reasons why it's important for us to study generalization bounds & complexity measures, etc. - 
 * Insight + prediction of model behavior 
 * Algorithms and regularization techniques
   1. Provable guarantees (Big $O$ for some algorithms)
@@ -21,7 +22,7 @@ And we have shown previously that -
 
 $$ VC(\mathcal{H})=O(W D \log W)$$
 
-$$ R(\mathcal{F})=O\left(\frac{1}{\sqrt{m}} 2^D \prod_{i=1}^D\left\|w_i\right\|_F\right) $$
+$$ R(\mathcal{F})=O\left(\frac{1}{\sqrt{m}} 2^D \prod_{i=1}^D\|w_i\|_F\right) $$
 
 However, both are insufficient for modern Neural Networks, reason as follows:
 * Overparametrization W>>m which lead VC-dim complexity term $\sqrt \frac{VC}{m} >> 1$
