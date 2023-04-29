@@ -37,7 +37,7 @@ However, both are insufficient for modern Neural Networks, reasons are as follow
 
 ![Classification-of-data-by-support-vector-machine-SVM](https://user-images.githubusercontent.com/91010486/235270966-3a04a29e-2ec3-452b-9254-c23e8b3c2bda.png)
 
-
+## Regularization on Neural Networks
 We showed that the Rademacher Complexity for 
 ```math
 \mathcal{F}= \left\{x \mapsto \omega^{\top} x:\|\omega\|_2 \leq B\right\}$
