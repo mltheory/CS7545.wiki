@@ -51,7 +51,7 @@ $$
 \end{align*}
 $$
 
-In the last lecture, we have shown that using online learning techniques can find $\epsilon$-equilibrium with $\epsilon=O(\sqrt{\frac{\mathrm{log}mn}{T}})$ (from EWA bound) or $T=O(\frac{\mathrm{log}n}{\epsilon^2})$.
+In the last lecture, we have shown that using online learning techniques can find $\epsilon$-equilibrium with $\epsilon=O(\sqrt{\frac{\mathrm{log}mn}{T}})$ (from EWA bound) or $T=O(\frac{\mathrm{log}mn}{\epsilon^2})$.
 
 # Online Learning to Compute $\epsilon$-equilibrium
 
