@@ -62,9 +62,9 @@ For any $\lambda \geq 0$ we have,
 
 $$P\left(\sum_i X_i - \mathbb{E}[\sum_i X_i] \geq t\right) = P\left(\exp\left(\lambda \left(\sum_i X_i - \mathbb{E}[\sum_i X_i]\right)\right) \geq \exp(\lambda t)\right)$$
 
-$$\leq \frac{\mathbb{E} \left[\exp\left(\lambda \left(\sum_i X_i - \mathbb{E}[\sum_i X_i]\right)\right)\right)]}{\exp(\lambda t)}$$
+$$\leq \frac{\mathbb{E} \left[\exp\left(\lambda \left(\sum_i X_i - \mathbb{E}[\sum_i X_i]\right)\right)\right)]}{\exp(\lambda t)}\quad\quad (\text{Markov's Inequality})$$
 
-$$= \frac{\mathbb{E} [\Pi_i \exp\left(\lambda \left(X_i - \mathbb{E} X_i\right)\right)]}{\exp(\lambda t)}\quad\quad (\text{Markov's Inequality})$$ 
+$$= \frac{\mathbb{E} [\Pi_i \exp\left(\lambda \left(X_i - \mathbb{E} X_i\right)\right)]}{\exp(\lambda t)}$$ 
 
 $$= \frac{\Pi_i\mathbb{E} [ \exp\left(\lambda \left(X_i - \mathbb{E} X_i\right)\right)]}{\exp(\lambda t)}\quad\quad(\text{Independence})$$
 
