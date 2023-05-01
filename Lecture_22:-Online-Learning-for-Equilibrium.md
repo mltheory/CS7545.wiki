@@ -61,6 +61,7 @@ For $t=1,\dots,T$:
   3. Row player observes $l_t= Mq_t$
   4. Column player observes $h_t= -M^\top p_t$
   5. Two players update their information
+
 End For
 
 Note in this scheme, step 1 and 2 can happen simultaneously, and step 3 and 4 can happen simultaneously.
@@ -73,6 +74,7 @@ For $t=1,\dots,T$:
   3. Column player sets $q_t=\mathrm{arg}\min_{q\in \Delta_m}h_t^\top q=\mathrm{arg}\max_{q\in \Delta_m}p_t^\top Mq$
   4. Row player receives $l_t= Mq_t$
   5. Row player updates its information
+
 End For
 
 The $q_t$ in this scheme is called the best response. The best response can always be a deterministic action.
