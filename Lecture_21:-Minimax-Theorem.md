@@ -14,7 +14,7 @@ Problem was to show that for two function classes $\mathcal{G}$ and $\mathcal{H}
 
 The original proof idea was the following (but has a bug):
 
-$$\hat{\Re}_m(\mathcal{G}\cup\mathcal{H}) = \mathbb{E}_\sigma \left[ \sup_{f \in \mathcal{G}\cup\mathcal{H}} \frac{1}{m}\sum_{i} \sigma_i f(x_i) \right] \leq \mathbb{E}_\sigma \left[ \sup_{g \in \mathcal{G}, h \in \mathcal{H}} \frac{1}{m}\sum_{i} \sigma_i \left(g(x) + h(x)\right) \right],$$
+$$\hat{\Re}_m(\mathcal{G}\cup\mathcal{H}) = \mathbb{E} _\sigma \left[ \sup _{f \in \mathcal{G}\cup\mathcal{H}} \frac{1}{m}\sum _{i=1}^m \sigma_i f(x_i) \right] \leq \mathbb{E} _\sigma \left[ \sup _{g \in \mathcal{G}, h \in \mathcal{H}} \frac{1}{m}\sum _{i=1}^m \sigma_i \left(g(x) + h(x)\right) \right],$$
 
 but the inequality $\sup_{x\in A\cup B}\lbrace x \rbrace \leq \sup_{a\in A} \lbrace a\rbrace + \sup_{b\in B} \lbrace b\rbrace$ in the last step works only when both $\sup_{g \in \mathcal{G}} \frac{1}{m}\sum_{i} \sigma_i g(x)$ and $\sup_{h \in \mathcal{H}} \frac{1}{m}\sum_{i} \sigma_i h(x)$ are non-negative. The problem can be fixed by adding the assumption that the function $0 \in \mathcal{G}, \mathcal{H}$, so that both sups are non-negative.
 
@@ -62,7 +62,7 @@ $$
 
 Note: $\hat{p}$ and $\hat{q}$ as defined above are a Nash Equilibrium pair, where we have that $\forall p \in \Delta_n, q \in \Delta_m$:
 
-$$\underbrace{\hat{p}^\top M q}_{P_2 \text{ can only lose if they change } q} \quad\leq\quad \underbrace{\hat{p}^\top M \hat{q}}_{\text{Equilibrium game value}} \quad\leq\quad \underbrace{p^\top M \hat{q}}_{P_1 \text{ can only lose if they change } p}.$$
+$$\underbrace{\hat{p}^\top M q} _{P_2 \text{ can only lose if they change } q} \quad\leq\quad \underbrace{\hat{p}^\top M \hat{q}} _{\text{Equilibrium game value}} \quad\leq\quad \underbrace{p^\top M \hat{q}} _{P_1 \text{ can only lose if they change } p}.$$
 
 Now to prove (1), we will simulate an online learning setting and use regret bounds to show the result. Assume WLOG that $M \in [-1, 1]^{n \times m}$ (can always be scaled to these bounds if not). Imagine repeated round of play for $T$ rounds:
 
@@ -78,7 +78,7 @@ $$V_T = \frac{1}{T} \sum_{t=1}^T p_t^\top M q_t = \frac{1}{T} \sum_{t=1}^T p_t^\
 
 where the last equality comes from the definition of regret: 
 
-$$\text{Regret}_T^\mathcal{A} = \sum_{t=1}^T p_t^\top l_t - \min_{p \in \Delta_n} \sum_{t=1}^T p^\top l_t.$$
+$$\text{Regret}_T^\mathcal{A} = \sum _{t=1}^T p_t^\top l_t - \min _{p \in \Delta_n} \sum _{t=1}^T p^\top l_t.$$
 
 Define $\epsilon_T^p := \frac{1}{T}\text{Regret}_T^\mathcal{A}$. Under our assumption of a sublinear regret algorithm, $\epsilon_T^p \rightarrow 0$ as $T \rightarrow \infty$. Using this definition, the above equation becomes
 
@@ -92,7 +92,7 @@ $$
 
 Because
 
-$$\overline{q}_T = \frac{1}{T} \sum_{t=1}^T q_t \in \Delta_m, $$
+$$\overline{q}_T = \frac{1}{T} \sum _{t=1}^T q_t \in \Delta_m, $$
 
 so the max over all $q\in \Delta_m$ can only be larger. Similarly, we can write the inequalities corresponding to $P_2$, and because $P_2$'s loss has a negative sign, all the inequalities would be reversed. We would get
 
@@ -108,4 +108,4 @@ It has been shown that the sequences $p_t$ and $q_t$ might oscillate and not con
 
 Above we described a constructive algorithm for generating approximate equilibriums using the average iterates $\overline{p}_T$ and $\overline{q}_T$ because $\forall p \in \Delta_n, q \in \Delta_m$, we have:
 
-$$\overline{p}_T^\top M q - \epsilon_T^q \quad\leq\quad \frac{1}{T} \sum_{t=1}^T p_t^\top M q_t \quad\leq\quad  p^\top M \overline{q}_T + \epsilon_T^p.$$ 
+$$\overline{p}_T^\top M q - \epsilon_T^q \quad\leq\quad \frac{1}{T} \sum _{t=1}^T p_t^\top M q_t \quad\leq\quad  p^\top M \overline{q}_T + \epsilon_T^p.$$ 
