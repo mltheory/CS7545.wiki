@@ -37,7 +37,7 @@ Let $\chi$ be an input space, D a distribution on $\chi \times \lbrace -1,1 \rbr
 
 **Definition**:
 
-The <u>generalization error/risk</u> of h is $L(h) = Pr_{x,y\thicksim D}[h(x) \neq y]$.
+The [<u>generalization error/risk</u>](https://en.wikipedia.org/wiki/Generalization_error#:~:text=For%20supervised%20learning%20applications%20in,values%20for%20previously%20unseen%20data.) of h is $L(h) = Pr_{x,y\thicksim D}[h(x) \neq y]$.
 
 
 
