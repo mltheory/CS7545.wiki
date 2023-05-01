@@ -145,6 +145,6 @@ where the estimation error measures how close we are to the best $h^{\*} \in \ma
 Increasing the size of $\mathcal{H}$ increases the estimation error and decreases the approximation error.
 
 ## Bias-Variance Tradeoff
-We want to pick $\mathcal{H}$ that minimizes the total error. The relationship between estimation, approximation, and total errors is illustrated below. For intuition, see [Occam's Razor](https://en.wikipedia.org/wiki/Occam%27s_razor).
+We want to pick $\mathcal{H}$ that minimizes the total error. The relationship between estimation, approximation, and total errors is illustrated below. For intuition, see [Occam's Razor](https://en.wikipedia.org/wiki/Occam%27s_razor). You can also see [Bias-Variance Tradeoff](https://en.wikipedia.org/wiki/Bias%E2%80%93variance_tradeoff)
 
 ![error2](https://user-images.githubusercontent.com/29242025/215019203-45c668b6-d61a-426c-8c45-32e75175b49c.jpg)
