@@ -56,7 +56,7 @@ i.e., $X$ is $\frac{|b-a|}{2}$-subgaussian.
 Let any $X_1, \ldots X_n$ be independent random variables with $\mathbb{E}[X_i] = 0$ and $X_i \in [a_i,b_i]$. Then
 $$P \left (\sum_i^n X_i \geq t \right) \leq \exp \left(\frac{-2t^2}{\sum_i (a_i - b_i)^2} \right)$$
 
-Proof:- Uses [Chernoff Technique](https://en.wikipedia.org/wiki/Chernoff_bound)
+**Proof**:- Uses [Chernoff Technique](https://en.wikipedia.org/wiki/Chernoff_bound)
 
 For any $\lambda \geq 0$ we have,
 
