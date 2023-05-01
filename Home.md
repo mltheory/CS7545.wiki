@@ -15,9 +15,9 @@ Lecture notes should be written in a combination of Markdown, for English writin
 | 1/12/2023   | [Lecture 02](Lecture_02) |
 | 1/17/2023   | [Lecture 03](Lecture_03) |
 | 1/19/2023   | [Lecture 04](Lecture_04) |
-| 1/24/2023   | [Lecture 05](https://github.com/mltheory/CS7545/wiki/Lecture_05---Deviation-Bounds) |
-| 1/26/2023   | [Lecture 06](https://github.com/mltheory/CS7545/wiki/Lecture_06---Intro-to-Statistical-Learning-Theory) |
-| 1/31/2023   | [Lecture 07](https://github.com/mltheory/CS7545/wiki/Lecture_07---Statistical-Learning-and-ERM) |
+| 1/24/2023   | [Lecture 05](https://github.com/mltheory/CS7545/wiki/Lecture_05:--Deviation-Bounds) |
+| 1/26/2023   | [Lecture 06](https://github.com/mltheory/CS7545/wiki/Lecture_06:--Intro-to-Statistical-Learning-Theory) |
+| 1/31/2023   | [Lecture 07](https://github.com/mltheory/CS7545/wiki/Lecture_07:--Statistical-Learning-and-ERM) |
 | 2/2/2023    | [Lecture 08](Lecture_08) |
 | 2/7/2023    | [Lecture 09](Lecture_09) |
 | 2/9/2023    | [Lecture 10](Lecture_10) |
