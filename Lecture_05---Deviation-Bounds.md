@@ -20,7 +20,7 @@ $$
 \end{align*} 
 $$
 
-**Theorem (Chebyshev's Inequality)**: For any random variable $X$, s.t., $\sigma^2=var(X)<\infty$ 
+**Theorem ([Chebyshev's Inequality](https://en.wikipedia.org/wiki/Chebyshev%27s_inequality))**: For any random variable $X$, s.t., $\sigma^2=var(X)<\infty$ 
 $$P(|X-\mathbb{E}[X]| \geq t\sigma)\leq \frac{1}{t^2} \ \ \forall \ \ t>0$$
 Proof: Consider the R.V. $Y=(X-\mathbb{E}[X])^2$, then using Markov's inequality for $Y$, we get:
 
