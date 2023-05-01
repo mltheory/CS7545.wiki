@@ -40,7 +40,7 @@ for some $\sigma>0$ then we say that $X$ is $\sigma$-subgaussians.
 
 **Example:** $X\sim\mathcal{N}(0,1)$ is 1-subgaussians.
 
-**Fact (Hoeffding's Lemma, FML page 369):** For any R.V. $X \in [a,b]$ with $\mathbb{E}[X]=0$ we have:
+**Fact ([Hoeffding's Lemma](https://en.wikipedia.org/wiki/Hoeffding%27s_lemma)):** For any R.V. $X \in [a,b]$ with $\mathbb{E}[X]=0$ we have:
 $$\mathbb{E}[e^{\lambda X}] \leq e^{\lambda^2(b-a)^2/8}$$
 i.e., $X$ is $\frac{|b-a|}{2}$-subgaussian.
 
