@@ -1,5 +1,5 @@
 <h1 align=center> CS 7545: Machine Learning Theory -- Spring 2023 </h1>
-<h4 align=center> Instructor: Jacob Abernethy </h4>
+<h4 align=center> Instructor: Guanghui Wang </h4>
 <h2 align=center> Notes for Lecture 15</h2>
 <h3 align=center> February 28, 2023 </h3>
 <h4 align=center> Scribes: John Hill, Victor Coleman </h4>
@@ -22,11 +22,11 @@ and minimize the empirical risk:
 
 $$\widehat{L}(h) = \frac{1}{m} \sum_{i=1}^m \ell (h(x), y).$$
 
-In class, we previously showed the following generalization bound for finite hypothesis classes.
+In class, [we previously showed](https://github.com/mltheory/CS7545/wiki/Lecture_07:-Statistical-Learning-and-ERM#proposition-72) the following generalization bound for finite hypothesis classes.
 
 **Theorem**:
 
-$\forall h \in \mathcal{H}$ , with probability $1-\delta$,
+$\forall h \in \mathcal{H}$ , with probability greater than $1-\delta$,
 
 $$L(h) - \widehat{L}(h) \leq \sqrt{\frac{\log \frac{1}{\delta} + \log |\mathcal{H}| }{2m}}$$
 
@@ -38,7 +38,7 @@ $$L(h) - \widehat{L}(h) \leq \sqrt{\frac{\log \frac{1}{\delta} + \log |\mathcal{
     - Counterexamples:
         * Distribution shift (e.g. recommendations - peoples' taste change over time)
         * Time series data (The past influences the present)
-        * Adversarial environments
+        * Adversarial environments (e.g. spam and fraud detection - adversarial actors evolve their behavior to bypass these systems)
 
 2. Computationally inefficient (Offline)
     - Real world:
@@ -49,11 +49,10 @@ $$L(h) - \widehat{L}(h) \leq \sqrt{\frac{\log \frac{1}{\delta} + \log |\mathcal{
     - Since we need to re-train any new models from scratch we are required to keep all of our previous data stored in memory.
 
 ## Framework: Online Learning
-
 ```
 For t = 1, 2, ..., T do:
     Learner picks a decision w_t from a set W
-    Simultaneously, environment chooses a loss function f_t which maps from the decision set to the reals
+    Simultaneously, environment chooses a loss function $f_t$ which maps from the decision set to the reals
     Learner then suffer loss f_t(w_t) and updates w_t
 End For
 ```
@@ -90,12 +89,12 @@ $$\min \sum_{t=1}^T f_t(w_t)$$
 
 ## Types of Online Learning
 
-1. Feedback model: Bandit/Full-information Online Learning
-    - Bandit: Only know the loss of the chosen decision (e.g., Video Recommendation)
-    - Full-Information: Know loss of all other decisions as well (e.g., Prediction with Expert Advice)
+1. Feedback model: Bandit / Full-information Online Learning
+    - Bandit: Only know the loss of the chosen decision (e.g., Video Recommendation).
+    - Full-Information: Know loss of all other decisions as well (e.g., Prediction with Expert Advice).
 
-2. Adversary: iid/ Oblivious/ Non-oblivious Adversary 
-    - iid: Adversarial distribution is fixed in advance and we sample data iid from this distribution
+2. Adversary: iid / Oblivious / Non-oblivious Adversary 
+    - iid: Adversarial distribution is fixed in advance and we sample data iid from this distribution.
     - Oblivious: Adversary can change their plan over time, but they do not have access to your past decisions.
     - Non-oblivious: Adversary can change their plan over time AND they have access to your past decisions.
 
@@ -125,16 +124,16 @@ The important takeaway from this theorem is that there is a linear lower bound f
 
 * Performance Measure: Regret
     - The regret of algorithm $\mathcal{A}$ after $T$ iterations is defined as: 
-    $$\operatorname{Reg}\_T ^{\mathcal{A}} := {\sum_{t=1}^T f_t(w_t)} - \min_{w \in \mathcal{W}} \sum_{t=1}^T f_t(w)$$
+    $$\text{Reg}\_T ^{\mathcal{A}} := {\sum_{t=1}^T f_t(w_t)} - \min_{w \in \mathcal{W}} \sum_{t=1}^T f_t(w)$$
     - Regret is the difference between the cumulative loss across our decisions and the best possible loss in hindsight.
     - It is an extension of excess risk:
 $L(h) - \min_{h^* \in \mathcal{H}} L(h^*)$
     - It adds a benchmark to cumulative loss:
         * We want an algorithm, $\mathcal{A}$, such that our regret is sub-linear:
-$\operatorname{Reg}_T^{\mathcal{A}} = o(T)$
+$\text{Reg}_T^{\mathcal{A}} = o(T)$
         * e.g. $O(\sqrt{T})$, $O(\log T)$, etc.
     - With sub-linear regret we have:
-$$\textbf{Hannan Consistency:} \lim_{T \rightarrow \infty} \frac{1}{T} \operatorname{Reg}_{T}^{\mathcal{A}} \rightarrow 0$$
+$$\textbf{Hannan Consistency:} \lim_{T \rightarrow \infty} \frac{1}{T} \text{Reg}_{T}^{\mathcal{A}} \rightarrow 0$$
 
 
  
