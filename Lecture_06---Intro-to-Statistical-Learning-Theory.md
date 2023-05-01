@@ -123,7 +123,7 @@ Ultimately, we want to bound $L(h) - L_{\text{Bayes}}$.
 
 ## No Free Lunch Theorem & Implications
 
-**No Free Lunch Theorem**: For any algorithm $A$ mapping from samples to hypotheses, any $m\in \mathbb{N}$, and any $\epsilon > 0$, there exists a distribution $D$ such that $L_{\text{Bayes}} = 0$ and $\mathbb{E} _{S \thicksim D^m}\hat{L}_S(A(S)) \geq \frac{1}{2} - \epsilon$.
+[**No Free Lunch Theorem**](https://en.wikipedia.org/wiki/No_free_lunch_theorem): For any algorithm $A$ mapping from samples to hypotheses, any $m\in \mathbb{N}$, and any $\epsilon > 0$, there exists a distribution $D$ such that $L_{\text{Bayes}} = 0$ and $\mathbb{E} _{S \thicksim D^m}\hat{L}_S(A(S)) \geq \frac{1}{2} - \epsilon$.
 
 The implication of this theorem is there is no universal learning algorithm. Additionally, additional assumptions or constraints are required to develop meaningful guarantees regarding generalization. The proof of a slightly different formulation may be found in Understanding Machine Learning by Shai Shalev-Shwartz and Shai Ben-David, Theorem 5.1. The stated formulation can be found in A Probabilistic Theory of Pattern Recognition by Luc Devroye, László Györfi, and Gábor Lugosi. (Tyler NB: If anyone finds the page/theorem number, please add it here.)
 
