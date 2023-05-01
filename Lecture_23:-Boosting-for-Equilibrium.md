@@ -63,8 +63,8 @@ Then, if we think from the min-max perspective, we can further transform the ine
 
 $$
 \begin{align*}
-WLA: \min_{p\in\Delta_n} \max_{j\in[m]} p^\top Me_j \geq 2\gamma,\\
-SLA: \max_{q\in \Delta_{|\mathcal{H}|}}\min_{i\in [n]} e_i^\top Mq > 0.
+&WLA: \min_{p\in\Delta_n} \max_{j\in[m]} p^\top Me_j \geq 2\gamma,\\
+&SLA: \max_{q\in \Delta_{|\mathcal{H}|}}\min_{i\in [n]} e_i^\top Mq > 0.
 \end{align*}
 $$
 
@@ -76,8 +76,8 @@ Finally, the last step is to replace the $e_i$ and $e_j$ with $p$ and $q$:
 
 $$
 \begin{align*}
-WLA: \min_{p\in\Delta_n} \max_{q\in \Delta_m} p^\top Mq \geq 2\gamma,\\
-SLA: \max_{q\in \Delta_m}\min_{p\in \Delta_n} p^\top Mq > 0.
+&WLA: \min_{p\in\Delta_n} \max_{q\in \Delta_m} p^\top Mq \geq 2\gamma,\\
+&SLA: \max_{q\in \Delta_m}\min_{p\in \Delta_n} p^\top Mq > 0.
 \end{align*}
 $$
 
@@ -104,9 +104,11 @@ $$f_{h_1, \cdots, h_T (x)} = \text{sign}(\sum_{t=1}^T  h_t(x))$$
 
 **How do we set $T$ to get a good answer to Adaboost?**
 
-$$\epsilon = c\sqrt{\frac{\log n}{T}}< 2\gamma$$
+Suppose
+$$\epsilon = c\sqrt{\frac{\log n}{T}}< 2\gamma,$$
 
-$$T = \Omega(\frac{\log n}{\gamma^2})$$
+then
+$$T = \Omega(\frac{\log n}{\gamma^2}).$$
 
 **How to interpret the zero-training error in terms of a game?**
 
