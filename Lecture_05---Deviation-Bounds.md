@@ -9,7 +9,7 @@
 
 **Theorem ([Markov's Inequality](https://en.wikipedia.org/wiki/Markov%27s_inequality))**: For any non-negative random variable $X$, 
 $$P(X \geq t\mathbb{E}[X])\leq \frac{1}{t} \ \ \forall \ \ t>0$$
-Proof:
+**Proof**:
 
 $$
 \begin{align*}
