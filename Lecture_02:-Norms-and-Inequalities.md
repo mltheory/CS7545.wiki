@@ -65,7 +65,7 @@ Given a norm $||\cdot||$, the dual norm $||\cdot||_ {\*}$ is defined as $||y||_ 
 
 **Exercise:** Prove that iff $M$ is Positive Definite then $M^{-1}$ is Positive Definite
 
-# Theorems and Proofs:
+# Theorems and Proofs for Useful Inequalities:
 ## Theorem 2.1 ([Cauchy-Schwarz Inequality](https://en.wikipedia.org/wiki/Cauchy%E2%80%93Schwarz_inequality))
 Cauchy-Schwarz states that for any $x,y \in \mathbb{R}^{n}$,  $\langle \vec{x},\vec{y} \rangle \leq ||x||_ {2}||y||_ {2}$
 
