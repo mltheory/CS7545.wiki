@@ -57,7 +57,7 @@ $$\mathcal{H} = \left \lbrace h : h(x) = \begin{cases}
 1 & \text{if } x \in [a,b] \\
  -1 & \text{otherwise} \end{cases}: a, b \in \mathbb R \right \rbrace$$
 
-For detailed discussion, refer to [Lecture 11](https://github.com/mltheory/CS7545/wiki/Lecture_11)
+For detailed discussion, refer to [Lecture 11](https://github.com/mltheory/CS7545/wiki/Lecture_11:-Introduction-to-VC-Dimensions)
 
 2. Axis-aligned rectangles in $\mathbb{R}^2$: $VC-dim(\mathcal{H}) = 4$. 
 
@@ -66,7 +66,7 @@ $$\mathcal H = \left \lbrace h = \begin{cases}
   \text{−}1 & \text{otherwise}
 \end{cases}: a, b, c, d \in \mathbb R \right \rbrace $$
 
-In [Lecture 11](https://github.com/mltheory/CS7545/wiki/Lecture_11), we saw that there exists a set of 4 points that can be shattered. Now, we need to show that no set of 5 points can be shattered by axis-aligned rectangles in $\mathbb R^2$. 
+In [Lecture 11](https://github.com/mltheory/CS7545/wiki/Lecture_11:-Introduction-to-VC-Dimensions), we saw that there exists a set of 4 points that can be shattered. Now, we need to show that no set of 5 points can be shattered by axis-aligned rectangles in $\mathbb R^2$. 
 
 Let $\lbrace (x_i, y_i) \rbrace_{i=1}^5$ be any set of 5 points in $\mathbb R^2$. 
 
