@@ -20,7 +20,7 @@ Lecture notes should be written in a combination of Markdown, for English writin
 | 1/31/2023   | [Lecture 07](https://github.com/mltheory/CS7545/wiki/Lecture_07:-Statistical-Learning-and-ERM) |
 | 2/2/2023    | [Lecture 08](https://github.com/mltheory/CS7545/wiki/Lecture_08:-Introduction-to-Rademacher-Complexity) |
 | 2/7/2023    | [Lecture 09](https://github.com/mltheory/CS7545/wiki/Lecture_09:-Rademacher-Complexity) |
-| 2/9/2023    | [Lecture 10](Lecture_10) |
+| 2/9/2023    | [Lecture 10](https://github.com/mltheory/CS7545/wiki/Lecture_10:-Rademacher-Complexity-Continued) |
 | 2/14/2023   | [Lecture 11](https://github.com/mltheory/CS7545/wiki/Lecture_11:-Introduction-to-VC-Dimensions) |
 | 2/21/2023   | [Lecture 13](https://github.com/mltheory/CS7545/wiki/Lecture_13:-VC-Dimension) |
 | 2/23/2023   | [Lecture 14](https://github.com/mltheory/CS7545/wiki/Lecture_14:-Sauer-Shelah-Lemma) |
