@@ -27,7 +27,7 @@
 <br /> A symmetric matrix $M \in \mathbb{R}^{n\times n}$ is further described as positive definite (or PD) if it is positive semi-definite and $\vec{x}^{\top}M\vec{x} = 0$ implies $\vec{x} = \vec{0}$.
 
 **Note:** Positive semi-definite matrices have all eigenvalues nonnegative, while positive definite matrices have all eigenvalues strictly positive. additionally, covariance matrices are always positive semi-definite. 
-##Norms
+## Norms
 **Definition 2.4** ([Norm](https://en.wikipedia.org/wiki/Norm_(mathematics)))
 <br /> A function $||\cdot||: \mathbb{R}^{n} \rightarrow \mathbb{R}$ is a norm iff $\forall x,y \in \mathbb{R}^{n}$ the following hold:
  1. $||\vec{x}|| = 0$ implies $\vec{x} = \vec{0}$
@@ -52,6 +52,8 @@ $$\begin{align*}
  3. $\infty$-Norm: $||\cdot||_ {\infty} = \max{|x_i|}$
  4. p-Norm: $||\cdot||_ {p} = (\sum_i |x_i|^p)^{1/p}$, for $p \in (1,\infty)$
  5. Matrix Norm: $||\cdot||_ {M} = x^{\top}M x$ where $M$ is a positive definite matrix
+<br />
+
 **Definition 2.5** ([Dual Norm](https://en.wikipedia.org/wiki/Dual_norm))
 <br /> Given a norm $||\cdot||$, the dual norm $||\cdot||_ {\*}$ is defined as $||y||_ {\*} = \sup\limits_ {x: ||x|| \leq 1} \langle \vec{x},\vec{y} \rangle$.
 
@@ -65,7 +67,7 @@ $$\begin{align*}
 
 **Exercise:** Prove that iff $M$ is Positive Definite then $M^{-1}$ is Positive Definite
 
-# Useful Inequalities:
+# Inequalities:
 **Theorem 2.1** ([Cauchy-Schwarz Inequality](https://en.wikipedia.org/wiki/Cauchy%E2%80%93Schwarz_inequality))
 <br /> Cauchy-Schwarz states that for any $x,y \in \mathbb{R}^{n}$,  $\langle \vec{x},\vec{y} \rangle \leq ||x||_ {2}||y||_ {2}$
 
