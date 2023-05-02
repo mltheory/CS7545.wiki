@@ -90,8 +90,8 @@ $$\begin{align*}
 **Proof:**
 
 $$\begin{align*}
-    \frac{\langle \vec{x},\vec{y} \rangle}{||x||_p||y||_q} 
-&\leq \sum_{i}\left(\frac{|x_{i}|}{||x||_{p}}\right)\left(\frac{|y_{i}|}{||y||_{q}}\right)
+    \frac{\langle \vec{x},\vec{y} \rangle }{||x||_{p}||y||_{q}} 
+    &\leq \sum_{i}\left(\frac{|x_{i}|}{||x||_{p}}\right)\left(\frac{|y_{i}|{||y||_{q}}\right)
     && \text{By definition of } \langle x,y \rangle \text{ and the fact that } |x_i| > x_i\\
     &\leq \sum_{i}\left(\frac{1}{p}\left(\frac{|x_{i}|}{||x||_{p}}\right)^{p} + \frac{1}{q}\left(\frac{|y_{i}|}{||y||_{q}}\right)^{q}\right)
     && \text{By Young's inequality} \\ 
