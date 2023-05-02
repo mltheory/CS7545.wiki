@@ -9,7 +9,8 @@
 - Office Hours will be posted soon. These office hours will be done primarily virtually, but in-person office hours are possible.
 
 # Fenchel Conjugates
-**Definition 4.1 - Fenchel Conjugate:** Given a convex function $f: \mathbb{R}^n \rightarrow \mathbb{R}$, its Fenchel conjugate, or dual, $f^\*$ is defined as:
+**Definition 4.1**  (Fenchel Conjugate) <br />
+ Given a convex function $f: \mathbb{R}^n \rightarrow \mathbb{R}$, its Fenchel conjugate, or dual, $f^\*$ is defined as:
 
 $$f^\*(\theta) = \sup_{x\in dom(f)}(\langle x, \theta \rangle - f(x))$$
 
@@ -25,7 +26,7 @@ $$f(\alpha x + (1 - \alpha) y) < \alpha f(x) + (1 - \alpha)f(y)$$
 1. The dual of $f(x) = \frac{1}{2}(||x||_2)^2$ is $f^\*(\theta) = \frac{1}{2}(||\theta||_2)^2$ (Try deriving this as an exercise).
 2. The dual of $f(x) = \frac{1}{2}x^TMx$, where M is PSD, is $f^\*(\theta) = \frac{1}{2}\theta^TM^{-1}\theta$. 
 
-Proof of (2) for a **positive definite** matrix M:
+**Proof:** <br />For *positive definite* matrix M,
 
 $$\begin{align*}
 f^\*(\theta) &= \sup_{x\in dom(f)}(\langle x,\theta\rangle - f(x)) & &\text{definition of Fenchel conjugate} \\ 
@@ -52,9 +53,9 @@ $$
 - If *f* is [closed](https://en.wikipedia.org/wiki/Closed_convex_function), then $(f^\*)^\* = f$.
 - If *f* is differentiable and strictly convex, then $\nabla f$ and $\nabla (f^\*)$ are inverse maps. That is, $\nabla f^\*(\nabla f(x)) = x$ and $\nabla f(\nabla f^\*(\theta)) = \theta$ (think about how this relates to the intuition mentioned earlier).
 
-**Theorem 4.1 - Fenchel-Young Inequality:** Given a convex function $f$, $f(x) + f^\*(\theta) \geq \langle x, \theta \rangle$.
+**Theorem 4.1**  (Fenchel-Young Inequality) Given a convex function $f$, $f(x) + f^\*(\theta) \geq \langle x, \theta \rangle$.
 
-Proof: 
+**Proof:** 
 
 $$
 \begin{align*}
@@ -67,7 +68,8 @@ $$
 This can actually be used to prove the result of Young's Inequality since the Fenchel Conjugate of $(\lVert\cdot\rVert_p)^p$ is $(\lVert\cdot\rVert_q)^q$ when $\frac{1}{p}+\frac{1}{q}=1$.
 
 # Bregman Divergence
-**Definition 4.2 - Bregman Divergence:** For a convex, differentiable function $f$, the Bregman Divergence of $f$ between $x,y\in dom(f)$ is defined as:
+**Definition 4.2** (Bregman Divergence) <br />
+For a convex, differentiable function $f$, the Bregman Divergence of $f$ between $x,y\in dom(f)$ is defined as:
 
 $$D_f(x,y) = f(x)-f(y)-\langle\nabla f(y),x-y \rangle$$
 
@@ -87,17 +89,22 @@ D_f(x,y) &= f(x)-f(y)-\langle\nabla f(y),x-y \rangle \\
 
 # Prob/Stats Review
 
-**Definition 4.3 - Random Variable:** A random variable $X$ is a function on some sample space $\Omega \rightarrow \mathbb{R}$.
+**Definition 4.3** (Random Variable) <br />
+A random variable $X$ is a function on some sample space $\Omega \rightarrow \mathbb{R}$.
 
-**Definition 4.4 - Cumulative Distribution Function:** Given a random variable $X$, cumulative distribution function (CDF) of $X$ is defined as $F(x)=Pr[X\leq x]$.
+**Definition 4.4**  (Cumulative Distribution Function) < br /> 
+Given a random variable $X$, cumulative distribution function (CDF) of $X$ is defined as $F(x)=Pr[X\leq x]$.
 
-**Definition 4.5 - Probability Density Function:** Given a random variable $X$ with a differentiable CDF $F(x)$, then the probability density function (PDF) of $X$ is defined as $f(x)=F'(x)$. Note it is possible to have a random variable without a PDF (when the CDF is not differentiable).
+**Definition 4.5** (Probability Density Function) < br /> 
+Given a random variable $X$ with a differentiable CDF $F(x)$, then the probability density function (PDF) of $X$ is defined as $f(x)=F'(x)$. Note it is possible to have a random variable without a PDF (when the CDF is not differentiable).
 
-**Definition 4.6 - Expectation:** Given a random variable $X$, we define the expectation $\mathbb{E}[X]$ as follows:
+**Definition 4.6** (Expectation) <br />
+Given a random variable $X$, we define the expectation $\mathbb{E}[X]$ as follows:
 $$\mathbb{E}[X]=\int xdF=\int x f(x)dx$$ 
 
-( $f$ is the PDF of $X$ so $dF=f(x)dx$)
+Where $f$ is the PDF of $X$, so $dF=f(x)dx$
 
-**Definition 4.7 - Independence:** We call two random variables $X,Y$ independent when $Pr[X\in A \wedge Y\in B]=Pr[X\in A]Pr[Y\in B]$ for all measurable $A,B \subseteq \mathbb{R}$.
+**Definition 4.7** (Independence) <br />
+We call two random variables $X,Y$ independent when $Pr[X\in A \wedge Y\in B]=Pr[X\in A]Pr[Y\in B]$ for all measurable $A,B \subseteq \mathbb{R}$.
 
 Fact: When two random variables $X$ and $Y$ are independent, $\mathbb{E}[XY]=\mathbb{E}[X]\mathbb{E}[Y]$
