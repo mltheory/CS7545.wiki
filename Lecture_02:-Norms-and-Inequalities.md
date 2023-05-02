@@ -47,11 +47,11 @@ $$\begin{align*}
 \end{align*}$$
 
 **Examples:**
- 1. $||\cdot||_ {2} = \sqrt{\sum_i |x_i|^2}$.
- 2. $||\cdot||_ {1} = \sum_i |x_i|$
- 3. $||\cdot||_ {\infty} = \max{|x_i|}$
- 4. $||\cdot||_ {p} = (\sum_i |x_i|^p)^{1/p}$, for $p \in (1,\infty)$
- 5. $||\cdot||_ {M} = x^{\top}M x$ where $M$ is a positive definite matrix.  
+ 1. 2-Norm $||\cdot||_ {2} = \sqrt{\sum_i |x_i|^2}$
+ 2. 1-Norm $||\cdot||_ {1} = \sum_i |x_i|$
+ 3. $\infty$-Norm $||\cdot||_ {\infty} = \max{|x_i|}$
+ 4. p-Norm $||\cdot||_ {p} = (\sum_i |x_i|^p)^{1/p}$, for $p \in (1,\infty)$
+ 5. Matrix Norm $||\cdot||_ {M} = x^{\top}M x$ where $M$ is a positive definite matrix
 ## Definition 2.5 ([Dual Norm](https://en.wikipedia.org/wiki/Dual_norm))
 Given a norm $||\cdot||$, the dual norm $||\cdot||_ {\*}$ is defined as $||y||_ {\*} = \sup\limits_ {x: ||x|| \leq 1} \langle \vec{x},\vec{y} \rangle$.
 
