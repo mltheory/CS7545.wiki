@@ -134,7 +134,7 @@ Given a fixed dataset(and thus a fixed $m$), we want to choose a hypotheses clas
 
 Scribe's Note: This section exists because a student asked a question about regularization in class. The content here would fit more naturally in [lecture 10](https://github.com/mltheory/CS7545/wiki/Lecture_10:-Rademacher-Complexity-Continued) and [11](https://github.com/mltheory/CS7545/wiki/Lecture_11:-Introduction-to-VC-Dimensions), where we proved that $L(h) \le \hat{L}_S(h) + \mathfrak{R}(\mathcal{H}) + \sqrt{\frac{\log(1/\delta)}{2m}}$. We see that real generalization risk of a function, which is its true performance, is bounded by a combination of the empirical "error rate" the Rademacher Complexity, and a constant.
 
-Suppose we have m samples, and for all $1 \le i \le m, x_i \in \mathbb{R}^n$, $\|\|x_i\|\|_2 \le C$. In [lecture 8](https://github.com/mltheory/CS7545/wiki/Lecture_08), we have shown that $\hat{R}_S(\mathcal{F}) \le \frac{BC}{\sqrt{m}}=O(B)$ for $\mathcal{F} = \\{x \mapsto \langle w, x \rangle : \|\|w\|\|_2 \le B\\}$.
+Suppose we have m samples, and for all $1 \le i \le m, x_i \in \mathbb{R}^n$, $\|\|x_i\|\|_2 \le C$. In [lecture 8](https://github.com/mltheory/CS7545/wiki/Lecture_08:-Introduction-to-Rademacher-Complexity), we have shown that $\hat{R}_S(\mathcal{F}) \le \frac{BC}{\sqrt{m}}=O(B)$ for $\mathcal{F} = \\{x \mapsto \langle w, x \rangle : \|\|w\|\|_2 \le B\\}$.
 
 Here, we clearly see the theoretical foundation of regularization. Restricting the norm of weight would give us a "simpler" hypothesis class with smaller Rademacher Complexity, even if it might hurt $\hat{L}_S(h)$. Again, this relates to the Bias-Variance Trade-off we discussed in [lecture 6](https://github.com/mltheory/CS7545/wiki/Lecture_06).
 
