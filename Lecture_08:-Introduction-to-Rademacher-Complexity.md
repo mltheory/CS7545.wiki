@@ -15,7 +15,7 @@ $$L(h) \le \hat{L}_S(h) + \sqrt{\frac{\log{|\mathcal{H}|} + \log{\frac{1}{\delta
 
 What we can read from this is that the bigger the hypothesis class, then the more difficult it is for it to converge.
 
-**Proof** Refer to [Lecture 07](https://github.com/mltheory/CS7545/wiki/Lecture_07#proof-using-hoeffding)
+**Proof** Refer to [Lecture 07](https://github.com/mltheory/CS7545/wiki/Lecture_07:-Statistical-Learning-and-ERM#proof-using-hoeffding)
 
 Note that, typically, finite classes are very rare in the real world and only commonly appear when we restrict the number of bits used to represent the parameters in our models. Therefore, we would like to apply **Uniform Convergence** to infinite hypothesis classes as well. To do this, we need to define another measure of complexity.
 
