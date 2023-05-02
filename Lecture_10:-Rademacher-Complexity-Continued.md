@@ -1,5 +1,5 @@
 <h1 align=center> CS 7545: Machine Learning Theory -- Spring 2023 </h1>
-<h4 align=center> Instructor: Jacob Abernethy </h4>
+<h4 align=center> Instructor: Tyler Labonte </h4>
 <h2 align=center> Notes for Lecture 10</h2>
 <h3 align=center> February 9, 2023 </h3>
 <h4 align=center> Scribes: Matthew Lau, Junghwan Lee</h4>
@@ -10,7 +10,7 @@ Why do we care about Rademacher complexity? For one, Rademacher complexity will 
 $$\sup_{h\in \mathcal H} |L(h) - \hat L_S(h)|$$
 (note: for ease of computation, we will be ignoring the absolute value $|\cdot |$ for the rest of this lecture.)
 
-Earlier in the class, we have seen Rademacher complexity for finite hypothesis classes, but how do we obtain a bound for an infinite hypothesis class (ie. $|\mathcal H| =\infty$)? In this lecture, we consider a generalised hypothesis class that maps from our feature space to the real values, $\mathcal F \subseteq \\{\mathcal X \mapsto \mathbb R\\}$. For instance, this generalised hypothesis class $\mathcal F$ can be a "loss" class that maps features to loss values.
+Earlier in the class, we have seen [Rademacher complexity for finite hypothesis classes](https://github.com/mltheory/CS7545/wiki/Lecture_08:-Introduction-to-Rademacher-Complexity#examples), but how do we obtain a generalization error bound for an infinite hypothesis class (ie. $|\mathcal H| =\infty$)? In this lecture, we consider a generalised hypothesis class that maps from our feature space to the real values, $\mathcal F \subseteq \\{\mathcal X \mapsto \mathbb R\\}$. For instance, this generalised hypothesis class $\mathcal F$ can be a "loss" class that maps features to loss values.
 
 ## Recap
 
@@ -28,7 +28,7 @@ How do we relate uniform convergence to Rademacher complexity? "Symmetrization"
 
 Suppose $\mathcal{F} \subseteq {X \rightarrow \mathbb{R}}$. Then,
 
-$$\mathbb E_{S \sim D^m} \left[\sup_{f \in \mathcal{F}} L(f) - \hat{L_S(f)}\right] \leq 2R(\mathcal{F})$$
+$$\mathbb E_{S \sim D^m} \left[\sup_{f \in \mathcal{F}} L(f) - \hat{L}_S(f)\right] \leq 2R(\mathcal{F})$$
 
 where
 
@@ -108,7 +108,7 @@ The proof of this theorem will start at the end of these notes, and will continu
 
 From the corollary, we can see that we have obtained the result that we wanted at the start of lecture; we have obtained a bound on the generalisation error with Rademacher complexity for a general hypothesis class that does classification, $\mathcal H \subseteq \\{\mathcal X \mapsto \\{-1, 1\\}\\}$. We will not prove this corollary, but the proof idea is the following. Let $\mathcal F = \\{ \mathcal X \mapsto \mathbb{1}\\{h(x)\neq y\\}: h\in \mathcal H\\}$. Then, transforming our range from $\\{0, 1\\}$ to $\\{-1, 1\\}$, we obtain that $\hat {\mathfrak{R}}_S(\mathcal F) =\frac{1}{2}\hat {\mathfrak{R}}_S(\mathcal H)$.
 
-Before we start with the proof of theorem 2, we first need McDiarmid's inequality.
+Before we start with the proof of theorem 10.2, we first need McDiarmid's inequality.
 
 **Theorem 10.3**. [McDiarmid's inequality](https://en.wikipedia.org/wiki/McDiarmid%27s_inequality) (aka bounded differences). Suppose $g: X^m \rightarrow \mathbb{R}$ and $\exists C_i$, $1 \leq i \leq m$ s.t. $\forall s, s'$ differing in $i$-th component,
 
@@ -125,11 +125,10 @@ $$s = (x_1, x_2, ..., {x_i}', x_{i+1}, ..., x_m) $$
 If I change one data dimension then there would not be a lot of change in function value.
 
 Then, $\forall \epsilon \geq 0$, 
+$$Pr_{S \sim D^m} \left[|g(s) - \mathbb E_{S \sim D^m} g(s)| \geq \epsilon \right] \leq \exp{\frac{-2\epsilon^2}{\sum\limits_ {i=1}^{m}{C_i}^2}}$$
 
-$$Pr_{S \sim D^m} \left[|g(s) - \mathbb{E}_{S \sim D^m} g(s)| \geq \epsilon \right] \leq \exp{\frac{-2\epsilon^2}{\sum_{i=1}^{m}{C_i}^2}}$$
+**Proof of Theorem 10.2**
 
-
-Now, we will start with the proof of theorem 2:
 Let $g(S) := \sup_{f\in \mathcal F} \left[L(f) - \hat L_S(f)\right]$. Then,
 
 $$
