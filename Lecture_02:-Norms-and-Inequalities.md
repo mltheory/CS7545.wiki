@@ -88,18 +88,21 @@ $$\begin{align*}
 <br /> Holder's Inequality for p-Norms states that if $\frac{1}{p} + \frac{1}{q} = 1$, $\langle \vec{x},\vec{y}\rangle \leq ||x||_ {p}||y||_ {q}$
 
 **Proof:**
-
-&\leq \sum_{i}\left(\frac{|x_ i|}{||x||_ p}\right)\left(\frac{|y_{i}|{||y||_{q}}\right)
-    && \text{By definition of } \langle x,y \rangle \text{ and the fact that } |x_i| > x_i\\
-    &\leq \sum_{i}\left(\frac{1}{p}\left(\frac{|x_{i}|}{||x||_{p}}\right)^{p} + \frac{1}{q}\left(\frac{|y_{i}|}{||y||_{q}}\right)^{q}\right)
-    && \text{By Young's inequality} \\ 
-    &\leq \frac{1}{p}\frac{\sum_i|x_{i}|^{p}}{||x_{i}||^{p}_{p}} + \frac{1}{q}\frac{\sum_i |y_{i}|^{q}}{||x_{i}||^{q}_{q}}
-    && \text{Pulling constants out of the sum}\\
-    &\leq \frac{1}{p} + \frac{1}{q} = 1
-    && \sum_i|x_i|^p = \left(||x_i||_p\right)^p \text{ and } \sum_i |y_i|^q = \left(||y_i||_q\right)^q\\
-    \langle \vec{x},\vec{y} \rangle &\leq ||x||_p||y||_q
-    && \text{Multiplying both sides by } ||x||_p||y||_q 
-
+```math
+    $$\begin{align*}
+        \frac{\langle \vec{x},\vec{y} \rangle }{||x|| _{p} ||y||_ {q}} 
+        &\leq \sum_{i}\left(\frac{|x_ i|}{||x||_ p}\right)\left(\frac{|y_{i}|}{||y||_{q}}\right)
+        && \text{By definition of } \langle x,y \rangle \text{ and the fact that } |x_i| > x_i\\
+        &\leq \sum_{i}\left(\frac{1}{p}\left(\frac{|x_{i}|}{||x||_{p}}\right)^{p} + \frac{1}{q}\left(\frac{|y_{i}|}{||y||_{q}}\right)^{q}\right)
+        && \text{By Young's inequality} \\ 
+        &\leq \frac{1}{p}\frac{\sum_i|x_{i}|^{p}}{||x_{i}||^{p}_{p}} + \frac{1}{q}\frac{\sum_i |y_{i}|^{q}}{||x_{i}||^{q}_{q}}
+        && \text{Pulling constants out of the sum}\\
+        &\leq \frac{1}{p} + \frac{1}{q} = 1
+        && \sum_i|x_i|^p = \left(||x_i||_p\right)^p \text{ and } \sum_i |y_i|^q = \left(||y_i||_q\right)^q\\
+        \langle \vec{x},\vec{y} \rangle &\leq ||x||_p||y||_q
+        && \text{Multiplying both sides by } ||x||_p||y||_q 
+   \end{align*}$$
+```
 **Theorem 2.4** ([Holder's Generalized Inequality](https://en.wikipedia.org/wiki/H%C3%B6lder%27s_inequality))
 <br /> Holder's Generalized Inequality states that $\langle \vec{x},\vec{y}\rangle \leq ||x||||y||_ {\*}$, where $||\cdot||$ and $||\cdot||_ {\*}$ are two norms dual to each other.
 
