@@ -58,9 +58,9 @@ $$
 
 # Online Gradient Descent (OGD)
 **Idea:** 
-$$
-OGD: w_{t+1} \leftarrow w_t - \eta_t\nabla f_t(w_t)
-$$
+```math
+OGD: w_ {t+1} \leftarrow w_ t - \eta_ t \nabla f_ t (w_ t)
+```
 
 But such an update could violate assumption 1.  We use a projection operator to fix this.
 
