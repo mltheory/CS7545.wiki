@@ -139,7 +139,7 @@ Moral of the story: PSD matrices are not intuitive, and you need to prove everyt
     * A principal minor is the square matrix left over after deleting the row $i$ and column $i$ from $M$.
 
 ## Strong Convexity and Smoothness
-**Definition 3.6 ([$\mu$-strongly convex](https://en.wikipedia.org/wiki/Convex_function#Strongly_convex_functions))** <br />
+**Definition 3.6 ([`$\mu$-strongly convex`](https://en.wikipedia.org/wiki/Convex_function#Strongly_convex_functions))** <br />
 A differentiable function $f$ is $\mu$-strongly convex with respect to norm $\lVert \cdot \rVert$ if, $\forall x, y \in domain(f)$,
 $$f(x) \geq f(y) + \langle\nabla f(y), x-y\rangle + \frac{\mu}{2} \lVert y-x \rVert ^2 $$
 * Intuition behind this definition and convexity
