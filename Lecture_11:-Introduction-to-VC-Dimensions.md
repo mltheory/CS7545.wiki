@@ -82,7 +82,7 @@ Let's consider
 ```
 Where $\star$ is just the value inside $Pr_{S \sim D^m}$ in the previous part.
 
-For the next portion of this proof, we will be utilizing symmetrization. This was covered in the last lecture, so for more details on symmetrization, please refer to [Lecture 10](https://github.com/mltheory/CS7545/wiki/Lecture_10).
+For the next portion of this proof, we will be utilizing symmetrization. This was covered in the last lecture, so for more details on symmetrization, please refer to [Lecture 10](https://github.com/mltheory/CS7545/wiki/Lecture_10:-Rademacher-Complexity-Continued).
 
 Using symmetrization, we can write:
 ```math
