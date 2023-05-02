@@ -1,5 +1,5 @@
 <h1 align=center> CS 7545: Machine Learning Theory -- Spring 2023 </h1>
-<h4 align=center> Instructor: Jacob Abernethy </h4>
+<h4 align=center> Instructor: Guanghui Wang </h4>
 <h2 align=center> Notes for Lecture 17: Online Gradient Descent (Cont'd)</h2>
 <h3 align=center> March 7, 2023 </h3>
 <h4 align=center> Scribes: Junchen Lu, NAME2 </h4>
