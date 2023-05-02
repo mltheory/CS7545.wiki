@@ -10,17 +10,17 @@
 * The teaching team in currently deciding on whether or not to accept scanned, handwritten homework solutions; if you feel strongly about this make a post on Piazza.
 
 # Derivatives
-##Definition 3.1 (Gradient)##
+## Definition 3.1 (Gradient)
 Let $X\subseteq \mathbb{R}^n$, $f:X\rightarrow \mathbb{R}$. Assume $f$ is twice differentiable. 
 The gradient of $f$ at $x$ written as $\nabla f(x)$ is defined as a vector of partial derivatives.  
 $$\nabla f(x) = \left [ \frac{\partial f}{\partial x_i} \right ]_{i=1,...,n}$$  
 
-##Definition 3.2 (Hessian)##
+## Definition 3.2 (Hessian)
 The Hessian of $f$ at $x$ is the matrix
 $$\nabla ^2 f(x) = \left [ \frac{\partial^2 f}{\partial x_i x_j}\right ]_{1\leq i \leq n; 1\leq j \leq n}$$  
 *Note:* $\nabla ^2 f(x)$ is always symmetric.
 
-##Theorem 3.1 (Intermediate Value Theorem)##
+## Theorem 3.1 (Intermediate Value Theorem)
 For differentiable $g$, $\forall x,y\in domain(g)$  $$g(x)-g(y)=\langle \nabla g(z), x-y \rangle$$  for some $z$ "between $x$ and $y$".
 
 # Lipschitz
