@@ -74,13 +74,16 @@ Q.E.D.
 
 **Proof:** The proof used Massart's Lemma: 
 
-$$\mathfrak{R}(A) = \frac{1}{m}\mathbb{E}_\sigma\sup_{a\in A}\sum_{i=1}^m \sigma_i a_i \le \max_{a\in A} \|\|a\|\|_2 \frac{\sqrt{2\log|A|}}{m}$$
+$$
+\mathfrak{R}(A) = \frac{1}{m}\mathbb{E}_\sigma\sup _{a\in A}\sum _{i=1}^m \sigma_i a_i \le \max _{a\in A} \|\|a\|\|_2 \frac{\sqrt{2\log|A|}}{m}
+$$
+
 
 Recall $\mathcal{H}|_S = \{(h(x_1), h(x_2), \dots, h(x_m)) : h\in \mathcal{H}\}$
 
 We have 
 
-$$\max_{u\in \mathcal{H}|_S} \|\|u\|\|_2 = \max_{h\in \mathcal{H}} \|\| (h(x_1), h(x_2), \dots, h(x_m))\|\|_2 = \sqrt{m}$$
+$$\max _{u\in \mathcal{H}|_S} \|\|u\|\|_2 = \max _{h\in \mathcal{H}} \|\| (h(x_1), h(x_2), \dots, h(x_m))\|\|_2 = \sqrt{m}$$
 
 Note that $h(x_i)$ is always either $+1/-1$. 
 
@@ -89,10 +92,10 @@ In other words, any element in this set can reach this maximum.
 
 $$
 \begin{align*}
-	\mathfrak{R}(\mathcal{H}) &= \mathbb{E}_{S\sim D^m} \mathbb{E}_\sigma \left[ \sup_{h\in\mathcal{H} }\frac{1}{m}\sum_{i=1}^m \sigma_i h(x_i) \right] \\
-	&= \mathbb{E}_{S\sim D^m} \mathbb{E}_\sigma \left[ \sup_{u\in\mathcal{H}|_S }\frac{1}{m}\sum_{i=1}^m \sigma_i u_i \right] \\
-	&\le \mathbb{E}_{S\sim D^m} \sqrt{\frac{2\log|\mathcal{H}|_S|}{m}} && \text{using Massart's Lemma} \\
-	&\le \sqrt{\frac{2\log\Pi_\mathcal{H}(m)}{m}}  && \forall S, |\mathcal{H}|_S| \le \Pi_\mathcal{H}(m)
+	\mathfrak{R}(\mathcal{H}) &= \mathbb{E} _{S\sim D^m} \mathbb{E} _\sigma \left[ \sup _{h\in\mathcal{H} }\frac{1}{m}\sum _{i=1}^m \sigma_i h(x_i) \right] \\
+	&= \mathbb{E} _{S\sim D^m} \mathbb{E} _\sigma \left[ \sup _{u\in\mathcal{H}|_S }\frac{1}{m}\sum _{i=1}^m \sigma_i u_i \right] \\
+	&\le \mathbb{E} _{S\sim D^m} \sqrt{\frac{2\log|\mathcal{H}|_S|}{m}} && \text{using Massart's Lemma} \\
+	&\le \sqrt{\frac{2\log\Pi _\mathcal{H}(m)}{m}}  && \forall S, |\mathcal{H}|_S| \le \Pi _\mathcal{H}(m)
 \end{align*}
 $$
 
@@ -109,10 +112,10 @@ with probability $\ge 1-\delta$,
 
 $$
 \begin{align*}
-L(h) &\le \hat{L}_S(h) + \mathfrak{R}(\mathcal{H}) + \sqrt{\frac{\log(1/\delta)}{2m}} &&\text{Theorem 2 from Lecture 10}\\\\
-&\le \hat{L}_S(h) + \sqrt{\frac{2\log\Pi_\mathcal{H}(m)}{m}} + \sqrt{\frac{\log(1/\delta)}{2m}} &&\text{using the last Theorem}\\
-&\le \hat{L}_S(h) + \sqrt{\frac{2\log(\frac{em}{d})^d}{m}} + \sqrt{\frac{\log(1/\delta)}{2m}} && \text{using Sauer-Shelah Lemma}\\
-&= \hat{L}_S(h) + \sqrt{\frac{2d\log\frac{em}{d}}{m}} + \sqrt{\frac{\log(1/\delta)}{2m}}
+L(h) &\le \hat{L} _S(h) + \mathfrak{R}(\mathcal{H}) + \sqrt{\frac{\log(1/\delta)}{2m}} &&\text{Theorem 2 from Lecture 10}\\\\
+&\le \hat{L} _S(h) + \sqrt{\frac{2\log\Pi _\mathcal{H}(m)}{m}} + \sqrt{\frac{\log(1/\delta)}{2m}} &&\text{using the last Theorem}\\
+&\le \hat{L} _S(h) + \sqrt{\frac{2\log(\frac{em}{d})^d}{m}} + \sqrt{\frac{\log(1/\delta)}{2m}} && \text{using Sauer-Shelah Lemma}\\
+&= \hat{L} _S(h) + \sqrt{\frac{2d\log\frac{em}{d}}{m}} + \sqrt{\frac{\log(1/\delta)}{2m}}
 \end{align*}
 $$
 
@@ -136,7 +139,7 @@ Scribe's Note: This section exists because a student asked a question about regu
 
 Suppose we have m samples, and for all $1 \le i \le m, x_i \in \mathbb{R}^n$, $\|\|x_i\|\|_2 \le C$. In [lecture 8](https://github.com/mltheory/CS7545/wiki/Lecture_08:-Introduction-to-Rademacher-Complexity), we have shown that $\hat{R}_S(\mathcal{F}) \le \frac{BC}{\sqrt{m}}=O(B)$ for $\mathcal{F} = \\{x \mapsto \langle w, x \rangle : \|\|w\|\|_2 \le B\\}$.
 
-Here, we clearly see the theoretical foundation of regularization. Restricting the norm of weight would give us a "simpler" hypothesis class with smaller Rademacher Complexity, even if it might hurt $\hat{L}_S(h)$. Again, this relates to the Bias-Variance Trade-off we discussed in [lecture 6](https://github.com/mltheory/CS7545/wiki/Lecture_06).
+Here, we clearly see the theoretical foundation of regularization. Restricting the norm of weight would give us a "simpler" hypothesis class with smaller Rademacher Complexity, even if it might hurt $\hat{L}_S(h)$. Again, this relates to the Bias-Variance Trade-off we discussed in [lecture 6](https://github.com/mltheory/CS7545/wiki/Lecture_06:-Intro-to-Statistical-Learning-Theory).
 
 This is also why we choose the loss function to be a combination of empirical error and the norm of weight. Rather than minimizing $\hat L_s(h)$, we are actually minimizing an upper bound for $L(h)$!
 
