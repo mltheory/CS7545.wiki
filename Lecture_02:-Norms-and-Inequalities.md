@@ -13,22 +13,22 @@
 * The notations $\vec{x}^{\top}\vec{y}$ and $\langle \vec{x},\vec{y} \rangle$ will likely be used interchangeably.
 
 # Definitions
-### Definition 2.1 (Symmetric Matrix)
+## Definition 2.1 (Symmetric Matrix)
 A symmetric matrix has the following equivalent properties
  1. $M_{ij}=M_{ji} \forall i,j$
  2. $M^{T} = M$
 
-### Definition 2.2 (Positive Semi-Definite)
+## Definition 2.2 (Positive Semi-Definite)
 A symmetric matrix $M \in \mathbb{R}^{n\times n}$ is described as positive semi-definite (or PSD) iff $\forall x \in \mathbb{R}^{n}$, $x^{\top}Mx \geq 0$. Sometimes, this is also denoted $M \succeq 0$
 
 **Note:** $\vec{x}^{\top}M\vec{x}$ can also be computed as $\sum\limits_{i=0}^{n}\sum\limits_{j=0}^{n}x_{i}x_{j}M_{ij}$
 
-### Definition 2.3 (Positive Definite)
+## Definition 2.3 (Positive Definite)
 A symmetric matrix $M \in \mathbb{R}^{n\times n}$ is further described as positive definite (or PD) if it is positive semi-definite and $\vec{x}^{\top}M\vec{x} = 0$ implies $\vec{x} = \vec{0}$.
 
 **Note:** Positive semi-definite matrices have all eigenvalues nonnegative, while positive definite matrices have all eigenvalues strictly positive. additionally, covariance matrices are always positive semi-definite. 
 
-### Definition 2.4 (Norm)
+## Definition 2.4 (Norm)
 A function $||\cdot||: \mathbb{R}^{n} \rightarrow \mathbb{R}$ is a norm iff $\forall x,y \in \mathbb{R}^{n}$ the following hold:
  1. $||\vec{x}|| = 0$ implies $\vec{x} = \vec{0}$
  2. $||\alpha\vec{x}|| = |\alpha|(||\vec{x}||)$
@@ -52,7 +52,7 @@ $$\begin{align*}
  3. $||\cdot||_ {\infty} = \max{|x_i|}$
  4. $||\cdot||_ {p} = (\sum_i |x_i|^p)^{1/p}$, for $p \in (1,\infty)$
  5. $||\cdot||_ {M} = x^{\top}M x$ where $M$ is a positive definite matrix.  
-### Definition 2.5 (Dual Norm)
+## Definition 2.5 (Dual Norm)
 Given a norm $||\cdot||$, the dual norm $||\cdot||_ {\*}$ is defined as $||y||_ {\*} = \sup\limits_ {x: ||x|| \leq 1} \langle \vec{x},\vec{y} \rangle$.
 
 **Note:** In some cases (such as this definition in the space $\mathbb{R}^{n}$) $\max$ and $\sup$ are equivalent. This gives an alternate but equivalent definition for these cases: $||y||_ {*} = \max\limits_ {x: ||x|| \leq 1} \langle \vec{x},\vec{y} \rangle$.
@@ -66,10 +66,10 @@ Given a norm $||\cdot||$, the dual norm $||\cdot||_ {\*}$ is defined as $||y||_ 
 **Exercise:** Prove that iff $M$ is Positive Definite then $M^{-1}$ is Positive Definite
 
 # Theorems and Proofs:
-### Theorem 2.1 (Cauchy-Schwarz Inequality)
+## Theorem 2.1 (Cauchy-Schwarz Inequality)
 Cauchy-Schwarz states that for any $x,y \in \mathbb{R}^{n}$,  $\langle \vec{x},\vec{y} \rangle \leq ||x||_ {2}||y||_ {2}$
 
-### Theorem 2.2 (Young's Inequality)
+## Theorem 2.2 (Young's Inequality)
 Young's Inequality states that if $p,q \in (1,\infty)$ with $\frac{1}{p} + \frac{1}{q} = 1$ and $a,b \in \mathbb{R}_{\geq 0}$, then 
 $ab < \frac{1}{p}a^{p} + \frac{1}{q}b^{q}$
 
@@ -82,7 +82,7 @@ $$\begin{align*}
     && \text{By the concavity of } \log(\cdot)
 \end{align*}$$
 
-### Theorem 2.3 (Holder's Inequality for p-Norms)
+## Theorem 2.3 (Holder's Inequality for p-Norms)
 Holder's Inequality for p-Norms states that if $\frac{1}{p} + \frac{1}{q} = 1$, $\langle \vec{x},\vec{y}\rangle \leq ||x||_ {p}||y||_ {q}$
 
 **Proof:**
@@ -100,7 +100,7 @@ $$\begin{align*}
     && \text{Multiplying both sides by } ||x||_p||y||_q 
 \end{align*}$$
 
-### Theorem 2.4 (Holder's Generalized Inequality)
+## Theorem 2.4 ([Holder's Generalized Inequality](https://en.wikipedia.org/wiki/H%C3%B6lder%27s_inequality))
 Holder's Generalized Inequality states that $\langle \vec{x},\vec{y}\rangle \leq ||x||||y||_ {\*}$, where $||\cdot||$ and $||\cdot||_ {\*}$ are two norms dual to each other.
 
 **Note:** As $\frac{1}{2} + \frac{1}{2} = 1$, $||\cdot||_ {2}$ is self dual. Because of this, Holders Generalized Inequality implies Holders Inequality for p-Norms which in turn implies this statement of the Cauchy-Schwartz Inequality.
