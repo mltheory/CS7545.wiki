@@ -33,7 +33,7 @@ All these ideas are important, but we focus on (2) and (4).
 
 ## Rademacher Complexity
 
-The Rademacher complexity of a class of functions measures how expressive the class is by measuring how well the class can fit random noise. To formally define this notion, say we have an infinite hypothesis class $\mathcal{H}$, a training sample $S$, and a class of functions $\mathcal{F}$ such that
+The [Rademacher complexity](https://en.wikipedia.org/wiki/Rademacher_complexity) of a class of functions measures how expressive the class is by measuring how well the class can fit random noise. To formally define this notion, say we have an infinite hypothesis class $\mathcal{H}$, a training sample $S$, and a class of functions $\mathcal{F}$ such that
 
 $$\begin{align*}
     \mathcal{H} &\subseteq \lbrace h : \mathcal{X} \to \lbrace -1, 1 \rbrace \rbrace \\
@@ -137,7 +137,7 @@ $$\begin{align*}
     \hat{R}_S(\mathcal{F}) &= \underset{\sigma}{\mathbb{E}}\left[ \sup_{f \in \mathcal{F}} \frac{1}{m} \sum_{i = 1}^m \sigma_if(x_i) \right] \\
                            &= \frac{1}{m} \underset{\sigma}{\mathbb{E}}\left[ \sup_{w : \\|w\\|_2 \le B} \sum_{i = 1}^m \sigma_i \langle w, x_i \rangle \right] \\
                            &= \frac{1}{m} \underset{\sigma}{\mathbb{E}}\left[ \sup_{w : \\|w\\|_2 \le B} \langle w, \sum_{i = 1}^m \sigma_i x_i \rangle \right] \\
-                           &\le \frac{1}{m} \underset{\sigma}{\mathbb{E}}\left[ \sup_{w : \\|w\\|_2 \le B} \\|w\\|_2 \left\\|\sum_{i = 1}^m \sigma_i x_i \right\\|_2 \right] && \text{by the Cauchy-Schwarz Inequality}
+                           &\le \frac{1}{m} \underset{\sigma}{\mathbb{E}}\left[ \sup_{w : \\|w\\|_2 \le B} \|w\|_2 \left\|\sum_{i = 1}^m \sigma_i x_i \right\|_2 \right] && \text{by the Cauchy-Schwarz Inequality}
 \end{align*}$$
 ```
 
@@ -145,9 +145,9 @@ Because we are taking the supremum over $w$, and we know that $\\|w\\|_2$ is upp
 
 ```math
 $$\begin{align*}
-    \hat{R}_S(\mathcal{F}) &\le \frac{B}{m} \underset{\sigma}{\mathbb{E}}\left[\left\\|\sum_{i = 1}^m \sigma_i x_i \right\\|_2 \right] && \text{by taking the supremum} \\
-                           &= \frac{B}{m} \underset{\sigma}{\mathbb{E}}\left[\left(\left\\|\sum_{i = 1}^m \sigma_i x_i \right\\|_2^2\right)^{\frac{1}{2}} \right] \\
-    &\le \frac{B}{m} \left(\underset{\sigma}{\mathbb{E}}\left[\left\\|\sum_{i = 1}^m \sigma_i x_i \right\\|_2^2 \right]\right)^{\frac{1}{2}} && \text{Jensen's Inequality for concave functions} \\
+    \hat{R}_S(\mathcal{F}) &\le \frac{B}{m} \underset{\sigma}{\mathbb{E}}\left[\left\lVert\sum_{i = 1}^m \sigma_i x_i \right\rVert_2 \right] && \text{by taking the supremum} \\
+                           &= \frac{B}{m} \underset{\sigma}{\mathbb{E}}\left[\left(\left\|\sum_{i = 1}^m \sigma_i x_i \right\|_2^2\right)^{\frac{1}{2}} \right] \\
+    &\le \frac{B}{m} \left(\underset{\sigma}{\mathbb{E}}\left[\left\|\sum_{i = 1}^m \sigma_i x_i \right\|_2^2 \right]\right)^{\frac{1}{2}} && \text{Jensen's Inequality for concave functions} \\
                            &= \frac{B}{m} \left(\underset{\sigma}{\mathbb{E}}\left[\sum_{i,j} \langle \sigma_i x_i , \sigma_j x_j \rangle \right]\right)^{\frac{1}{2}} \\
                            &= \frac{B}{m} \left(\sum_{i,j} \langle x_i, x_j \rangle \underset{\sigma}{\mathbb{E}} \left[ \sigma_i \sigma_j \right]\right)^{\frac{1}{2}} && \text{By the linearity of expectation}
 \end{align*}$$
@@ -159,7 +159,7 @@ We notice that because $\sigma$ is a Rademacher random variable (symmetric), whe
 
 ```math
 $$\begin{align*}
-    \hat{R}_S(\mathcal{F}) &\le \frac{B}{m} \left(\sum_{i \ne j} \langle x_i, x_j \rangle \underbrace{\underset{\sigma}{\mathbb{E}} \left[ \sigma_i \sigma_j \right]}_{= \\; 0} + \sum_{i = j} \langle x_i, x_j \rangle \underbrace{\underset{\sigma}{\mathbb{E}} \left[ \sigma_i \sigma_j \right]}_{= \\; 1}\right)^{\frac{1}{2}} \\
+    \hat{R}_S(\mathcal{F}) &\le \frac{B}{m} \left(\sum_{i \ne j} \langle x_i, x_j \rangle \underbrace{\underset{\sigma}{\mathbb{E}} \left[ \sigma_i \sigma_j \right]}_{= 0} + \sum_{i = j} \langle x_i, x_j \rangle \underbrace{\underset{\sigma}{\mathbb{E}} \left[ \sigma_i \sigma_j \right]}_{= 1}\right)^{\frac{1}{2}} \\
                            &= \frac{B}{m} \left(\sum_{i = j} \langle x_i, x_j \rangle\right)^{\frac{1}{2}} = \frac{B}{m} \left(\sum_{i}^m \\|x_i\\|_2^2 \right)^{\frac{1}{2}} \\
                            &\le \frac{B\sqrt{mC^2}}{m} = \frac{BC}{\sqrt{m}}
 \end{align*}$$
