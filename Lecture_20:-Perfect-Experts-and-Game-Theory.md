@@ -109,7 +109,7 @@ Note that equivalently, $w_i^t = w_i^{t-1}\exp(-\eta \ell_i^{t-1})$.
 $$Regret_T \leq \frac{\eta L_{\star}^T + \log N}{1-e^{-\eta}}$$
 where $$L_{\star}^T = \min_{i \in [n]}\sum_{t=1}^T \ell^t_i.$$
 
-*Proof*:
+**Proof**:
 
 The proof is exactly the same as the proof of EWA, except for Jensen's inequality.
 
