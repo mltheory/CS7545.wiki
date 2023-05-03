@@ -4,7 +4,7 @@
 <h3 align=center> March 9, 2023 </h3>
 <h4 align=center> Scribes: Leyan Pan, Chen Lin </h4>
 
-# Recap: 
+# Recap
 ## Online Convex Optimization
 
 The algorithm for online convex optimization is as follows.
