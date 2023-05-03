@@ -75,9 +75,11 @@ A mixed strategy profile is a pair of distributions $\textbf{p}\in\Delta_n$ and 
 
 The expected loss to player 1 given $\textbf{p}$, $\textbf{q}$ is $\textbf{p}^T M \textbf{q}$ (or $\sum_{i, j} p_i q_j M_{ij}$).
 
-**Theorem ([Minimax Theorem](https://en.wikipedia.org/wiki/Minimax_theorem)**:
+**Theorem ([Minimax Theorem](https://en.wikipedia.org/wiki/Minimax_theorem))**:
 
-For any matrix $M \in \mathbb{R}^{n \times m}$, one has $\min_{\textbf{p} \in \Delta_n}\max_{\textbf{q}  \in \Delta_m}\textbf{p}^T M \textbf{q} = \max_{\textbf{q}  \in \Delta_m}\min_{\textbf{p}  \in \Delta_n}\textbf{p}^T M \textbf{q}$.
+For any matrix $M \in \mathbb{R}^{n \times m}$, one has 
+
+$$\min_{\textbf{p} \in \Delta_n}\max_{\textbf{q}  \in \Delta_m}\textbf{p}^T M \textbf{q} = \max_{\textbf{q}  \in \Delta_m}\min_{\textbf{p}  \in \Delta_n}\textbf{p}^T M \textbf{q}$$
 
 **Proof**:
 1. It is trivial to show $\min_{\textbf{p} \in \Delta_n}\max_{\textbf{q}  \in \Delta_m}\textbf{p}^T M \textbf{q} \geq \max_{\textbf{q}  \in \Delta_m}\min_{\textbf{p}  \in \Delta_n}\textbf{p}^T M \textbf{q}$. This is known as the weak duality.
