@@ -64,7 +64,7 @@ Note: For (2), we have $\theta_{t,i}=\frac{\text{price of the }i^{\text{th}}\tex
 
 For (3), by recursion, we have $\displaystyle M_{T+1}=M_1\cdot\prod_{t=1}^T \theta_t^\top w_t.$
 
-Goal: maximize $$\frac{M_{T+1}}{M_1}=\prod_{t=1}^T\theta_t^\intercal w_t$$ 
+**Goal**: maximize $$\frac{M_{T+1}}{M_1}=\prod_{t=1}^T\theta_t^\intercal w_t$$ 
 
 For online learning, we maximize the sum of loss function, so change the problem to online learning framework, it is equivalent to maximizing
 
@@ -115,7 +115,7 @@ To summarize the online convex optimization so far:
 |  $\alpha$-exp-concave | ONS  | $\mathcal{O}\left(\frac{d\log{T}}{\alpha}\right)$  | $\Omega\left(\frac{d\log{T}}{\alpha}\right)$  |
 | $\lambda$-SC  | OGD with $\eta_t=\mathcal{O}\left(\frac{1}{\lambda_t}\right)$  | $\mathcal{O}\left(\frac{\log T}{\lambda}\right)$  | $\Omega\left(\frac{\log T}{\lambda}\right)$  |
 
-# Better Bounds 2
+## Better Bounds 2
 Achieving data-dependent bounds
 
 **Example 1**: Gradient-dependent bound: $$\mathcal{O}\left(D\sqrt{\sum_{t=1}^T \Vert \nabla f_t(w_t)\Vert _2^2}\right)$$
@@ -140,9 +140,9 @@ Other methods:
 * Learning perspective:
 $$w_{t+1}=\underset{w\in\mathcal{K}}\arg\min\sum_{i=1}^Tf_i(w)$$
 
- * Follow the leader (FTL): At each step pick $\displaystyle\underset{w\in\mathcal{K}}\arg\min\sum_{t=1}^T f_i(w)$ for all previous steps (assumes oracle access to all previous functions). Achieves $\Omega(T)$ regret.
+ * Follow the Leader (FTL): At each step pick $\displaystyle\underset{w\in\mathcal{K}}\arg\min\sum_{t=1}^T f_i(w)$ for all previous steps (assumes oracle access to all previous functions). Achieves $\Omega(T)$ regret.
 
- * Follow the regularized leader (FTRL): At each step pick $\displaystyle\underset{w\in\mathcal{K}}\arg\min\sum_{t=1}^T f_i(w)+R(w)$ with $R(w)=\lambda\Vert w\Vert_2^2$ for all previous steps. Achieves $\mathcal{O}(\sqrt{T})$ regret.
+ * Follow the Regularized Leader (FTRL): At each step pick $\displaystyle\underset{w\in\mathcal{K}}\arg\min\sum_{t=1}^T f_i(w)+R(w)$ with $R(w)=\lambda\Vert w\Vert_2^2$ for all previous steps. Achieves $\mathcal{O}(\sqrt{T})$ regret.
 
  * Follow the Perturbed Leader
 
