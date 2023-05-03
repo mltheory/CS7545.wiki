@@ -19,9 +19,7 @@ Assume $\mathcal{K}$ and $f_t$ are convex
 
 ## Regret
 
-$$
-\text{Reg}_T^{\mathcal{A}} =\sum_{t=1}^T f_t(w_t) - \sum_{t=1}^Tf_t(w^*)
-$$
+$$\text{Reg}_T^{\mathcal{A}} =\sum_{t=1}^T f_t(w_t) - \sum_{t=1}^Tf_t(w^*)$$
 
 **Assumption 1**: $\forall w,w'\in \mathcal{K}$, $||w-w'||_2\leq D$.
 
