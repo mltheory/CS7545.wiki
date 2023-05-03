@@ -93,7 +93,7 @@ Init: $A_0=w\mathbf{I}_d$, $w_1\in \mathcal{K}$;
 For $t=1,\dots, T$ do:
  1) $A_t=A_{t-1}+\nabla f(w_{t-1})\nabla f(w_{t-1})^\top$
  2) $w_{t+1}'=w_t-\eta_t A_{t}^{-1}\nabla f(w_t)^\top$
- 3) $w_{t+1}=\underset{w\in\mathcal{K}}{\operatorname{argmin}}(w_{t+1}'-w)^\top A_{t}(w_{t+1}'-w)$
+ 3) $w_{t+1}=\underset{w\in\mathcal{K}}{\arg\min}}(w_{t+1}'-w)^\top A_{t}(w_{t+1}'-w)$
 
 End For
 
