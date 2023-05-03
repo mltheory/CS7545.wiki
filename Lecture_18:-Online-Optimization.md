@@ -139,7 +139,7 @@ Other methods:
 * First-order methods: OGD, ONS, OMD
 
 * Learning perspective:
-$$w_{t+1}=\underset{w\in\mathcal{K}}{\operatorname{argmin}}\sum_{i=1}^Tf_i(w)$$
+$$w_{t+1}=\underset{w\in\mathcal{K}}\arg\min\sum_{i=1}^Tf_i(w)$$
 
 ** Follow the leader (FTL): At each step pick $\displaystyle\underset{w\in\mathcal{K}}{\operatorname{argmin}}\sum_{t=1}^T f_i(w)$ for all previous steps (assumes oracle access to all previous functions). Achieves $\Omega(T)$ regret.
 
