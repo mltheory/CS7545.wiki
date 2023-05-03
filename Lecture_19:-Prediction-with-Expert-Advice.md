@@ -1,13 +1,13 @@
 <h1 align=center> CS 7545: Machine Learning Theory -- Spring 2023 </h1>
-<h4 align=center> Instructor: Jacob Abernethy </h4>
+<h4 align=center> Instructor: Guanghui Wang </h4>
 <h2 align=center> Notes for Lecture 19</h2>
 <h3 align=center> March 14, 2023 </h3>
 <h4 align=center> Scribes: Brook Eyob, Yifan Wang  </h4>
 
 
 
-## Prediction with Expert Advice
-### Framework
+# Prediction with Expert Advice
+## Framework
 Suppose we have N experts. Now consider the following $T$-day game:
 In day $t \in [T]$:
 
@@ -18,7 +18,7 @@ In day $t \in [T]$:
 
 Our goal is to use the experts' advice to minimize the total loss. Specifically, we have the following definition:
 
-**Definition 1** For the Prediction with Expert Advice problem, we define the algorithm loss
+**Definition 1**: For the Prediction with Expert Advice problem, we define the algorithm loss
 
 $$L_T^A :=\sum_{t=1}^{T}\ell(\hat y_t,y_t),$$
 
@@ -28,20 +28,20 @@ $$L_T^i :=\sum_{t=1}^{T}\ell(z_t^i,y_t),$$
 
 and the performance measure
 
-$$\text{Reg}_{T}^{A} := L_{T}^{A} - L_{T}^{i^{\star}}, \text{ where }i^{\star}:= \text{arg}\min_{i \in [N]}{L_{T}^{i}}.$$
+$$\text{Reg}\_{T}^{A} := L_{T}^{A} - L_{T}^{i^{\star}}, \text{ where }i^{\star}:= \text{arg}\min_{i \in [N]}{L_{T}^{i}}.$$
 
 
 Our goal is to design an algorithm that achieves a sublinear-in- $T$ regret. For a general loss function $l$, we can't hope to do anything. Therefore, we make a reasonable assumption that  $\ell(\hat y, y ) : [0,1] \times [0,1] \rightarrow [0,1]$ is convex with respect to $\hat y$ (examples: $\ell(\hat y , y) = |\hat y - y|,(\hat y , y)^2,\dots$). 
 
-***Remark:*** In class we only required $l$ to be a convex real function. However, the assumption $l(\hat y_t, y_t) \in [0, 1]$ is critical for the proof of EWA algorithm.
+***Remark***: In class we only required $l$ to be a convex real function. However, the assumption $l(\hat y_t, y_t) \in [0, 1]$ is critical for the proof of EWA algorithm.
 
 
 
 
 
-### Follow-the-leader (FTL)
+## Follow-the-leader (FTL)
 
-We first look at the Follow-the-leader algorithm:
+We first look at the Follow-The-Leader algorithm:
 
 Let $i_{t}^{\star} := \arg \min_{i \in [N]} L_{t-1}^{i}$. In day $t$, the FTL algorithm follows $i^{\star}_t$,  i.e., we play $\hat y_t =z_t^{i^{\star}_t}$
 
@@ -55,12 +55,12 @@ For day $1$, we have $l(z_1^1, y_1) = 0.51$ and $l(z_1^2, y_1) = 0.49$.
 
 Starting from the second day, we have $l(z_t^1, y_t) = 0 , l(z_t^2, y_t) = 1$ when $t$ is even, and $l(z_t^1, y_t) = 1 , l(z_t^2, y_t) = 0$ when $t$ is odd.
 
-It's easy to verify that $L_T^{FTL} \approx T$, while $L_T^1 \approx \frac{T}{2}$. So the regret is roughly $\frac{T}{2}$. 
+It's easy to verify that $L_T^{FTL} \approx T$, while $L_T^1 \approx \frac{T}{2}$, So the regret is roughly $\frac{T}{2}$. 
 
 
-Follow-the-leader is unstable since it is a greedy algorithm and is sensitive to "leader changes". We need a smoother algorithm that is not as sensitive.
+Follow-The-Leader is unstable since it is a greedy algorithm and is sensitive to "leader changes". We need a smoother algorithm that is not as sensitive.
 
-### Exponential Weights Algorithm (EWA)
+## Exponential Weights Algorithm (EWA)
 EWA is less sensitive to changes in leader and provides sub-linear regret. We first introduce the algorithm:
 
 Define 
@@ -91,13 +91,13 @@ $$w_{t+1}^{i} = w_{1}^{i} \cdot \exp\left(-\eta \sum_{j=1}^{t}\ell(z_{j}^{i},y^{
 
 Now we show that the EWA algorithm has good performance:
 
-**Theorem 2** $\forall i \in [N]$, we have 
-$$L_T^{EWA} \leq \frac{\log N + \eta L_T^i}{1 - \exp(-\eta)}.$$
+**Theorem 2**: $\forall i \in [N]$, we have 
+$$L_T^{EWA} \leq \frac{\log N + \eta L_T^i}{1 - \exp(-\eta)}$$
 
 
 Follow Theorem 2, we have
 
-**Corollary 3** By carefully choosing the parameter $\eta$, 
+**Corollary 3**: By carefully choosing the parameter $\eta$, 
 
 $$
 \text{Reg}_T^{EWA} = L_T^{EWA} - L_T^{i^{\star}} \leq \log N + \sqrt{2L_T^{i^{\star}} \log N} = O(\sqrt{T \log N}).
@@ -109,7 +109,7 @@ $$
 
 Now we prove Theorem 2:
 
-**Proof of Theorem 2.** Define potential function 
+**Proof of Theorem 2**: Define potential function 
 
 $$
 \Phi(t) := -\log W_t = -\log \big(\sum_{i = 1}^N w_t^i\big).
@@ -117,7 +117,7 @@ $$
 
 The key idea of the proof is the following claim:
 
-**Claim 4** For all $t \in [T]$, we have 
+**Claim 4**: For all $t \in [T]$, we have 
 
 $$
 l(\hat y_t, y_t) \leq(\Phi(t+1) - \Phi(t)) \cdot \frac{1}{1 - \exp(-\eta)}.
@@ -157,7 +157,7 @@ Therefore, it only remains to prove Claim 4.
 
 
 
-**Proof of Claim 4.** It's sufficient to show that $\Phi(t+1) - \Phi(t) \geq (1 - e^{-\eta}) \cdot l(\hat y_t, y_t)$. According to the definition of $\Phi(t)$, we have
+**Proof of Claim 4**: It's sufficient to show that $\Phi(t+1) - \Phi(t) \geq (1 - e^{-\eta}) \cdot l(\hat y_t, y_t)$. According to the definition of $\Phi(t)$, we have
 
 $$
 \begin{aligned}
@@ -192,7 +192,7 @@ $$
 
 
 
-***Remark.*** In class we used a different way to prove Claim 4 by introducing the following claim without the proof: Given random variable $X \in [0, 1]$ and $s \in \mathbb{R}$, we have
+***Remark***: In class we used a different way to prove Claim 4 by introducing the following claim without the proof: Given random variable $X \in [0, 1]$ and $s \in \mathbb{R}$, we have
 
 $$
 \log (\mathbb{E}[\exp(sX)]) \leq (e^s - 1) \cdot \mathbb{E}[X].
