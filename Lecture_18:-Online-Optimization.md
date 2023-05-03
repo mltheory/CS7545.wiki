@@ -1,11 +1,11 @@
 <h1 align=center> CS 7545: Machine Learning Theory -- Spring 2023 </h1>
-<h4 align=center> Instructor: Jacob Abernethy </h4>
+<h4 align=center> Instructor: Guanghui Wang </h4>
 <h2 align=center> Notes for Lecture 18</h2>
 <h3 align=center> March 9, 2023 </h3>
 <h4 align=center> Scribes: Leyan Pan, Chen Lin </h4>
 
-## Recap: 
-**Online Convex Optimization**
+# Recap: 
+## Online Convex Optimization
 
 For $t=1,2,\dots,T$ do:
 
@@ -17,10 +17,10 @@ End For
 
 Assume $\mathcal{K}$ and $f_t$ are convex
 
-**Regret**
+## Regret
 
 $$
-\text{Reg}_T^{\mathcal{A}} =\sum_{t=1}^T f_t(w_t) - \sum_{t=1}^Tf_t(w^*)
+Reg_T^{\mathcal{A}} =\sum_{t=1}^T f_t(w_t) - \sum_{t=1}^Tf_t(w^*)
 $$
 
 **Assumption 1**: $\forall w,w'\in \mathcal{K}$, $||w-w'||_2\leq D$.
