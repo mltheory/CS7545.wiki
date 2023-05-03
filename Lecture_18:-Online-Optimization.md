@@ -93,7 +93,7 @@ Init: $A_0=w\mathbf{I}_d$, $w_1\in \mathcal{K}$;
 For $t=1,\dots, T$ do:
  1) $A_t=A_{t-1}+\nabla f(w_{t-1})\nabla f(w_{t-1})^\top$
  2) $w_{t+1}'=w_t-\eta_t A_{t}^{-1}\nabla f(w_t)^\top$
- 3) $w_{t+1}=\underset{w\in\mathcal{K}}{\arg\min}}(w_{t+1}'-w)^\top A_{t}(w_{t+1}'-w)$
+ 3) $w_{t+1}=\underset{w\in\mathcal{K}}\arg\min(w_{t+1}'-w)^\top A_{t}(w_{t+1}'-w)$
 
 End For
 
@@ -141,9 +141,9 @@ Other methods:
 * Learning perspective:
 $$w_{t+1}=\underset{w\in\mathcal{K}}\arg\min\sum_{i=1}^Tf_i(w)$$
 
-** Follow the leader (FTL): At each step pick $\displaystyle\underset{w\in\mathcal{K}}{\operatorname{argmin}}\sum_{t=1}^T f_i(w)$ for all previous steps (assumes oracle access to all previous functions). Achieves $\Omega(T)$ regret.
+** Follow the leader (FTL): At each step pick $\displaystyle\underset{w\in\mathcal{K}}\arg\min\sum_{t=1}^T f_i(w)$ for all previous steps (assumes oracle access to all previous functions). Achieves $\Omega(T)$ regret.
 
-** Follow the regularized leader (FTRL): At each step pick $\displaystyle\underset{w\in\mathcal{K}}{\operatorname{argmin}}\sum_{t=1}^T f_i(w)+R(w)$ with $R(w)=\lambda\Vert w\Vert_2^2$ for all previous steps. Achieves $\mathcal{O}(\sqrt{T})$ regret.
+** Follow the regularized leader (FTRL): At each step pick $\displaystyle\underset{w\in\mathcal{K}}\arg\min\sum_{t=1}^T f_i(w)+R(w)$ with $R(w)=\lambda\Vert w\Vert_2^2$ for all previous steps. Achieves $\mathcal{O}(\sqrt{T})$ regret.
 
 ** Follow the Perturbed Leader
 
