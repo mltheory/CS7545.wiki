@@ -39,7 +39,7 @@ Our goal is to design an algorithm that achieves a sublinear-in- $T$ regret. For
 
 
 
-## Follow-the-leader (FTL)
+## Follow-The-Leader (FTL)
 
 We first look at the Follow-The-Leader algorithm:
 
