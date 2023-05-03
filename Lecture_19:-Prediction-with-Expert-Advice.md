@@ -185,7 +185,7 @@ $$
 \\
 & = -\log \left(1 + (e^{-\eta} - 1) \cdot \sum_{i = 1}^N \frac{w_{t}^i}{W_t} \cdot  l(z_t^i, y_t)\right) \\
 & \geq (1 - e^{-\eta}) \cdot \sum_{i = 1}^N \frac{w_{t}^i}{W_t} \cdot  l(z_t^i, y_t) && (\log(1+x) \leq x) \\
-&\geq (1 - e^{-\eta}) \cdot  l\left(\sum_{i = 1}^N \frac{w_{t}^i}{W_t} \cdot z_t^i, y_t \right) &&(\text{[Jensen's Inequality](https://en.wikipedia.org/wiki/Jensen%27s_inequality)}) \\
+&\geq (1 - e^{-\eta}) \cdot  l\left(\sum_{i = 1}^N \frac{w_{t}^i}{W_t} \cdot z_t^i, y_t \right) &&(\text{Jensen's Inequality}) \\
 &= (1 - e^{-\eta})\cdot l(\hat y_t, y_t). 
 \end{aligned}
 $$
