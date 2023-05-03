@@ -7,6 +7,8 @@
 # Recap: 
 ## Online Convex Optimization
 
+The algorithm for online convex optimization is as follows.
+
 For $t=1,2,\dots,T$ do:
 
 1. Learner picks $w_t\in\mathcal{K} \subseteq \mathbb{R}^d$.
@@ -15,7 +17,7 @@ For $t=1,2,\dots,T$ do:
 
 End For
 
-Assume $\mathcal{K}$ and $f_t$ are convex
+We will assume that $\mathcal{K}$ and $f_t$ are convex.
 
 ## Regret
 
@@ -39,17 +41,17 @@ $$\text{Reg}_T^{\text{OGD}}
 \end{cases}
 $$
 
-## Online Optimization for $\alpha$-Exponentially-Concave Functions
-**Definition 1** A function $f:\mathcal{K}\rightarrow \mathbb{R}$ is $\alpha$-exp-concave iff $\exp(-\alpha f(w))$ is concave.
+# Online Optimization for $\alpha$-Exponentially-Concave Functions
+**Definition 1**: A function $f:\mathcal{K}\rightarrow \mathbb{R}$ is $\alpha$-exp-concave iff $\exp(-\alpha f(w))$ is concave.
 
 Note: All $\alpha$-exponentially-concave functions are **convex**, i.e., $f(w)$ in the definition is convex.
 
-**Examples:**
+**Example**:
 1. $$f_t(w)=\log\left(\frac{1}{\theta_t^\top w}\right)$$
 
 It is 1-exp-concave since $\exp(-f_t(w))=\theta_t^\top w$, which is a linear function and thus concave.
 
-An important function in **portfolio management**: 
+This is an important function in **portfolio management**, as we will show.
 
 Suppose we have $d$ stocks and initial wealth $M_1$. 
 
@@ -64,29 +66,28 @@ For (3), by recursion, we have $\displaystyle M_{T+1}=M_1\cdot\prod_{t=1}^T \the
 
 Goal: maximize $$\frac{M_{T+1}}{M_1}=\prod_{t=1}^T\theta_t^\intercal w_t$$ 
 
-For online learning, we maximize the sum of loss function, so change the problem to online learning framework,
+For online learning, we maximize the sum of loss function, so change the problem to online learning framework, it is equivalent to maximizing
 
-it is equivalent to maximizing $$\log\frac{M_{T+1}}{M_1}=\sum_{t=1}^T\log\left(\theta_t^\top w_t\right)$$
+$$\log\frac{M_{T+1}}{M_1}=\sum_{t=1}^T\log\left(\theta_t^\top w_t\right)$$
 
-i.e., minimizing $$-\log\frac{M_{T+1}}{M_1}=\sum_{t=1}^T\log\left(\frac{1}{\theta_t^\top w_t}\right)=f_t(w_t).$$
-
+i.e., minimizing $$-\log\frac{M_{T+1}}{M_1}=\sum_{t=1}^T\log\left(\frac{1}{\theta_t^\top w_t}\right)=f_t(w_t)$$
 
 **Theorem**: A twice-differentiable function is $\alpha$-exp-concave iff $\forall w\in \mathcal{K}$, $$\nabla^2 f(w)\succeq \alpha \nabla f(w)\nabla f(w)^\intercal \succeq 0,$$ i.e., $\nabla^2 f(w)$ is PSD.
 
-Comparison: A twice-differentiable function is $\lambda$-SC iff $\nabla^2 f(w)\succeq \lambda \mathbf{I}_d$, i.e., $\nabla^2 f(w)$ is PD.
+**Comparison**: A twice-differentiable function is $\lambda$-SC iff $\nabla^2 f(w)\succeq \lambda \mathbf{I}_d$, i.e., $\nabla^2 f(w)$ is PD.
 
 A twice-differentiable function is convex iff $\nabla^2 f(w)\succeq \lambda 0$.
 
 So here we see $\lambda$-SC $\subseteq\alpha$-exp-concave $\subseteq$ convex.
 
-* Corollary: If a function is $\lambda$-SC, then it is also $\frac{\lambda}{G^2}$-exp-concave.
+**Corollary**: If a function is $\lambda$-SC, then it is also $\frac{\lambda}{G^2}$-exp-concave.
 
-**Theorem** For an $\alpha$-exp-concave function $f$, suppose Assumptions 1 and 2 hold. Then $\forall x,y \in \mathcal{K}$, $$f(y) \geq f(x) + \nabla f(x)^\top (y-x) + \frac{\beta}{2}(y-x)^\top\nabla f(w)\nabla f(w)^\top(y-x)$$ where $\beta=\frac{1}{2}\min(\frac{1}{GD},\alpha)$.
+**Theorem**: For an $\alpha$-exp-concave function $f$, suppose Assumptions 1 and 2 hold. Then $\forall x,y \in \mathcal{K}$, $$f(y) \geq f(x) + \nabla f(x)^\top (y-x) + \frac{\beta}{2}(y-x)^\top\nabla f(w)\nabla f(w)^\top(y-x)$$ where $\beta=\frac{1}{2}\min(\frac{1}{GD},\alpha)$.
 
 
-**Algorithm** Online Newton Step
+**Algorithm ([Online Newton Step](https://www.cs.princeton.edu/~rlivni/cos511/lectures/lect20.pdf))**:
 
-Init: $A_0=w\mathbf{I}_d$, $w_1\in \mathcal{K}$;
+Initialize: $A_0=w\mathbf{I}_d$, $w_1\in \mathcal{K}$;
 
 For $t=1,\dots, T$ do:
  1) $A_t=A_{t-1}+\nabla f(w_{t-1})\nabla f(w_{t-1})^\top$
@@ -95,7 +96,7 @@ For $t=1,\dots, T$ do:
 
 End For
 
-*Proof (idea):* Recall proof from last lecture. For $\lambda$-SC we have
+**Proof (idea)**: Recall proof from last lecture. For $\lambda$-SC we have
 $$\Vert w_t - w^* \Vert_2^2\left( \frac{1}{\eta_t}-\frac{1}{\eta_{t-1}} \right)-\frac{\lambda}{2} \Vert w_t - w ^* \Vert_2^2$$ such that we try to use the negative term to cancel the positive term by setting $\eta_t=\frac{1}{\lambda t}$ so that $\frac{1}{\eta_t}-\frac{1}{\eta_{t-1}}=\lambda t-\lambda(t-1)=\lambda$. 
 
 Here we can try
@@ -104,7 +105,7 @@ $$(w_t-w^{\*})^\top\left(\frac{1}{\eta_t}A_t-\frac{1}{\eta_t}A_{t-1}\right)(w_t-
 
 with $\displaystyle A_t=\sum_{i=1}^t\nabla f_i(w_i)\nabla f_i(w_i)^\top$ and set $\eta_t=\frac{1}{\beta}$.
 
-**Theorem** Suppose all loss functions are $\alpha$-exp-concave, and Assumptions 1 and 2 hold. Let $\epsilon=\frac{1}{\beta^2D^2}$ and $\eta_t=\frac{1}{\beta}$, then the regret of the Online Newton Step algorithm is bounded by $$Reg_T^{\text{ONS}}\leq 2\left(\frac{1}{\alpha}+GD\right)d\log T=\mathcal{O}\left(\frac{d\log T}{\alpha}\right)$$
+**Theorem**: Suppose all loss functions are $\alpha$-exp-concave, and Assumptions 1 and 2 hold. Let $\epsilon=\frac{1}{\beta^2D^2}$ and $\eta_t=\frac{1}{\beta}$, then the regret of the Online Newton Step algorithm is bounded by $$Reg_T^{\text{ONS}}\leq 2\left(\frac{1}{\alpha}+GD\right)d\log T=\mathcal{O}\left(\frac{d\log T}{\alpha}\right)$$
 
 To summarize the online convex optimization so far: 
 
@@ -114,10 +115,10 @@ To summarize the online convex optimization so far:
 |  $\alpha$-exp-concave | ONS  | $\mathcal{O}\left(\frac{d\log{T}}{\alpha}\right)$  | $\Omega\left(\frac{d\log{T}}{\alpha}\right)$  |
 | $\lambda$-SC  | OGD with $\eta_t=\mathcal{O}\left(\frac{1}{\lambda_t}\right)$  | $\mathcal{O}\left(\frac{\log T}{\lambda}\right)$  | $\Omega\left(\frac{\log T}{\lambda}\right)$  |
 
-## Better Bounds 2
+# Better Bounds 2
 Achieving data-dependent bounds
 
-**Example 1** Gradient-dependent bound: $$\mathcal{O}\left(D\sqrt{\sum_{t=1}^T \Vert \nabla f_t(w_t)\Vert _2^2}\right)$$
+**Example 1**: Gradient-dependent bound: $$\mathcal{O}\left(D\sqrt{\sum_{t=1}^T \Vert \nabla f_t(w_t)\Vert _2^2}\right)$$
 
 $$
 \begin{cases}
@@ -126,7 +127,7 @@ $$
 \end{cases}
 $$
 
-**Example 2** Small-loss bound: $$\mathcal{O}\left(\sqrt{\sum_{t=1}^T f_t(w^*)}\right)$$
+**Example 2**: Small-loss bound: $$\mathcal{O}\left(\sqrt{\sum_{t=1}^T f_t(w^*)}\right)$$
 
 Achieved by $$\text{OGD}\left( \eta_t=\frac{1}{\sqrt{\displaystyle\sum_{t=1}^T \Vert \nabla f_t(x_t)\Vert_2^2}} \right)$$
 
@@ -139,9 +140,9 @@ Other methods:
 * Learning perspective:
 $$w_{t+1}=\underset{w\in\mathcal{K}}\arg\min\sum_{i=1}^Tf_i(w)$$
 
-** Follow the leader (FTL): At each step pick $\displaystyle\underset{w\in\mathcal{K}}\arg\min\sum_{t=1}^T f_i(w)$ for all previous steps (assumes oracle access to all previous functions). Achieves $\Omega(T)$ regret.
+* * Follow the leader (FTL): At each step pick $\displaystyle\underset{w\in\mathcal{K}}\arg\min\sum_{t=1}^T f_i(w)$ for all previous steps (assumes oracle access to all previous functions). Achieves $\Omega(T)$ regret.
 
-** Follow the regularized leader (FTRL): At each step pick $\displaystyle\underset{w\in\mathcal{K}}\arg\min\sum_{t=1}^T f_i(w)+R(w)$ with $R(w)=\lambda\Vert w\Vert_2^2$ for all previous steps. Achieves $\mathcal{O}(\sqrt{T})$ regret.
+* * Follow the regularized leader (FTRL): At each step pick $\displaystyle\underset{w\in\mathcal{K}}\arg\min\sum_{t=1}^T f_i(w)+R(w)$ with $R(w)=\lambda\Vert w\Vert_2^2$ for all previous steps. Achieves $\mathcal{O}(\sqrt{T})$ regret.
 
-** Follow the Perturbed Leader
+* * Follow the Perturbed Leader
 
