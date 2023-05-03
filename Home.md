@@ -27,9 +27,9 @@ Lecture notes should be written in a combination of Markdown, for English writin
 | 2/28/2023   | [Lecture 15](https://github.com/mltheory/CS7545/wiki/Lecture_15:-Online-Learning) |
 | 3/2/2023    | [Lecture 16](https://github.com/mltheory/CS7545/wiki/Lecture_16:-Online-Gradient-Descent) |
 | 3/7/2023    | [Lecture 17](https://github.com/mltheory/CS7545/wiki/Lecture_17:-Online-Gradient-Descent-2) |
-| 3/9/2023    | [Lecture 18](Lecture_18) |
-| 3/14/2023   | [Lecture 19](Lecture_19) |
-| 3/16/2023   | [Lecture 20](Lecture_20) |
+| 3/9/2023    | [Lecture 18](https://github.com/mltheory/CS7545/wiki/Lecture_18:-Online-Exponential-Optimization) |
+| 3/14/2023   | [Lecture 19](https://github.com/mltheory/CS7545/wiki/Lecture_19:-Prediction-with-Expert-Advice) |
+| 3/16/2023   | [Lecture 20](https://github.com/mltheory/CS7545/wiki/Lecture_20:-Perfect-Experts-and-Game-Theory) |
 | 4/4/2023    | [Lecture 21](https://github.com/mltheory/CS7545/wiki/Lecture_21:-Minimax-Theorem) |
 | 4/6/2023    | [Lecture 22](https://github.com/mltheory/CS7545/wiki/Lecture_22:-Online-Learning-for-Equilibrium) |
 | 4/11/2023   | [Lecture 23](https://github.com/mltheory/CS7545/wiki/Lecture_23:-Boosting-for-Equilibrium) |
