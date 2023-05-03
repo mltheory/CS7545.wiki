@@ -82,7 +82,8 @@ For any matrix $M \in \mathbb{R}^{n \times m}$, one has
 $$\min_{\textbf{p} \in \Delta_n}\max_{\textbf{q}  \in \Delta_m}\textbf{p}^T M \textbf{q} = \max_{\textbf{q}  \in \Delta_m}\min_{\textbf{p}  \in \Delta_n}\textbf{p}^T M \textbf{q}$$
 
 **Proof**:
-1. It is trivial to show $\min_{\textbf{p} \in \Delta_n}\max_{\textbf{q}  \in \Delta_m}\textbf{p}^T M \textbf{q} \geq \max_{\textbf{q}  \in \Delta_m}\min_{\textbf{p}  \in \Delta_n}\textbf{p}^T M \textbf{q}$. This is known as the weak duality.
+1. It is trivial to show $$\min_{\textbf{p} \in \Delta_n}\max_{\textbf{q}  \in \Delta_m}\textbf{p}^T M \textbf{q} \geq \max_{\textbf{q}  \in \Delta_m}\min_{\textbf{p}  \in \Delta_n}\textbf{p}^T M \textbf{q}$$
+ This is known as the [weak duality](https://en.wikipedia.org/wiki/Weak_duality).
 2. The opposite direction can be proved by the Hedge algorithm's guarantees. More details will be provided later.
 
 ### Hedge Setting
