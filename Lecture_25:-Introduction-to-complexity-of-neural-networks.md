@@ -4,7 +4,7 @@
 <h3 align=center> April 18, 2023 </h3>
 <h4 align=center> Scribes: Kevin Rojas, Xuhan Zhao </h4>
 
-# Generalization and Complexity in Deep Learning
+# Recap of key concepts in VC-dimension
 
 We start by doing a small recap of some definitions and results that we've studied before. 
 
