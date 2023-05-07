@@ -31,7 +31,7 @@ For a linear threshold network, for $m \geq w$,
 $$\Pi_{H}(m) \leq (\frac{emu}{w})^w$$
 and thus VC-dim($H$) = $O(w\log u)$, which was found in last class
 
-**Proof of**  $\prod_{i=1}^{u} \Pi_{H}(m) \leq (\frac{emu}{d})^d$:
+**Proof of the second inequality:**
 
 By the Sauer-Shelah Lemma, 
 $$\prod_{i=1}^{u} \Pi_{H}(m) \leq (\frac{em}{d_i})^{d_i}$$
