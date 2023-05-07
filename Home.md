@@ -33,9 +33,9 @@ Lecture notes should be written in a combination of Markdown, for English writin
 | 4/4/2023    | [Lecture 21](https://github.com/mltheory/CS7545/wiki/Lecture_21:-Minimax-Theorem) |
 | 4/6/2023    | [Lecture 22](https://github.com/mltheory/CS7545/wiki/Lecture_22:-Online-Learning-for-Equilibrium) |
 | 4/11/2023   | [Lecture 23](https://github.com/mltheory/CS7545/wiki/Lecture_23:-Boosting-for-Equilibrium) |
-| 4/18/2023   | [Lecture 25](Lecture_25) |
-| 4/20/2023   | [Lecture 26](Lecture_26) |
-| 4/25/2023   | [Lecture 27](Lecture_27) |
+| 4/18/2023   | [Lecture 25](https://github.com/mltheory/CS7545/wiki/Lecture_25:-Introduction-to-Complexity-of-Neural-Networks) |
+| 4/20/2023   | [Lecture 26](https://github.com/mltheory/CS7545/wiki/Lecture_26:-VC-Dimension-of-Neural-Networks) |
+| 4/25/2023   | [Lecture 27](https://github.com/mltheory/CS7545/wiki/Lecture_27:-Generalization-Bounds-are-Vacuous-in-Deep-Learning) |
 
 ## Future lectures
 
