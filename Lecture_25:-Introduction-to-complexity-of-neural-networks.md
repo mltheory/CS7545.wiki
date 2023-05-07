@@ -126,7 +126,9 @@ and $\mathop{VC-dim}(\mathcal{H}) = \mathcal{O}(W\log U)$.
 
 Since $m \geq \max_i d_i$, we can apply Sauer-Shelah Lemma to each of the terms and have $\prod_{i=1}^U \Pi_{\mathcal{H}_i} (m) \leq \prod_{i=1}^U \left(\frac{em}{d_i} \right)^{d_i}$
 
-$$\prod_{i=1}^U \Pi_{\mathcal{H}_i} (m) \leq \prod_{i=1} \left(\frac{em}{d_i} \right)^{d_i}$$
+$$
+\prod_{i=1}^U \Pi_{\mathcal{H}_i} (m) \leq \prod_{i=1}^U \left(\frac{em}{d_i} \right)^{d_i}
+$$
 
 Since the product is difficult to work with, we take $\log$ and equivalently we want to bound $$\sum_{i=1}^U d_i \log \left(\frac{em}{d_i}\right)$$
 
