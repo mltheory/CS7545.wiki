@@ -1,5 +1,5 @@
 <h1 align=center> CS 7545: Machine Learning Theory -- Spring 2023 </h1>
-<h4 align=center> Instructor: Jacob Abernethy </h4>
+<h4 align=center> Instructor: Tyler LaBonte </h4>
 <h2 align=center> Notes for Lecture 25</h2>
 <h3 align=center> April 18, 2023 </h3>
 <h4 align=center> Scribes: Kevin Rojas, Xuhan Zhao </h4>
