@@ -122,7 +122,7 @@ By induction, $$\Pi_{\mathcal{H}}(m) \leq \prod_{i=1}^U \Pi_{\mathcal{H}_i}(m)$$
 
 and $\mathop{VC-dim}(\mathcal{H}) = \mathcal{O}(W\log U)$.
 
-2) Then we want to prove the second half of the inequality, namely $$\prod_{i=1}^U \Pi_{\mathcal{H}_i} (m) \leq \prod \left(\frac{emU}{d}\right)^d$$
+2) Then we want to prove the second half of the inequality, namely $$\prod_{i=1}^U \Pi_{\mathcal{H}_i} (m) \leq \prod_{i=1}^U \left(\frac{emU}{d}\right)^d$$
 
 Since $m \geq \max_i d_i$, we can apply Sauer-Shelah Lemma to each of the terms and have 
 
