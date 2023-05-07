@@ -92,8 +92,8 @@ $$\mathop{VC-dim}(\mathcal{H}) \leq 2W\log_2 \left(\frac{2eU}{\log 2}\right) = \
 Recall if $\mathcal{G}$ is a class of linear thresholds, i.e. hyperplanes in $\mathbb{R}^k$, then $\mathop{VC-dim} (\mathcal{G}) = k+1$. Let $deg(u)$  denote the in-degree of node $u$. Then
 
 $$\begin{align*}
-d &= \sum_{i=1}^U \mathop{VC-dim} (\mathcal{H}_i) \\
-&\leq \sum_{i=1}^U (deg(u_i) + 1) \\
+d &= \sum_{i=1}^U \mathop{VC-dim} (\mathcal{H}\_i) \\
+&\leq \sum\_{i=1}^U (deg(u_i) + 1) \\
 &= \sum_{i=1}^U deg(u_i) + \sum_{i=1}^U 1 \\
 &= W
 \end{align*}$$
