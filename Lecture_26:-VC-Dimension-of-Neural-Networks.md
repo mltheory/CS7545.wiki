@@ -60,6 +60,8 @@ $$\prod_{i=1}^{u} \Pi_{H}(m) \leq (\frac{emu}{d})^d$$
 # VC-Dimension of More Complex Networks
 
 The next theorem basically claims that if number of parameters is finite then the VC-dim is finite as well, which is a powerful statement.
+
+
 **Theorem 2:**
 
 Let $h: \mathbb{R^{w}} \times \mathbb{R}^{n} \to \{-1,1\}$, which represents a parametrized neural network architecture with $w$ weights and $n$ inputs. Let the hypothesis class $H = \{x \to h(w,x), w \in \mathbb{R}^w \}$. Let the allowable operations for the function $h$ be only 
