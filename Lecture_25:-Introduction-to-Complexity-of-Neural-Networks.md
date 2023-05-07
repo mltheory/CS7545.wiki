@@ -26,7 +26,7 @@ Or the same thing if $\Pi_H(m) = 2^m$.
 
 $$ \mathop{VC-dim}(H) = \max \{m : \Pi_H(m) = 2^m \} $$ 
 
-**Thm (Sauer-Shela)** If $d = \mathop{VC-dim}(H)$ then for all $m\geq d$ : 
+**Thm ([Sauer-Shelah Lemma](https://en.wikipedia.org/wiki/Sauer%E2%80%93Shelah_lemma))** If $d = \mathop{VC-dim}(H)$ then for all $m\geq d$ : 
 
 $$ \Pi_H(m) \leq \left( \frac{em}{d} \right)^d = \mathcal{O}(m^d) $$
 
