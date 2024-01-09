@@ -54,8 +54,11 @@ _Foundations of Machine Learning by Mehyrar Mohri et. al (FML)_
     - Sampling
 
 # 1.4 Grading
-1. Homeworks : 40%
-2. Exam : 30% **(30th March, 2023)**
+1. Homeworks : 30%
+2. Exams : 60%
+  - Exam 1: Tuesday 1/30/2024
+  - Exam 2: Tuesday 2/27/2024
+  - Exam 3: Tuesday4/2/2024
 3. Final project : 20%
 4. Participation (Scribes) : 10%
 
