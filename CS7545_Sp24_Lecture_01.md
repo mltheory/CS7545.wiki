@@ -59,12 +59,8 @@ _Foundations of Machine Learning by Mehyrar Mohri et. al (FML)_
   - Exam 1: Tuesday 1/30/2024
   - Exam 2: Tuesday 2/27/2024
   - Exam 3: Tuesday4/2/2024
-3. Final project : 20%
 4. Participation (Scribes) : 10%
 
-# 1.5 Late Policy
-TBA; Professor mentioned a potential one week HW late policy (distributed throughout the semester)
-
-# 1.6 Class Format
+# 1.5 Class Format
 - Class is intended to follow a 35-5-35 minute split to break up content with a 5 minute break.
 - Some TAs will be delivering lectures pertaining to their research experience and background.
