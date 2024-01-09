@@ -11,7 +11,7 @@ Lecture notes should be written in a combination of Markdown, for English writin
 
 | Date | Lecture | 
 | :------------: |:-------------: |
-| 1/09/2024  | [Lecture 01](CS7545_Sp23_Lecture_01) |
+| 1/09/2024  | [Lecture 01](CS7545_Sp24_Lecture_01) |
 
 ## Future lectures
 
