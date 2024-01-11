@@ -2,65 +2,37 @@
 <h4 align=center> Instructor: Jacob Abernethy </h4>
 <h2 align=center> Notes for Lecture 01</h2>
 <h3 align=center> January 09, 2024 </h3>
-<h4 align="center">Scribes : ?? </h4>
+<h4 align="center">Scribes : None </h4>
 
-# OLD CONTENT BELOW
-# MAKE SURE TO EDIT
 
-# 1.1 Course Information
-#### **Instructor**
-Jacob Abern<u>e</u>thy : prof@gatech.edu <br>
-Note : Mail sparingly; Piazza is the preferred mode of communication.
+# Professor got sick right before class!
+## We had to cancel. Instead, the post below was shared on Piazza.
 
-#### **TAs**
-- Zihao Hu
-- Yeojoon Youn
-- Guanghui Wang
-- Tyler LaBonte
+**Welcome students to CS 7545!**
 
-#### **Office Hours**
-TBA
+First, my apologies for missing my first day of class. It was really a bad time to get that little pink line on the covid test.
 
-#### **Location**
-Weber SST III, Lecture Hall 1
+For Thursday's lecture, I expect we'll do virtual -- please keep your eye out for a post on this topic tomorrow. 
 
-# 1.2 Prerequisites
-- Advanced Linear Algebra
-- Probability and Statistics
-- Convex Optimization/Analysis
+The good news is that the first day of class is usually just me reciting high-level descriptions about the class, basically what you can already read on the course website. So, really, before finishing this [just go read the course page](https://mltheory.github.io/CS7545/). (Even if you've seen it, I just added a bunch of new content!)
 
-#### **Book**
-_Foundations of Machine Learning by Mehyrar Mohri et. al (FML)_
+OK you read the course page carefully? Great! Here's the additional stuff I **emphasize** in lecture:  
+  
 
-# 1.3 Topics
-1. Basics - _4 lectures_
-    - Basic Linear Algebra
-    - Probability
-    - Inequalities
-    - Reference : Appendices of FML
-2. Statistical Learning Theory - _7 lectures_
-    - What is generalization?
-    - Relies on IID (Independent and Identically Distributed) assumption
-    - We try to answer questions like, Why training error goes down but test error goes up?
-    - Tools : VC Dimension, Rademacher complexity, Chernoff bounds, Union bounds
-3. Online Learning & Bandits Problem - _9 lectures_
-    - Non-statistical approach to learning
-    - Regret minimization
-    - Useful for game theory settings
-    - Useful for optimization
-4. Extracurricular - _4 lectures_
-    - RL Theory
-    - Differential Privacy
-    - Sampling
+*   **Machine Learning Theory** is about trying to understand "why do the algorithms work?" and "can the success of ML be mathematically justified?" We actually have a few decades of research on this topic, and in some circumstances we really have good answers. For many of the most popular methods in use today, we have far fewer answers, and honestly there's a lot of research trying to understand what's going on. In this course, we'll give you a sample of some of the coolest ideas in ML Theory, and try to lay a foundation for you to engage in future research questions.  
+      
+    
+*   **This is not an easy course and requires serious mathematical training**. Over the past 5-10 years there has been huge growth in interest in any course with "machine learning" in the title. I just want to warn students that 7545 is really more of a **graduate math class**. While we don't expect you to have all the prerequisites for the course, we expect a certain level of mathematical sophistication.
+*   **How can you tell if you're ready for the course?** I think the best way to judge is to look at a previous problem set from a previous year. The last time we taught this course, [this homework set](https://mltheory.github.io/CS7545/hw/CS7545_HW1.pdf) was due in the first 2-3 weeks of the course. If you would struggle to even begin with those problems, I might think twice about jumping in.
+*   **Are you on the waitlist and hoping for some kind of magic trick to get registered?** Here's the trick for you: _wait for Friday afternoon_. I've taught this course now 5 times, and every time I get 25 emails asking to get off the waitlist, and every time I do nothing and the waitlist clears and there are open slots on Friday afternoon. So please relax, and wait for Friday.
+*   **How hard are the exams gonna be?** When we make the exams, we try to come up with modified versions of the problems given out in lecture, including the homework problems. As long as you're following in the material in class, and you feel comfortable with the types of problems we give out, you shouldn't have any trouble.
+*   **Rapid fire round:**
+    *   Will you post office hours? Yes soon.
+    *   What if I can't make exam X in person? We can approve certain exceptions to the in-person policy.
+    *   Do I have to attend every lecture? Encouraged, but not required. Scribe notes will be available for each lecture.
+    *   How should I communicate with you or other course staff? No email please! Piazza for general questions, or private all-staff questions. MS Teams message for more personal requests. 
 
-# 1.4 Grading
-1. Homeworks : 30%
-2. Exams : 60%
-  - Exam 1: Tuesday 1/30/2024
-  - Exam 2: Tuesday 2/27/2024
-  - Exam 3: Tuesday4/2/2024
-4. Participation (Scribes) : 10%
+OK that's all I have for now. Still have questions? Please feel free to add them to the bottom of this post and we'll do our best to answer them.
 
-# 1.5 Class Format
-- Class is intended to follow a 35-5-35 minute split to break up content with a 5 minute break.
-- Some TAs will be delivering lectures pertaining to their research experience and background.
+Looking forward to a fun semester!
+
