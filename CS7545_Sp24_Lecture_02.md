@@ -27,11 +27,11 @@ $$\\\| \mathbf{x} \\\|\_\infty \leq \\\| \mathbf{x} \\\|\_1 \leq  N \\\| \mathbf
 Part d)
 
 $$
-\\\| \mathbf{x} \\\|\_p \leq  N^{1/p} \\\| \mathbf{x} \\\|\_\infty$ for $p > 1
+\\\| \mathbf{x} \\\|\_p \leq  N^{1/p} \\\| \mathbf{x} \\\|\_\infty \text{ for } p > 1
 $$
 
 Part e)
 
 $$
-\lim_{p\to+\infty} \\\| \mathbf{x} \\\|\_p = \\\| \mathbf{x} \\\|\_\infty$ for $p > 1
+\lim_{p\to+\infty} \\\| \mathbf{x} \\\|\_p = \\\| \mathbf{x} \\\|\_\infty
 $$	
