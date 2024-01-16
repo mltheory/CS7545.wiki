@@ -2,7 +2,7 @@
 <h4 align=center> Instructor: Jacob Abernethy </h4>
 <h2 align=center> Notes for Lecture 02</h2>
 <h3 align=center> January 11, 2024 </h3>
-<h4 align=center> Scribes: ?,? </h4>
+<h4 align=center> Scribes: Marcus Ma, Yifan Zhao </h4>
 
 
 ### Homework
