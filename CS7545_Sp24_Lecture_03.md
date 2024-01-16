@@ -6,8 +6,13 @@
 
 ### Homework
 
-Let $p \in \Delta_N$ with full support; that is, $\sum_{i=1}^N p_i = 1$ and $p_i > 0$ for all $i=1,\ldots,N$.
+1. Let $p$ lie in the probability simplex $\Delta\_N$ and have all entries greater than 0. That is,
+$$\sum\_{i=1}^N p\_i = 1 \text{ and } p\_i > 0 \text{ for } i=1,\ldots,N.$$
+- Prove using Hölder's Inequality that $$\sum\_{i=1}^N \frac{1}{{p\_i}^{q-1}} \geq N^q \text{ for any } q > 1$$
+- Prove that $$\sum_{i=1}^N \left(p_i + \frac 1 {p\_i} \right)^2 \geq N^3 + 2N + 1/N$$
+2. Convexity:
+- Show that the following function is convex on the domain $p \in \Delta_N$:
+$$f(p) = \sum_{i=1}^N p_i \log p_i.$$
+- Show that if a differentiable function $g$ is convex then it satisfies the ``gradient monotonicity property:
 
-- Prove using H\"older's Inequality that $\sum_{i=1}^N \frac{1}{{p_i}^{q-1}} \geq N^q$ for any $q > 1$.
-- Prove that $\sum_{i=1}^N \left(p_i + \frac 1 {p_i} \right)^2 \geq N^3 + 2N + 1/N$
-
+$$ (\nabla g(x) - \nabla g(y))^T(x - y) \geq 0 \text{ for all } x,y \in \text{dom}(g)$$
