@@ -8,6 +8,8 @@
 
 ### Linear Algebra Review and Inequalities
 
+$$ \usepackage{physics} \norm{x} $$
+
 ### Homework
 Prove the following norm inequalities. Assume $\mathbf{x} \in \mathbb{R}^N$.
 
