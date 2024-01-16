@@ -4,6 +4,9 @@
 <h3 align=center> January 11, 2024 </h3>
 <h4 align=center> Scribes: Marcus Ma, Yifan Zhao </h4>
 
+### Logistics
+
+### Linear Algebra Review and Inequalities
 
 ### Homework
 Prove the following norm inequalities. Assume $\mathbf{x} \in \mathbb{R}^N$.
