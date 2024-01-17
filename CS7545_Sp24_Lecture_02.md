@@ -1,6 +1,12 @@
-## Logistics
+<h1 align=center> CS 7545: Machine Learning Theory -- Spring 2024 </h1>
+<h4 align=center> Instructor: Jacob Abernethy </h4>
+<h2 align=center> Notes for Lecture 02</h2>
+<h3 align=center> January 11, 2024 </h3>
+<h4 align=center> Scribes: Marcus Ma, Yifan Zhao </h4>
 
-The one-stop shop for class information is the class Wiki. The wiki is meant so that everyone can edit, and it is meant to be a collaborative tool for the entire class. Homework is given before/during/right after class - included in every lecture. The homework problem will be in the scribe notes. Homework assignments are due four days before the exams. Grade cutoffs may be adjusted at the end of the semester, but only down (i.e., getting a 90% will guarantee an A). There will be no final exam.
+## Class Logistics
+
+The one-stop shop for class information is this class Wiki. The wiki is meant to be a public resource that everyone can edit and collaborate on. Even if you are not the scribe, please feel free to add new information to any lecture page! Homework is given before/during/right after class, for every lecture. The homework problem will be in the scribe notes. Homework assignments are due four days before the exams. Grade cutoffs may be adjusted at the end of the semester, but only down (i.e., getting a 90% will guarantee an A). There will be no final exam. days before the exams.
 
 ## Linear Algebra and Inequalities
 
@@ -73,3 +79,34 @@ Going back to our previous work:\
 $`\frac{1}{p} \log (a^p) + \frac{1}{q} \log (b^q)`$
 $`\leq \log (\frac{1}{p}a^p + \frac{1}{q} b^q)`$\
 And because $`\log`$ is a monotonic function, Young's Inequality follows.
+
+### Homework
+Prove the following norm inequalities. Assume $\mathbf{x} \in \mathbb{R}^N$.
+
+Part a)
+
+$$\\\| \mathbf{x} \\\|_2 \leq \\\| \mathbf{x} \\\|_1 \leq \sqrt N \\\| \mathbf{x} \\\|_2$$
+
+Part b)
+
+$$
+\\\| \mathbf{x} \\\|\_\infty \leq \\\| \mathbf{x} \\\|\_2 \leq \sqrt N \\\| \mathbf{x} \\\|\_{\infty}
+$$
+
+
+
+Part c)
+
+$$\\\| \mathbf{x} \\\|\_\infty \leq \\\| \mathbf{x} \\\|\_1 \leq  N \\\| \mathbf{x} \\\|\_\infty$$
+
+Part d)
+
+$$
+\\\| \mathbf{x} \\\|\_p \leq  N^{1/p} \\\| \mathbf{x} \\\|\_\infty \text{ for } p > 1
+$$
+
+Part e)
+
+$$
+\lim_{p\to+\infty} \\\| \mathbf{x} \\\|\_p = \\\| \mathbf{x} \\\|\_\infty
+$$
