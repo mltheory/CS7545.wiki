@@ -13,13 +13,13 @@ The one-stop shop for class information is this class Wiki. The wiki is meant to
 ### Linear Algebra Notation
 Here are some of the common definitions and notation for linear algebra concepts used in the class.
 
-Variables:
+#### Variables
 - Vectors are denoted with $\vec{x}$, $\hat{x}$, or just $x$.
 - Matrices are usually upper-case letters; i.e., $A, M \in \mathbb{R}^{m \times n}$.
 - Scalars are often Greek letters, i.e., $\alpha, \beta, \mu > 0$.
 - Inner products can be represented as: $$\vec{x} \cdot \vec{y} = \vec{x}^{T}\vec{y} = \langle \vec{x}, \vec{y} \rangle \coloneqq \sum_{i=1}^n x_iy_i$$
 
-Matrices: 
+#### Matrices
 - Symmetric matrix: $M \in \mathbb{R}^{n \times n}$ satisfies $M_{ij}=M_{ji} $, or equiv $M = M^T$.
 - Positive Semi-Definite matrix: A matrix $M \in \mathbb{R}^{n \times n}$ is Positive Semi-Definite (PSD) if $\forall \vec{x} \in \mathbb{R}^n$ we have $\vec{x}^T M \vec{x} \geq 0$. Often written as $M \geq 0$. We will assume in this class that all PSD matrices are symmetric unless otherwise noted.
 - Positive Definite matrix (subset of PSD matrices): $M$ is Positive Definite (PD) if $M$ is PSD and $\vec{x}^T M \vec{x} = 0 \iff \vec{x} = 0$. Denoted $M > 0$.
@@ -29,18 +29,18 @@ Fact:
 - $M > 0$ iff all eigenvalues of $M > 0$.
 
 ### Norms
-
-Norms: A function $||\cdot||$: $\mathbb{R}^n \rightarrow \mathbb{R}$ is a norm iff $\forall \vec{x}, \vec{y} \in \mathbb{R}^n, \forall \alpha \in \mathbb{R}$ we have:
+#### Definition
+A function $||\cdot||$: $\mathbb{R}^n \rightarrow \mathbb{R}$ is a norm iff $\forall \vec{x}, \vec{y} \in \mathbb{R}^n, \forall \alpha \in \mathbb{R}$ we have:
 1. $||\vec{x}|| = 0 \iff x = 0$
 2. $||\alpha \cdot \vec{x}|| = |\alpha| \cdot ||\vec{x}||$
 3. Triangle Inequality: $||\vec{x} + \vec{y}|| \leq ||\vec{x}|| + ||\vec{y}||$
 
-Examples of norms:\
-2-norm: $`||\vec{x}||_2 \coloneqq \sqrt{\sum_{i=1}^n x_i^2}`$ (standard, classic, referred to as the norm sometimes)\
-1-norm: $`||\vec{x}||_1 \coloneqq \sum_{i=1}^n |x_i|`$\
-(infinity)-norm: $`||\vec{x}||_{\infty} \coloneqq \max_{i=1 ... n} |x_i|`$\
-p-norm: $`||\vec{x}||_{p} \coloneqq \left( \sum_{i=1}^n |x_i|^p \right)^{1/p}, p \in (1, \infty)`$\
-Let M be a PSD matrix, then M-norm: $`||\vec{x}||_M \coloneqq \sqrt{\vec{x}^TM\vec{x}}`$\
+#### Common Norms
+- 2-norm: $$`||\vec{x}||_2 \coloneqq \sqrt{\sum_{i=1}^n x_i^2}`$$ (standard, classic, referred to as the norm sometimes)
+- 1-norm: $$`||\vec{x}||_1 \coloneqq \sum_{i=1}^n |x_i|`$$
+- (infinity)-norm: $$`||\vec{x}||_{\infty} \coloneqq \max_{i=1 ... n} |x_i|`$$
+- p-norm: $$`||\vec{x}||_{p} \coloneqq \left( \sum_{i=1}^n |x_i|^p \right)^{1/p}, p \in (1, \infty)`$$
+- Let M be a PSD matrix, then M-norm: $$`||\vec{x}||_M \coloneqq \sqrt{\vec{x}^TM\vec{x}}`$$
 
 Side note - Proof of positivity of norm:\
 $`0 = ||0|| = ||0+\vec{x}-\vec{x}||`$\
