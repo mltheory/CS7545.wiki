@@ -23,7 +23,7 @@ Matrices:
 - Positive Semi-Definite matrix: A matrix $M \in \mathbb{R}^{n \times n}$ is Positive Semi-Definite (PSD) if $\forall \vec{x} \in \mathbb{R}^n$ we have $\vec{x}^T M \vec{x} \geq 0$. Often written as $M \geq 0$. We will assume in this class that all PSD matrices are symmetric unless otherwise noted.
 - Positive Definite matrix (subset of PSD matrices): $M$ is Positive Definite (PD) if $M$ is PSD and $\vec{x}^T M \vec{x} = 0 \iff \vec{x} = 0$. Denoted $M > 0$.
 
-Facts: 
+Fact: 
 - $M \geq 0$ iff all eigenvalues of $M \geq 0$.
 - $M > 0$ iff all eigenvalues of $M > 0$.
 
