@@ -11,16 +11,17 @@ The one-stop shop for class information is this class Wiki. The wiki is meant to
 ## Norms and Inequalities
 
 ### Linear Algebra Notation
-
+Here are some of the common definitions and notation for linear algebra concepts used in the class.
+Variables:
 - Vectors are denoted with $\vec{x}$, $\hat{x}$, or just $x$.
 - Matrices are usually upper-case letters; i.e., $A, M \in \mathbb{R}^{m \times n}$.
 - Scalars are often Greek letters, i.e., $\alpha, \beta, \mu > 0$.
-- Inner products can be represented as: $$\vec{x} \cdot \vec{y} = \vec{x}^{T}\vec{y} = \langle \vec{x}, \vec{y} \rangle \coloneqq \sum_{i=1}^n x_iy_i$$.
+- Inner products can be represented as: $$\vec{x} \cdot \vec{y} = \vec{x}^{T}\vec{y} = \langle \vec{x}, \vec{y} \rangle \coloneqq \sum_{i=1}^n x_iy_i$$
 
 Matrices: 
 - Symmetric matrix: $M \in \mathbb{R}^{n \times n}$ satisfies $M_{ij}=M_{ji} $, or equiv $M = M^T$.
-- PSD: A matrix $M \in \mathbb{R}^{n \times n}$ is Positive Semi-Definite (PSD) if $\forall \vec{x} \in \mathbb{R}^n$ we have $\vec{x}^T M \vec{x} \geq 0$. Often written as $M \geq 0$. We will assume in this class that all PSD matrices are symmetric unless otherwise noted.
-- PD (stronger statement than PSD): $M$ is Positive Definite (PD) if $M$ is PSD and $\vec{x}^T M \vec{x} = 0 \iff \vec{x} = 0$. Denoted $M > 0$.
+- Positive Semi-Definite matrix: A matrix $M \in \mathbb{R}^{n \times n}$ is Positive Semi-Definite (PSD) if $\forall \vec{x} \in \mathbb{R}^n$ we have $\vec{x}^T M \vec{x} \geq 0$. Often written as $M \geq 0$. We will assume in this class that all PSD matrices are symmetric unless otherwise noted.
+- Positive Definite matrix (subset of PSD matrices): $M$ is Positive Definite (PD) if $M$ is PSD and $\vec{x}^T M \vec{x} = 0 \iff \vec{x} = 0$. Denoted $M > 0$.
 
 Facts: 
 - $M \geq 0$ iff all eigenvalues of $M \geq 0$.
