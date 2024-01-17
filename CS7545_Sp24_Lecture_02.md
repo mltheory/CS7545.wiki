@@ -10,12 +10,12 @@ The one-stop shop for class information is this class Wiki. The wiki is meant to
 
 ## Norms and Inequalities
 
-### Linear Algebra Notations
+### Linear Algebra Notation
 
 - Vectors are denoted with $\vec{x}$, $\hat{x}$, or just $x$.
 - Matrices are usually upper-case letters; i.e., $A, M \in \mathbb{R}^{m \times n}$.
 - Scalars are often Greek letters, i.e., $\alpha, \beta, \mu > 0$.
-- Inner products, i.e., $$\vec{x}^{T}\vec{y} = \langle \vec{x}, \vec{y} \rangle = \sum_{i=1}^n x_iy_i$$.
+- Inner products can be represented as: $$\vec{x}^{T}\vec{y} = \langle \vec{x}, \vec{y} \rangle \coloneqq \sum_{i=1}^n x_iy_i$$.
 
 Matrices: 
 - Symmetric matrix: $M \in \mathbb{R}^{n \times n}$ satisfies $M_{ij}=M_{ji} $, or equiv $M = M^T$.
