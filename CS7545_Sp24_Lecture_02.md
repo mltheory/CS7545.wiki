@@ -12,6 +12,7 @@ The one-stop shop for class information is this class Wiki. The wiki is meant to
 
 ### Linear Algebra Notation
 Here are some of the common definitions and notation for linear algebra concepts used in the class.
+
 Variables:
 - Vectors are denoted with $\vec{x}$, $\hat{x}$, or just $x$.
 - Matrices are usually upper-case letters; i.e., $A, M \in \mathbb{R}^{m \times n}$.
