@@ -8,12 +8,11 @@
 
 The one-stop shop for class information is this class Wiki. The wiki is meant to be a public resource that everyone can edit and collaborate on (including non-scribes, if you think the scribes missed anything!). Homework is given before/during/right after class, for every lecture. The homework problem will be in the scribe notes. Homework assignments are due four days before the exams. Grade cutoffs may be adjusted at the end of the semester, but only down (i.e., getting a 90% will guarantee an A). There will be no final exam.
 
-## Linear Algebra and Inequalities
+## Norms and Inequalities
 
-### Definitions and Notation
+### Linear Algebra Notations
 
-Notation: 
-- Vectors are denoted with $\vec{x}$, $\hat{x}$, or even just $x$.
+- Vectors are denoted with $\vec{x}$, $\hat{x}$, or just $x$.
 - Matrices are usually upper-case letters; i.e., $A, M \in \mathbb{R}^{m \times n}$.
 - Scalars are often Greek letters, i.e., $\alpha, \beta, \mu > 0$.
 - Inner products, i.e., $\vec{x}^{T}\vec{y} = \langle \vec{x}, \vec{y} \rangle = \sum_{i=1}^n x_iy_i$.
