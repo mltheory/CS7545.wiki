@@ -36,7 +36,7 @@ A function $||\cdot||$: $\mathbb{R}^n \rightarrow \mathbb{R}$ is a norm iff $\fo
 3. Triangle Inequality: $||\vec{x} + \vec{y}|| \leq ||\vec{x}|| + ||\vec{y}||$
 
 #### Common Norms
-- 2-norm: $$`||\vec{x}||_2 \coloneqq \sqrt{\sum_{i=1}^n x_i^2}`$$ (standard, classic, referred to as the norm sometimes)
+- 2-norm: $$||\vec{x}||_2 \coloneqq \sqrt{\sum_{i=1}^n x_i^2}$$ (standard, classic, referred to as the norm sometimes)
 - 1-norm: $$`||\vec{x}||_1 \coloneqq \sum_{i=1}^n |x_i|`$$
 - (infinity)-norm: $$`||\vec{x}||_{\infty} \coloneqq \max_{i=1 ... n} |x_i|`$$
 - p-norm: $$`||\vec{x}||_{p} \coloneqq \left( \sum_{i=1}^n |x_i|^p \right)^{1/p}, p \in (1, \infty)`$$
