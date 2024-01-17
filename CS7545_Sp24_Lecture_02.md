@@ -35,22 +35,29 @@ A function $||\cdot||$: $\mathbb{R}^n \rightarrow \mathbb{R}$ is a norm iff $\fo
 2. $||\alpha \cdot \vec{x}|| = |\alpha| \cdot ||\vec{x}||$
 3. Triangle Inequality: $||\vec{x} + \vec{y}|| \leq ||\vec{x}|| + ||\vec{y}||$
 
-#### Common Norms
-- 2-norm: $$||\vec{x}||_2 \coloneqq \sqrt{\sum_{i=1}^n x_i^2}$$ (standard, classic, referred to as the norm sometimes)
-- 1-norm: $$`||\vec{x}||_1 \coloneqq \sum_{i=1}^n |x_i|`$$
-- (infinity)-norm: $$`||\vec{x}||_{\infty} \coloneqq \max_{i=1 ... n} |x_i|`$$
-- p-norm: $$`||\vec{x}||_{p} \coloneqq \left( \sum_{i=1}^n |x_i|^p \right)^{1/p}, p \in (1, \infty)`$$
-- Let M be a PSD matrix, then M-norm: $$`||\vec{x}||_M \coloneqq \sqrt{\vec{x}^TM\vec{x}}`$$
+**Theorem: All norms of non-zero inputs are positive.**\
+_Proof_:
 
-Side note - Proof of positivity of norm:\
-$`0 = ||0|| = ||0+\vec{x}-\vec{x}||`$\
-$`||0+\vec{x}-\vec{x}||\le ||0|| + ||\vec{x}|| + ||-\vec{x}|| `$\
-$`\text{RHS} = 0 + 2||\vec{x}||`$\
-$`||\vec{x}|| \ge 0`$
+$$\begin{align}0 = ||0|| = ||0+\vec{x}-\vec{x}||\\
+||0+\vec{x}-\vec{x}||\le ||0|| + ||\vec{x}|| + ||-\vec{x}||\\
+0 \le 2||\vec{x}||\\
+0 \le ||\vec{x}||
+\end{align}$$
+
+#### Common Norms
+- 2-norm: $$||\vec{x}||_2 \coloneqq \sqrt{\sum^n\_{i=1} x_i^2}$$
+- 1-norm: $$||\vec{x}||_1 \coloneqq \sum\_{i=1}^n |x_i|$$
+- ∞-norm: $$||\vec{x}||_{\infty} \coloneqq \max\_{i=1 ... n} |x_i|$$
+- p-norm: $$||\vec{x}||_{p} \coloneqq \left( \sum\_{i=1}^n |x_i|^p \right)^{1/p}, p \in (1, \infty)$$
+- Let M be a PSD matrix, then M-norm: $$||\vec{x}||_M \coloneqq \sqrt{\vec{x}^TM\vec{x}}$$
+
 
 
 ### Duals of Norms
-Given any norm $`||\cdot||`$ on $`\mathbb{R}^n`$, the dual norm $`||\cdot||^*`$ is defined as: $`||\vec{y}||^* \coloneqq \sup_{\vec{x} \in \mathbb{R}^n, ||\vec{x}|| \leq 1} \langle x, y \rangle`$.
+Given any norm $`||\cdot||`$ on $`\mathbb{R}^n`$, the dual norm $`||\cdot||^*`$ is defined as:
+ 
+$$||\vec{y}||^* \coloneqq \sup_\{\vec{x} \in \mathbb{R}^n, ||\vec{x}|| \leq 1} \langle x, y \rangle = \sup_\{\vec{x} \in \mathbb{R}^n} \frac{\langle x, y \rangle}{||\vec{x}||} $$
+, ||\vec{x}|| \leq 1} \f, ||\vec{x}|| \leq 1} \frac{\langle x, y \rangle}{||\vec{x}||} $$
 
 Examples:
 
@@ -59,13 +66,18 @@ Examples:
 - $`||\cdot||_p`$ is dual to $`||\cdot||_q`$ iff $`\frac{1}{p} + \frac{1}{q} = 1`$, with $`p, q \in (1,\infty)`$.
 - Let $`M`$ be a PSD matrix in $`\mathbb{R}^{n \times n}`$. Then $`||\cdot||_M`$ is dual to $`||\cdot||_{M^{-1}}`$.
 
+**Exercises:**
+1. (Reflexivity) Can you prove that if if norm A is dual to norm B, then norm B is dual to norm A?
+2. (Self-Duality) Can you prove that the 2-norm is the only norm dual to itself?
+3. (Inversion) Can you prove why the norm of a PSD matrix $M$ is the $M^{-1}$-norm?
 
 ### Cauchy-Schwarz Inequality
+Let $x$ and $y$ be vectors in $\mathbb{R}^n$. Then, for all $x$ and $y$, we have:
 
-$`\forall x, y \in \mathbb{R}^n`$, $`x^Ty \leq ||x||_2 \cdot ||y||_2`$ \
-(can be proven directly by the fact that 2-norm is dual to itself).
+$$x^Ty \leq ||x||_2 \cdot ||y||_2$$
+**Exercise:** The Cauchy-Schwarz Inequality can be proven directly from the fact that the 2-norm is dual to itself. Can you think of the proof?
 
-N.B.: Much of machine learning boils down to establishing inequalities and upper bounds for various problems (i.e., minimizing loss).
+_Aside:_ A large part of theoretical machine learning boils down to establishing inequalities and upper bounds for various problems (i.e., minimizing loss). The success of many machine learning models is derived from provable lower/upper bounds of optimization/minimization metrics.
 
 ### Young's Inequality
 
