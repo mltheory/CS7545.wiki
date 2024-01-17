@@ -38,11 +38,13 @@ A function $||\cdot||$: $\mathbb{R}^n \rightarrow \mathbb{R}$ is a norm iff $\fo
 **Theorem: All norms of non-zero inputs are positive.**\
 _Proof_:
 
-$$\begin{align}0 = ||0|| = ||0+\vec{x}-\vec{x}||\\
-||0+\vec{x}-\vec{x}||\le ||0|| + ||\vec{x}|| + ||-\vec{x}||\\
-0 \le 2||\vec{x}||\\
-0 \le ||\vec{x}||
-\end{align}$$
+$$0 = ||0|| = ||0+\vec{x}-\vec{x}||$$
+
+$$||0+\vec{x}-\vec{x}||\le ||0|| + ||\vec{x}|| + ||-\vec{x}||$$
+
+$$0 \le 2||\vec{x}||$$
+
+$$0 \le ||\vec{x}||$$
 
 #### Common Norms
 - 2-norm: $$||\vec{x}||_2 \coloneqq \sqrt{\sum^n\_{i=1} x_i^2}$$
@@ -81,17 +83,22 @@ _Aside:_ A large part of theoretical machine learning boils down to establishing
 
 ### Young's Inequality
 
-Let $`p, q \in (1, \infty), \frac{1}{p} + \frac{1}{q} = 1`$. For any $`a, b \in \mathbb{R}_{\geq 0}, ab \leq \frac{1}{p}a^p + \frac{1}{q}b^q`$.
+Let $`p, q \in (1, \infty), \frac{1}{p} + \frac{1}{q} = 1`$. Then for any $a, b \in \mathbb{R}_{\geq 0}$,
 
-Proof:
-$`\log(ab) = \log a + \log b`$ 
-$`= \frac{1}{p} \log (a^p) + \frac{1}{q} \log (b^q)`$ \
-Note: the log function is concave, if you pick any two points along the curve of the log function and then find their average log value, the log value of their midpoint (in terms of x-coordinates) will always be higher than this average:\
-$`r \log (\alpha) + (1-r) \log (\beta) \leq \log (r\alpha + (1-r)\beta)`$\
-Going back to our previous work:\
-$`\frac{1}{p} \log (a^p) + \frac{1}{q} \log (b^q)`$
-$`\leq \log (\frac{1}{p}a^p + \frac{1}{q} b^q)`$\
-And because $`\log`$ is a monotonic function, Young's Inequality follows.
+$$ ab \leq \frac{1}{p}a^p + \frac{1}{q}b^q$$
+
+_Proof_:
+
+$$\log(ab) = \log a + \log b$$
+$$= \frac{1}{p} \log (a^p) + \frac{1}{q} \log (b^q)$$ \
+_Aside_: The log function is concave, meaning if you pick any two points along the curve of the log function and then find their average log value, the log value of their midpoint (in terms of x-coordinates) will always be higher than this average. The mathematical way of saying this is:
+
+$$r \log (\alpha) + (1-r) \log (\beta) \leq \log (r\alpha + (1-r)\beta)$$
+
+Combining the previous two equations, we get:
+
+$$\frac{1}{p} \log (a^p) + \frac{1}{q} \log (b^q) \leq \log (\frac{1}{p}a^p + \frac{1}{q} b^q)$$
+And because $`\log`$ is a monotonically increasing function, Young's Inequality follows.
 
 ### Homework
 Prove the following norm inequalities. Assume $\mathbf{x} \in \mathbb{R}^N$.
