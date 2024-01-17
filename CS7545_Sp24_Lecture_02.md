@@ -31,7 +31,7 @@ Fact:
 ### Norms
 
 Norms: A function $||\cdot||$: $\mathbb{R}^n \rightarrow \mathbb{R}$ is a norm iff $\forall \vec{x}, \vec{y} \in \mathbb{R}^n, \forall \alpha \in \mathbb{R}$ we have:
-1. $||\vec{x}|| = 0 \rightarrow x = 0$
+1. $||\vec{x}|| = 0 \iff x = 0$
 2. $||\alpha \cdot \vec{x}|| = |\alpha| \cdot ||\vec{x}||$
 3. Triangle Inequality: $||\vec{x} + \vec{y}|| \leq ||\vec{x}|| + ||\vec{y}||$
 
