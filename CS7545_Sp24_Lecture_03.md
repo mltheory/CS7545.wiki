@@ -6,14 +6,12 @@
 
 ### Announcements
 Exams moved one week forward:
-	Exam 1: 1/30 -> 2/6
-	Exam 2:  2/27 -> 3/5
-	Exam 3:  4/2 -> 4/9
-		
-	HWs due 4 - 7 days before Exam, Bonus points for submitting homeworks early
-		
-        Exam content will largely overlap with homework content
-			"In the same zone as homework problems"
+Exam 1: 1/30 -> 2/6
+Exam 2:  2/27 -> 3/5
+Exam 3:  4/2 -> 4/9
+HWs due 4 - 7 days before Exam, Bonus points for submitting homeworks early
+Exam content will largely overlap with homework content
+"In the same zone as homework problems"
 
 
 ### Homework
