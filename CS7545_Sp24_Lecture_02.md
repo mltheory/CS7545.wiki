@@ -63,13 +63,13 @@ $$||\vec{y}||^* \coloneqq \sup_\{\vec{x} \in \mathbb{R}^n, ||\vec{x}|| \leq 1} \
 
 Examples:
 
-- $`||\cdot||_1`$ is dual to $`||\cdot||_{\infty}`$
-- $`||\cdot||_2`$ is dual to itself
+- $`||\cdot||_1`$ is dual to $`||\cdot||_{\infty}`$.
+- $`||\cdot||_2`$ is dual to itself.
 - $`||\cdot||_p`$ is dual to $`||\cdot||_q`$ iff $`\frac{1}{p} + \frac{1}{q} = 1`$, with $`p, q \in (1,\infty)`$.
 - Let $`M`$ be a PSD matrix in $`\mathbb{R}^{n \times n}`$. Then $`||\cdot||_M`$ is dual to $`||\cdot||_{M^{-1}}`$.
 
 **Exercises:**
-1. (Reflexivity) Can you prove that if if norm A is dual to norm B, then norm B is dual to norm A?
+1. (Reflexivity) Can you prove that if norm A is dual to norm B, then norm B is dual to norm A?
 2. (Self-Duality) Can you prove that the 2-norm is the only norm dual to itself?
 3. (Inversion) Can you prove why the norm of a PSD matrix $M$ is the $M^{-1}$-norm?
 
