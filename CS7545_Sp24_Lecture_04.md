@@ -2,7 +2,27 @@
 <h4 align=center> Instructor: Jacob Abernethy </h4>
 <h2 align=center> Notes for Lecture 04</h2>
 <h3 align=center> January 18, 2024 </h3>
-<h4 align=center> Scribes: ?, ? </h4>
+<h4 align=center> Scribes: Siddharth M. Sundaram, Ricardo </h4>
+
+## Announcements
+
+* Tuesday ($\text{23}^{\text{rd}}$ January 2024) may be virtual as Prof. Jake may be out of town. 
+
+## Homework Problem (discussed in class)
+
+**Problem**: Use Holder's Inequality to show:
+
+$$ N^r \le \sum_{i=1}^{N} \frac{1}{p_i^{r - 1}} $$
+
+where $r > 1, \overrightarrow{p} \in \Delta_N, p_i > 0 \forall i$, where:
+
+$$\Delta_N := \{ \overrightarrow{v} \in \mathbb{R}^{N}: \sum_{i=1}^{N} v_i = 1, v_I \ge 0 \forall i \}$$
+
+
+
+## Lecture 4: Convex Analysis (continued)
+
+
 
 ### Homework
 
