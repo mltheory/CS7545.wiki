@@ -18,7 +18,21 @@ where $r > 1, \overrightarrow{p} \in \Delta_N, p_i > 0 \forall i$, where:
 
 $$\Delta_N := \{ \overrightarrow{v} \in \mathbb{R}^{N}: \sum_{i=1}^{N} v_i = 1, v_I \ge 0 \forall i \}$$
 
+Recall Holder's Inequality: $x^Ty = \langle x, y\rangle \le ||x||_a ||y||_b$ where $\frac{1}{a} + \frac{1}{b} = 1$. 
 
+**Solution**: Consider $x = \left[\frac{1}{p_i^{(r-1)/r}}\right]$ and $y = [p_i^{(r-1)/r}]$. Note that each entry of $x$ and $y$ are reciprocals of one another, so we get that the inner product is $\langle x, y\rangle = N$. Applying Holder's inequality with $r$ and $q$ for $\frac{1}{r} + \frac{1}{q} = 1$. Applying Holder's Inequality with $x$, $y$, $||.||_r$ and $||.||_q$:
+
+$$\langle x, y \rangle \le ||x||_q ||y||_p $$
+
+$$N \le \left(\sum_{i=1}^{N}\left(\frac{1}{p_i^{(r-1)/r}}\right)^{r}\right)^{1/r} \left(\sum_{i=1}^{N}(p_i^{(r-1)/r})^{q}\right)^{1/q}$$
+
+$$N \le \left(\sum_{i=1}^{N}\frac{1}{p_i^{r-1}}\right)^{1/r} \left(\sum_{i=1}^{N}(p_i^{1/q})^{q}\right)^{1/q}$$
+
+$$N \le \left(\sum_{i=1}^{N}\frac{1}{p_i^{r-1}}\right)^{1/r} \left(\sum_{i=1}^{N}p_i\right)^{1/q}$$
+
+$$N \le \left(\sum_{i=1}^{N}\frac{1}{p_i^{r-1}}\right)^{1/r} \Rightarrow \boxed{N^r \le \sum_{i=1}^{N}\frac{1}{p_i^{r-1}}} $$
+
+In the above, we use the fact that $\frac{r - 1}{r} = 1 - \frac{1}{r} = \frac{1}{q}$, and $$\sum_{i=1}^{N}p_i = 1$$
 
 ## Lecture 4: Convex Analysis (continued)
 
