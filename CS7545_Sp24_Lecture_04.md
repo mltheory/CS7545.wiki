@@ -18,11 +18,11 @@ where $r > 1$, $p \in \Delta_N$, and $p_i > 0$ for $i= 1,\dots, N$, where:
 
 $$\Delta_N := \\{ v \in \mathbb{R}^{N}: \sum_{i=1}^{N} v_i = 1, v_i \ge 0 \text{ for } i = 1, \dots, N \\}$$
 
-Recall Holder's Inequality: $x^Ty = \langle x, y\rangle \le ||x||_a ||y||_b$ where $\frac{1}{a} + \frac{1}{b} = 1$. 
+Recall Holder's Inequality: $x^Ty = \langle x, y\rangle \le \lVert x \rVert_a \lVert y \rVert_b$ where $\frac{1}{a} + \frac{1}{b} = 1$. 
 
 **Solution**: 
 
-Consider $x,y \in \mathbb{R}^N$ such that $x_i = \frac{1}{p_i^{(r-1)/r}}$ and $y_i = p_i^{(r-1)/r}$ for $i=1,\dots,N$. Note that each entry of $x$ and $y$ are reciprocals of one another, so we get that the inner product is $\langle x, y\rangle = N$. Set $r$ such that $\frac{1}{r} + \frac{1}{q} = 1$. Applying Holder's Inequality with $x$, $y$, $||.||_r$ and $||.||_q$:
+Consider $x,y \in \mathbb{R}^N$ such that $x_i = \frac{1}{p_i^{(r-1)/r}}$ and $y_i = p_i^{(r-1)/r}$ for $i=1,\dots,N$. Note that each entry of $x$ and $y$ are reciprocals of one another, so we get that the inner product is $\langle x, y\rangle = N$. Set $r$ such that $\frac{1}{r} + \frac{1}{q} = 1$. Applying Holder's Inequality with $x$, $y$, $\lVert \cdot \rVert_r$ and $\lVert \cdot \rVert_q$:
 
 $$\langle x, y \rangle \le ||x||_r ||y||_q $$
 
