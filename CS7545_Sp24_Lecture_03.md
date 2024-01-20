@@ -6,12 +6,19 @@
 
 ### Announcements
 Exams moved one week forward:
-Exam 1: 1/30 -> 2/6
-Exam 2:  2/27 -> 3/5
-Exam 3:  4/2 -> 4/9
-HWs due 4 - 7 days before Exam, Bonus points for submitting homeworks early
-Exam content will largely overlap with homework content
-"In the same zone as homework problems"
+* Exam 1: 1/30 -> 2/6
+* Exam 2:  2/27 -> 3/5
+* Exam 3:  4/2 -> 4/9
+
+<p> HWs due 4 - 7 days before Exam, Bonus points for submitting homeworks early </p>
+<p> Exam content will largely overlap with homework content - "In the same zone as homework problems" </p>
+
+### Last Time
+**Dual Norms** \
+Given a norm  $‖⋅‖$  on $\mathbb{R}^n$, the dual norm $‖⋅‖_∗$  is defined as $‖ \vec{y} ‖_∗ = \sup\limits _{x \in \mathbb{R}^n, ||x|| \geq 1}⁡ \langle \vec{x},\vec{y} \rangle$ \
+Alternately, $‖ \vec{y} ‖_∗ = \sup\limits_⁡{x \in \mathbb{R}^n, x \neq 0} \frac{\langle \vec{x}, \vec{y} \rangle}{‖x‖}$ \
+
+
 
 
 ### Homework
