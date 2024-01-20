@@ -10,7 +10,9 @@
 
 ## Homework Problem (discussed in class)
 
-**Problem**: Use Holder's Inequality to show:
+**Problem**: 
+
+Use Holder's Inequality to show:
 
 $$ N^r \le \sum_{i=1}^{N} \frac{1}{p_i^{r - 1}} $$
 
