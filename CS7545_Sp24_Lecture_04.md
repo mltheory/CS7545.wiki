@@ -92,7 +92,7 @@ $$D_f(x,y) = f(x) - f(y) - \nabla f(y)^T(x-y)$$
 Observe that we can rewrite the Bregman divergence equation as $f(x) - (f(y) + \nabla f(y)^T(x-y))$. In other words, the Bregman divergence computes the difference between the function value and its linear approximation at a point. Equivalently, we can say $D_f$ measures how "bad" the linear approximation of $f$ at $x$ is when taken at $y$.
 
 **Facts about the Bregman Divergence:**
-* $D_f$ is always convex as a consequence of the convexity of $f$.
+* $D_f$ is always non-negative as a consequence of the convexity of $f$.
 * $D_f$ is not necessarily symmetric.
 
 **Examples:**
