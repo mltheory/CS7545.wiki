@@ -77,7 +77,7 @@ $f(x)$ is convex if and only if $f(x) + \langle x,\theta \rangle$ is convex.
 **Facts about Fenchel Conjugates:**
 * If $f$ is a [closed convex function](https://en.wikipedia.org/wiki/Closed_convex_function), then $(f^\*)^\* = f$
 * $\text{dom}(f^\*) = \\{ \nabla f(x) : x \in \text{dom}(f)\\}$
-* If $f$ is [smooth](https://en.wikipedia.org/wiki/Smoothness) and strictly convex, then $\nabla f^\*$ is the inverse map of $\nabla f$. In other words, for all $x \in \text{dom}(f)$, $\nabla f^\*(\nabla f(x)) = x$ and for all $\theta \in \text{dom}(f^\*)$, $\nabla f(\nabla f^\*(\theta))=\theta$.
+* If $f$ is [smooth](https://en.wikipedia.org/wiki/Smoothness) and strictly convex, then the map $x \mapsto \nabla f(x)$ is injective. In this case, $\nabla f^\*$ is the inverse map of $\nabla f$. In other words, for all $x \in \text{dom}(f)$, $\nabla f^\*(\nabla f(x)) = x$ and for all $\theta \in \text{dom}(f^\*)$, $\nabla f(\nabla f^\*(\theta))=\theta$.
 
 ## Bregman Divergence
 
@@ -99,7 +99,7 @@ Observe that we can rewrite the Bregman divergence equation as $f(x) - (f(y) + \
 * Let $f(x) = \frac{1}{2} \lVert x \rVert_2^2$. Then, $D_f (x,y) = \frac{1}{2} \lVert x-y \rVert_2^2$
   * $D_f$ is symmetric in this case.
 * Let $f(p) = \sum\limits_{i=1}^n p_i \log(p_i)$. Then, $D_f(p,q) = \sum\limits_{i=1}^n p_i \log(\frac{p_i}{q_i})$
-  * $f$ in this case is the negation of the [entropy](https://en.wikipedia.org/wiki/Entropy_in_thermodynamics_and_information_theory) function used in information theory.
+  * $f$ in this case is the negation of the [entropy](https://en.wikipedia.org/wiki/Entropy_in_thermodynamics_and_information_theory) function used in information theory. Also, $D_f$ in this case is the relative entropy or [Kullback-Leibler divergence](https://en.wikipedia.org/wiki/Kullback%E2%80%93Leibler_divergence).
 
 ## Homework
 
