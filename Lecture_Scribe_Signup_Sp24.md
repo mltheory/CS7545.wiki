@@ -1,0 +1,29 @@
+| Date | Scribe 1 | Scribe 2 | 
+| :------------: |:-------------: |:-------------: |
+| 1/10/2023   |  Eric Chen |  Deepak Gouda  |
+| 1/12/2023   |  David Gordon |  Cameron Bennett  |
+| 1/17/2023   |  Julia Grigni |  Salil Kamath  |
+| 1/19/2023   |  Suvan Adhikari |  Sooraj Karthik  |
+| 1/24/2023   |  Neelkamal Bhuyan |  Shaan Ul Haque  |
+| 1/26/2023   |  Conner Yurkon |  Morata Jules  |
+| 1/31/2023   |  Hassan Naveed |  Bar Alluf  |
+| 2/2/2023    |  Ignat Georgiev |  Rahul Aggarwal  |
+| 2/7/2023    |  Yitong Li |  Sachit Kuhar  |
+| 2/9/2023    |  Matthew Lau |  Jay Lee |
+| 2/14/2023   |  Tianle Huang |  Joshua Hsu  |
+| 2/16/2023   |  Raj Srivastava |   |
+| 2/21/2023   |  Paul Horton |  Nazal Mohamed  |
+| 2/23/2023   |  Zheyi Zhang |  Chunhao Zou  |
+| 2/28/2023   |  John Collins Hill |  Victor Coleman  |
+| 3/2/2023    |  Chaewon Park |  Dunstan Becht  |
+| 3/7/2023    |  Aman Singh |  Junchen Lu  |
+| 3/9/2023    |  Leyan Pan |  Chen Lin  |
+| 3/14/2023   |  Yifan Wang |  Brook Eyob  |
+| 3/16/2023   |  Sriram Yenamandra |  Bo Yuan  |
+| 4/4/2023    |  Aditya Vikram |  Darryl Cherian Jacob  |
+| 4/6/2023    |  Hongjian Lan |  Akash Harapanahalli  |
+| 4/11/2023   |  Trenton Wong |  Shikun Liu  |
+| 4/13/2023   |  Mustafa Hussain |  Duncan Bohannon  |
+| 4/18/2023   |  Kevin Rojas |  Xuhan Zhao  |
+| 4/20/2023   |  Rishi Banerjee |  Anastasiia Alokhina  |
+| 4/25/2023   |  Zhaoyu Xu |  Mian Wu  |
