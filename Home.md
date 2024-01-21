@@ -6,6 +6,8 @@ Here we are going to host lecture content for CS 7545. You can sign up to scribe
 
 Lecture notes should be written in a combination of Markdown, for English writing and explanations, and LaTeX, for mathematical expressions. Markdown is a much simpler formatting language, and should make writing notes much easier. [Here is a good tutorial](https://ashki23.github.io/markdown-latex.html) which gives an overview of how to combine Markdown+LaTeX. We have also created a [Template](Lecture_template) for lecture scribe notes which you should use. Finally, there are some minor issues when combining Markdown and LaTeX, and we recommend you look at the [Markdown_Latex_Issues page](Markdown_Latex_Issues). 
 
+Note: Spring 2023's lecture notes remain on this wiki, and can be found [here](https://github.com/mltheory/CS7545/wiki/Home-for-Spring-2023).
+
 
 ## Lecture content
 
