@@ -89,22 +89,26 @@ D_f(x,y) &= f(x)-f(y)-\langle\nabla f(y),x-y \rangle \\
 
 # Prob/Stats Review
 
-**Definition 4.3** ([Random Variable](https://en.wikipedia.org/wiki/Random_variable)) <br />
+**Definition 4.3** ([Random Variable](https://en.wikipedia.org/wiki/Random_variable)) 
+
 A random variable $X$ is a function on some sample space $\Omega \rightarrow \mathbb{R}$.
 
-**Definition 4.4**  ([Cumulative Distribution Function](https://en.wikipedia.org/wiki/Cumulative_distribution_function)) < br /> 
+**Definition 4.4**  ([Cumulative Distribution Function](https://en.wikipedia.org/wiki/Cumulative_distribution_function))
+
 Given a random variable $X$, cumulative distribution function (CDF) of $X$ is defined as $F(x)=Pr[X\leq x]$.
 
-**Definition 4.5** ([Probability Density Function](https://en.wikipedia.org/wiki/Probability_density_function)) < br /> 
+**Definition 4.5** ([Probability Density Function](https://en.wikipedia.org/wiki/Probability_density_function)) 
 Given a random variable $X$ with a differentiable CDF $F(x)$, then the probability density function (PDF) of $X$ is defined as $f(x)=F'(x)$. Note it is possible to have a random variable without a PDF (when the CDF is not differentiable).
 
-**Definition 4.6** ([Expectation](https://en.wikipedia.org/wiki/Expected_value)) <br />
+**Definition 4.6** ([Expectation](https://en.wikipedia.org/wiki/Expected_value)) 
+
 Given a random variable $X$, we define the expectation $\mathbb{E}[X]$ as follows:
 $$\mathbb{E}[X]=\int xdF=\int x f(x)dx$$ 
 
 Where $f$ is the PDF of $X$, so $dF=f(x)dx$
 
 **Definition 4.7** ([Independence](https://en.wikipedia.org/wiki/Independence_(probability_theory))) <br />
+
 We call two random variables $X,Y$ independent when $Pr[X\in A \wedge Y\in B]=Pr[X\in A]Pr[Y\in B]$ for all measurable $A,B \subseteq \mathbb{R}$.
 
 Fact: When two random variables $X$ and $Y$ are independent, $\mathbb{E}[XY]=\mathbb{E}[X]\mathbb{E}[Y]$
