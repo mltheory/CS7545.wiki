@@ -9,7 +9,7 @@
 | 2/1/2024    | Nitin Vegesna  | Yash Kankariya|
 | 2/13/2024   | Vedaant Shah | Jerry Xiong |
 | 2/15/2024   | Meena Nagarajan  |  Caleb McFarland  |
-| 2/20/2024   | Alex Hobby  |    |
+| 2/20/2024   | Alex Hobby  |  Matthew Spillman  |
 | 2/22/2024   |  Jonathan Zheng |    |
 | 2/27/2024   |  Raj Janardhan |  Anshul Mittal  |
 | 2/29/2024    |   |    |
