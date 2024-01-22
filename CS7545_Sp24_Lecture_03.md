@@ -70,7 +70,7 @@ Definition 3: If f is 2-differentiable, then f is convex $\Leftrightarrow \bigtr
 Let $f$ be any differentiable function. Let $|| \cdot ||$ be any norm. Let $\mu > 0.$ $f$ is $\mu$-smooth if: $$\forall x, y \in dom(f): f(y) \leq f(x) + \bigtriangledown f(x)^T(y - x) + \frac{\mu}{2}||y - x||^2$$ 
 $f$ is $\mu$-strongly convex if: $$\forall x,y \in dom(f): f(y) \geq f(x) + \bigtriangledown f(x)^T (y - x) + \frac{\mu}{2}||x - y||^2$$
 If $|| \cdot ||$ is 2-norm then: \
-f is $\mu$-strongly convex $\Leftrightarrow \bigtriangledown^2 f(x) \succeq \mu I$ (note that the last term is equivalent to $\bigtriangledown^2 f(x) - \mu I \succeq 0$
+f is $\mu$-strongly convex $\Leftrightarrow \bigtriangledown^2 f(x) \succeq \mu I$ (note that the last term is equivalent to $\bigtriangledown^2 f(x) - \mu I \succeq 0$)
 
 
 
