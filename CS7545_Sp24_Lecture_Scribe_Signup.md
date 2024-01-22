@@ -5,7 +5,7 @@
 | 1/18/2024   |  Siddharth M. Sundaram |  Ricardo J. Velasquez  |
 | 1/23/2024   |  Rishit Mohan Ahuja |    Stephanie Henderson |
 | 1/25/2024   |  Daniel J. Zhang | Jade Lintott  |
-| 1/30/2024   |  Abinav Chari |    |
+| 1/30/2024   |  Abinav Chari | Adithya Vasudev   |
 | 2/1/2024    | Nitin Vegesna  | Yash Kankariya|
 | 2/13/2024   | Vedaant Shah | Jerry Xiong |
 | 2/15/2024   | Meena Nagarajan  |    |
