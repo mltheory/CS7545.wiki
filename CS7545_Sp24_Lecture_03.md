@@ -56,10 +56,13 @@ c-Lipschitz $\Longleftrightarrow ||\bigtriangledown f(x)||_* \leq c$
 Proof Sketch (of forward direction): \
 Let z be on the line between x and y (Mean Value Theorem) $f(x) - f(y) = \bigtriangledown f(z)^T(x - y) \leq ||\bigtriangledown f(z)||_* ||x - y|| \leq c ||x - y||$
 
+***Jensen's Inequality*** \
+For all random variables X in the domain of a convex function $f$: $$f(\mathbb{E}[X]) \leq \mathbb{E}[f(X)]$$
+This inequality is called Jensen's Inequality ("most likely the most important inequality in learning theory")
+
+***Definitions of Convexity*** \
 Definition 1: A function $f$ is convex if the domain of $f$ is convex and $\forall x, y \in dom(f): f(\frac{x + y}{2}) \leq \frac{f(x) + f(y)}{2}$
 
-Alternatively, for all random variables X in the domain of $f$: $$f(\mathbb{E}[X]) \leq \mathbb{E}[f(X)]$$
-This inequality is called Jensen's Inequality ("most likely the most important inequality in learning theory")
 
 Definition 2: If f is differentiable, then f is convex $\Leftrightarrow \forall x, y \in dom(f): f(y) \geq f(x) + \bigtriangledown f(x)^T(y - x)$
 
