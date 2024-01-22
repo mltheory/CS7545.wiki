@@ -3,7 +3,7 @@
 | 1/11/2024   |  Marcus Ma |  Yifan Zhao  |
 | 1/16/2024   |  Elias Izmirlian |  Carlos Vargas  |
 | 1/18/2024   |  Siddharth M. Sundaram |  Ricardo J. Velasquez  |
-| 1/23/2024   |  Rishit Mohan Ahuja |    |
+| 1/23/2024   |  Rishit Mohan Ahuja |    Stephanie Henderson |
 | 1/25/2024   |  Daniel J. Zhang | Jade Lintott  |
 | 1/30/2024   |   |    |
 | 2/1/2024    |   |    |
