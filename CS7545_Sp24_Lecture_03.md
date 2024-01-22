@@ -44,28 +44,35 @@ Alternate definition: $\forall \alpha \in [0, 1]: \alpha x + (1 - \alpha)y \in U
 
 Given a function f, the gradient  $\bigtriangledown f(x) = [\frac{\partial f}{\partial x}]$
 
-The Hessian of f is the matrix of 2nd derivatives $\bigtriangledown^2 f(x) = [\frac{\partial^2 f}{\partial x_i \partial x_j}]$ for every $i = 1 ... n, j = 1 ... n$. It is always symmetric 
+The Hessian of f is the matrix of 2nd derivatives $\bigtriangledown^2 f(x) = [\frac{\partial^2 f}{\partial x_i \partial x_j}]_{i = 1 ... n, j = 1 ... n}$. It is always symmetric 
 
 ***Lipschitz***
 
 A function f is c-Lipschitz (w.r.t. some norm $||\cdot||$) if: $$\forall x,y \in dom(f), f(x) - f(y) \leq c||x - y||$$
 Fact: If f is differentiable, then: \
-c-Lipschitz $\Longleftrightarrow ||\bigtriangledown f(x)||_{*} \leq c$ \
-Proof Sketch (of forward direction): Let z be on the line between x and y (Intermediate Value Theorem) $f(x) - f(y) = \bigtriangledown f(z)^T(x - y) \leq ||\bigtriangledown f(z)||_* ||x - y|| \leq c ||x - y||$
+c-Lipschitz $\Longleftrightarrow ||\bigtriangledown f(x)||_* \leq c$
 
-Definition 1: A function f is convex if the domain of f is convex and $\forall x, y \in dom(f): f(\frac{x + y}{2}) \leq \frac{f(x) + f(y)}{2}$
+
+Proof Sketch (of forward direction): \
+Let z be on the line between x and y (Mean Value Theorem) $f(x) - f(y) = \bigtriangledown f(z)^T(x - y) \leq ||\bigtriangledown f(z)||_* ||x - y|| \leq c ||x - y||$
+
+Definition 1: A function $f$ is convex if the domain of $f$ is convex and $\forall x, y \in dom(f): f(\frac{x + y}{2}) \leq \frac{f(x) + f(y)}{2}$
 
 Alternatively, for all random variables X in the domain of $f$: $$f(\mathbb{E}[X]) \leq \mathbb{E}[f(X)]$$
 This inequality is called Jensen's Inequality ("most likely the most important inequality in learning theory")
 
-Definition 2: If f is differentiable, then f is convex $\Leftrightarrow \forall x, y \in dom(f): f(y) \geq f(x) + \bigtriangledown f(x)^T(y - x)$ \
-Definition 3: If f is 2-differentiable, then f is convex $\Leftrightarrow \bigtriangledown ^2 f(x) \succeq 0 \forall x \in dom(f)$ \
+Definition 2: If f is differentiable, then f is convex $\Leftrightarrow \forall x, y \in dom(f): f(y) \geq f(x) + \bigtriangledown f(x)^T(y - x)$
+
+
+Definition 3: If f is 2-differentiable, then f is convex $\Leftrightarrow \bigtriangledown ^2 f(x) \succeq 0 \forall x \in dom(f)$
 
 ### Smoothness and Strong Convexity
-Let f be any differentiable function. Let $|| \cdot ||$ be any norm. Let $\mu > 0.$ $f$ is $\mu$-smooth if: $$\forall x, y \in dom(f): f(y) \leq f(x) + \bigtriangledown f(x)^T(y - x) + \frac{\mu}{2}||y - x||^2$$ 
+Let $f$ be any differentiable function. Let $|| \cdot ||$ be any norm. Let $\mu > 0.$ $f$ is $\mu$-smooth if: $$\forall x, y \in dom(f): f(y) \leq f(x) + \bigtriangledown f(x)^T(y - x) + \frac{\mu}{2}||y - x||^2$$ 
 $f$ is $\mu$-strongly convex if: $$\forall x,y \in dom(f): f(y) \geq f(x) + \bigtriangledown f(x)^T (y - x) + \frac{\mu}{2}||x - y||^2$$
 If $|| \cdot ||$ is 2-norm then: \
 f is $\mu$-strongly convex $\Leftrightarrow \bigtriangledown^2 f(x) \succeq \mu I$ (note that the last term is equivalent to $\bigtriangledown^2 f(x) - \mu I \succeq 0$
+
+
 
 
 
