@@ -64,7 +64,7 @@ This inequality is called Jensen's Inequality ("most likely the most important i
 Definition 2: If f is differentiable, then f is convex $\Leftrightarrow \forall x, y \in dom(f): f(y) \geq f(x) + \bigtriangledown f(x)^T(y - x)$
 
 
-Definition 3: If f is 2-differentiable, then f is convex $\Leftrightarrow \bigtriangledown ^2 f(x) \succeq 0 \forall x \in dom(f)$
+Definition 3: If f is 2-differentiable, then f is convex $\Leftrightarrow \bigtriangledown ^2 f(x) \succeq 0, \forall x \in dom(f)$
 
 ### Smoothness and Strong Convexity
 Let $f$ be any differentiable function. Let $|| \cdot ||$ be any norm. Let $\mu > 0.$ $f$ is $\mu$-smooth if: $$\forall x, y \in dom(f): f(y) \leq f(x) + \bigtriangledown f(x)^T(y - x) + \frac{\mu}{2}||y - x||^2$$ 
