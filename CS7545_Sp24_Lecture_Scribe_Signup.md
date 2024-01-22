@@ -8,7 +8,7 @@
 | 1/30/2024   |  Abinav Chari | Adithya Vasudev   |
 | 2/1/2024    | Nitin Vegesna  | Yash Kankariya|
 | 2/13/2024   | Vedaant Shah | Jerry Xiong |
-| 2/15/2024   | Meena Nagarajan  |    |
+| 2/15/2024   | Meena Nagarajan  |  Caleb McFarland  |
 | 2/20/2024   |   |    |
 | 2/22/2024   |  Jonathan Zheng |    |
 | 2/27/2024   |   |    |
