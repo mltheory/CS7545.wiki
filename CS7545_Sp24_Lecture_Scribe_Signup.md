@@ -6,7 +6,7 @@
 | 1/23/2024   |  Rishit Mohan Ahuja |    Stephanie Henderson |
 | 1/25/2024   |  Daniel J. Zhang | Jade Lintott  |
 | 1/30/2024   |  Abinav Chari |    |
-| 2/1/2024    |   |    |
+| 2/1/2024    | Nitin Vegesna  |    |
 | 2/13/2024   |   |    |
 | 2/15/2024   |   |    |
 | 2/20/2024   |   |    |
