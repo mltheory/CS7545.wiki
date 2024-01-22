@@ -8,7 +8,7 @@
 | 1/30/2024   |  Abinav Chari |    |
 | 2/1/2024    | Nitin Vegesna  |    |
 | 2/13/2024   | Vedaant Shah |    |
-| 2/15/2024   |   |    |
+| 2/15/2024   | Meena Nagarajan  |    |
 | 2/20/2024   |   |    |
 | 2/22/2024   |  Jonathan Zheng |    |
 | 2/27/2024   |   |    |
