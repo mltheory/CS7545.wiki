@@ -37,23 +37,25 @@ $$\forall x, y \in \mathbb{R}^n : \langle x, y \rangle \leq ‖x‖ ‖y‖_*$$
 
 ### Convex Analysis
 
-Definition: A set $U \subseteq \mathbb{R}^n$ is convex if $\forall x, y \in U then \frac{x + y}{2} \in U$ \
+Definition: A set $U \subseteq \mathbb{R}^n$ is convex if $\forall x, y \in U : \frac{x + y}{2} \in U$ \
 Alternate definition: $\forall \alpha \in [0, 1]: \alpha x + (1 - \alpha)y \in U$
 
 ***Calculus Definitions***
 
 Given a function $f$, the gradient  $\bigtriangledown f(x) = \left[\frac{\partial f}{\partial x}\right]$
 
-The Hessian of f is the matrix of 2nd derivatives $\bigtriangledown^2 f(x) = [\frac{\partial^2 f}{\partial x_i \partial x_j}]_{i = 1 ... n, j = 1 ... n}$. It is always symmetric 
+The Hessian of $f$ is the matrix of 2nd derivatives $\bigtriangledown^2 f(x) = \left[\frac{\partial^2 f}{\partial x_i \partial x_j}\right]_{i = 1 ... n, j = 1 ... n}$, which is symmetric. 
 
 ***Lipschitz***
 
-A function f is c-Lipschitz (w.r.t. some norm $‖\cdot‖$) if: $$\forall x,y \in \text{dom}(f), f(x) - f(y) \leq c‖x - y‖$$
-Fact: If f is differentiable, then: \
-c-Lipschitz $\Longleftrightarrow ‖\bigtriangledown f(x)‖_* \leq c$
+Definition: A function $f$ is $c$-Lipschitz (w.r.t. some norm $‖\cdot‖$) if: $$\forall x,y \in \text{dom}(f) : f(x) - f(y) \leq c‖x - y‖$$
+Fact: If $f$ is differentiable, then: \
+$c$-Lipschitz $\Longleftrightarrow ‖\bigtriangledown f(x)‖_* \leq c$
 
 
-Proof Sketch (of forward direction): \
+Proof Sketch ($\Longleftarrow$): \
+Using the Mean Value Theorem, take $z$ on the line between $x$ and $y$ (convex combination) so that $f(x) - f(y) = \bigtriangledown f(z)^T(x - y)$, then by H&ouml;lder we get $\bigtriangledown f(z)^T(x - y) \leq ‖\bigtriangledown f(z)‖_* ‖x - y‖ \leq c ‖x - y‖$
+
 Let z be on the line between x and y (Mean Value Theorem) $f(x) - f(y) = \bigtriangledown f(z)^T(x - y) \leq ‖\bigtriangledown f(z)‖_* ‖x - y‖ \leq c ‖x - y‖$
 
 ***Jensen's Inequality*** \
