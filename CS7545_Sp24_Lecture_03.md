@@ -38,7 +38,7 @@ $$\forall x, y \in \mathbb{R}^n : \langle x, y \rangle \leq ‖x‖ ‖y‖_*$$
 ### Convex Analysis
 
 Definition: A set $U \subseteq \mathbb{R}^n$ is convex if $\forall x, y \in U then \frac{x + y}{2} \in U$ \
-Alternate definition: $\forall \alpha \in [0, 1]: \alpha x + (1 - \alpha)y \in U$ \
+Alternate definition: $\forall \alpha \in [0, 1]: \alpha x + (1 - \alpha)y \in U$
 
 ***Calculus Definitions***
 
