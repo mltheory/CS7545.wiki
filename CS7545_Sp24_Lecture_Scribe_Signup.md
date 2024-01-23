@@ -17,7 +17,7 @@
 | 3/12/2024   | Eshani Chauk  | Rajit Khanna |
 | 3/14/2024   | Yuzhou Wang  |    |
 | 3/26/2024   | Wentao Yue  |    |
-| 3/28/2024   |   |    |
+| 3/28/2024   | Xiaotian Liu   |    |
 | 4/2/2024    |   |    |
 | 4/4/2024    |   |    |
 | 4/11/2024    |   |    |
