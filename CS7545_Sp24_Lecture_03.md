@@ -25,7 +25,7 @@ Let $p, q \in (1, \infty), \frac{1}{p} + \frac{1}{q} = 1$. Then, $$\forall a, b 
 ### H&ouml;lder's Inequality
 Let $p, q$ be dual norms. Then, $$\forall x,y \in \mathbb{R}^n : \langle x, y \rangle \leq ‖x‖_p ‖y‖_q$$
 **Proof**
-$$\frac{\langle x, y \rangle}{‖x‖_p ‖y‖_q} = \langle \frac{x}{‖x‖_p}, \frac{y}{‖y‖_q} \rangle \leq \sum^n\limits _{i = 1}\frac{|x_i|}{‖x‖_p} \frac{|y_i|}{‖y‖_q} \leq \sum^n\limits _{i = 1} (\frac{1}{p} \frac{|x_i|^p}{‖x‖_p^p} + \frac{1}{q} \frac{|y_i|^q}{‖y‖_q^q})$$
+$$\frac{\langle x, y \rangle}{‖x‖_p ‖y‖_q} = \left\langle \frac{x}{‖x‖_p}, \frac{y}{‖y‖_q} \right\rangle \leq \sum^n\limits _{i = 1}\frac{|x_i|}{‖x‖_p} \frac{|y_i|}{‖y‖_q} \leq \sum^n\limits _{i = 1} (\frac{1}{p} \frac{|x_i|^p}{‖x‖_p^p} + \frac{1}{q} \frac{|y_i|^q}{‖y‖_q^q})$$
 $$= \frac{1}{p} \frac{‖x‖_p^p}{‖x‖_p^p} + \frac{1}{q} \frac{‖y‖_q^q}{‖y‖_q^q} = \frac{1}{p} + \frac{1}{q} = 1$$
 $$\frac{\langle x, y \rangle}{‖x‖_p ‖y‖_q} \leq 1 \rightarrow \langle x, y \rangle \leq ‖x‖_p ‖y‖_q$$
 
