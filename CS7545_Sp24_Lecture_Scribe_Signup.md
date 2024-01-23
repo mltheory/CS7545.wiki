@@ -16,7 +16,7 @@
 | 3/7/2024    | Zach Perlman  |  Danielle Dowe  |
 | 3/12/2024   | Eshani Chauk  |    |
 | 3/14/2024   | Yuzhou Wang  |    |
-| 3/26/2024   |   |    |
+| 3/26/2024   | Wentao Yue  |    |
 | 3/28/2024   |   |    |
 | 4/2/2024    |   |    |
 | 4/4/2024    |   |    |
