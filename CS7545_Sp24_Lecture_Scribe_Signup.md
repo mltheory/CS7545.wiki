@@ -10,7 +10,7 @@
 | 2/13/2024   | Vedaant Shah | Jerry Xiong |
 | 2/15/2024   | Meena Nagarajan  |  Caleb McFarland  |
 | 2/20/2024   | Alex Hobby  |  Matthew Spillman  |
-| 2/22/2024   |  Jonathan Zheng |    |
+| 2/22/2024   |  Jonathan Zheng | Delaney Gomen |
 | 2/27/2024   |  Raj Janardhan |  Anshul Mittal  |
 | 2/29/2024    |   |    |
 | 3/7/2024    | Zach Perlman  |  Danielle Dowe  |
