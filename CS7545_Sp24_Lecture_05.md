@@ -16,4 +16,4 @@ $$
 \left|\frac 1 m \sum\_{i=1}^m X_i - \mu \right| \leq \alpha \sqrt{\frac{\log (\beta /\delta)}{\gamma m}}.
 $$
 
-When you solve this problem, make sure to get the best values of $\alpha, beta, \gamma$!
+When you solve this problem, make sure to get the best values of $\alpha, \beta, \gamma$!
