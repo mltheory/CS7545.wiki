@@ -12,7 +12,7 @@
 | 2/20/2024   | Alex Hobby  |  Matthew Spillman  |
 | 2/22/2024   |  Jonathan Zheng | Delaney Gomen |
 | 2/27/2024   |  Raj Janardhan |  Anshul Mittal  |
-| 2/29/2024    | Devanshi Gupta  |    |
+| 2/29/2024    | Devanshi Gupta  |  Maya Iyer  |
 | 3/7/2024    | Zach Perlman  |  Danielle Dowe  |
 | 3/12/2024   | Eshani Chauk  |    |
 | 3/14/2024   | Yuzhou Wang  |    |
