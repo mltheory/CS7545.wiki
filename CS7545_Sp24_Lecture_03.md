@@ -56,29 +56,26 @@ $c$-Lipschitz $\Longleftrightarrow ‖\bigtriangledown f(x)‖_* \leq c$
 Proof Sketch ($\Longleftarrow$): \
 Using the Mean Value Theorem, take $z$ on the line between $x$ and $y$ (convex combination) so that $f(x) - f(y) = \bigtriangledown f(z)^T(x - y)$, then by H&ouml;lder we get $\bigtriangledown f(z)^T(x - y) \leq ‖\bigtriangledown f(z)‖_* ‖x - y‖ \leq c ‖x - y‖$
 
-Let z be on the line between x and y (Mean Value Theorem) $f(x) - f(y) = \bigtriangledown f(z)^T(x - y) \leq ‖\bigtriangledown f(z)‖_* ‖x - y‖ \leq c ‖x - y‖$
-
 ***Jensen's Inequality*** \
-For all random variables X in the domain of a convex function $f$: $$f(\mathbb{E}[X]) \leq \mathbb{E}[f(X)]$$
+For all random variables $X$ in the domain of a convex function $f$: $$f(\mathbb{E}[X]) \leq \mathbb{E}[f(X)]$$
 This inequality is called Jensen's Inequality ("most likely the most important inequality in learning theory")
 
 ***Definitions of Convexity*** \
 Definition 1: A function $f$ is convex if the domain of $f$ is convex and $\forall x, y \in \text{dom}(f): f(\frac{x + y}{2}) \leq \frac{f(x) + f(y)}{2}$
 
 
-Definition 2: If f is differentiable, then f is convex $\Leftrightarrow \forall x, y \in \text{dom}(f): f(y) \geq f(x) + \bigtriangledown f(x)^T(y - x)$
+Definition 2: If $f$ is differentiable, then $f$ is convex $\Leftrightarrow \forall x, y \in \text{dom}(f): f(y) \geq f(x) + \bigtriangledown f(x)^T(y - x)$
 
 
-Definition 3: If f is 2-differentiable, then f is convex $\Leftrightarrow \bigtriangledown ^2 f(x) \succeq 0, \forall x \in \text{dom}(f)$
+Definition 3: Let $f$ is 2-differentiable, then $f$ is convex $\Leftrightarrow \bigtriangledown ^2 f(x) \succeq 0, \forall x \in \text{dom}(f)$
 
 ### Smoothness and Strong Convexity
 Let $f$ be any differentiable function. Let $‖ \cdot ‖$ be any norm. Let $\mu > 0.$ $f$ is $\mu$-smooth if: $$\forall x, y \in \text{dom}(f): f(y) \leq f(x) + \bigtriangledown f(x)^T(y - x) + \frac{\mu}{2}‖y - x‖^2$$ 
 $f$ is $\mu$-strongly convex if: $$\forall x,y \in \text{dom}(f): f(y) \geq f(x) + \bigtriangledown f(x)^T (y - x) + \frac{\mu}{2}‖x - y‖^2$$
 If $‖ \cdot ‖$ is 2-norm then: \
-f is $\mu$-strongly convex $\Leftrightarrow \bigtriangledown^2 f(x) \succeq \mu I$ (note that the last term is equivalent to $\bigtriangledown^2 f(x) - \mu I \succeq 0$)
+$f$ is $\mu$-strongly convex $\Leftrightarrow \bigtriangledown^2 f(x) \succeq \mu I$ (note that the last term is equivalent to $\bigtriangledown^2 f(x) - \mu I \succeq 0$),
 
-
-
+and similarly, $f$ is $\mu$-smooth $\Leftrightarrow \bigtriangledown^2 f(x) \preceq \mu I$.
 
 
 ### Homework
