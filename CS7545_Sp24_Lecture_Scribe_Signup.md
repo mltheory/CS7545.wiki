@@ -15,7 +15,7 @@
 | 2/29/2024    | Devanshi Gupta  |  Maya Iyer  |
 | 3/7/2024    | Zach Perlman  |  Danielle Dowe  |
 | 3/12/2024   | Eshani Chauk  | Rajit Khanna |
-| 3/14/2024   | Yuzhou Wang  |    |
+| 3/14/2024   | Yuzhou Wang  |  Weilong Shen  |
 | 3/26/2024   | Wentao Yue  |    |
 | 3/28/2024   | Xiaotian Liu   | Milind Nakul   |
 | 4/2/2024    |   |    |
