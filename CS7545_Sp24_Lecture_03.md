@@ -2,7 +2,7 @@
 <h4 align=center> Instructor: Jacob Abernethy </h4>
 <h2 align=center> Notes for Lecture 03 - Convex Analysis</h2>
 <h3 align=center> January 16, 2024 </h3>
-<h4 align=center> Scribes: Elias Izmirlian, Carlos Vargas</h4>
+<h4 align=center> Scribes: Elias Izmirlian, Carlos Sanchez Vargas</h4>
 
 ### Announcements
 Exams moved one week forward:
@@ -33,16 +33,16 @@ Restated: \
 Theorem (H&ouml;lder): \
 Let $‖\cdot‖, ‖\cdot‖_{*}$ be a "dual pair", then:
 
-$$\forall x, y \in \mathbb{R}^n \langle x, y \rangle \leq ‖x‖ ‖y‖_*$$
+$$\forall x, y \in \mathbb{R}^n : \langle x, y \rangle \leq ‖x‖ ‖y‖_*$$
 
 ### Convex Analysis
 
-Def: A set $U \subseteq \mathbb{R}$ is convex if $\forall x, y \in U, \frac{x + y}{2} \in U$ \
+Definition: A set $U \subseteq \mathbb{R}^n$ is convex if $\forall x, y \in U then \frac{x + y}{2} \in U$ \
 Alternate definition: $\forall \alpha \in [0, 1]: \alpha x + (1 - \alpha)y \in U$ \
 
 ***Calculus Definitions***
 
-Given a function f, the gradient  $\bigtriangledown f(x) = [\frac{\partial f}{\partial x}]$
+Given a function $f$, the gradient  $\bigtriangledown f(x) = \left[\frac{\partial f}{\partial x}\right]$
 
 The Hessian of f is the matrix of 2nd derivatives $\bigtriangledown^2 f(x) = [\frac{\partial^2 f}{\partial x_i \partial x_j}]_{i = 1 ... n, j = 1 ... n}$. It is always symmetric 
 
