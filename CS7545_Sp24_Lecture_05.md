@@ -13,7 +13,7 @@ Often Hoeffding's Inequality is stated in a different way. Make sure to use Hoef
 Let $X_1, \ldots, X_m$ be $m$ independent random variables sampled from the same distribution $D$, where $D$ has support on $[-1,1]$, and the mean of $D$ is $\mu$. Then for some $\alpha, \beta, \gamma > 0$ we have the following statement: with probability at least $1-\delta$
 
 $$
-\text{Pr}\left(\left|\frac 1 m \sum\_{i=1}^m X_i - \mu \right| \right) \leq \alpha \sqrt{\frac{\log (\beta /\delta)}{\gamma m}}.
+\left|\frac 1 m \sum\_{i=1}^m X_i - \mu \right| \leq \alpha \sqrt{\frac{\log (\beta /\delta)}{\gamma m}}.
 $$
 
 When you solve this problem, make sure to get the best values of $\alpha, beta, \gamma$!
