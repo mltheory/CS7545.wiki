@@ -15,25 +15,25 @@ Exams moved one week forward:
 
 ### Last Time
 **Dual Norms** \
-Given a norm  $‖⋅‖$  on $\mathbb{R}^n$, the dual norm $‖⋅‖_∗$  is defined as $$‖ \vec{y} ‖_∗ = \sup\limits _{x \in \mathbb{R}^n, ||x|| \geq 1}⁡ \langle \vec{x},\vec{y} \rangle$$
-Alternately, $$‖ \vec{y} ‖_∗ = \sup\limits _{x \in \mathbb{R}^n, ||x|| \neq 0}⁡ \frac{\langle \vec{x},\vec{y} \rangle}{||x||}$$
-A p-Norm is dual to some q-norm iff $\frac{1}{p} + \frac{1}{q} = 1$
+Given a norm  $‖⋅‖$  on $\mathbb{R}^n$, the dual norm $‖⋅‖_∗$  is defined as $$‖ \vec{y} ‖_∗ = \sup\limits _{x \in \mathbb{R}^n, ‖x‖ \leq 1}⁡ \langle \vec{x},\vec{y} \rangle$$
+Alternately, $$‖ \vec{y} ‖_∗ = \sup\limits _{x \in \mathbb{R}^n, ‖x‖ \neq 0}⁡ \frac{\langle \vec{x},\vec{y} \rangle}{‖x‖}$$
+A $p$-Norm is dual to some $q$-norm iff $\frac{1}{p} + \frac{1}{q} = 1$.
 
 **Young's Inequality** \
 Let $p, q \in (1, \infty), \frac{1}{p} + \frac{1}{q} = 1$. Then, $$\forall a, b \in \mathbb{R}_{\geq 0}, ab \leq \frac{1}{p}a^p + \frac{1}{q}b^q$$
 
 ### H&ouml;lder's Inequality
-Let $p, q$ be dual norms. Then, $$\forall x,y \in \mathbb{R}^n : \langle x, y \rangle \leq ||x||_p ||y||_q$$
+Let $p, q$ be dual norms. Then, $$\forall x,y \in \mathbb{R}^n : \langle x, y \rangle \leq ‖x‖_p ‖y‖_q$$
 **Proof**
-$$\frac{\langle x, y \rangle}{||x||_p ||y||_q} = \langle \frac{x}{||x||_p}, \frac{y}{||y||_q} \rangle \leq \sum^n\limits _{i = 1}\frac{|x_i|}{||x||_p} \frac{|y_i|}{||y||_q} \leq \sum^n\limits _{i = 1} (\frac{1}{p} \frac{|x_i|^p}{||x||_p^p} + \frac{1}{q} \frac{|y_i|^q}{||y||_q^q})$$
-$$= \frac{1}{p} \frac{||x||_p^p}{||x||_p^p} + \frac{1}{q} \frac{||y||_q^q}{||y||_q^q} = \frac{1}{p} + \frac{1}{q} = 1$$
-$$\frac{\langle x, y \rangle}{||x||_p ||y||_q} \leq 1 \rightarrow \langle x, y \rangle \leq ||x||_p ||y||_q$$
+$$\frac{\langle x, y \rangle}{‖x‖_p ‖y‖_q} = \langle \frac{x}{‖x‖_p}, \frac{y}{‖y‖_q} \rangle \leq \sum^n\limits _{i = 1}\frac{|x_i|}{‖x‖_p} \frac{|y_i|}{‖y‖_q} \leq \sum^n\limits _{i = 1} (\frac{1}{p} \frac{|x_i|^p}{‖x‖_p^p} + \frac{1}{q} \frac{|y_i|^q}{‖y‖_q^q})$$
+$$= \frac{1}{p} \frac{‖x‖_p^p}{‖x‖_p^p} + \frac{1}{q} \frac{‖y‖_q^q}{‖y‖_q^q} = \frac{1}{p} + \frac{1}{q} = 1$$
+$$\frac{\langle x, y \rangle}{‖x‖_p ‖y‖_q} \leq 1 \rightarrow \langle x, y \rangle \leq ‖x‖_p ‖y‖_q$$
 
 Restated: \
 Theorem (H&ouml;lder): \
-Let $||\cdot||, ||\cdot||_{*}$ be a "dual pair", then:
+Let $‖\cdot‖, ‖\cdot‖_{*}$ be a "dual pair", then:
 
-$$\forall x, y \in \mathbb{R}^n \langle x, y \rangle \leq ||x|| ||y||_*$$
+$$\forall x, y \in \mathbb{R}^n \langle x, y \rangle \leq ‖x‖ ‖y‖_*$$
 
 ### Convex Analysis
 
@@ -48,13 +48,13 @@ The Hessian of f is the matrix of 2nd derivatives $\bigtriangledown^2 f(x) = [\f
 
 ***Lipschitz***
 
-A function f is c-Lipschitz (w.r.t. some norm $||\cdot||$) if: $$\forall x,y \in \text{dom}(f), f(x) - f(y) \leq c||x - y||$$
+A function f is c-Lipschitz (w.r.t. some norm $‖\cdot‖$) if: $$\forall x,y \in \text{dom}(f), f(x) - f(y) \leq c‖x - y‖$$
 Fact: If f is differentiable, then: \
-c-Lipschitz $\Longleftrightarrow ||\bigtriangledown f(x)||_* \leq c$
+c-Lipschitz $\Longleftrightarrow ‖\bigtriangledown f(x)‖_* \leq c$
 
 
 Proof Sketch (of forward direction): \
-Let z be on the line between x and y (Mean Value Theorem) $f(x) - f(y) = \bigtriangledown f(z)^T(x - y) \leq ||\bigtriangledown f(z)||_* ||x - y|| \leq c ||x - y||$
+Let z be on the line between x and y (Mean Value Theorem) $f(x) - f(y) = \bigtriangledown f(z)^T(x - y) \leq ‖\bigtriangledown f(z)‖_* ‖x - y‖ \leq c ‖x - y‖$
 
 ***Jensen's Inequality*** \
 For all random variables X in the domain of a convex function $f$: $$f(\mathbb{E}[X]) \leq \mathbb{E}[f(X)]$$
@@ -70,9 +70,9 @@ Definition 2: If f is differentiable, then f is convex $\Leftrightarrow \forall 
 Definition 3: If f is 2-differentiable, then f is convex $\Leftrightarrow \bigtriangledown ^2 f(x) \succeq 0, \forall x \in \text{dom}(f)$
 
 ### Smoothness and Strong Convexity
-Let $f$ be any differentiable function. Let $|| \cdot ||$ be any norm. Let $\mu > 0.$ $f$ is $\mu$-smooth if: $$\forall x, y \in \text{dom}(f): f(y) \leq f(x) + \bigtriangledown f(x)^T(y - x) + \frac{\mu}{2}||y - x||^2$$ 
-$f$ is $\mu$-strongly convex if: $$\forall x,y \in \text{dom}(f): f(y) \geq f(x) + \bigtriangledown f(x)^T (y - x) + \frac{\mu}{2}||x - y||^2$$
-If $|| \cdot ||$ is 2-norm then: \
+Let $f$ be any differentiable function. Let $‖ \cdot ‖$ be any norm. Let $\mu > 0.$ $f$ is $\mu$-smooth if: $$\forall x, y \in \text{dom}(f): f(y) \leq f(x) + \bigtriangledown f(x)^T(y - x) + \frac{\mu}{2}‖y - x‖^2$$ 
+$f$ is $\mu$-strongly convex if: $$\forall x,y \in \text{dom}(f): f(y) \geq f(x) + \bigtriangledown f(x)^T (y - x) + \frac{\mu}{2}‖x - y‖^2$$
+If $‖ \cdot ‖$ is 2-norm then: \
 f is $\mu$-strongly convex $\Leftrightarrow \bigtriangledown^2 f(x) \succeq \mu I$ (note that the last term is equivalent to $\bigtriangledown^2 f(x) - \mu I \succeq 0$)
 
 
