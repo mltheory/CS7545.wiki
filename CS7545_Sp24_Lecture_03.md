@@ -83,7 +83,7 @@ f is $\mu$-strongly convex $\Leftrightarrow \bigtriangledown^2 f(x) \succeq \mu 
 
 1. Let $p$ lie in the probability simplex $\Delta\_N$ and have all entries greater than 0. That is,
 $$\sum\_{i=1}^N p\_i = 1 \text{ and } p\_i > 0 \text{ for } i=1,\ldots,N.$$
-- Prove using Hölder's Inequality that $$\sum\_{i=1}^N \frac{1}{{p\_i}^{q-1}} \geq N^q \text{ for any } q > 1$$
+- **(Not Required, done in class)** Prove using Hölder's Inequality that $$\sum\_{i=1}^N \frac{1}{{p\_i}^{q-1}} \geq N^q \text{ for any } q > 1$$
 - Prove that $$\sum_{i=1}^N \left(p_i + \frac 1 {p\_i} \right)^2 \geq N^3 + 2N + 1/N$$
 2. Convexity:
 - Show that the following function is convex on the domain $p \in \Delta_N$:
