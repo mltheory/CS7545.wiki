@@ -72,6 +72,8 @@ Case I) $X \in [0, t)$, $Z_t = 0$
 
 Case II) $X \in [t, \infty)$, $Z_t = t$ 
 
+Therefore,
+
 $$E[X] \geq E[Z_t] = tP(X \geq t)$$
 
 The indicator function $1_{[X \geq t]}$ equals $1$ if the statement is true, $0$ otherwise.
