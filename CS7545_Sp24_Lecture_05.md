@@ -77,7 +77,7 @@ Case II) $X \in [t, \infty)$, $Z_t = t$
 
 Therefore,
 
-$$E[X] \geq E[Z_t] = tP(X \geq t)$$
+$$E[X] \geq E[Z_t] = E[\mathbb{1}_{[X \geq t]}] = tP(X \geq t)$$
 
 The last equality is true because $Z_t$ is a [bernoulli random variable](https://en.wikipedia.org/wiki/Bernoulli_distribution)
 
