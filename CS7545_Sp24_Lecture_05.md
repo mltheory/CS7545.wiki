@@ -2,7 +2,7 @@
 <h4 align=center> Instructor: Jacob Abernethy </h4>
 <h2 align=center> Notes for Lecture 05</h2>
 <h3 align=center> January 23, 2024 </h3>
-<h4 align=center> Scribes: ?, ? </h4>
+<h4 align=center> Scribes: Stephanie Henderson, Rishit Mohan Ahuja </h4>
 
 ## [Pre-recorded lecture on YouTube!](https://youtu.be/4oMdDsGuqC0?si=2K3jNlf20RFY9xZr)
 
