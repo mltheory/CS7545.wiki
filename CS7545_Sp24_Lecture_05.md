@@ -30,7 +30,12 @@ $$E[X] = \int_{-\infty}^{+\infty} x \ dF = \int_{-\infty}^{+\infty} xf(x)dx$$
 
 Where $f$ is the PDF of $X$, so $dF = f(x)dx$
 
-Note: $E$ is linear, meaning $$E[\alpha*X + \beta*Y] = \alpha*E[X] + \beta*E[Y]$$, where $\alpha$, $\beta$ in $R$ and $X$ and $Y$ are random variables.
+**Note:** $E$ is linear, meaning
+
+$$E[\alpha X + \beta Y] = \alpha E[X] + \beta E[Y],$$
+
+where $\alpha, \beta \in \mathbb{R}$ and $X$ and $Y$ are random variables.
+
 
 **Definition 5.5 (Independence)**
 
