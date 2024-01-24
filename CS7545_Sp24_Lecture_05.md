@@ -61,7 +61,8 @@ The proof of the fact is rather straightforward using the definition of variance
 
 $$P(X \geq tE[X]) \leq \frac{1}{t} \quad \forall t > 0$$
 
-**Proof:** We will show $P(X \geq t) \leq \frac{E[X]}{t}$ 
+
+**Proof:** We will show $P(X \geq t) \leq \frac{E[X]}{t}$. This is an equivalent statement, simply replace $t$ with $frac{t}{E[X]}$ for $E[X] \neq 0$. When $E[X] = 0$, the result is trivially true from the definition of probability. Note that the new $t$ is still positive because $X$ is non-negative and we have already considered the case when $E[X] = 0$.
 
 Let $Z_t := \mathbb{1}_{[X \geq t]}$. (Indicator function is $1$ if statement true, 0 otherwise)
 
