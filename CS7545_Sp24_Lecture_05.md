@@ -63,7 +63,7 @@ $$P(X \geq tE[X]) \leq \frac{1}{t} \quad \forall t > 0$$
 
 Below is the motivation for this theorem. Please be aware that the Motivation statements discussed in this notebook will be non-precise and is only to build an intuition.
 
-**Motivation:** The probability of obtaining a value of $X$ far away from the mean should be lesser (and can be upper bounded) if the obtained value of the random variable is far away from the mean, compared to if the obtained value is closer to the mean. Professor gave an example to illustrate this point: If I eat $2$ burgers a day then the probability that I will eat $10$ burgers on a given day will be lesser than $20%$.
+**Motivation:** The probability of obtaining a value of $X$ far away from the mean should be lesser (and can be upper bounded) if the obtained value of the random variable is far away from the mean, compared to if the obtained value is closer to the mean. Professor gave an example to illustrate this point: If I eat $2$ burgers a day then the probability that I will eat $10$ burgers on a given day will be lesser than $20\%$.
 
 **Proof:** We will show $P(X \geq t) \leq \frac{E[X]}{t}$. This is an equivalent statement, simply replace $t$ with $\frac{t}{E[X]}$ for $E[X] \neq 0$. When $E[X] = 0$, the result is trivially true from the definition of probability. Note that the new $t$ is still positive because $X$ is non-negative and we have already considered the case when $E[X] = 0$.
 
@@ -79,7 +79,9 @@ Therefore,
 
 $$E[X] \geq E[Z_t] = tP(X \geq t)$$
 
-The last inequality is true because $Z_t$ is a [bernoulli random variable](https://en.wikipedia.org/wiki/Bernoulli_distribution)
+The last equality is true because $Z_t$ is a [bernoulli random variable](https://en.wikipedia.org/wiki/Bernoulli_distribution)
+
+
 
 ## Homework Problem
 
