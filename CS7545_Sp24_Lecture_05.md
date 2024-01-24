@@ -45,9 +45,17 @@ $$P[X \in A \wedge Y \in B] = P[X \in A]P[Y \in B]$$
 
 for all measurable $A, B \subseteq \mathbb{R}$.
 
-Fact: When two random variables $X$ and $Y$ are independent, $E[XY] = E[X]E[Y]$
+**Fact:** When two random variables $X$ and $Y$ are independent, $E[XY] = E[X]E[Y]$
 
-Note: It should be carefully noted that $E[XY] = E[X]E[Y]$ does not generally imply that $X$ and $Y$ are independent.
+**Note:** It should be carefully noted that $E[XY] = E[X]E[Y]$ does not generally imply that $X$ and $Y$ are independent.
+
+**Definition 5.6 (Variance):** Variance measures the spread in a distribution and mathematically it is given as $Var(X) := E[(X - E[X])^2]$
+
+**Fact:** If $X, Y$ are independent random variables then
+
+$Var(X+Y) = Var(X) + Var(Y)$
+
+The proof of the fact is rather straightforward using the definition of variance given above and then using the fact that $E[XY] = E[X]E[Y]$ when $X$ and $Y$ are independent. This fact will be used since ${(X+Y)}^2$ term will have a $XY$ term.
 
 ## Homework Problem
 
