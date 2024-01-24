@@ -8,9 +8,9 @@
 
 ## Basics of Probability
 
-### Definition 5.1 (Random Variable)
+**Definition 5.1** ([Random Variable](https://en.wikipedia.org/wiki/Random_variable))
 
-A random variable \( X \) is a function on some sample space \( \Omega \rightarrow \mathbb{R} \).
+A random variable \(X\) is a function on some sample space \(\Omega \rightarrow \mathbb{R}\).
 
 ## Homework Problem
 
