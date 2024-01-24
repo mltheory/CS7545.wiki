@@ -26,7 +26,7 @@ Given a random variable $X$ with a differentiable CDF $F(x)$, then the probabili
 
 Given a random variable $X$, we define the expectation $E[X]$ as follows:
 
-$$E[X] = \int_{-\infty}^{+\infty} x \, dF' = \int xf(x)dx$$
+$$E[X] = \int_{-\infty}^{+\infty} x \ dF = \int xf(x)dx$$
 
 Where $f$ is the PDF of $X$, so $dF = f(x)dx$
 
