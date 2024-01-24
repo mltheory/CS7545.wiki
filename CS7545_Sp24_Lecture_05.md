@@ -10,7 +10,7 @@
 
 **Definition 5.1 (Random Variable)**
 
-A random variable $X$ is a function on some sample space $\Omega \rightarrow \mathbb{R}$.
+A random variable $X$ is a function on some sample space $\Omega \rightarrow \mathbb{R}$. We need measure theory to rigorously define a random variable.
 
 **Definition 5.2 (Cumulative Distribution Function)**
 
@@ -21,6 +21,26 @@ $F(x) = P(X \leq x)$.
 **Definition 5.3 (Probability Density Function)**
 
 Given a random variable $X$ with a differentiable CDF $F(x)$, then the probability density function (PDF) of $X$ is defined as $f(x) = F'(x)$. Note it is possible to have a random variable without a PDF (when the CDF is not differentiable).
+
+**Definition 5.4 (Expectation)**
+
+Given a random variable $X$, we define the expectation $E[X]$ as follows:
+
+$$E[X] = \int x dF = \int xf(x)dx$$
+
+Where $f$ is the PDF of $X$, so $dF = f(x)dx$
+
+**Definition 5.5 (Independence)**
+
+We call two random variables $X, Y$ independent when
+
+$$P[X \in A \wedge Y \in B] = P[X \in A]P[Y \in B]$$
+
+for all measurable $A, B \subseteq \mathbb{R}$.
+
+Fact: When two random variables $X$ and $Y$ are independent, $E[XY] = E[X]E[Y]$
+
+Note: It should be carefully noted that $E[XY] = E[X]E[Y]$ does not generally imply that $X$ and $Y$ are independent.
 
 ## Homework Problem
 
