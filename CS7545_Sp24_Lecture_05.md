@@ -76,7 +76,7 @@ Therefore,
 
 $$E[X] \geq E[Z_t] = tP(X \geq t)$$
 
-The last inequality is true because $Z_t$ is a [bernoulli random variable!] (https://en.wikipedia.org/wiki/Bernoulli_distribution)
+The last inequality is true because $Z_t$ is a [bernoulli random variable] (https://en.wikipedia.org/wiki/Bernoulli_distribution)
 
 ## Homework Problem
 
