@@ -76,8 +76,7 @@ Therefore,
 
 $$E[X] \geq E[Z_t] = tP(X \geq t)$$
 
-The indicator function $1_{[X \geq t]}$ equals $1$ if the statement is true, $0$ otherwise.
-
+The last inequality is true because $Z_t$ is a [bernoulli random variable!] (https://en.wikipedia.org/wiki/Bernoulli_distribution)
 
 ## Homework Problem
 
