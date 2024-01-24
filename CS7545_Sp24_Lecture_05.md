@@ -8,7 +8,19 @@
 
 ## Basics of Probability
 
-**Definition 5.1** ([Random Variable](https://en.wikipedia.org/wiki/Random_variable))
+### Definition 5.1 (Random Variable)
+
+A random variable $X$ is a function on some sample space $\Omega \rightarrow \mathbb{R}$.
+
+### Definition 5.2 (Cumulative Distribution Function)
+
+Given a random variable $X$, cumulative distribution function (CDF) of $X$ is defined as
+
+$F(x) = P(X \leq x)$.
+
+### Definition 5.3 (Probability Density Function)
+
+Given a random variable $X$ with a differentiable CDF $F(x)$, then the probability density function (PDF) of $X$ is defined as $f(x) = F'(x)$. Note it is possible to have a random variable without a PDF (when the CDF is not differentiable).
 
 A random variable \(X\) is a function on some sample space \(\Omega \rightarrow \mathbb{R}\).
 
