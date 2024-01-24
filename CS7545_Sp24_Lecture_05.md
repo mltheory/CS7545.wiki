@@ -61,13 +61,15 @@ The proof of the fact is rather straightforward using the definition of variance
 
 $$P(X \geq tE[X]) \leq \frac{1}{t} \quad \forall t > 0$$
 
-**Proof:** We will show $P(X \geq t) \leq \frac{E[X]}{t}$ (equiv., check...)
+**Proof:** We will show $P(X \geq t) \leq \frac{E[X]}{t}$ 
 
 Let $Z_t := \mathbb{1}_{[X \geq t]}$. (Indicator function is $1$ if statement true, 0 otherwise)
 
-Note: $Z_t \leq X$. Case i) $X \in [0, t)$, $Z_t = 0$ ✓
+Note: $Z_t \leq X$. 
 
-Case ii) $X \in [t, \infty)$, $Z_t = t$ ✓
+Case I) $X \in [0, t)$, $Z_t = 0$ 
+
+Case II) $X \in [t, \infty)$, $Z_t = t$ 
 
 $$E[X] \geq E[Z_t] = tP(X \geq t)$$
 
