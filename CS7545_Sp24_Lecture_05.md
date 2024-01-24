@@ -8,6 +8,10 @@
 
 ## Basics of Probability
 
+### Definition 5.1 (Random Variable)
+
+A random variable \( X \) is a function on some sample space \( \Omega \rightarrow \mathbb{R} \).
+
 ## Homework Problem
 
 Often Hoeffding's Inequality is stated in a different way. Make sure to use Hoeffding to prove this version.
