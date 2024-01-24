@@ -6,6 +6,8 @@
 
 ## [Pre-recorded lecture on YouTube!](https://youtu.be/4oMdDsGuqC0?si=2K3jNlf20RFY9xZr)
 
+## Basics of Probability
+
 ## Homework Problem
 
 Often Hoeffding's Inequality is stated in a different way. Make sure to use Hoeffding to prove this version.
