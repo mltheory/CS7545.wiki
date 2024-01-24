@@ -59,19 +59,19 @@ The proof of the fact is rather straightforward using the definition of variance
 
 **Theorem (Markov's Inequality):** For any non-negative random variable $X$,
 
-$$ P(X \geq tE[X]) \leq \frac{1}{t} \quad \forall t > 0 $$
+$$P(X \geq tE[X]) \leq \frac{1}{t} \quad \forall t > 0$$
 
-**Proof:** We will show $$ P(X \geq t) \leq \frac{E[X]}{t} $$ 
+**Proof:** We will show $P(X \geq t) \leq \frac{E[X]}{t}$ (equiv., check...)
 
-Let $ Z_t := \mathbb{1}_{[X \geq t]} $. (Indicator function is $ 1 $ if statement true, 0 otherwise)
+Let $Z_t := \mathbb{1}_{[X \geq t]}$. (Indicator function is $1$ if statement true, 0 otherwise)
 
-Note: $ Z_t \leq X $. Case i) $ X \in [0, t) $, $ Z_t = 0 $
+Note: $Z_t \leq X$. Case i) $X \in [0, t)$, $Z_t = 0$ ✓
 
-Case ii) $ X \in [t, \infty) $, $ Z_t = t $
+Case ii) $X \in [t, \infty)$, $Z_t = t$ ✓
 
-$$ E[X] \geq E[Z_t] = tP(X \geq t) $$
+$$E[X] \geq E[Z_t] = tP(X \geq t)$$
 
-The indicator function $\mathbb{1}_{[X \geq t]}$ equals 1 if the statement is true, 0 otherwise.
+The indicator function $1_{[X \geq t]}$ equals $1$ if the statement is true, $0$ otherwise.
 
 
 ## Homework Problem
