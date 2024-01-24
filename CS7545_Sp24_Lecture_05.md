@@ -55,7 +55,9 @@ for all measurable $A, B \subseteq \mathbb{R}$.
 
 $Var(X+Y) = Var(X) + Var(Y)$
 
-The proof of the fact is rather straightforward using the definition of variance given above and then using the fact that $E[XY] = E[X]E[Y]$ when $X$ and $Y$ are independent. This fact will be used since ${(X+Y)}^2$ term will have a $XY$ term.
+The proof of the fact is rather straightforward using the definition of variance given above and then using the fact that $E[XY] = E[X]E[Y]$ when $X$ and $Y$ are independent. This fact will be used since ${(X+Y)}^2$ term will have an $XY$ term.
+
+
 
 ## Homework Problem
 
