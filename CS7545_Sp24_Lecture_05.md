@@ -98,6 +98,14 @@ $$P(Z \geq t^2\sigma^2) \leq \frac{E[Z]}{t^2\sigma^2} = \frac{\sigma^2}{t^2\sigm
 
 Here we used the equivalent form of Markov's theorem that is discussed in its proof.
 
+**Moment Generating Function (MGF):**
+Professor went briefly over it and presented the [wikipedia page](https://en.wikipedia.org/wiki/Moment-generating_function).
+
+The MGF of a random variable $X$ is defined as $M_X(t) = E[e^{tX}]$, provided this expectation exists for $t$ in some open neighborhood of 0. The MGF, if it exists, uniquely determines the probability distribution of a random variable.
+
+Intuitively, from my understanding, the MGF is a way of encapsulating all the moments (mean, variance, skewness, kurtosis, etc.) of a probability distribution in one function. By taking derivatives of the MGF and evaluating at $t=0$, we can find all the moments of the distribution.
+
+
 **Definition 5.7 ($\sigma$-subgaussian):**
 
 Let X be a random variable with $E[X] = 0$ that satisfies, for all $\lambda$:
