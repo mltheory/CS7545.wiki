@@ -110,7 +110,7 @@ $$Pr(\sum\limits_{i=1}^n X_i > t) =  Pr(\exp(\lambda \sum\limits_{i=1}^n X_i) > 
 
 We applied a monotonic transformation to both sides of the inequality involving \exponentiation. We include the parameter $\lambda$.
 
-Now, we want to apply **Markov's inequality**. On the left hand side, we have a nonnegative random variable. We can treat \exp(\lambda \sum\limits_{i=1}^n X_i) as the random variable in Markov's inequality.
+Now, we want to apply **Markov's inequality**. On the left hand side, we have a nonnegative random variable. We can treat $\exp(\lambda \sum\limits_{i=1}^n X_i)$ as the random variable in Markov's inequality.
 
 $$Pr(\exp(\lambda \sum\limits_{i=1}^n X_i) > \exp(\lambda t))) \leq \frac{E[\exp(\lambda \sum\limits_{i=1}^n X_i)]}{\exp(\lambda t)} = \frac{E[\prod\limits_{i=1}^{n} \exp(\lambda X_i)]}{\exp(\lambda t)}$$
 
