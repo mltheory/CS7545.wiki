@@ -81,6 +81,26 @@ $$E[X] \geq E[Z_t] = E[t\mathbb{1}_{[X \geq t]}] = tP(X \geq t)$$
 
 The last equality is true because $Z_t$ is a [bernoulli random variable](https://en.wikipedia.org/wiki/Bernoulli_distribution)
 
+**Definition 5.7 ($\sigma$-subgaussian):**
+
+Let X be a random variable with $E[X] = 0$ that satisfies, for all $\lambda$:
+
+$$E[e^{\lambda X}] \leq e^{\frac{\lambda^2\sigma^2}{2}}$$
+
+for some $\sigma > 0$, then we say $X$ is $\sigma$-subgaussian. 
+
+In other words, a random variable is $\sigma$-subgaussian if its moment generating function is bounded by $e^{\frac{\lambda^2\sigma^2}{2}}$.
+
+We use the word *sub*gaussian because gaussian random variables satisfy the above inequality with exact equality. Gaussians are known for having very fast tail decay. As you move several multiples of the variance away from the mean of the distribution, you get a very fast dropoff of the probability distribution. For our purposes, we tend to work not with Gaussians but with bounded random variables, which are very common in machine learning. 
+
+**Hoeffding's Lemma:** It turns out that any bounded random variable is going to be subgaussian, and we see this in Hoeffding's Lemma. For any random variable $X \in [a, b]$ with $E[X] = 0$ we have: 
+$$E[e^{\lambda X}] \leq e^{\frac{\lambda^2 (b - a)^2}{8}}$$
+
+That is, $X$ is $\frac{|b - a|}{2}$-subgaussian. In this case $\sigma = \frac{|b - a|}{2}$. The $E[X] = 0$ is just a conveniency and not required for this Lemma; however, this attribute reveals the result in a more simple manner.
+
+**Hoeffding's Inequality** can be thought of as the fundamental theorem of statistical learning theory. Let $X_1, ..., X_n$ be independent random variables with $E[X_i] = 0$ and $X_i \in [a_i,b_i]$. Then the following inequality must hold:
+$$P(\sum\limits_{i}^{n}X_i \geq t) \leq \exp (\frac{-2t^2}{\sum_i (a_i - b_i)^2})$$
+
 
 
 ## Homework Problem
