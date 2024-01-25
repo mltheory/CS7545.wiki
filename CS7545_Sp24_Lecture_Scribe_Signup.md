@@ -21,7 +21,7 @@
 | 4/2/2024    |Amit Singh   | Yash Arora  |
 | 4/4/2024    |Qihang Hu   |  Praharsh Patel  |
 | 4/11/2024    |  Alexandra Stewart |    |
-| 4/16/2024    |   |    |
+| 4/16/2024    |Zhisen An   |Guanfeng Chen    |
 | 4/18/2024    |   |    |
 | 4/23/2024    |   |    |
 
