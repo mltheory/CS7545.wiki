@@ -103,9 +103,18 @@ $$P(\sum\limits_{i}^{n}X_i \geq t) \leq \exp (\frac{-2t^2}{\sum_i (a_i - b_i)^2}
 
 Although not necessary for Hoeffding's Inequality, we generally assume the random variables $X_1, ..., X_n$ are also identically distributed. However, we prove the general case below. For simplicity, assume the mean of every $X_i$ is $0$. This means that $a_i \leq 0$ and $b_i \geq 0$.
 
-We want to show that the probability of the sum of random variables exceeding a threshold $t$ is going to be bounded by something that exponentially decays in terms of this threshold $t$. This looks like Hoeffdings Lemma, and we will use it in our proof! Our proof will utilize Markov's inequalty, exponentiation tricks, independence of random variables, the expectation of a product is the product of the expectation, and a tuning parameter to obtain a correct choice of $\lambda$. 
+We want to show that the probability of the sum of random variables exceeding a threshold $t$ is going to be bounded by something that exponentially decays in terms of this threshold $t$. This looks like Hoeffdings Lemma, and we will use it in our proof! Our proof will utilize Markov's inequalty, exponentiation tricks, independence of random variables, the expectation of a product is the product of the expectation, and a tuning parameter to obtain a correct choice of $\lambda$. The result is often called a [Chernoff bound](https://en.wikipedia.org/wiki/Chernoff_bound).
 
+**Proof:** Let's analyze the probability that the sum of the random variables $X_i$ exceed some threshold $t$. For all $\lambda \leq 0$, the following holds:
+$$Pr(\sum\limits_{i=1}^n X_i > t) =  Pr(exp(\lambda \sum\limits_{i=1}^n X_i) > exp(\lambda t)))$$
 
+We applied a monotonic transformation to both sides of the inequality involving exponentiation. We include the parameter $\lambda$.
+
+Now, we want to apply **Markov's inequality**. On the left hand side, we have a nonnegative random variable. We can treat exp(\lambda \sum\limits_{i=1}^n X_i) as the random variable in Markov's inequality.
+
+$$Pr(exp(\lambda \sum\limits_{i=1}^n X_i) > exp(\lambda t))) \leq \frac{E[exp(\lambda \sum\limits_{i=1}^n X_i)]}{exp(\lambda t)} = \frac{E[\prod\limits_{i=1}^{n} exp(\lambda X_i)]}{exp(\lambda t)}$$
+
+In the above, we rewrote the sum over the random variables as a product.
 
 ## Homework Problem
 
