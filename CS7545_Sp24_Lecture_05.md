@@ -123,6 +123,21 @@ $$\frac{E[\prod\limits_{i=1}^{n} exp(\lambda X_i)]}{exp(\lambda t)} = exp(-\lamb
 Now we have $n$ expectations. We can apply Hoeffding's Lemma. Recall that Hoeffding's lemma gives us control over the moment generating function for $X_i$. So, we can plug in an upper bound for the moment generating function for $X_i$.
 
 $$exp(-\lambda t) \prod\limits_{i=1}^{n} E[exp(\lambda X_i)] \leq exp(-\lambda t) \prod\limits_{i=1}^{n} exp(\frac{\lambda^2 (a_i - b_i)^2)}{8})$$
+
+We can further rewrite
+
+$$exp(-\lambda t) \prod\limits_{i=1}^{n} exp(\frac{\lambda^2 (a_i - b_i)^2)}{8}) = exp(\frac{\sum\limits_{i=1}^{n} (a_i - b_i)^2 \lambda^2}{8} - t\lambda)$$
+
+Notice that we've rewritten the right hand side as $e$ to a second order polynomial multiplied by $\lambda$. Recall that this inequality that we are proving holds for *any$ $\lambda$. So we can plug in any $\lambda$ that we'd like. We can obtain $\lambda$ simply by minimizing this function in the exponent. From doing this, we find that our choice of $\lambda$ that we can plug in is
+
+$$\lambda = \frac{4t}{\sum\limits_{i=1}^{n} (a_i - b_i)^2}$$
+
+Then, by plugging in this value for $\lambda$, we find:
+
+$$exp(\frac{\sum\limits_{i=1}^{n} (a_i - b_i)^2 \lambda^2}{8} - t\lambda) = exp(\frac{-2t^2}{\sum\limits_{i=1}^{n} (a_i - b_i)^2})$$
+
+
+
 ## Homework Problem
 
 Often Hoeffding's Inequality is stated in a different way. Make sure to use Hoeffding to prove this version.
