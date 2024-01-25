@@ -19,7 +19,7 @@
 | 3/26/2024   | Wentao Yue  |  Anton Lavrouk  | 
 | 3/28/2024   | Xiaotian Liu   | Milind Nakul   |
 | 4/2/2024    |Amit Singh   | Yash Arora  |
-| 4/4/2024    |Qihang Hu   |    |
+| 4/4/2024    |Qihang Hu   |  Praharsh Patel  |
 | 4/11/2024    |  Alexandra Stewart |    |
 | 4/16/2024    |   |    |
 | 4/18/2024    |   |    |
