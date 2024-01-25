@@ -101,6 +101,10 @@ That is, $X$ is $\frac{|b - a|}{2}$-subgaussian. In this case $\sigma = \frac{|b
 **Hoeffding's Inequality** can be thought of as the fundamental theorem of statistical learning theory. Let $X_1, ..., X_n$ be independent random variables with $E[X_i] = 0$ and $X_i \in [a_i,b_i]$. Then the following inequality must hold:
 $$P(\sum\limits_{i}^{n}X_i \geq t) \leq \exp (\frac{-2t^2}{\sum_i (a_i - b_i)^2})$$
 
+Although not necessary for Hoeffding's Inequality, we generally assume the random variables $X_1, ..., X_n$ are also identically distributed. However, we prove the general case below. For simplicity, assume the mean of every $X_i$ is $0$. This means that $a_i \leq 0$ and $b_i \geq 0$.
+
+We want to show that the probability of the sum of random variables exceeding a threshold $t$ is going to be bounded by something that exponentially decays in terms of this threshold $t$. This looks like Hoeffdings Lemma, and we will use it in our proof! Our proof will utilize Markov's inequalty, exponentiation tricks, independence of random variables, the expectation of a product is the product of the expectation, and a tuning parameter to obtain a correct choice of $\lambda$. 
+
 
 
 ## Homework Problem
