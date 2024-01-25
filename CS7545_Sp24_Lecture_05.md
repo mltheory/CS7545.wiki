@@ -116,6 +116,13 @@ $$Pr(exp(\lambda \sum\limits_{i=1}^n X_i) > exp(\lambda t))) \leq \frac{E[exp(\l
 
 In the above, we rewrote the sum over the random variables as a product.
 
+Let's use the fact that $X_i$ are still independent, even after exponentiation. Then, we can take the expectation of the product, and turn it into the product of expectation.
+
+$$\frac{E[\prod\limits_{i=1}^{n} exp(\lambda X_i)]}{exp(\lambda t)} = exp(-\lambda t) \prod\limits_{i=1}^{n} E[exp(\lambda X_i)]$$
+
+Now we have $n$ expectations. We can apply Hoeffding's Lemma. Recall that Hoeffding's lemma gives us control over the moment generating function for $X_i$. So, we can plug in an upper bound for the moment generating function for $X_i$.
+
+$$exp(-\lambda t) \prod\limits_{i=1}^{n} E[exp(\lambda X_i)] \leq exp(-\lambda t) \prod\limits_{i=1}^{n} exp(\frac{\lambda^2 (a_i - b_i)^2)}{8})$$
 ## Homework Problem
 
 Often Hoeffding's Inequality is stated in a different way. Make sure to use Hoeffding to prove this version.
