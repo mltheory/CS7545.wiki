@@ -81,7 +81,22 @@ $$E[X] \geq E[Z_t] = E[t\mathbb{1}_{[X \geq t]}] = tP(X \geq t)$$
 
 The last equality is true because $Z_t$ is a [bernoulli random variable](https://en.wikipedia.org/wiki/Bernoulli_distribution)
 
+**Theorem (Chebyshev's Inequality):** For any random variable $X$, s.t., $\sigma^2 = var(X) < \infty$,
+
+$$P(|X - E[X]| \geq t\sigma) \leq \frac{1}{t^2} \quad \forall t > 0$$
+
+
 **Motivation:** This inequality is really the first real deviation bound inequality. We are trying to get a bound in the sense how likely it is that the random variable deviates from its expected value. Therefore, it is somewhat similar to Markov inequality. This inequality basically says that the probability that $X$ deviates from its mean by more than some multiple of $\sigma$ is less than or equal to $\frac{1}{t^2}$.
+
+**Proof:** Let $\mu = E[X]$, $Z = (X - \mu)^2$
+
+$$P(|X - \mu| \geq t\sigma) = P((X - \mu)^2 \geq t^2\sigma^2)$$
+
+We could square both sides because both the sides are positive.
+
+$$P(Z \geq t^2\sigma^2) \leq \frac{E[Z]}{t^2\sigma^2} = \frac{\sigma^2}{t^2\sigma^2} = \frac{1}{t^2}$$
+
+Here we used the equivalent form of Markov's theorem that is discussed in its proof.
 
 **Definition 5.7 ($\sigma$-subgaussian):**
 
