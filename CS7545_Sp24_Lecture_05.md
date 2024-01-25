@@ -106,27 +106,27 @@ Although not necessary for Hoeffding's Inequality, we generally assume the rando
 We want to show that the probability of the sum of random variables exceeding a threshold $t$ is going to be bounded by something that exponentially decays in terms of this threshold $t$. This looks like Hoeffdings Lemma, and we will use it in our proof! Our proof will utilize Markov's inequalty, exponentiation tricks, independence of random variables, the expectation of a product is the product of the expectation, and a tuning parameter to obtain a correct choice of $\lambda$. The result is often called a [Chernoff bound](https://en.wikipedia.org/wiki/Chernoff_bound).
 
 **Proof:** Let's analyze the probability that the sum of the random variables $X_i$ exceed some threshold $t$. For all $\lambda \leq 0$, the following holds:
-$$Pr(\sum\limits_{i=1}^n X_i > t) =  Pr(exp(\lambda \sum\limits_{i=1}^n X_i) > exp(\lambda t)))$$
+$$Pr(\sum\limits_{i=1}^n X_i > t) =  Pr(\exp(\lambda \sum\limits_{i=1}^n X_i) > \exp(\lambda t)))$$
 
-We applied a monotonic transformation to both sides of the inequality involving exponentiation. We include the parameter $\lambda$.
+We applied a monotonic transformation to both sides of the inequality involving \exponentiation. We include the parameter $\lambda$.
 
-Now, we want to apply **Markov's inequality**. On the left hand side, we have a nonnegative random variable. We can treat exp(\lambda \sum\limits_{i=1}^n X_i) as the random variable in Markov's inequality.
+Now, we want to apply **Markov's inequality**. On the left hand side, we have a nonnegative random variable. We can treat \exp(\lambda \sum\limits_{i=1}^n X_i) as the random variable in Markov's inequality.
 
-$$Pr(exp(\lambda \sum\limits_{i=1}^n X_i) > exp(\lambda t))) \leq \frac{E[exp(\lambda \sum\limits_{i=1}^n X_i)]}{exp(\lambda t)} = \frac{E[\prod\limits_{i=1}^{n} exp(\lambda X_i)]}{exp(\lambda t)}$$
+$$Pr(\exp(\lambda \sum\limits_{i=1}^n X_i) > \exp(\lambda t))) \leq \frac{E[\exp(\lambda \sum\limits_{i=1}^n X_i)]}{\exp(\lambda t)} = \frac{E[\prod\limits_{i=1}^{n} \exp(\lambda X_i)]}{\exp(\lambda t)}$$
 
 In the above, we rewrote the sum over the random variables as a product.
 
 Let's use the fact that $X_i$ are still independent, even after exponentiation. Then, we can take the expectation of the product, and turn it into the product of expectation.
 
-$$\frac{E[\prod\limits_{i=1}^{n} exp(\lambda X_i)]}{exp(\lambda t)} = exp(-\lambda t) \prod\limits_{i=1}^{n} E[exp(\lambda X_i)]$$
+$$\frac{E[\prod\limits_{i=1}^{n} \exp(\lambda X_i)]}{\exp(\lambda t)} = \exp(-\lambda t) \prod\limits_{i=1}^{n} E[\exp(\lambda X_i)]$$
 
 Now we have $n$ expectations. We can apply Hoeffding's Lemma. Recall that Hoeffding's lemma gives us control over the moment generating function for $X_i$. So, we can plug in an upper bound for the moment generating function for $X_i$.
 
-$$exp(-\lambda t) \prod\limits_{i=1}^{n} E[exp(\lambda X_i)] \leq exp(-\lambda t) \prod\limits_{i=1}^{n} exp(\frac{\lambda^2 (a_i - b_i)^2)}{8})$$
+$$exp(-\lambda t) \prod\limits_{i=1}^{n} E[\exp(\lambda X_i)] \leq \exp(-\lambda t) \prod\limits_{i=1}^{n} \exp(\frac{\lambda^2 (a_i - b_i)^2)}{8})$$
 
 We can further rewrite
 
-$$exp(-\lambda t) \prod\limits_{i=1}^{n} exp(\frac{\lambda^2 (a_i - b_i)^2)}{8}) = exp(\frac{\sum\limits_{i=1}^{n} (a_i - b_i)^2 \lambda^2}{8} - t\lambda)$$
+$$\exp(-\lambda t) \prod\limits_{i=1}^{n} \exp(\frac{\lambda^2 (a_i - b_i)^2)}{8}) = \exp(\frac{\sum\limits_{i=1}^{n} (a_i - b_i)^2 \lambda^2}{8} - t\lambda)$$
 
 Notice that we've rewritten the right hand side as $e$ to a second order polynomial multiplied by $\lambda$. Recall that this inequality that we are proving holds for *any$ $\lambda$. So we can plug in any $\lambda$ that we'd like. We can obtain $\lambda$ simply by minimizing this function in the exponent. From doing this, we find that our choice of $\lambda$ that we can plug in is
 
@@ -134,7 +134,7 @@ $$\lambda = \frac{4t}{\sum\limits_{i=1}^{n} (a_i - b_i)^2}$$
 
 Then, by plugging in this value for $\lambda$, we find:
 
-$$exp(\frac{\sum\limits_{i=1}^{n} (a_i - b_i)^2 \lambda^2}{8} - t\lambda) = exp(\frac{-2t^2}{\sum\limits_{i=1}^{n} (a_i - b_i)^2})$$
+$$\exp(\frac{\sum\limits_{i=1}^{n} (a_i - b_i)^2 \lambda^2}{8} - t\lambda) = \exp(\frac{-2t^2}{\sum\limits_{i=1}^{n} (a_i - b_i)^2})$$
 
 This is what we wanted to prove! We found the right hand side of Hoeffding's Inequality through the above sequence of steps. The result is complex, and the professor recommends that you make sure you understand the proof and the key ideas that lead to this result. We will be using this inequality as a fact, but an understanding of the proof is helpful.
 
