@@ -15,4 +15,4 @@ $$\eta(x)=\frac{1}{1+\exp(\frac{-x\mu}{\sigma^2})}.$$
 
 3. **Graded.** Compute the Bayes error $L(h_{\textnormal{Bayes}})$. You can leave your answer in terms of the Gaussian cdf $\Phi$.
 
-4. **Graded.** On which point $x$ is $h_{\textnormal{Bayes}}$ most likely to make a mistake? Why?
+4. **Graded.** On which point(s) $x\in \mathbb{R}$ is $h_{\textnormal{Bayes}}$ most likely to make a mistake? Why?
