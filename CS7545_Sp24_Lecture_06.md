@@ -11,7 +11,7 @@ In this problem we will study an example of the Bayes classifier in a binary cla
 $$\eta(x)=\frac{1}{1+\exp(\frac{-x\mu}{\sigma^2})}.$$
 **Hint.** Use Bayes' rule.
 
-2. **Graded.** Compute an analytical expression for $h_{\textnormal{Bayes}}$ (*i.e.*, without any if/else statements).
+2. **Graded.** Compute an analytical expression for $h_{\textnormal{Bayes}}$ (*i.e.*, substitute $\eta(x)$ and simplify the resulting expression).
 
 3. **Graded.** Compute the Bayes error $L(h_{\textnormal{Bayes}})$. You can leave your answer in terms of the Gaussian cdf $\Phi$.
 
