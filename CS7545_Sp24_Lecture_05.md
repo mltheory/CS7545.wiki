@@ -128,6 +128,8 @@ $$P(\sum\limits_{i}^{n}X_i \geq t) \leq \exp (\frac{-2t^2}{\sum_i (a_i - b_i)^2}
 
 **Motivation**: can be thought of as the fundamental theorem of statistical learning theory. Although not necessary for Hoeffding's Inequality, we generally assume the random variables $X_1, ..., X_n$ are also identically distributed. However, we prove the general case below. For simplicity, assume the mean of every $X_i$ is $0$. This means that $a_i \leq 0$ and $b_i \geq 0$. We want to show that the probability of the sum of random variables exceeding a threshold $t$ is going to be bounded by something that exponentially decays in terms of this threshold $t$. This looks like Hoeffdings Lemma, and we will use it in our proof! Our proof will utilize Markov's inequalty, exponentiation tricks, independence of random variables, the expectation of a product is the product of the expectation, and a tuning parameter to obtain a correct choice of $\lambda$. The result is often called a [Chernoff bound](https://en.wikipedia.org/wiki/Chernoff_bound).
 
+Fun Fact: Professor was asked to speak on Chernoff's 98th birthday on why Chernoff bound is important in machine learning.
+
 **Proof:** Let's analyze the probability that the sum of the random variables $X_i$ exceeds some threshold $t$. For all $\lambda \leq 0$, the following holds:
 $$Pr(\sum\limits_{i=1}^n X_i > t) =  Pr(\exp(\lambda \sum\limits_{i=1}^n X_i) > \exp(\lambda t)))$$
 
