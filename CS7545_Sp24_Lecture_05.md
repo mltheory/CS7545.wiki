@@ -34,7 +34,7 @@ Where $f$ is the PDF of $X$, so $dF = f(x)dx$
 
 $$E[\alpha X + \beta Y] = \alpha E[X] + \beta E[Y],$$
 
-where $\alpha, \beta \in \mathbb{R}$ and $X$ and $Y$ are random variables.
+where $\alpha, \beta \in \mathbb{R}$ and $X$ and $Y$ are random variables. This is often referred to as the principle of Linearity of Expectation.
 
 
 **Definition 5.5 (Independence)**
@@ -118,17 +118,15 @@ In other words, a random variable is $\sigma$-subgaussian if its moment generati
 
 We use the word *sub*gaussian because gaussian random variables satisfy the above inequality with exact equality. Gaussians are known for having very fast tail decay. As you move several multiples of the variance away from the mean of the distribution, you get a very fast dropoff of the probability distribution. For our purposes, we tend to work not with Gaussians but with bounded random variables, which are very common in machine learning. 
 
-**Hoeffding's Lemma:** It turns out that any bounded random variable is going to be subgaussian, and we see this in Hoeffding's Lemma. For any random variable $X \in [a, b]$ with $E[X] = 0$ we have: 
+**Theorem (Hoeffding's Lemma):** It turns out that any bounded random variable is going to be subgaussian, and we see this in Hoeffding's Lemma. For any random variable $X \in [a, b]$ with $E[X] = 0$ we have: 
 $$E[e^{\lambda X}] \leq e^{\frac{\lambda^2 (b - a)^2}{8}}$$
 
 That is, $X$ is $\frac{|b - a|}{2}$-subgaussian. In this case $\sigma = \frac{|b - a|}{2}$. The $E[X] = 0$ is just a conveniency and not required for this Lemma; however, this attribute reveals the result in a more simple manner.
 
-**Hoeffding's Inequality** can be thought of as the fundamental theorem of statistical learning theory. Let $X_1, ..., X_n$ be independent random variables with $E[X_i] = 0$ and $X_i \in [a_i,b_i]$. Then the following inequality must hold:
+**Theorem (Hoeffding's Inequality):**  Let $X_1, ..., X_n$ be independent random variables with $E[X_i] = 0$ and $X_i \in [a_i,b_i]$. Then the following inequality must hold:
 $$P(\sum\limits_{i}^{n}X_i \geq t) \leq \exp (\frac{-2t^2}{\sum_i (a_i - b_i)^2})$$
 
-Although not necessary for Hoeffding's Inequality, we generally assume the random variables $X_1, ..., X_n$ are also identically distributed. However, we prove the general case below. For simplicity, assume the mean of every $X_i$ is $0$. This means that $a_i \leq 0$ and $b_i \geq 0$.
-
-We want to show that the probability of the sum of random variables exceeding a threshold $t$ is going to be bounded by something that exponentially decays in terms of this threshold $t$. This looks like Hoeffdings Lemma, and we will use it in our proof! Our proof will utilize Markov's inequalty, exponentiation tricks, independence of random variables, the expectation of a product is the product of the expectation, and a tuning parameter to obtain a correct choice of $\lambda$. The result is often called a [Chernoff bound](https://en.wikipedia.org/wiki/Chernoff_bound).
+**Motivation**: can be thought of as the fundamental theorem of statistical learning theory. Although not necessary for Hoeffding's Inequality, we generally assume the random variables $X_1, ..., X_n$ are also identically distributed. However, we prove the general case below. For simplicity, assume the mean of every $X_i$ is $0$. This means that $a_i \leq 0$ and $b_i \geq 0$. We want to show that the probability of the sum of random variables exceeding a threshold $t$ is going to be bounded by something that exponentially decays in terms of this threshold $t$. This looks like Hoeffdings Lemma, and we will use it in our proof! Our proof will utilize Markov's inequalty, exponentiation tricks, independence of random variables, the expectation of a product is the product of the expectation, and a tuning parameter to obtain a correct choice of $\lambda$. The result is often called a [Chernoff bound](https://en.wikipedia.org/wiki/Chernoff_bound).
 
 **Proof:** Let's analyze the probability that the sum of the random variables $X_i$ exceeds some threshold $t$. For all $\lambda \leq 0$, the following holds:
 $$Pr(\sum\limits_{i=1}^n X_i > t) =  Pr(\exp(\lambda \sum\limits_{i=1}^n X_i) > \exp(\lambda t)))$$
