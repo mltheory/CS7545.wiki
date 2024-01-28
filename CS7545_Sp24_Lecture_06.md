@@ -125,13 +125,13 @@ We now return to the proof that the Bayes classifier is optimal.
 $$L(h)=\mathbb{E}[\mathbb{1}[h(x)\ne y]]=\mathbb{E}\_x[\mathbb{E}\_y[\mathbb{1}[h(x)\ne y]|x]]=\mathbb{E}\_x(\mathbb{P}(y=1|x)\mathbb{1}[h(x)\ne 1]+\mathbb{P}(y=-1|x)\mathbb{1}[h(x)\ne -1])=\mathbb{E}\_x(\eta(x) \mathbb{1}[h(x)=-1]+(1-\eta(x))\mathbb{1}[h(x)=1])$$
 
 To minimize this, for each $x\in X$, we pick $h(x)\in\{1,-1\}$ so that
-$h(x)=$
 
 $$
-\begin{array}{ll}
+h(x)=
+\begin{cases}
 1 &\text{if }\eta(x)\ge 1-\eta(x)\\
 -1 &\text{otherwise}
-\end{array}
+\end{cases}
 $$
 
 
