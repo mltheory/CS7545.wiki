@@ -20,11 +20,14 @@ $$(\mathbb{E}[|\hat{\mu}_n-\mu|])^2\le \mathbb{E}[(\hat{\mu}_n-\mu)^2]$$
 
 Taking square roots,
 
-$$\mathbb{E}[|\hat{\mu}\_n-\mu|]\le \sqrt{\mathbb{E}[(\hat{\mu}\_n-\mu)^2]}\\
- =\sqrt{Var(\hat{\mu}\_n)}\\
- =\sqrt{Var(\dfrac{1}{n}\sum X\_i)}\\
- =\sqrt{\dfrac{1}{n}Var(X\_i)}=\dfrac{\sigma}{\sqrt{n}}\\
-$$
+```math
+\begin{align*}
+\mathbb{E}[|\hat{\mu}_n-\mu|]&\le \sqrt{\mathbb{E}[(\hat{\mu}_n-\mu)^2]}\\
+ &=\sqrt{Var(\hat{\mu}_n)}\\
+ &=\sqrt{Var(\dfrac{1}{n}\sum X_i)}\\
+ &=\sqrt{\dfrac{1}{n}Var(X_i)}=\dfrac{\sigma}{\sqrt{n}}\\
+\end{align*}
+```
 
 So we see that the expected error varies with $O\left(\frac{1}{\sqrt{n}}\right)$. Now this is great in expectation, but what is the probability that we are close to that expectation? Without that, we may feel very uncertain about our estimates. For this, we can finally use Hoeffding's inequality to show that the tails decay very quickly. This means we don't expect the random variable to deviate very far from its mean.
 
