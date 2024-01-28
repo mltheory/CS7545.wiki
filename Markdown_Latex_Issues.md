@@ -10,6 +10,7 @@ The following table is an ongoing list of known difficulties with combining Late
 | Use of `*` in Latex equations | Github Markdown uses `*` for italics and bold; This takes precedence over parsing latex equations. | Escape the character using `\*`
 | Latex blocks wrapped within a display equation | Github Markdown requires latex to be enclosed either with `$` for inline equations or `$$` for display equations.| If you use latex environments (for example align or equation blocks), remember to enclose them in `$$` when converting to markdown. |
 | Cannot display curly braces `{` and `}` | Tried `$\{$` with `$\}$`, but nothing is appearing | Use `\\{` |
+| Use of `\begin{align*}\end{align*}` in Latex equations | Enclosing them in ``$$`` does not work | Enclose them with \`\`\`math \`\`\` instead |
 
 ## Resources and References:
 The following table is designated to be a list of resources to help resolve future questions.
