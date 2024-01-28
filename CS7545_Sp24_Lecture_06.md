@@ -46,10 +46,10 @@ However, while test loss might approximate the value we really want, what we rea
 
 $$\overline{L}(\theta)=\mathbb{E}\_{(x,y)\sim D}[l(f\_{\theta}(x),y)]$$
 
-Then, Hoeffding's inequality says
+Then, Hoeffding's inequality says that with probability $\ge 1-\delta$,
 
-$|\hat{L}_n(\theta)-\overline{L}(\theta)|\le O\left(\sqrt{\dfrac{\log 1/\delta}{n}}\right)$
-with probability $\ge 1-\delta$ 
+$$|\hat{L}_n(\theta)-\overline{L}(\theta)|\le O\left(\sqrt{\dfrac{\log 1/\delta}{n}}\right)$$
+
 
 Now, we are going to propose a wrong thing as an illustrative example. What if we let $\theta=\hat{\theta}=\text{argmin}\_{\theta\in\Theta}\dfrac{1}{n}\sum l(f_{\theta}(x_i),y_i)$? It looks right, since our $\theta$ was arbitrary, but it does not work. The issue is, the $Z_i=l(f_\theta(X_i),\theta_i)$ are no longer independent, so we cannot use Hoeffding's inequality directly. (As a way to illustrate this, imagine you knew the loss on $X_1$ was actually pretty high. Then you would expect the loss on the other data points to be that much lower since otherwise the predictor is not fitting the data very well). Also, it is no longer clear that $\mathbb{E}[\hat{L}_n(\theta)]=\overline{L}(\theta)$.
 So we need more than this to get the kinds of results we want. 
@@ -60,7 +60,7 @@ The ultimate goal is to show that $\hat{\theta}_n$ is good on the test set. We w
 This is a difference between statistics and learning theory. In statistics, we would be happy, since we have a provably good estimate of the mean. But, like we saw in the earlier example, that is different from having a provably good predictor that we learned from the data. 
 
 To start, we will pare down our example from a general predictor to binary classification. 
-Let $\chi$ be the input space. Let $D$ be a distribution on $\chi\times\{-1,1\}$. Let $h:\chi\to\{-1,1\}$ be a hypothesis. We then define the following
+Let $\chi$ be the input space. Let $D$ be a distribution on $\chi\times\\{-1,1\\}$. Let $h:\chi\to\\{-1,1\\}$ be a hypothesis. We then define the following
 
 **Definition: generalization error**
 
