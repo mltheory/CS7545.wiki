@@ -79,6 +79,7 @@ This gives a metric for how good our hypothesis is on average over distribution 
 
 We would like a hypothesis that gives low generalization error. If every $x$ yields a unique $y$, it is possible to get a generalization error of $0$. If two inputs can yield the same output, then the generalization error will necessarily be nonzero.
 We define the following the capture that idea about the uncertainty of the distributions:
+
 **Definition: Label Noise Function**
 
 $$\eta(x)=\mathbb{P}(y=1|x)$$
