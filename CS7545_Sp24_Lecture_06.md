@@ -64,7 +64,7 @@ Let $\chi$ be the input space. Let $D$ be a distribution on $\chi\times\\{-1,1\\
 
 **Definition: generalization error**
 
-$$L(h)=\mathbb{P}\_{(x,y)\in D}(h(x)\ne y)=\mathbb{E}\_{(x,y)\sim D}[\mathbf{1}(h(x)\ne y)]$$
+$$L(h)=\mathbb{P}\_{(x,y)\in D}(h(x)\ne y)=\mathbb{E}\_{(x,y)\sim D}[\mathbb{1}(h(x)\ne y)]$$
 
 where $\mathbb{1}(h(x)\ne y) =$
 
@@ -122,7 +122,7 @@ Let $Y$ be the number of pepperonis on pizza. Let $X$ be the brand of pizza. The
 
 
 We now return to the proof that the Bayes classifier is optimal.
-$$L(h)=\mathbb{E}[\mathbf{1}[h(x)\ne y]]=\mathbb{E}\_x[\mathbb{E}\_y[\mathbf{1}[h(x)\ne y]|x]]=\mathbb{E}\_x(\mathbb{P}(y=1|x)\mathbf{1}[h(x)\ne 1]+\mathbb{P}(y=-1|x)\mathbf{1}[h(x)\ne -1])=\mathbb{E}\_x(\eta(x) \mathbf{1}[h(x)=-1]+(1-\eta(x))\mathbf{1}[h(x)=1])$$
+$$L(h)=\mathbb{E}[\mathbb{1}[h(x)\ne y]]=\mathbb{E}\_x[\mathbb{E}\_y[\mathbb{1}[h(x)\ne y]|x]]=\mathbb{E}\_x(\mathbb{P}(y=1|x)\mathbb{1}[h(x)\ne 1]+\mathbb{P}(y=-1|x)\mathbb{1}[h(x)\ne -1])=\mathbb{E}\_x(\eta(x) \mathbb{1}[h(x)=-1]+(1-\eta(x))\mathbb{1}[h(x)=1])$$
 
 To minimize this, for each $x\in X$, we pick $h(x)\in\{1,-1\}$ so that
 $h(x)=$
