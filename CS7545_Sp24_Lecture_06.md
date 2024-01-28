@@ -12,25 +12,25 @@ Now we introduce a regime that is clearly related to sampling, and thus gets us 
 
 By Jensen's inequality applied to the convex function $f(\cdot)=\cdot^2$ and random variable $Z=|\hat{\mu}_n-\mu|$,
 
-$f(\mathbb{E} Z)\le \mathbb{E}[f(Z)]$
+$$f(\mathbb{E} Z)\le \mathbb{E}[f(Z)]$$
 
 which expands to
 
-$(\mathbb{E}[|\hat{\mu}_n-\mu|])^2\le \mathbb{E}[(\hat{\mu}_n-\mu)^2]$
+$$(\mathbb{E}[|\hat{\mu}_n-\mu|])^2\le \mathbb{E}[(\hat{\mu}_n-\mu)^2]$$
 
 Taking square roots,
 
-$\mathbb{E}[|\hat{\mu}\_n-\mu|]\le \sqrt{\mathbb{E}[(\hat{\mu}\_n-\mu)^2]}\\
+$$\mathbb{E}[|\hat{\mu}\_n-\mu|]\le \sqrt{\mathbb{E}[(\hat{\mu}\_n-\mu)^2]}\\
  =\sqrt{Var(\hat{\mu}\_n)}\\
  =\sqrt{Var(\dfrac{1}{n}\sum X\_i)}\\
  =\sqrt{\dfrac{1}{n}Var(X\_i)}=\dfrac{\sigma}{\sqrt{n}}\\
-$
+$$
 
 So we see that the expected error varies with $O\left(\frac{1}{\sqrt{n}}\right)$. Now this is great in expectation, but what is the probability that we are close to that expectation? Without that, we may feel very uncertain about our estimates. For this, we can finally use Hoeffding's inequality to show that the tails decay very quickly. This means we don't expect the random variable to deviate very far from its mean.
 
 Taking $c$ as the correct constant (see HW) we get that
 
-$\mathbb{P}(|\underbrace{\dfrac{1}{n}\sum_i X_i}_{\hat{\mu}_n}-\mu|\ge\dfrac{t}{\sqrt{n}})\le c\exp(-\dfrac{n}{2}(\dfrac{t}{\sqrt{n}})^2)=c\exp(-t^2/2)$
+$$\mathbb{P}(|\underbrace{\dfrac{1}{n}\sum_i X_i}_{\hat{\mu}_n}-\mu|\ge\dfrac{t}{\sqrt{n}})\le c\exp(-\dfrac{n}{2}(\dfrac{t}{\sqrt{n}})^2)=c\exp(-t^2/2)$$
 
 So we get that exponential drop-off in the tail that we want. 
 
@@ -40,11 +40,11 @@ We also define a loss function $l(\hat{y},y)$ (for example $|\hat{y}-y|$ or $(\h
 Let $(x_1,y_1),\ldots,(x_n,y_n)\overset{i.i.d.}{\sim} D$ and let $Z_i:=l(f_{\theta}(x_i),y_i)$ be the loss on one example.
 Then, we get that the test loss is
 
-$\hat{L}\_n(\theta)=\dfrac{1}{n}\sum Z\_i$
+$$\hat{L}\_n(\theta)=\dfrac{1}{n}\sum Z\_i$$
 
 However, while test loss might approximate the value we really want, what we really want is the loss with respect to the actual distribution
 
-$\overline{L}(\theta)=\mathbb{E}\_{(x,y)\sim D}[l(f\_{\theta}(x),y)]$
+$$\overline{L}(\theta)=\mathbb{E}\_{(x,y)\sim D}[l(f\_{\theta}(x),y)]$$
 
 Then, Hoeffding's inequality says
 
@@ -64,7 +64,7 @@ Let $\chi$ be the input space. Let $D$ be a distribution on $\chi\times\{-1,1\}$
 
 **Definition: generalization error**
 
- $L(h)=\mathbb{P}\_{(x,y)\in D}(h(x)\ne y)=\mathbb{E}\_{(x,y)\sim D}[\mathbf{1}(h(x)\ne y)]$
+$$L(h)=\mathbb{P}\_{(x,y)\in D}(h(x)\ne y)=\mathbb{E}\_{(x,y)\sim D}[\mathbf{1}(h(x)\ne y)]$$
 
 where $\mathbb{1}(h(x)\ne y) =$
 
@@ -81,7 +81,7 @@ We would like a hypothesis that gives low generalization error. If every $x$ yie
 We define the following the capture that idea about the uncertainty of the distributions:
 **Definition: Label Noise Function**
 
-$\eta(x)=\mathbb{P}(y=1|x)$
+$$\eta(x)=\mathbb{P}(y=1|x)$$
 
 If we are in a deterministic setting, $\eta(x)$ will be $0$ or $1$ for all $x$.
 
