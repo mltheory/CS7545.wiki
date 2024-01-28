@@ -66,13 +66,14 @@ Let $\chi$ be the input space. Let $D$ be a distribution on $\chi\times\\{-1,1\\
 
 $$L(h)=\mathbb{P}\_{(x,y)\in D}(h(x)\ne y)=\mathbb{E}\_{(x,y)\sim D}[\mathbb{1}(h(x)\ne y)]$$
 
-where $\mathbb{1}(h(x)\ne y) =$
+where
 
 $$
-\begin{array}{ll}
-\mathbb{1} &h(x)\ne y\\
-\mathbb{0} &\text{otherwise}
-\end{array} 
+\mathbb{1}(h(x)\ne y) =
+\begin{cases}
+1 & h(x)\ne y\\
+0 & \text{otherwise}
+\end{cases}
 $$
 
 This gives a metric for how good our hypothesis is on average over distribution $D$. This is a probability, so always lies between $0$ and $1$. If the hypothesis gets everything wrong: the generalization error is $1$; if it gets everything right: the generalization error is $0$.
