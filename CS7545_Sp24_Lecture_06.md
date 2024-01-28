@@ -105,7 +105,9 @@ The Bayes error is $L(h_{Bayes})$
 
 We can then translate our (yet unproved) statement about it being the best to the following
 
-    The Bayes error is the minimum possible error guaranteed by any classifier.
+*The Bayes error is the minimum possible error guaranteed by any classifier.*
+
+In other words,
 
 $$L(h\_{Bayes})=\min\_h L(h)$$
 
