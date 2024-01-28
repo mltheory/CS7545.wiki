@@ -2,7 +2,7 @@
 <h4 align=center> Instructor: Jacob Abernethy, Tyler LaBonte</h4>
 <h2 align=center> Notes for Lecture 06</h2>
 <h3 align=center> January 25, 2024 </h3>
-<h4 align=center> Scribes:</h4>
+<h4 align=center> Scribes: Daniel Zhang and Jade Lintott</h4>
 
 ## The Connection to Machine Learning
 Our first task is going to be to connect Hoeffding's inequality to machine learning. But to do that we need a couple concepts and a problem set-up. First we define IID. IID means independent and identically distributed. For example, $X_1,\ldots,X_n\overset{i.i.d.}{\sim}D$ means that $X_1,\ldots,X_n$ are jointly independent, and drawn from the same distribution. 
