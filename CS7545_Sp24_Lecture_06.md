@@ -90,13 +90,12 @@ Now it turns out, we already know the best possible predictor. For any distribut
 
 **Definition: Bayes Classifier**
 
-$h_{Bayes}(x)=$
-
 $$
-\begin{array}{ll}
-1 &\eta(x)\ge 1/2\\
--1 &\eta(x)< 1/2
-\end{array} 
+h_{\text{Bayes}}(x) =
+\begin{cases}
+1 & \text{if } \eta(x) \geq \frac{1}{2}\\
+-1 & \text{if } \eta(x) < \frac{1}{2}
+\end{cases}
 $$
 
 **Definition: Bayes Error**
