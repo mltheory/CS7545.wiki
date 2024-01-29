@@ -159,7 +159,7 @@ $$\lambda = \frac{4t}{\sum\limits_{i=1}^{n} (a_i - b_i)^2}$$
 
 Then, by plugging in this value for $\lambda$, we find:
 
-$$\exp(\frac{\sum\limits_{i=1}^{n} (a_i - b_i)^2 \lambda^2}{8} - t\lambda) = \exp \biggl( \frac{-2t^2}{\sum\limits_{i=1}^{n} (a_i - b_i)^2})$$
+$$\exp(\frac{\sum\limits_{i=1}^{n} (a_i - b_i)^2 \lambda^2}{8} - t\lambda) = \exp \biggl( \frac{-2t^2}{\sum\limits_{i=1}^{n} (a_i - b_i)^2} \biggr)$$
 
 This is what we wanted to prove! We found the right hand side of Hoeffding's Inequality through the above sequence of steps. The result is complex, and the professor recommends that you make sure you understand the proof and the key ideas that lead to this result. We will be using this inequality as a fact, but an understanding of the proof is helpful.
 
