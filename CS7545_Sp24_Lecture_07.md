@@ -128,9 +128,16 @@ Suppose we plot a graph of the upper bound on the error compared to the **comple
 ## Empirical Risk Minimization
 
 **Definition: Empirical Risk Minimizing Hypothesis**
-The empirical risk minimizing hypothesis $\hat{h}$ for a learning problem with a given loss function $\hat{L}$ over a sample $S \sim D^m$ is
+
+The empirical risk minimizing hypothesis $\hat{h}$ for a learning problem with a given loss function $\hat{L}$ over a sample $S \sim D^m$ is:
 
 $$\hat{h} = \text{argmin}_{h \in \mathcal{H}} \hat{L}_S(h)$$
+
+This hypothesis $\hat{h}$ is known as the ERM-classifier (and has unique properties that can be exploited).
+
+**Proposition (Bound on the ERM-Loss):** Let $\hat{h}$ be an ERM-hypothesis on a given training set $S$. Then, the estimation error for the ERM-classifier is given by:
+
+$$L(\hat{h})- L(h^{\*}) \leq 2 \text{sup}_{h \in \mathcal{H}} |L(h) - \hat{L}_S(h)|
 
 ## Homework
 1. **Graded.** Is it possible for an ERM hypothesis $\hat{h}_S\in \mathcal{H}$ on a set $S\subseteq \mathcal{X}$ to have $\widehat{L}_S(\hat{h}_S)=0$ but $L(\hat{h}_S)=1$? Why or why not? Would this be overfitting or underfitting? What is the role of the complexity of $\mathcal{H}$ in this situation?
