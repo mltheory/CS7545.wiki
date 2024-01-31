@@ -42,6 +42,7 @@ The challenge then becomes: Can we build a "good enough" classifier, one that's 
 
 ## No Free Lunch Theorem
 **Definition: Training Set**
+
 A training set, is a set $S = {(x_i, y_i)}_{i = 1}^{m}$ sampled from $D$, where each sample $(x_i, y_i) \in S$ is i.i.d. from $D^m$
 
 **Note:** $D^m$ is notation for drawing $m$ samples from $D$. 
