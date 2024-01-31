@@ -18,6 +18,7 @@ where the value of the output was determined by a probabilistic outcome.
 To characterize the uncertainty of the distribution, we then defined the **label noise function**: $\eta(x) = P(y = 1 \bar x)$
 
 Finally, using the label noise function, we defined the ideal classifier: the Bayes Classifier: 
+
 $$
 h_{\text{Bayes}}(x) =
 \begin{cases}
@@ -25,6 +26,7 @@ h_{\text{Bayes}}(x) =
 -1 & \text{if } \eta(x) < \frac{1}{2}
 \end{cases}
 $$
+
 The Bayes Classifier is deemed to be the ideal classifier as it's the classifier with minimum generalization error.
 
 # Lecture 7: Generalization Error Bounds (continued)
@@ -41,6 +43,7 @@ The challenge then becomes: Can we build a "good enough" classifier, one that's 
 ## No Free Lunch Theorem
 **Definition: Training Set**
 A training set, is a set $S = {(x_i, y_i)}_{i = 1}^{m}$ sampled from $D$, where each sample $(x_i, y_i) \in S$ is i.i.d. from $D^m$
+
 **Note:** $D^m$ is notation for drawing $m$ samples from $D$. 
 
 
