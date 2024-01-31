@@ -51,7 +51,41 @@ A training set, is a set $S = {(x_i, y_i)}_{i = 1}^{m}$ sampled from $D$, where 
 
 The empirical error of a hypothesis $h$ over a training set $S$ is defined as:
 
-$$L_S(h) = \frac{1}{m} \sum_{i = 1}^{m} \mathbb{1}(h(x_i) \not = y)$$
+$$\hat{L}_S(h) = \frac{1}{m} \sum_{i = 1}^{m} \mathbb{1}(h(x_i) \not = y)$$
+
+**Note:** We can alternatively define the generalization error as such:
+
+$$L(h) = \mathbb{E}_{S \sim D^m}(\hat{L}_S(h))$$
+
+In simpler terms, this states that the generalization error is an expectation over all possible samples drawn from the distribution. This should intuitively make sense as all samples are drawn i.i.d. from the distribution, so the true generalization error is roughly the average of the empirical errors across its samples.
+
+**Definition: Excess Error**
+
+$$L_{excess}(h) = L(h) -  L_{Bayes}$$
+
+Our goal is to bound this excess error term.
+- Unfortunately, machine learning theorists have proven that this is generally impossible. 
+
+**Theorem: No Free Lunch Theorem**
+For any algorithm $A$ that maps from a samples set to a hypothesis, and any $m, \epsilon > 0$, there exists a distribution $D$ such that 
+
+$$\mathbb{E}_{S \sim D^m}(\hat{L}_S(A(S))) \geq \frac{1}{2} - \epsilon$$
+
+There's a couple important observations we can make about this fact:
+1. The term inside the expectation looks very similar to the term inside the expectation from our definition of generalization error from empirical error. 
+a. In fact, its actually a stronger result! Instead of fixing the hypothesis, as it was in the definition of generalization bound, we instead fix the algorithm that determines the hypothesis itself. This means that this holds for any hypothesis that can be generated from the algorithm.
+2. The theorem effectively states that regardless of what hypothesis we can build, there exists a distribution such that 
+the performance over the distribution is roughly no better than that of a coin flip. 
+
+The major consequence of this algorithm is that it's useless to attempt to bound excess error over all possible distributions and hypotheses.
+
+## The Bias-Complexity Tradeoff
+How can we reduce the scope of our analysis? One major solution is to restrict our set of searchable hypotheses to a specific **hypothesis class**
+
+**Definition: Hypothesis Class**
+A hypothesis class $\mathcal{H}$ is a subset of the set of all hypotheses. More formally:
+
+$$\mathcal{H} \subseteq {h: \chi \rightarrow {-1, 1}}$$
 
 ## Homework
 1. **Graded.** Is it possible for an ERM hypothesis $\hat{h}_S\in \mathcal{H}$ on a set $S\subseteq \mathcal{X}$ to have $\widehat{L}_S(\hat{h}_S)=0$ but $L(\hat{h}_S)=1$? Why or why not? Would this be overfitting or underfitting? What is the role of the complexity of $\mathcal{H}$ in this situation?
