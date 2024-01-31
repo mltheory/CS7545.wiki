@@ -73,9 +73,9 @@ For any algorithm $A$ that maps from a samples set to a hypothesis, and any $m, 
 $$\mathbb{E}_{S \sim D^m}(\hat{L}_S(A(S))) \geq \frac{1}{2} - \epsilon$$
 
 There's a couple important observations we can make about this fact:
-1. The term inside the expectation looks very similar to the term inside the expectation from our definition of generalization error from empirical error. 
-  a. In fact, its actually a stronger result! Instead of fixing the hypothesis, as it was in the definition of generalization bound, we instead fix the algorithm that determines the hypothesis itself. This means that this holds for any hypothesis that can be generated from the algorithm.
-2. The theorem effectively states that regardless of what hypothesis we can build, there exists a distribution such that 
+- The term inside the expectation looks very similar to the term inside the expectation from our definition of generalization error from empirical error. 
+  - In fact, its actually a stronger result! Instead of fixing the hypothesis, as it was in the definition of generalization bound, we instead fix the algorithm that determines the hypothesis itself. This means that this holds for any hypothesis that can be generated from the algorithm.
+- The theorem effectively states that regardless of what hypothesis we can build, there exists a distribution such that 
 the performance over the distribution is roughly no better than that of a coin flip. 
 
 The major consequence of this algorithm is that it's useless to attempt to bound excess error over all possible distributions and hypotheses.
@@ -138,6 +138,16 @@ This hypothesis $\hat{h}$ is known as the ERM-classifier (and has unique propert
 **Proposition (Bound on the ERM-Loss):** Let $\hat{h}$ be an ERM-hypothesis on a given training set $S$. Then, the estimation error for the ERM-classifier is given by:
 
 $$L(\hat{h})- L(h^{\*}) \leq 2 \text{sup}_{h \in \mathcal{H}} |L(h) - \hat{L}_S(h)|$$
+
+**Remarks:**
+- There exists an upper bound on the estimation error.
+- This upper bound depends on the sample drawn (due to the second term in the supremum.
+- While the left hand side considers the specific hypothesis, the right hand side does not, it instead bounds the performance with respect to the hypothesis class itself. 
+  - This implies that the bound is independent of the algorithm or elected hypothesis, it instead depends on the hypothesis class instead.
+- This bound compares the difference in generalization error with a difference between generalization error and empirical error. 
+- The upper bound is tightened as the sample approaches the distribution. 
+  - As the drawn sample gets larger, the empirical errors will slowly begin to converge towards their expectation over $\mathcal{H}$, which is defined to be the generalization error.
+  - This vaguely looks like a concentration bound, but that is a discussion for later.
 
 ## Homework
 1. **Graded.** Is it possible for an ERM hypothesis $\hat{h}_S\in \mathcal{H}$ on a set $S\subseteq \mathcal{X}$ to have $\widehat{L}_S(\hat{h}_S)=0$ but $L(\hat{h}_S)=1$? Why or why not? Would this be overfitting or underfitting? What is the role of the complexity of $\mathcal{H}$ in this situation?
