@@ -47,6 +47,11 @@ A training set, is a set $S = {(x_i, y_i)}_{i = 1}^{m}$ sampled from $D$, where 
 
 **Note:** $D^m$ is notation for drawing $m$ samples from $D$. 
 
+**Definition: Empirical Error**
+
+The empirical error of a hypothesis $h$h over a training set $S$ is defined as:
+
+$$L_S(h) = \frac{1}{m} \sum_{i = 1}^{m} \mathbb{1}(h(x_i) \not = y)$$
 
 ## Homework
 1. **Graded.** Is it possible for an ERM hypothesis $\hat{h}_S\in \mathcal{H}$ on a set $S\subseteq \mathcal{X}$ to have $\widehat{L}_S(\hat{h}_S)=0$ but $L(\hat{h}_S)=1$? Why or why not? Would this be overfitting or underfitting? What is the role of the complexity of $\mathcal{H}$ in this situation?
