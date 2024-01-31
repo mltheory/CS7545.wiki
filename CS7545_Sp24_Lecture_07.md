@@ -51,7 +51,7 @@ A training set, is a set $S = {(x_i, y_i)}_{i = 1}^{m}$ sampled from $D$, where 
 
 The empirical error of a hypothesis $h$ over a training set $S$ is defined as:
 
-$\hat{L}_S(h) = \frac{1}{m} \sum_{i = 1}^{m} \mathbb{1}(h(x_i) \not = y)$
+$$\hat{L}_S(h) = \frac{1}{m} \sum_{i = 1}^{m} $$
 
 **Note:** We can alternatively define the generalization error as such:
 
