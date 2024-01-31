@@ -114,7 +114,7 @@ The first term is known as the **estimation error**, and it measures how good ou
 **Definition: Bias-Complexity Tradeoff**
 
 Suppose we plot a graph of the upper bound on the error compared to the **complexity** of our hypothesis class (defined later). For now, we will define the complexity of our hypothesis class as the size of the class.
-As we plot the approximation error versus complexity, the approximation error in general will tend to increase. This is because as our hypothesis class gets larger and larger, the upper bound on the error between the optimal hypothesis in the class, and a given fixed hypothesis will increase, as we get better and better optimal hypotheses.
+- As we plot the approximation error versus complexity, the approximation error in general will tend to increase. This is because as our hypothesis class gets larger and larger, the upper bound on the error between the optimal hypothesis in the class, and a given fixed hypothesis will increase, as we get better and better optimal hypotheses.
 
 ## Homework
 1. **Graded.** Is it possible for an ERM hypothesis $\hat{h}_S\in \mathcal{H}$ on a set $S\subseteq \mathcal{X}$ to have $\widehat{L}_S(\hat{h}_S)=0$ but $L(\hat{h}_S)=1$? Why or why not? Would this be overfitting or underfitting? What is the role of the complexity of $\mathcal{H}$ in this situation?
