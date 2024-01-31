@@ -9,7 +9,7 @@ Define $\chi$ to be an input space, and $D$ to be a distribution on the cartesia
 
 We defined a **hypothesis** on this distribution as a function $h: \chi \rightarrow \{-1, 1\}$
 
-We then defined the **generalization error** on on a hypothesis $h$ to be $L(h) = P_{(x, y) \sim D} (h(x) \not = y)$. This is a value 
+We then defined the **generalization error** on on a hypothesis $h$ to be $L(h) = P_{(x, y) \sim D} (h(x) \neq y)$. This is a value 
 in $[0, 1]$.
 
 We worked out that it was impossible for the minimum generalization error to always be zero, as there exist stochastic distributions 
@@ -51,7 +51,7 @@ A training set, is a set $S = {(x_i, y_i)}_{i = 1}^{m}$ sampled from $D$, where 
 
 The empirical error of a hypothesis $h$ over a training set $S$ is defined as:
 
-$$\hat{L}_S(h) = \sum_{i=0}^m(\mathbb{1}(h(x_i) \not = y_i))$$
+$$\hat{L}_S(h) = \sum_{i=0}^m(\mathbb{1}(h(x_i) \neq y_i))$$
 
 **Note:** We can alternatively define the generalization error as such:
 
