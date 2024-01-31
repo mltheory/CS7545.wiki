@@ -84,6 +84,7 @@ The major consequence of this algorithm is that it's useless to attempt to bound
 How can we reduce the scope of our analysis? One major solution is to restrict our set of searchable hypotheses to a specific **hypothesis class**
 
 **Definition: Hypothesis Class**
+
 A hypothesis class $\mathcal{H}$ is a subset of the set of all hypotheses. More formally:
 
 $$\mathcal{H} \subseteq \lbrace h: \chi \rightarrow \lbrace -1, 1 \rbrace \rbrace$$
