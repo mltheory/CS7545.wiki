@@ -5,9 +5,9 @@
 <h4 align=center> Scribes: Adithya Vasudev, Abinav Chari</h4>
 
 # Review: The Bayes Classifier
-Define $\chi$ to be an input space, and $D$ to be a distribution on the cartesian product $\chi \times \{-1, 1\}$.
+Define $\chi$ to be an input space, and $D$ to be a distribution on the cartesian product $\chi \times \lbrace -1, 1 \rbrace$.
 
-We defined a **hypothesis** on this distribution as a function $h: \chi \rightarrow \{-1, 1\}$
+We defined a **hypothesis** on this distribution as a function $h: \chi \rightarrow \lbrace -1, 1 \rbrace$
 
 We then defined the **generalization error** on on a hypothesis $h$ to be $L(h) = P_{(x, y) \sim D} (h(x) \neq y)$. This is a value 
 in $[0, 1]$.
@@ -86,7 +86,7 @@ How can we reduce the scope of our analysis? One major solution is to restrict o
 **Definition: Hypothesis Class**
 A hypothesis class $\mathcal{H}$ is a subset of the set of all hypotheses. More formally:
 
-$$\mathcal{H} \subseteq {h: \chi \rightarrow {-1, 1}}$$
+$$\mathcal{H} \subseteq \lbrace h: \chi \rightarrow \lbrace -1, 1 \rbrace \rbrace$$
 
 ## Homework
 1. **Graded.** Is it possible for an ERM hypothesis $\hat{h}_S\in \mathcal{H}$ on a set $S\subseteq \mathcal{X}$ to have $\widehat{L}_S(\hat{h}_S)=0$ but $L(\hat{h}_S)=1$? Why or why not? Would this be overfitting or underfitting? What is the role of the complexity of $\mathcal{H}$ in this situation?
