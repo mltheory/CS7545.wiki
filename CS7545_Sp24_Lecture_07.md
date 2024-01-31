@@ -74,8 +74,8 @@ $$\mathbb{E}_{S \sim D^m}(\hat{L}_S(A(S))) \geq \frac{1}{2} - \epsilon$$
 
 There's a couple important observations we can make about this fact:
 1. The term inside the expectation looks very similar to the term inside the expectation from our definition of generalization error from empirical error. 
-2. In fact, its actually a stronger result! Instead of fixing the hypothesis, as it was in the definition of generalization bound, we instead fix the algorithm that determines the hypothesis itself. This means that this holds for any hypothesis that can be generated from the algorithm.
-3. The theorem effectively states that regardless of what hypothesis we can build, there exists a distribution such that 
+  1. In fact, its actually a stronger result! Instead of fixing the hypothesis, as it was in the definition of generalization bound, we instead fix the algorithm that determines the hypothesis itself. This means that this holds for any hypothesis that can be generated from the algorithm.
+2. The theorem effectively states that regardless of what hypothesis we can build, there exists a distribution such that 
 the performance over the distribution is roughly no better than that of a coin flip. 
 
 The major consequence of this algorithm is that it's useless to attempt to bound excess error over all possible distributions and hypotheses.
@@ -117,9 +117,9 @@ Suppose we plot a graph of the upper bound on the error compared to the **comple
 - As we plot the approximation error versus complexity, the approximation error in general will tend to increase. This is because as our hypothesis class gets larger, the upper bound on the error between the optimal hypothesis in the class, and a given fixed hypothesis will increase, as we get better and better optimal hypotheses.
 - Similarly, as we plot the estimation error versus complexity, the estimation error in general will tend to decrease. This is because as our hypothesis class gets larger, it becomes increasingly likely that we include a model in our class that has increasingly comparable performance to the Bayes Classifier.
 - The excess error is the sum of the estimation error and the approximation error. If this is graphed, you'll notice that there exists a minimum value for this error, which is the optimum hypothesis class. 
-> - Any model with a complexity greater than this optimum class results in a model that is **overfit**.
-> - Any model with a complexity less than this optimum class results in a model that is **underfit**.
-> - Both of these will have excess errors greater than that of the optimum.
+  - Any model with a complexity greater than this optimum class results in a model that is **overfit**.
+  - Any model with a complexity less than this optimum class results in a model that is **underfit**.
+  - Both of these will have excess errors greater than that of the optimum.
 
 **Discussion:** Is size the best measure of complexity of a given hypothesis class?
 - It's good enough when discussing finite sized hypothesis classes. 
