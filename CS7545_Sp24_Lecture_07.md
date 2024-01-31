@@ -89,6 +89,32 @@ A hypothesis class $\mathcal{H}$ is a subset of the set of all hypotheses. More 
 
 $$\mathcal{H} \subseteq \lbrace h: \chi \rightarrow \lbrace -1, 1 \rbrace \rbrace$$
 
+We normally restrict our hypothesis class to a class that best represents the model we are trying to fix.
+
+Some examples of hypothesis classes are:
+- Polynomials with degree less than $n$
+- 2-Layer Neural Networks
+- Linear Classifiers
+
+The goal then becomes to compare our given model, which belongs to a class, with the best possible model in that hypothesis class.
+
+**Definition: Error Decomposition**
+
+Let $h^* = argmin_{h \in \mathcal{H}} L(h)$ be the "best classifier" in a given hypothesis class $\mathcal{H}$. Then, the excess error 
+$L(h) - L_{bayes}$ can be split into two terms as such:
+
+$$L(h) - L_{bayes} = (L(h) - L(h^*)) + (L(h^*) - L_{bayes})
+
+The first term is known as the **estimation error**, and it measures how good our hypothesis is relative to the hypothesis class it's in. The second term is known as the **approximation error**, which measures how good our hypothesis class is, relative to the optimal hypothesis. 
+
+**Note:** By the No Free Lunch Theorem, we have no way to directly calculate the approximation error. However:
+1. We can still approximate this value somewhat well
+2. If the hypothesis class selected for the problem models the problem well, analysis on the approximation error can be ignored. 
+
+**Definition: Bias-Complexity Tradeoff**
+Suppose we plot a graph of the upper bound on the error compared to the **complexity** of our hypothesis class (defined later). For now, we will define the complexity of our hypothesis class as the size of the class.
+As we plot the approximation error versus complexity, the approximation error in general will tend to increase. This is because as our hypothesis class gets larger and larger, the upper bound on the error between the optimal hypothesis in the class, and a given fixed hypothesis will increase, as we get better and better optimal hypotheses.
+
 ## Homework
 1. **Graded.** Is it possible for an ERM hypothesis $\hat{h}_S\in \mathcal{H}$ on a set $S\subseteq \mathcal{X}$ to have $\widehat{L}_S(\hat{h}_S)=0$ but $L(\hat{h}_S)=1$? Why or why not? Would this be overfitting or underfitting? What is the role of the complexity of $\mathcal{H}$ in this situation?
 
