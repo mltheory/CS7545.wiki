@@ -114,7 +114,23 @@ The first term is known as the **estimation error**, and it measures how good ou
 **Definition: Bias-Complexity Tradeoff**
 
 Suppose we plot a graph of the upper bound on the error compared to the **complexity** of our hypothesis class (defined later). For now, we will define the complexity of our hypothesis class as the size of the class.
-- As we plot the approximation error versus complexity, the approximation error in general will tend to increase. This is because as our hypothesis class gets larger and larger, the upper bound on the error between the optimal hypothesis in the class, and a given fixed hypothesis will increase, as we get better and better optimal hypotheses.
+- As we plot the approximation error versus complexity, the approximation error in general will tend to increase. This is because as our hypothesis class gets larger, the upper bound on the error between the optimal hypothesis in the class, and a given fixed hypothesis will increase, as we get better and better optimal hypotheses.
+- Similarly, as we plot the estimation error versus complexity, the estimation error in general will tend to decrease. This is because as our hypothesis class gets larger, it becomes increasingly likely that we include a model in our class that has increasingly comparable performance to the Bayes Classifier.
+- The excess error is the sum of the estimation error and the approximation error. If this is graphed, you'll notice that there exists a minimum value for this error, which is the optimum hypothesis class. 
+- - Any model with a complexity greater than this optimum class results in a model that is **overfit**.
+- - Any model with a complexity less than this optimum class results in a model that is **underfit**.
+- - Both of these will have excess errors greater than that of the optimum.
+
+**Discussion:** Is size the best measure of complexity of a given hypothesis class?
+- It's good enough when discussing finite sized hypothesis classes. 
+- However, if we expand the hypothesis class size to that of infinite sets (especially those that are uncountable), comparing two uncountable sets causes the definition to fall apart.
+
+## Empirical Risk Minimization
+
+**Definition: Empirical Risk Minimizing Hypothesis**
+The empirical risk minimizing hypothesis $\hat{h}$ for a learning problem with a given loss function $\hat{L}$ over a sample $S \sim D^m$ is
+
+$$\hat{h} = \text{argmin}_{h \in \mathcal{H}} \hat{L}_S(h)$$
 
 ## Homework
 1. **Graded.** Is it possible for an ERM hypothesis $\hat{h}_S\in \mathcal{H}$ on a set $S\subseteq \mathcal{X}$ to have $\widehat{L}_S(\hat{h}_S)=0$ but $L(\hat{h}_S)=1$? Why or why not? Would this be overfitting or underfitting? What is the role of the complexity of $\mathcal{H}$ in this situation?
