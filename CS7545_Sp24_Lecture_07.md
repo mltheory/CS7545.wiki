@@ -103,7 +103,7 @@ The goal then becomes to compare our given model, which belongs to a class, with
 Let $h^* = argmin_{h \in \mathcal{H}} L(h)$ be the "best classifier" in a given hypothesis class $\mathcal{H}$. Then, the excess error 
 $L(h) - L_{bayes}$ can be split into two terms as such:
 
-$$L(h) - L_{bayes} = (L(h) - L(h^*)) + (L(h^*) - L_{bayes})
+$$L(h) - L_{bayes} = (L(h) - L(h^*)) + (L(h^*) - L_{bayes})$$
 
 The first term is known as the **estimation error**, and it measures how good our hypothesis is relative to the hypothesis class it's in. The second term is known as the **approximation error**, which measures how good our hypothesis class is, relative to the optimal hypothesis. 
 
@@ -112,6 +112,7 @@ The first term is known as the **estimation error**, and it measures how good ou
 2. If the hypothesis class selected for the problem models the problem well, analysis on the approximation error can be ignored. 
 
 **Definition: Bias-Complexity Tradeoff**
+
 Suppose we plot a graph of the upper bound on the error compared to the **complexity** of our hypothesis class (defined later). For now, we will define the complexity of our hypothesis class as the size of the class.
 As we plot the approximation error versus complexity, the approximation error in general will tend to increase. This is because as our hypothesis class gets larger and larger, the upper bound on the error between the optimal hypothesis in the class, and a given fixed hypothesis will increase, as we get better and better optimal hypotheses.
 
