@@ -5,9 +5,44 @@
 <h4 align=center> Scribes: Adithya Vasudev, Abinav Chari</h4>
 
 # Review: The Bayes Classifier
-Define $\chi$ to be an input space, and $D$ to be a distribution on the cartesian product $\chi \times ${$-1, 1$}.
+Define $\chi$ to be an input space, and $D$ to be a distribution on the cartesian product $\chi \times \{-1, 1\}$.
 
-We define a **hypothesis** on this distribution as a function $h: \chi \rightarrow ${$-1, 1$}
+We defined a **hypothesis** on this distribution as a function $h: \chi \rightarrow \{-1, 1\}$
+
+We then defined the **generalization error** on on a hypothesis $h$ to be $L(h) = P_{(x, y) \sim D} (h(x) \not = y)$. This is a value 
+in $[0, 1]$.
+
+We worked out that it was impossible for the minimum generalization error to always be zero, as there exist stochastic distributions 
+where the value of the output was determined by a probabilistic outcome.
+
+To characterize the uncertainty of the distribution, we then defined the **label noise function**: $\eta(x) = P(y = 1 \bar x)$
+
+Finally, using the label noise function, we defined the ideal classifier: the Bayes Classifier: 
+$$
+h_{\text{Bayes}}(x) =
+\begin{cases}
+1 & \text{if } \eta(x) \geq \frac{1}{2}\\
+-1 & \text{if } \eta(x) < \frac{1}{2}
+\end{cases}
+$$
+The Bayes Classifier is deemed to be the ideal classifier as it's the classifier with minimum generalization error.
+
+# Lecture 7: Generalization Error Bounds (continued)
+
+## The Problem with Bayes' Classifier
+While it may seem that we have solved machine learning, with the existence of the ideal classifier, there is one major issue with it:
+- To learn Bayes' Classifier, we need knowledge of the entirety of $D$ to construct $\eta$.
+- However, if we know the entire distribution $D$, we don't need to build a classifier as we can simply draw from $D$ to build a classifier with perfect accuracy. 
+- The entire challenge with building a classifier is that we don't have $D$, we only have a sample. 
+Thus, building the Bayes' classifier is impossible!
+
+The challenge then becomes: Can we build a "good enough" classifier, one that's close enough to the Bayes' Classifier, with just a sample over $D$?
+
+## No Free Lunch Theorem
+**Definition: Training Set**
+A training set, is a set $S = {(x_i, y_i)}_{i = 1}^{m}$ sampled from $D$, where each sample $(x_i, y_i) \in S$ is i.i.d. from $D^m$
+**Note:** $D^m$ is notation for drawing $m$ samples from $D$. 
+
 
 ## Homework
 1. **Graded.** Is it possible for an ERM hypothesis $\hat{h}_S\in \mathcal{H}$ on a set $S\subseteq \mathcal{X}$ to have $\widehat{L}_S(\hat{h}_S)=0$ but $L(\hat{h}_S)=1$? Why or why not? Would this be overfitting or underfitting? What is the role of the complexity of $\mathcal{H}$ in this situation?
