@@ -74,7 +74,7 @@ $$\mathbb{E}_{S \sim D^m}(\hat{L}_S(A(S))) \geq \frac{1}{2} - \epsilon$$
 
 There's a couple important observations we can make about this fact:
 1. The term inside the expectation looks very similar to the term inside the expectation from our definition of generalization error from empirical error. 
-  1. In fact, its actually a stronger result! Instead of fixing the hypothesis, as it was in the definition of generalization bound, we instead fix the algorithm that determines the hypothesis itself. This means that this holds for any hypothesis that can be generated from the algorithm.
+  a. In fact, its actually a stronger result! Instead of fixing the hypothesis, as it was in the definition of generalization bound, we instead fix the algorithm that determines the hypothesis itself. This means that this holds for any hypothesis that can be generated from the algorithm.
 2. The theorem effectively states that regardless of what hypothesis we can build, there exists a distribution such that 
 the performance over the distribution is roughly no better than that of a coin flip. 
 
