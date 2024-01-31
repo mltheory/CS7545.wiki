@@ -81,7 +81,7 @@ the performance over the distribution is roughly no better than that of a coin f
 The major consequence of this algorithm is that it's useless to attempt to bound excess error over all possible distributions and hypotheses.
 
 ## The Bias-Complexity Tradeoff
-How can we reduce the scope of our analysis? One major solution is to restrict our set of searchable hypotheses to a specific **hypothesis class**
+How can we reduce the scope of our analysis? One major solution is to restrict our set of searchable hypotheses to a specific **hypothesis class**.
 
 **Definition: Hypothesis Class**
 
