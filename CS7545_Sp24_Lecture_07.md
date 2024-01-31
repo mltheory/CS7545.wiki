@@ -51,7 +51,7 @@ A training set, is a set $S = {(x_i, y_i)}_{i = 1}^{m}$ sampled from $D$, where 
 
 The empirical error of a hypothesis $h$ over a training set $S$ is defined as:
 
-$$\hat{L}_S(h) = \frac{1}{m} \sum_{i = 1}^{m} \mathbb{1}(h(x_i) \not = y)$$
+$\hat{L}_S(h) = \frac{1}{m} \sum_{i = 1}^{m} \mathbb{1}(h(x_i) \not = y)$
 
 **Note:** We can alternatively define the generalization error as such:
 
@@ -67,14 +67,15 @@ Our goal is to bound this excess error term.
 - Unfortunately, machine learning theorists have proven that this is generally impossible. 
 
 **Theorem: No Free Lunch Theorem**
+
 For any algorithm $A$ that maps from a samples set to a hypothesis, and any $m, \epsilon > 0$, there exists a distribution $D$ such that 
 
 $$\mathbb{E}_{S \sim D^m}(\hat{L}_S(A(S))) \geq \frac{1}{2} - \epsilon$$
 
 There's a couple important observations we can make about this fact:
 1. The term inside the expectation looks very similar to the term inside the expectation from our definition of generalization error from empirical error. 
-a. In fact, its actually a stronger result! Instead of fixing the hypothesis, as it was in the definition of generalization bound, we instead fix the algorithm that determines the hypothesis itself. This means that this holds for any hypothesis that can be generated from the algorithm.
-2. The theorem effectively states that regardless of what hypothesis we can build, there exists a distribution such that 
+2. In fact, its actually a stronger result! Instead of fixing the hypothesis, as it was in the definition of generalization bound, we instead fix the algorithm that determines the hypothesis itself. This means that this holds for any hypothesis that can be generated from the algorithm.
+3. The theorem effectively states that regardless of what hypothesis we can build, there exists a distribution such that 
 the performance over the distribution is roughly no better than that of a coin flip. 
 
 The major consequence of this algorithm is that it's useless to attempt to bound excess error over all possible distributions and hypotheses.
