@@ -2,7 +2,7 @@
 <h4 align=center> Instructor: Tyler LaBonte</h4>
 <h2 align=center> Notes for Lecture 07</h2>
 <h3 align=center> January 30, 2024 </h3>
-<h4 align=center> Scribes:</h4>
+<h4 align=center> Scribes: Adithya Vasudev, Abinav Chari</h4>
 
 ## Homework
 1. **Graded.** Is it possible for an ERM hypothesis $\hat{h}_S\in \mathcal{H}$ on a set $S\subseteq \mathcal{X}$ to have $\widehat{L}_S(\hat{h}_S)=0$ but $L(\hat{h}_S)=1$? Why or why not? Would this be overfitting or underfitting? What is the role of the complexity of $\mathcal{H}$ in this situation?
