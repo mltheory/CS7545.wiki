@@ -100,10 +100,10 @@ The goal then becomes to compare our given model, which belongs to a class, with
 
 **Definition: Error Decomposition**
 
-Let $h^* = argmin_{h \in \mathcal{H}} L(h)$ be the "best classifier" in a given hypothesis class $\mathcal{H}$. Then, the excess error 
+Let $h^\* = argmin_{h \in \mathcal{H}} L(h)$ be the "best classifier" in a given hypothesis class $\mathcal{H}$. Then, the excess error 
 $L(h) - L_{bayes}$ can be split into two terms as such:
 
-$$L(h) - L_{bayes} = (L(h) - L(h^*)) + (L(h^*) - L_{bayes})$$
+$$L(h) - L_{bayes} = (L(h) - L(h^\*)) + (L(h^\*) - L_{bayes})$$
 
 The first term is known as the **estimation error**, and it measures how good our hypothesis is relative to the hypothesis class it's in. The second term is known as the **approximation error**, which measures how good our hypothesis class is, relative to the optimal hypothesis. 
 
