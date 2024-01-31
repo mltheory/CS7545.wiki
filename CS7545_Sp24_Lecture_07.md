@@ -5,7 +5,7 @@
 <h4 align=center> Scribes: Adithya Vasudev, Abinav Chari</h4>
 
 # Review: The Bayes Classifier
-Define $\chi$ to be an input space, and $D$ to be a distribution on the cartesian product $\chi \cross \{-1, 1\}$.
+Define $\chi$ to be an input space, and $D$ to be a distribution on the cartesian product $\chi \prod {-1, 1}$.
 
 We define a **hypothesis** on this distribution as a function $h: \chi \rightarrow \{-1, 1\}$
 
