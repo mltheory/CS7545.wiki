@@ -15,7 +15,7 @@ in $[0, 1]$.
 We worked out that it was impossible for the minimum generalization error to always be zero, as there exist stochastic distributions 
 where the value of the output was determined by a probabilistic outcome.
 
-To characterize the uncertainty of the distribution, we then defined the **label noise function**: $\eta(x) = P(y = 1 \bar x)$
+To characterize the uncertainty of the distribution, we then defined the **label noise function**: $\eta(x) = P(y = 1 \mid x)$
 
 Finally, using the label noise function, we defined the ideal classifier: the Bayes Classifier: 
 
@@ -51,7 +51,7 @@ A training set, is a set $S = {(x_i, y_i)}_{i = 1}^{m}$ sampled from $D$, where 
 
 The empirical error of a hypothesis $h$ over a training set $S$ is defined as:
 
-$$\hat{L}_S(h) = \sum_{i=0}^m(\mathbb{1}(h(x_i) \neq y_i))$$
+$$\hat{L}_S(h) = \sum _{i=1}^m \mathbf{1} (h(x_i)\neq y_i)$$
 
 **Note:** We can alternatively define the generalization error as such:
 
