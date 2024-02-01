@@ -162,7 +162,7 @@ $$\text{sup}_{h \in \mathcal{H}} |L(h) - \hat{L}_S(h)| $$
 
 As each of the two deviation terms are less than this deviation term found above, we can claim that:
 
-$$|L(\hat{h}) - \hat{L}_S(\hat{h})| - |L(h^{\*}) - \hat{L}_S(h^{\*})| \leq 2 \text{sup}_{h \in \mathcal{H}} |L(h) - \hat{L}_S(h)| $$ 
+$$2 \text{sup}_{h \in \mathcal{H}} |L(h) - \hat{L}_S(h)| $$ 
 
 This completes the proof.
 
