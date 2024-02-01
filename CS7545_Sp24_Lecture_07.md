@@ -165,7 +165,7 @@ $$|L(\hat{h}) - \hat{L}_S(\hat{h})| \leq \text{sup}_{h \in \mathcal{H}} |L(h) - 
 and 
 $$|L(h^{\*}) - \hat{L}_S(h^{\*})| \leq \text{sup}_{h \in \mathcal{H}} |L(h) - \hat{L}_S(h)|$$
 implying that their sum is less than:
-$$2 \text{sup}_{h \in \mathcal{H}} |L(h) - \hat{L}_S(h)|$
+$$2 \text{sup}_{h \in \mathcal{H}} |L(h) - \hat{L}_S(h)|$$
 
 This completes the proof.
 
