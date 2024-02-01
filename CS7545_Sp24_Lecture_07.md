@@ -160,12 +160,8 @@ $$|L(\hat{h}) - \hat{L}_S(\hat{h})| + |L(h^{\*}) - \hat{L}_S(h^{\*})| $$
 We can then claim that each of these two absolute value terms are less than the deviation in error incurred by the worst possible classifier in the hypothesis class. More specifically, each of the two terms above are less than:
 $$\text{sup}_{h \in \mathcal{H}} |L(h) - \hat{L}_S(h)| $$
 
-As each of the two deviation terms are less than this deviation term found above, we can claim that:
-$$|L(\hat{h}) - \hat{L}_S(\hat{h})| \leq \text{sup}_{h \in \mathcal{H}} |L(h) - \hat{L}_S(h)|$$ 
-and 
-$$|L(h^{\*}) - \hat{L}_S(h^{\*})| \leq \text{sup}_{h \in \mathcal{H}} |L(h) - \hat{L}_S(h)|$$
-implying that their sum is less than:
-$$2 \text{sup}_{h \in \mathcal{H}} |L(h) - \hat{L}_S(h)|$$
+As each of the two deviation terms are less than this deviation term found above, we can claim that their sum is less than:
+$$2 \text{sup}_{h \in \mathcal{H}} |L(h) - \hat{L}_S(h)|$$ 
 
 This completes the proof.
 
