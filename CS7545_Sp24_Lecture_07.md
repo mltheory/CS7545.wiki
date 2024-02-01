@@ -155,7 +155,7 @@ $$L(\hat{h})- L(h^{\*}) \leq L(\hat{h}) - L(h^{\*}) + \hat{L}_S(h^{\*}) - \hat{L
 This addition maintains the inequality because the term $\hat{L}_S(h^{\*}) - \hat{L}_S(\hat{h})$ is greater than 0 by the definition of the ERM hypothesis (the ERM hypothesis minimizes the empirical loss).
 
 At this point we can group the terms based on their hypotheses, as such:
-$$ = |L(\hat{h}) - \hat{L}_S(\hat{h})| + |L(h^{\*}) - \hat{L}_S(h^{\*})|$$ 
+$$ = L(\hat{h}) - L(h^{\*}) + \hat{L}_S(h^{\*}) - \hat{L}_S(\hat{h})$$ 
 
 We can then claim that each of these two absolute value terms are less than the deviation in error incurred by the worst possible classifier in the hypothesis class. More specifically, each of the two terms above are less than:
 $$\text{sup}_{h \in \mathcal{H}} |L(h) - \hat{L}_S(h)| $$
