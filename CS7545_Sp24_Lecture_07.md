@@ -149,6 +149,22 @@ $$L(\hat{h})- L(h^{\*}) \leq 2 \text{sup}_{h \in \mathcal{H}} |L(h) - \hat{L}_S(
   - As the drawn sample gets larger, the empirical errors will slowly begin to converge towards their expectation over $\mathcal{H}$, which is defined to be the generalization error.
   - This vaguely looks like a concentration bound, but that is a discussion for later.
 
+**Proof of the Proposition:**
+Begin with the left-hand side: $L(\hat{h})- L(h^{\*})$. We then proceed with some simple algebraic manipulation:
+$$L(\hat{h})- L(h^{\*}) \leq L(\hat{h}) - L(h^{\*}) + \hat{L}_S(h^{\*}) - \hat{L}_S(\hat{h})$$
+This addition maintains the inequality because the term $\hat{L}_S(h^{\*}) - \hat{L}_S(\hat{h})$ is greater than 0 by the definition of the ERM hypothesis (the ERM hypothesis minimizes the empirical loss).
+
+At this point we can group the terms based on their hypotheses, as such:
+$$ = |L(\hat{h}) - \hat{L}_S(\hat{h})| + |L(h^{\*}) - \hat{L}_S(h^{\*})|$$ 
+
+We can then claim that each of these two absolute value terms are less than the deviation in error incurred by the worst possible classifier in the hypothesis class. More specifically, each of the two terms above are less than:
+$$\text{sup}_{h \in \mathcal{H}} |L(h) - \hat{L}_S(h)| $$
+
+As each of the two deviation terms are less than this deviation term found above, we can claim that:
+$$|L(\hat{h}) - \hat{L}_S(\hat{h})| + |L(h^{\*}) - \hat{L}_S(h^{\*})| \leq 2 \text{sup}_{h \in \mathcal{H}} |L(h) - \hat{L}_S(h)|$$ 
+
+This completes the proof.
+
 ## Homework
 1. **Graded.** Is it possible for an ERM hypothesis $\hat{h}_S\in \mathcal{H}$ on a set $S\subseteq \mathcal{X}$ to have $\widehat{L}_S(\hat{h}_S)=0$ but $L(\hat{h}_S)=1$? Why or why not? Would this be overfitting or underfitting? What is the role of the complexity of $\mathcal{H}$ in this situation?
 
