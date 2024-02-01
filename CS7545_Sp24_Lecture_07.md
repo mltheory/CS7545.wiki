@@ -141,7 +141,7 @@ $$L(\hat{h})- L(h^{\*}) \leq 2 \text{sup}_{h \in \mathcal{H}} |L(h) - \hat{L}_S(
 
 **Remarks:**
 - There exists an upper bound on the estimation error.
-- This upper bound depends on the sample drawn (due to the second term in the supremum.
+- This upper bound depends on the sample drawn (due to the second term in the supremum).
 - While the left hand side considers the specific hypothesis, the right hand side does not, it instead bounds the performance with respect to the hypothesis class itself. 
   - This implies that the bound is independent of the algorithm or elected hypothesis, it instead depends on the hypothesis class instead.
 - This bound compares the difference in generalization error with a difference between generalization error and empirical error. 
