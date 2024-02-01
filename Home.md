@@ -23,7 +23,7 @@ Note: Spring 2023's lecture notes remain on this wiki, and can be found [here](h
 
 ## Some other stuff
 
-* Exam 1 [practice problems](../CS7545_Sp24_Practice_Exam_1)
+* Exam 1 [practice problems](../CS7545_Sp24_Practice_Exam_1) with solutions to come this weekend!
 
 
 ## Future lectures
