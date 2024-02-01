@@ -68,7 +68,7 @@ Our goal is to bound this excess error term.
 
 **Theorem: No Free Lunch Theorem**
 
-For any algorithm $A$ that maps from a samples set to a hypothesis, and any $m, \epsilon > 0$, there exists a distribution $D$ such that 
+For any algorithm $A$ that maps from a samples set to a hypothesis, and any $m, \epsilon > 0$, there exists a distribution $D$ such that $L(h_\text{Bayes})=0$ and
 
 $$\mathbb{E}_{S \sim D^m}(\hat{L}_S(A(S))) \geq \frac{1}{2} - \epsilon$$
 
