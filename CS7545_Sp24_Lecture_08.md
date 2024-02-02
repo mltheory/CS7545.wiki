@@ -16,7 +16,13 @@ Ensures that $\forall \mathbb{H}$, there is a distribution that is at least uppe
 
 $$S = {(x_i, y_i)}_i=1^m ~ D^m$$ Remember that S consists of i.i.d variables. 
 
-Empirical error: $$\hat{L}_S(h) = \frac{1}{m}\sum_{i=1}^m \mathbbm{1}(h(x_i) \neq y_i)$$
+Empirical error: $$\hat{L}_s(h)= \frac{1}{m} \sum _{i=1}^m \mathbf{1} (h(x_i)\neq y_i)$$
+
+ERM: $$\hat{h} = argmin_{h \in \mathbb{H}} \hat{L}_s(h)$$
+
+$$h^* = argmin_{h \in \mathbb{H}} L(h)$$
+
+$$L(\hat{h}) - L(h) = (L(\hat{h}) - L(h^*)) + (L(h*) - L(h*))$$
 
 
 ## Homework
