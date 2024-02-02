@@ -22,7 +22,42 @@ ERM: $$\hat{h} = argmin_{h \in \mathbb{H}} \hat{L}_s(h)$$
 
 $$h^* = argmin_{h \in \mathbb{H}} L(h)$$
 
-$$L(\hat{h}) - L(h) = (L(\hat{h}) - L(h^*)) + (L(h*) - L(h*))$$
+$$L(\hat{h}) - L(h) = (L(\hat{h}) - L(h^\*)) + (L(h^\*) - L(h))$$
+
+Estimation error: $(L(\hat{h}) - L(h^\*))$
+
+Approximation error: $(L(h^\*) - L(h))$
+
+Prop: $$L(\hat{h}) - L(h^*) \leq 2 \sup_{h \in \mathbb{h}} \left| L(h) - \hat{L}_s(h) \right|$$
+
+We now want to bound the supremum, which depends on the sample size $m$. Generally, as m gets larger, the deviation of the sample from the true distribution gets smaller. 
+
+### Important: The following are world's apart. 
+
+1. There exists $m$ such that $\forall h \in \mathbb{H}$ with prob $\geq 1 - \delta$, $\left| L(h) - \hat{L}_S(h) \right|$$
+
+2. There exists $m$ such that with prob $\geq 1 - \delta$, $\forall h \in \mathbb{H}$, $\left| L(h) - \hat{L}_S(h) \right|$$
+
+2 is correct. We are dealing with supremum, so we need to make sure that no hypothesis deviates by greater than the bound, since the supremum is only dependent on the hypothesis with the greatest deviation. 
+
+The first statement looks like CLT/Hoeffding's. Second is more sophisticated, and it holds simultaneously (uniformly) over $\mathbb{H}$. This is what we need for ERM learning. 
+
+- $\left| L(h) - \hat{L}_S(h) \right|$ is called "uniform distributions"
+- second statement is called "uniform convergence"
+
+## "Uniform Convergence Generalization Bound"
+
+Prop: $$\text{Let } \mathbb{H} \in \{h -> \{-1, 1\}\}, \left| H \right| < \infty$$
+
+Then, for any $\delta > 0$, with prob $\geq 1 - \delta$ over $S \sim D^m$, the following holds for all $h \in \mathbb{H}$. 
+
+$$
+L(h) \leq \hat{L}_S(h) + \sqrt{\frac{\log\left| \mathbb{H} \right| + \log\left(\frac{1}{\delta}\right)}{2m}}
+$$
+
+Key term: $\sqrt{\log\left| \mathbb{H} \right|/m}$
+
+Big research question: How to deal with infinite sized hypothesis classes. 
 
 
 ## Homework
