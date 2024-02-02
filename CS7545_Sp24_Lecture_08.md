@@ -2,7 +2,11 @@
 <h4 align=center> Instructor: Tyler LaBonte</h4>
 <h2 align=center> Notes for Lecture 08</h2>
 <h3 align=center> February 1, 2024 </h3>
-<h4 align=center> Scribes:</h4>
+<h4 align=center> Scribes: Nitin Vegesna, Yash Kankariya</h4>
+
+##Terms:
+ 
+Recall $X$ is in input space, $D$ is distribution on $X \times \{ -1, 1 \}$, $H$ is Hypothesis Class. 
 
 ## Homework
 
