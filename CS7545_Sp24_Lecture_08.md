@@ -16,7 +16,7 @@ Ensures that $\forall \mathbb{H}$, there is a distribution that is at least uppe
 
 $$S = {(x_i, y_i)}_i=1^m ~ D^m$$ Remember that S consists of i.i.d variables. 
 
-Empirical error: $$\hat{L}_s(h)= \frac{1}{m} \sum _{i=1}^m \mathbf{1} (h(x_i)\neq y_i)$$
+Empirical error: $$\hat{L}_s(h)= \frac{1}{m} \sum _{i=1}^m \mathbb{1} (h(x_i)\neq y_i)$$
 
 ERM: $$\hat{h} = argmin_{h \in \mathbb{H}} \hat{L}_s(h)$$
 
@@ -69,12 +69,57 @@ LHS can be written as: $Pr[\cup_{h \in \mathbb{H}} (L(h) - \hat{L}_S(h) \geq eps
 
 $$Pr[\cup x_i] \leq \sum Pr[x_i]$$
 
-$$Pr[\cup_{h \in \mathbb{H}} (L(h) - \hat{L}_S(h) \geq \epsilon)] \leq \sum_h Pr[(L(h) - \hat{L}_S(h) \geq \epsilon)]$$
+$$\textbf{** } Pr[\cup_{h \in \mathbb{H}} (L(h) - \hat{L}_S(h) \geq \epsilon)] \leq \sum_h Pr[(L(h) - \hat{L}_S(h) \geq \epsilon)]$$
 
-Recall Hoeffding's $Z_1, ..., Z_m$ are independent random variables in $[a_i, b_i]$, $Pr[\mathbb{E}[\frac{1}{m}\sum x_i] - \frac{1}{m} \sum x_i \geq \epsilon]$
+Recall Hoeffding's $z_1, ..., z_m$ are independent random variables in $[a_i, b_i]$, 
+$$Pr[\mathbb{E}[\frac{1}{m}\sum z_i] - \frac{1}{m} \sum z_i \geq \epsilon] \leq exp(\frac{-2(m \epsilon^2)}{\sum_m (a_i - b_i)^2})$$
 
+For us, $z_i = \mathbb{1}(h(z_i) \neq y_i)$ and $[a_i, b_i] = [0, 1] \forall i$
 
+By Hoeffding's: $$Pr[(L(h) - \hat{L}_S(h) \geq \epsilon)] \leq exp(\frac{-2(m \epsilon^2)}{\sum_m (1 - 0)^2}) = exp(-2m\epsilon^2)$$
 
+Returning to ** equation: $$Pr[\cup_{h \in \mathbb{H}} (L(h) - \hat{L}_S(h) \geq \epsilon)] \leq \sum_h exp(-2m\epsilon^2) = \left| H \right| exp(-2m\epsilon^2)$$
+
+$$\text{Want } \left| H \right| exp(-2m\epsilon^2) \leq \delta$$
+
+$$\text{Solve for } \epsilon$$
+
+$$-2m\epsilon^2 \leq log(\delta /  \left| H \right|)$$
+
+$$\epsilon \leq \sqrt{-\frac{\delta / \left| H \right|}{2m}} = \sqrt{\frac{log(\left| H \right|) + log(1/\delta)}{2m}}$$
+
+### Complexity of $\mathbb{H}$
+
+Complexity of $\mathbb{H}$ correlates with size of $\mathbb{H} but what is complexity of infinite sized class. Can't use size, so we must have another evaluation metric.
+
+Generalize  $\mathbb{H} \text{ to } \mathbb{F} \in \{f: X -> \mathbb{R}}$
+
+#### Rademacher random variable: 
+
+$$\sigma_i = \begin{cases} 
++1 & \text{with prob } 1/2 \\
+-1 & \text{otherwise }
+\end{cases}$$
+
+#### Rademacher random vector:
+
+$$\sigma = (\sigma_1, ..., \sigma_m) \text{ independent}$$
+
+Consider $D = D_{|X}$
+
+Def. Empirical Rademacher complexity of $\mathbb{F}$ with respect to $S =$ { $x_1$ , ..., $x_n$}
+
+$$\hat{R}_S(\mathbb{F}) = \underset{\mathcal{\sigma}}{\mathbb{E}} [\underset{\mathcal{f \in \mathbb{F}}}{sup} \frac{1}{m} \underset{\mathcal{i}}{\sum}^m \sigma_i f(x_i)]$$
+
+Rademacher complexity with respect to D is: 
+
+$$\mathbb{R}(\mathbb{F}) = \underset{\mathcal{S -> D^m}}{\mathbb{E}}[\hat{R}_S(\mathbb{F})]$$
+
+$$\mathbb{R}(\mathbb{F}) \text{ is real number, and the higher it is, the more complex } \mathbb{F} \text{ is} $$
+
+#### Interpretation 1 of: $\sigma$ partitions $S$
+
+$$\mathbb{R}(\mathbb{F}) = \frac{1}{m} \underset{\mathcal{\sigma}}{\mathbb{E}}[\underset{\mathcal{f \in \mathbb{F}}}{sup}(  \underset{\mathcal{i: \sigma_i = 1}}{\sum}^m \sigma_i f(x_i) - \underset{\mathcal{j: \sigma_j = -1}}{\sum}^m \sigma_j f(x_j))]$$
 
 
 ## Homework
