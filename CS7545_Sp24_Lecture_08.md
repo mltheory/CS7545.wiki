@@ -117,9 +117,17 @@ $$\mathbb{R}(\mathbb{F}) = \underset{\mathcal{S -> D^m}}{\mathbb{E}}[\hat{R}_S(\
 
 $$\mathbb{R}(\mathbb{F}) \text{ is real number, and the higher it is, the more complex } \mathbb{F} \text{ is} $$
 
-#### Interpretation 1 of: $\sigma$ partitions $S$
+#### Interpretation 1: $\sigma$ partitions $S$
 
 $$\mathbb{R}(\mathbb{F}) = \frac{1}{m} \underset{\mathcal{\sigma}}{\mathbb{E}}[\underset{\mathcal{f \in \mathbb{F}}}{sup}(  \underset{\mathcal{i: \sigma_i = 1}}{\sum}^m \sigma_i f(x_i) - \underset{\mathcal{j: \sigma_j = -1}}{\sum}^m \sigma_j f(x_j))]$$
+
+Think of it as measuring how different the total function values can be with a random partition of $S$. 
+
+#### Interpretation 2: Write $\vec{f} = (f(x_1), ..., f(x_n))$
+
+$$\hat{R}_S(\mathbb{F}) = \frac{1}{m} \underset{\mathcal{\sigma}}{\mathbb{E}}[\underset{\mathcal{f \in \mathbb{F}}}{sup} <\sigma, \vec{f}>]$$
+
+Think of it as measuring how well $\mathbb{F}$ can correlate with Rademacher random noise. 
 
 
 ## Homework
