@@ -4,9 +4,20 @@
 <h3 align=center> February 1, 2024 </h3>
 <h4 align=center> Scribes: Nitin Vegesna, Yash Kankariya</h4>
 
-##Terms:
+## Terms:
  
-Recall $X$ is in input space, $D$ is distribution on $X \times \{ -1, 1 \}$, $H$ is Hypothesis Class. 
+Recall $X$ is in input space, $D$ is distribution on $X \times$ \{ -1, 1 \}, $\mathbb{H}$ is Hypothesis Class. 
+
+### No-free-Lunch Theorem  Review
+
+Ensures that $\forall \mathbb{H}$, there is a distribution that is at least upper bound mentioned in previous lecture. 
+
+### Generalization error: $$L(h) = Pr[h(x) \neq y]$$
+
+$$S = {(x_i, y_i)}_i=1^m ~ D^m$$ Remember that S consists of i.i.d variables. 
+
+Empirical error: $$\hat{L}_S(h) = \frac{1}{m}\sum_{i=1}^m \mathbbm{1}(h(x_i) \neq y_i)$$
+
 
 ## Homework
 
