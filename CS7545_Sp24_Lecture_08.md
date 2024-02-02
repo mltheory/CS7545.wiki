@@ -61,11 +61,19 @@ Big research question: How to deal with infinite sized hypothesis classes.
 
 ### Proof: 
 
-We want to find $\epsilon$ such that $$Pr[\forall h \in H, L(h) - \hat{L}_S(h) \leq epsilon] \geq 1 - \delta
+We want to find $\epsilon$ such that $$Pr[\forall h \in H, L(h) - \hat{L}_S(h) \leq epsilon] \geq 1 - \delta$$
 
 Equivalent to $$Pr[\forall h \in H, L(h) - \hat{L}_S(h) \geq epsilon] \leq \delta$$
 
-LHS can be written as: $Pr[\union_{h \in \mathbb{H}} (L(h) - \hat{L}_S(h) \geq epsilon)]
+LHS can be written as: $Pr[\cup_{h \in \mathbb{H}} (L(h) - \hat{L}_S(h) \geq epsilon)]$
+
+$$Pr[\cup x_i] \leq \sum Pr[x_i]$$
+
+$$Pr[\cup_{h \in \mathbb{H}} (L(h) - \hat{L}_S(h) \geq \epsilon)] \leq \sum_h Pr[(L(h) - \hat{L}_S(h) \geq \epsilon)]$$
+
+Recall Hoeffding's $Z_1, ..., Z_m$ are independent random variables in $[a_i, b_i]$, $Pr[\mathbb{E}[\frac{1}{m}\sum x_i] - \frac{1}{m} \sum x_i \geq \epsilon]$
+
+
 
 
 
