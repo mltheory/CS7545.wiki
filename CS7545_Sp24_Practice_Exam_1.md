@@ -60,8 +60,26 @@ The inequality follows by simply using (*), and the final equality comes from re
 **Fenchel Conjugate of Exponential Function:**
 Given a convex function $`f(x) = e^x`$, determine its Fenchel conjugate $`f^*(y)`$.
 
+*Solution:* 
+The Fenchel conjugate of $`f`$ is given by $`f^*(y) = \sup_{x \in \text{dom}(f)} \{yx - f(x)\}`$. In this case, $`f^*(y) = \sup_{x} \{yx - e^x\}`$. Setting the derivative of the inner function to zero gives the maximizing $`x = \ln y`$ and subsequently $`f^*(y) = y \ln y - y.`$.
+
 **Modified Random Walk Probability:**
 In a classic random walk, where on each time period you take one step forward or backward with equal probability, it is a well-known fact that after $`n`$ time periods you typically end up about $`\sqrt{n}`$ steps away from where you started. Consider a modified random walk where on each time period $`i`$, you take a step forward or backward with equal probability, and the step size is $`i^{-1/2}`$. Let $`X_i`$ be the random variable representing the step taken at time $`i`$, with $`X_i = i^{-1/2}`$ or $`X_i = -i^{-1/2}`$ with equal probability. Show that after $`n`$ time periods, the probability that the random walk is more than $`10\sqrt{\log n}`$ distance from the start is less than 1 in a million.
+
+*Solution:*
+We denote the sum of steps by $`S_n = \sum_i X_i`$. The expected position after $`n`$ steps is $`E[S_n] = 0`$ since the walk is symmetric. We want to bound the probability:
+```math
+P(|S_n| > 10\sqrt{\log n}).
+```
+By Hoeffding's Inequality, for independent bounded random variables $`X_i`$ with $`a_i \leq X_i \leq b_i`$, we have:
+```math
+P\left(\left|\sum_{i=1}^n (X_i - E[X_i])\right| \geq t\right) \leq 2\exp\left(-\frac{2t^2}{\sum (b_i - a_i)^2}\right).
+```
+For our random walk, $`a_i = -i^{-1/2}`$ and $`b_i = i^{-1/2}`$, hence $`(b_i - a_i)^2 = 4i^{-1}`$. The sum $`\sum (b_i - a_i)^2`$ then becomes $`4\sum_{i=1\cdots n} i^{-1}`$, which is approximately $`4\log n`$ for large $`n`$. Setting $`t = 10\sqrt{\log n}`$, we get:
+```math
+P(|S_n| > 10\sqrt{\log n}) \leq 2\exp\left(-\frac{2(10\sqrt{\log n})^2}{4\log n}\right) = 2\exp\left(-50\right).
+```
+Since $`2\exp(-50)`$ is much less than $`1/1,000,000`$, we conclude that the probability of the random walk being more than $`10\sqrt{\log n}`$ steps away from the start after $`n`$ periods is less than 1 in a million.
 
 **Classification with Abstention:**
 Let $\mathcal{X}$ be an input space and $\mathcal{D}$ be a distribution on $\mathcal{X}\times \\{-1,1\\}$. Recall that $\eta(x)=\Pr[Y=1|X=x]$.
