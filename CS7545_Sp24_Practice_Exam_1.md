@@ -4,13 +4,37 @@
 **Norm Inequality in Unit Ball:**
 For $` x \in \mathbb{R}^N `$ and $` p > 1 `$, show that if $` \|x\|_p = 1 `$, then $` \|x\|_\infty \leq 1 `$. Is the converse true? Justify your answer.
 
+*Solution*:
+If $` \|x\|_p = 1 `$, then by definition:
+```math
+\left(\sum_{i=1}^N |x_i|^p\right)^{1/p} = 1
+```
+This implies that for each $` i `$, $` |x_i|^p \leq 1 `$, and hence $` |x_i| \leq 1 `$. Therefore, $` \|x\|_\infty \leq 1 `$. The converse is not necessarily true, just consider the all-1's vector, which has $\infty$-norm equal to 1, but p-norm equal to $`N^{1/p}`$.
+
 **Equality of Vector Norms:**
 Provide an example of a vector $` x \in \mathbb{R}^N `$ such that $` \|x\|_1 = \|x\|_2 = \|x\|_\infty `$. Explain why this equality holds for your example.
+
+*Solution:*
+The all-zeros vector satisfies this equality
 
 **Cauchy-Schwarz Inequality in Probability Distributions:**
 Let $` p \in \Delta_N `$ be a probability distribution. Use the Cauchy-Schwarz inequality to prove that:
 ```math
 \left(\sum_{i=1}^N p_i^2\right) \left(\sum_{i=1}^N \frac{1}{p_i^2}\right) \geq N^2
+```
+
+*Solution:*
+The Cauchy-Schwarz inequality states that for any vectors $` a, b \in \mathbb{R}^N `$,
+```math
+\sum_{i=1}^N a_i b_i \leq \sqrt{\left(\sum_{i=1}^N a_i^2\right) \left(\sum_{i=1}^N b_i^2\right)}
+```
+Now let us choose the vectors $` a, b \in \mathbb{R}^N `$ to be as follows: $` a_i = p_i `$ and $` b_i = 1/p_i `$. Applying Cauchy-Schwarz we get:
+```math
+\sum_{i=1}^N p_i \cdot \frac{1}{p_i} \leq \sqrt{\left(\sum_{i=1}^N p_i^2\right) \left(\sum_{i=1}^N \frac{1}{p_i^2}\right)}
+```
+and after squaring both sides,
+```math
+\implies N^2 \leq \left(\sum_{i=1}^N p_i^2\right) \left(\sum_{i=1}^N \frac 1 {p_i^2} \right)
 ```
 
 **Strong Convexity:**
