@@ -89,3 +89,14 @@ In some situations, it makes sense for a classifier to _abstain_ (_i.e.,_ predic
 * If the classifier chooses to abstain, it incurs a cost of $\theta\in [0,\frac{1}{2}]$.
 
 Which classifier $h:\mathcal{X}\to\\{-1,1,\text{ abstain}\\}$ has the lowest expected error for this problem with respect to $\mathcal{D}$? Write $h(x)$ as a function of $\eta$ and $\theta$.
+
+*Solution:*
+For a given $x$, the expected cost incurred by a classifier is $\theta$ if it abstains, $\eta(x)$ if the classifier predicts $-1$, and $1-\eta(x)$ if the classifier predicts $1$. The best classifier should choose the option which incurs the minimum of these three costs for each $x$. Hence, it should abstain when $\theta=\min(\theta, \eta(x), 1-\eta(x))$. Therefore,
+```math
+h(x) =
+\begin{cases}
+\text{abstain} & \theta < \eta(x) < 1-\theta, \\
+1 & \eta(x)\geq 1-\theta, \\
+-1 & \eta(x) \leq \theta.
+\end{cases}
+```
