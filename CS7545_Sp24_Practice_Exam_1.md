@@ -38,7 +38,24 @@ and after squaring both sides,
 ```
 
 **Strong Convexity:**
-Show that if a function $f$ is convex and $\lambda > 0$, then the function $`g(x) := f(x) + \frac \lambda 2 \|x\|^2`$ is $\lambda$-strongly convex.
+Show that if a differentiable function $f$ is convex and $\lambda > 0$, then the function $`g(x) := f(x) + \frac \lambda 2 \|x\|^2`$ is $\lambda$-strongly convex.
+
+*Solution:*
+
+Since $`f`$ is differentiable and convex, we have that for any $x,y \in \text{dom}(f)$,
+```math
+f(y) - f(x) -  \nabla f(x)^\top (y - x) \geq 0. \quad \quad \text{(*)}
+```
+Now let's consider the same quantity of the LHS, but for $g(\cdot)$. Note that $\nabla g(x) = \nabla f(x) + \lambda x$. Thus we have that 
+```math
+g(y) - g(x) -  \nabla g(x)^\top (y - x) = f(y) - f(x) -  \nabla f(x)^\top (y - x) + \frac \lambda 2 (\|y\|^2 - \|x\|^2) - \lambda x^\top(y-x).
+```
+```math
+\geq \frac \lambda 2 (\|y\|^2 - \|x\|^2) - \lambda x^\top(y-x) = \frac \lambda 2 \|y - x\|^2.
+```
+The inequality follows by simply using (*), and the final equality comes from rearranging terms. However, we are now done, since the above inequality is the definition of strong convexity of $g$.
+
+
 
 **Fenchel Conjugate of Exponential Function:**
 Given a convex function $`f(x) = e^x`$, determine its Fenchel conjugate $`f^*(y)`$.
