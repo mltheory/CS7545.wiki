@@ -14,7 +14,7 @@ Let $` p \in \Delta_N `$ be a probability distribution. Use the Cauchy-Schwarz i
 ```
 
 **Strong Convexity:**
-Show that if a function $f$ is convex and $\lambda > 0$, then the function $`g(x) := f(x) + \frac 1 \lambda \|x\|^2`$ is $\lambda$-strongly convex.
+Show that if a function $f$ is convex and $\lambda > 0$, then the function $`g(x) := f(x) + \frac \lambda 2 \|x\|^2`$ is $\lambda$-strongly convex.
 
 **Fenchel Conjugate of Exponential Function:**
 Given a convex function $`f(x) = e^x`$, determine its Fenchel conjugate $`f^*(y)`$.
