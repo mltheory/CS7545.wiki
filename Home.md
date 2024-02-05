@@ -20,6 +20,7 @@ Note: Spring 2023's lecture notes remain on this wiki, and can be found [here](h
 | 1/23/2024  | [Lecture 05](CS7545_Sp24_Lecture_05) |
 | 1/25/2024  | [Lecture 06](CS7545_Sp24_Lecture_06) |
 | 1/30/2024  | [Lecture 07](CS7545_Sp24_Lecture_07) |
+| 2/1/2024  | [Lecture 08](CS7545_Sp24_Lecture_08) |
 
 ## Some other stuff
 
@@ -32,7 +33,6 @@ Note: Spring 2023's lecture notes remain on this wiki, and can be found [here](h
 
 | Date | Lecture | 
 | :------------: |:-------------: |
-| ??/??/2024  | [Lecture 08](CS7545_Sp24_Lecture_08) |
 | ??/??/2024  | [Lecture 09](CS7545_Sp24_Lecture_09) |
 | ??/??/2024  | [Lecture 10](CS7545_Sp24_Lecture_10) |
 | ??/??/2024  | [Lecture 11](CS7545_Sp24_Lecture_11) |
