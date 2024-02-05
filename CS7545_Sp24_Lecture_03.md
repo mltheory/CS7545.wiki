@@ -67,7 +67,7 @@ Definition 1: A function $f$ is convex if the domain of $f$ is convex and $\fora
 Definition 2: If $f$ is differentiable, then $f$ is convex $\Leftrightarrow \forall x, y \in \text{dom}(f): f(y) \geq f(x) + \bigtriangledown f(x)^T(y - x)$
 
 
-Definition 3: Let $f$ is 2-differentiable, then $f$ is convex $\Leftrightarrow \bigtriangledown ^2 f(x) \succeq 0, \forall x \in \text{dom}(f)$
+Definition 3: If $f$ is 2-differentiable, then $f$ is convex $\Leftrightarrow \bigtriangledown ^2 f(x) \succeq 0, \forall x \in \text{dom}(f)$
 
 ### Smoothness and Strong Convexity
 Let $f$ be any differentiable function. Let $‖ \cdot ‖$ be any norm. Let $\mu > 0.$ $f$ is $\mu$-smooth if: $$\forall x, y \in \text{dom}(f): f(y) \leq f(x) + \bigtriangledown f(x)^T(y - x) + \frac{\mu}{2}‖y - x‖^2$$ 
