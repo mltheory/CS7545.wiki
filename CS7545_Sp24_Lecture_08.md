@@ -4,6 +4,8 @@
 <h3 align=center> February 1, 2024 </h3>
 <h4 align=center> Scribes: Nitin Vegesna, Yash Kankariya</h4>
 
+## Exam Details:
+No calculator needed. Cheat sheet allowed with "normal" size paper front and back. 
 ## Terms:
  
 Recall $X$ is in input space, $D$ is distribution on $X \times$ \{ -1, 1 \}, $\mathbb{H}$ is Hypothesis Class. 
