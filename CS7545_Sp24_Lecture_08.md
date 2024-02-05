@@ -49,7 +49,8 @@ The first statement looks like CLT/Hoeffding's. Second is more sophisticated, an
 
 ## "Uniform Convergence Generalization Bound"
 
-Prop: $$\text{Let } \mathbb{H} \in \{h -> \{-1, 1\}\}, \left| H \right| < \infty$$
+Prop: Let $\mathbb{H}$ be a set of functions mapping $h$ to $\{-1, 1\}$, such that $|\mathbb{H}| < \infty$.
+
 
 Then, for any $\delta > 0$, with prob $\geq 1 - \delta$ over $S \sim D^m$, the following holds for all $h \in \mathbb{H}$. 
 
@@ -92,9 +93,9 @@ $$\epsilon \leq \sqrt{-\frac{\delta / \left| H \right|}{2m}} = \sqrt{\frac{log(\
 
 ### Complexity of $\mathbb{H}$
 
-Complexity of $\mathbb{H}$ correlates with size of $\mathbb{H} but what is complexity of infinite sized class. Can't use size, so we must have another evaluation metric.
+Complexity of $\mathbb{H}$ correlates with size of $\mathbb{H}$ but what is complexity of infinite sized class. Can't use size, so we must have another evaluation metric.
 
-Generalize  $\mathbb{H} \text{ to } \mathbb{F} \in \{f: X -> \mathbb{R}}$
+Generalize  $\mathbb{H}$ to $\mathbb{F}$ which is the set of functions $f$ mapping $X \to \mathbb{R}$.
 
 #### Rademacher random variable: 
 
