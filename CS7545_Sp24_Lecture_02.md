@@ -46,6 +46,7 @@ $$0 \le 2||\vec{x}||$$
 
 $$0 \le ||\vec{x}||$$
 
+And since we established that the norm of $x$ is 0 only when $x=0$, we arrive at our result.
 #### Common Norms
 - 2-norm: $$||\vec{x}||_2 \coloneqq \sqrt{\sum^n\_{i=1} x_i^2}$$
 - 1-norm: $$||\vec{x}||_1 \coloneqq \sum\_{i=1}^n |x_i|$$
