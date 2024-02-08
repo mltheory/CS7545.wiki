@@ -128,7 +128,8 @@ Think of it as measuring how different the total function values can be with a r
 
 #### Interpretation 2: Write $\vec{f} = (f(x_1), ..., f(x_n))$
 
-$$\hat{R}_S(\mathbb{F}) = \frac{1}{m} \underset{\mathcal{\sigma}}{\mathbb{E}}[\underset{\mathcal{f \in \mathbb{F}}}{\sup} <\sigma, \vec{f}>]$$
+$$\hat{R}_S(\mathbb{F}) = \frac{1}{m} \underset{\mathcal{\sigma}}{\mathbb{E}}[\underset{\mathcal{f \in \mathbb{F}}}{\sup} 
+\langle\sigma, \vec{f}\rangle]$$
 
 Think of it as measuring how well $\mathbb{F}$ can correlate with Rademacher random noise. 
 
