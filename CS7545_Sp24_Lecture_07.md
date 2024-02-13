@@ -34,7 +34,7 @@ The Bayes Classifier is deemed to be the ideal classifier as it's the classifier
 ## The Problem with Bayes' Classifier
 While it may seem that we have solved machine learning, with the existence of the ideal classifier, there is one major issue with it:
 - To learn Bayes' Classifier, we need knowledge of the entirety of $D$ to construct $\eta$.
-- However, if we know the entire distribution $D$, we don't need to build a classifier as we can simply draw from $D$ to build a classifier with perfect accuracy. 
+- However, if we know the entire distribution $D$, we don't need to build a classifier as we can simply infer from $D$ to build a classifier with perfect accuracy. 
 - The entire challenge with building a classifier is that we don't have $D$, we only have a sample. 
 Thus, building the Bayes' classifier is impossible!
 
