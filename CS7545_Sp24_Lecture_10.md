@@ -1,0 +1,19 @@
+<h1 align=center> CS 7545: Machine Learning Theory -- Spring 2024 </h1>
+<h4 align=center> Instructor: Tyler LaBonte</h4>
+<h2 align=center> Notes for Lecture 10</h2>
+<h3 align=center> February 15, 2024 </h3>
+<h4 align=center> Scribes:</h4>
+
+## Homework
+Suppose $A\subseteq \mathbb{R}^m$.
+
+1. **Graded.** Prove that $\mathfrak{R}(A+b) = \mathfrak{R}(A)$ where $A+b=\{a+b: a\in A\}$ for any $b\in\mathbb{R}^m$.
+
+2. **Graded.** Prove that $\mathfrak{R}(cA) = |c| \mathfrak{R}(A)$ where $cA = \{ c\cdot a: a\in A\}$ for any $c\in\mathbb{R}$.
+
+3. **Graded.** In lecture we proved the following one-sided uniform convergence generalization bound: for $\mathcal{F}$ containing functions $f:\mathcal{X} \to [0,1]$ and any $\delta>0$, with probability at least $1-\delta$ over $S\sim\mathcal{D}^m$, the following holds for all $f\in\mathcal{F}$:
+$$L(f) \leq \widehat{L}\_S(f) + 2\mathfrak{R}(\mathcal{F}) + \sqrt{\frac{\log 1/\delta}{2m}}.$$
+However, to show a bound on the estimation error of ERM we actually needed a two-sided bound, on $\sup_{f\in\mathcal{F}} \big| L(f)-\widehat{L}_S(f) \big|$. Use parts (1) and (2) to prove one. (You must use parts (1) and (2)).
+
+4. **Challenge, optional, 1 point extra credit.** Let $S\sim \mathcal{D}^m$ and suppose $\mathcal{F}$ contains functions $f:\mathcal{X}\to [0,1]$. Prove the symmetrization lower bound, also called the desymmetrization inequality:
+$$\frac{1}{2}\mathfrak{R}(\mathcal{F}) - \sqrt{\frac{\log 2}{2m}} \leq \mathbb{E}\_{S} \left[ \sup_{f\in\mathcal{F}} \left| L(f) - \widehat{L}_S(f)\right|\right].$$
