@@ -11,7 +11,7 @@ $$\mathcal{F} = \\{ x \to \langle w, x \rangle : \| w \|_2 \le B\\}$$
 and $S$ is
 $$S = \\{x_1, \ldots, x_n  : \forall i, \| x_i \| \le C \\}.$$
 Then, the Empirical Rademacher complexity is bounded by
-$$\mathfrak{R}_S(\mathcal{F}) \le \frac{BC}{\sqrt n}.$$
+$$\mathfrak{R}_S(\mathcal{F}) \le \frac{BC}{\sqrt m}.$$
 
 ### Proof:
 ```math
