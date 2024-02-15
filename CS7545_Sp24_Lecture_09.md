@@ -4,6 +4,21 @@
 <h3 align=center> February 13, 2024 </h3>
 <h4 align=center> Scribes: Vedaant Shah, Jerry Xiong</h4>
 
+## Rademacher Complexity: Setting
+Recall that in our setting for defining Rademacher complexity, we are working with an input space $X$, distribution $D$ over $X$, and a function class $\mathcal{F}\subseteq \\{f:X\to\mathcal{R}\\}$. One way (not mentioned last time) to interpret $\mathcal{F}$ is to view it as representing a class of loss functions, in which we wish to quantify how complex the our loss function class is using Rademacher complexity.
+
+We then define a Rademacher random variable as $\sigma_i$ which takes values 1 and -1 with probability 0.5 each. A Rademacher random vector is defined as $\sigma=(\sigma_1,...\sigma_m)$ where each $\sigma_i$ is an independent Rademacher random variable. From here, we defined the empirical Rademacher complexity of $\mathcal{F}$ with respect to some iid sample $S=\\{x_1,...x_m\\}\sim D^m$ as 
+$$\hat{R_S}(\mathcal{F})=\mathbb{E}\_{\sigma} [\sup\_{f \in \mathcal{F}}\frac{1}{m}\sum_{i=1}^m \sigma_i f(x_i)]$$ We then defined the general Rademacher complexity of $\mathcal{F}$ on $X$ as $R(F)=\mathbb{E}\_{S\sim D^m}[\hat{R_S}(\mathcal{F})]$.
+
+## Rademacher Complexity: Basic Examples
+Now, let us consider some basic examples of Rademacher complexity. 
+
+As the first example, let $X\subseteq \mathcal{R}, S=\\{0,1\\}, \mathcal{F}=\\{f\\}$ where $f(x)$ is defined as $1$ when $x\geq 1$ and $-1$ otherwise. Thus, we have $$\hat{R_S}(\mathcal{F})=\mathbb{E}\_{\sigma}[\sup\_{f \in \mathcal{F}}\frac{1}{m}\sum_{i=1}^m \sigma_i f(x_i)]=\frac{1}{2}\mathbb{E}\_{\sigma}[\sum_{i=1}^2 \sigma_i f(x_i)]$$ since $m=2$ and $\mathcal{F}$ only contains $f$, allowing us to remove the sup. From here, note that $\sigma$ can be either $(-1, -1), (-1, 1), (1, -1), (1, 1)$, each with probability $\frac{1}{4}$, allowing us to expand the expectation to get
+$$\frac{1}{2}(\frac{1}{4}(-1f(0)-1f(1))+\frac{1}{4}(-1f(0)+1f(1))+\frac{1}{4}(1f(0)-1f(1))+\frac{1}{4}(1f(0)+1f(1)))=$$
+$$\frac{1}{2}\*\frac{1}{4}(-1\*(-1)-1\*1-1\*(-1)+1\*1+1\*-1-1\*1+1\*(-1)+1\*1)=\frac{1}{8}(1-1+1+1-1-1-1+1)=\frac{1}{8}(0)=0$$
+
+As a remark, it can also be shown that the Rademacher complexity will always be 0 if $\mathcal{F}$ contains only 1 function, regardless of what that function is. Additionally, the Rademacher complexity will always be lower bounded by 0, which is thus achieved when $\mathcal{F}$ contains only 1 function.
+
 ## Rademacher Complexity: Linear Classifiers
 
 Suppose the function class is the space of linear classifiers:
