@@ -19,6 +19,20 @@ $$\frac{1}{2}\*\frac{1}{4}(-1\*(-1)-1\*1-1\*(-1)+1\*1+1\*-1-1\*1+1\*(-1)+1\*1)=\
 
 As a remark, it can also be shown that the Rademacher complexity will always be 0 if $\mathcal{F}$ contains only 1 function, regardless of what that function is. Additionally, the Rademacher complexity will always be lower bounded by 0, which is thus achieved when $\mathcal{F}$ contains only 1 function.
 
+As another example, consider a function $g$ where $g(x)=1$ when $x\geq 0$ and $-1$ otherwise. Now, let $G=\\{f, g\\}$ and $S=\\{0,1\\}$
+We have:
+$$\hat{R_S}(\mathcal{G})=\mathbb{E}\_{\sigma}[\sup\_{h \in \mathcal{G}}\frac{1}{m}\sum_{i=1}^m \sigma_i h(x_i)]=\frac{1}{8}\sum_{\sigma}\sup_{h\in G} \sum_{i=1}^2 \sigma_ih(x_i)$$ where the $\frac{1}{8}$ comes from the same logic as above since $m=2$ and each choice of $\sigma$ has probability $\frac{1}{4}$. From here, note that:
+```math
+\begin{align*}
+\sigma=(-1, -1)\implies \sup_{h\in G} \sum_{i=1}^2 \sigma_ih(x_i)=\max(-1f(0)-1f(1),-1g(0)-1g(1))=\max(1-1, -1-1)=0 \\
+\sigma=(-1, 1)\implies \sup_{h\in G} \sum_{i=1}^2 \sigma_ih(x_i)=\max(-1f(0)+1f(1),-1g(0)+1g(1))=\max(1+1, -1+1)=2 \\
+\sigma=(1, -1)\implies \sup_{h\in G} \sum_{i=1}^2 \sigma_ih(x_i)=\max(1f(0)-1f(1),1g(0)-1g(1))=\max(-1-1, 1-1)=0 \\
+\sigma=(1, 1)\implies \sup_{h\in G} \sum_{i=1}^2 \sigma_ih(x_i)=\max(1f(0)+1f(1),1g(0)+1g(1))=\max(-1+1, 1+1)=2
+\end{align*}
+```
+Substituting into above, we thus get $$\hat{R_S}(\mathcal{G})= \frac{1}{8}(0+2+0+2)\frac{1}{2}$$
+As another remark, note that the we increased the size of our function class by adding $g$ to $\mathcal{F}$ to get $\mathcal{G}$ and observed an increase in the Rademacher complexity, which intuitively makes sense since we can are taking the sup inside the expectation over a superset of $\mathcal{F}$, so we should be able to produce a value at least as large as before.
+
 ## Rademacher Complexity: Linear Classifiers
 
 Suppose the function class is the space of linear classifiers:
