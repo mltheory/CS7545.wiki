@@ -30,7 +30,7 @@ $$\hat{R_S}(\mathcal{G})=\mathbb{E}\_{\sigma}[\sup\_{h \in \mathcal{G}}\frac{1}{
 \sigma=(1, 1)\implies \sup_{h\in G} \sum_{i=1}^2 \sigma_ih(x_i)=\max(1f(0)+1f(1),1g(0)+1g(1))=\max(-1+1, 1+1)=2
 \end{align*}
 ```
-Substituting into above, we thus get $$\hat{R_S}(\mathcal{G})= \frac{1}{8}(0+2+0+2)\frac{1}{2}$$
+Substituting into above, we thus get $$\hat{R_S}(\mathcal{G})= \frac{1}{8}(0+2+0+2)=\frac{1}{2}$$
 As another remark, note that the we increased the size of our function class by adding $g$ to $\mathcal{F}$ to get $\mathcal{G}$ and observed an increase in the Rademacher complexity, which intuitively makes sense since we can are taking the sup inside the expectation over a superset of $\mathcal{F}$, so we should be able to produce a value at least as large as before.
 
 ## Rademacher Complexity: Linear Classifiers
