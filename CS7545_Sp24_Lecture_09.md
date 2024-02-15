@@ -9,7 +9,7 @@
 Suppose the function class is the space of linear classifiers:
 $$\mathcal{F} = \\{ x \to \langle w, x \rangle : \| w \|_2 \le B\\}$$
 and $S$ is
-$$S = \\{x_1, \ldots, x_n  : \forall i, \| x_i \| \le C \\}.$$
+$$S = \\{x_1, \ldots, x_m  : \forall i, \| x_i \| \le C \\}.$$
 Then, the Empirical Rademacher complexity is bounded by
 $$\mathfrak{R}_S(\mathcal{F}) \le \frac{BC}{\sqrt m}.$$
 
