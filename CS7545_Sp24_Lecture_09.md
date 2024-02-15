@@ -73,19 +73,20 @@ Although we have seen some examples, you may ask why Rademacher complexity is us
 2. Let's you get a nearly tight bound on uniform deviations, even when $\mathbb{H}$ is not finite (will see in future lectures)
 
 ## Rademacher Complexity for Vectors
-A more general form of defining Rademacher complexity is to consider a set of vectors $A\subseteq \mathbb{R}^m$, where the elements $a\in A$ are vectors of the form $a=(a_1,..a_m)\in\mathbb{R}^m$. We then define the Rademacher complexity of $A$ as $$R(A)=\mathbb{E}_{\sigma}[\sup_{a\in A}\frac{1}{m}\sum_{i=1}^m \sigma_i a_i$$. 
+A more general form of defining Rademacher complexity is to consider a set of vectors $A\subseteq \mathbb{R}^m$, where the elements $a\in A$ are vectors of the form $a=(a_1,..a_m)\in\mathbb{R}^m$. We then define the Rademacher complexity of $A$ as 
+$$R(A)=\mathbb{E}\_{\sigma}[\sup\_{a\in A}\frac{1}{m}\sum_{i=1}^m \sigma_i a_i]$$
 
-Note that this definition is a more general form of the Rademacher complexity for functions since if we have some set $S\sim D^m$ and function class $\mathbb{F}$, we can define a set of vectors $A$ such that each vector $a\in A$ is of the form $a=(f(x_1),..f(x_m))$ for some $f\in\mathbb{F}$. Clearly, we can see that $R(A)= \hat{R_S}(\mathbb{F})$, meaning that the vector definition is more general. As such, we will mention some properties below of Rademacher complexity in the vector form, noting that they still hold for the function form by this reasoning.
+Note that this definition is a more general form of the Rademacher complexity for functions since if we have some set $S\sim D^m$ and function class $\mathcal{F}$, we can define a set of vectors $A$ such that each vector $a\in A$ is of the form $a=(f(x_1),..f(x_m))$ for some $f\in\mathcal{F}$. Clearly, we can see that $R(A)= \hat{R_S}(\mathcal{F})$, meaning that the vector definition is more general. As such, we will mention some properties below of Rademacher complexity in the vector form, noting that they still hold for the function form by this reasoning.
 
 ## Basic Properties (prove as an exercise)
 1. $R(cA)=|c|R(A)$
 2. If $A'\subseteq A$, then $R(A')\leq R(A)$
 3. Define the [Minkowski Sum](https://en.wikipedia.org/wiki/Minkowski_addition) of two sets of vectors $A, A'$ as $A+A'=\\{a+a'|a\in A, a'\in A'\\}. We have $R(A+A')=R(A)+R(A')$
-4. For a set of vectors $A$, define the [convex hull](https://en.wikipedia.org/wiki/Convex_hull) as $\text{conv}(A)=\\{\sum_{i=1}^{|A|} \lambda_i a^{(i)}|\lambda_i=0, \sum_{i=1}^{|A|} \lambda_i = 1\\}. We have that $R(\text{conv}(A))=R(A)$.
+4. For a set of vectors $A$, define the [convex hull](https://en.wikipedia.org/wiki/Convex_hull) of $A$ as $$\text{conv}(A)=\\{\sum\_{i=1}^{|A|} \lambda_i a^{(i)}|\lambda_i=0, \sum\_{i=1}^{|A|} \lambda_i = 1\\}$$ We have that $R(\text{conv}(A))=R(A)$.
 
 ## Key Lemmas
-1. Massart's Finite Class Lemma: If $A$ is finite, then $$R(A)\leq \max_{a\in A} ||a||_2 \frac{\sqrt{2\log |A|}}{m}$$
-2. Talagrand's Contraction Lemma: Recall that we say a function $\Phi$ is [L-Lipchitz](https://en.wikipedia.org/wiki/Lipschitz_continuity) when $|\Phi(x)-\Phi(y)|\leq L(x-y), x, y\in\text{dom}(\Phi)$. Now, if $\Phi$ is from $\mathbb{R}\to\mathbb{R}$, and we have a set of vectors $A\subseteq \mathbb{R}^n$, define $\Phi(A)=\\{(\Phi(a_1),...\Phi(a_n)|a\in A\\}$. It can be shown that $$R(\Phi(A))\leq LR(A)$$
+1. Massart's Finite Class Lemma: If $A$ is finite, then $$R(A)\leq \max\_{a\in A} ||a||_2 \frac{\sqrt{2\log |A|}}{m}$$
+2. Talagrand's Contraction Lemma: Recall that we say a function $\Phi$ is [L-Lipchitz](https://en.wikipedia.org/wiki/Lipschitz_continuity) when $|\Phi(x)-\Phi(y)|\leq L(x-y), x, y\in\text{dom}(\Phi)$. Now, if $\Phi$ is from $\mathbb{R}\to\mathbb{R}$, and we have a set of vectors $A\subseteq \mathbb{R}^n$, define $\Phi(A)=\\{(\Phi(a_1),...\Phi(a_n)|a\in A\\}$. It can be shown that $$R(\Phi(A))\leq L\*R(A)$$
 
 
 
