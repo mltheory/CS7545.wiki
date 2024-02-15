@@ -75,7 +75,7 @@ $$\mathcal{F}\_j \coloneqq \left\\{ x\mapsto \sum_{k=1}^H w_k \phi(f_k(x)): f_k\
 
 1. **Graded.** Define $\mathcal{F}\_1 \coloneqq \left\\{ x\mapsto \langle w, x \rangle : \\|w\\|\_1\leq B\_1 \right\\}$ and suppose $\\|x_i\\|_\infty\leq C$ for all $1\leq i \leq m$. Prove that
 $$\mathfrak{R}_S(\mathcal{F}_1) \leq B_1C \sqrt{\frac{2\log 2n}{m}}.$$
-**Hint.** Use Holder's inequality and Massart's lemma.
+**Hint.** Use Holder's inequality and Massart's finite class lemma.
 
 2. **Graded.** Prove that $\mathfrak{R}\_S(\mathcal{F}\_j) \leq 2LB\_j \mathfrak{R}\_S(\mathcal{F}\_{j-1})$ for $2 \leq j \leq D$. **Hint.** Use Holder's inequality and Talagrand's contraction lemma. You may use part (4) without proof.
 
