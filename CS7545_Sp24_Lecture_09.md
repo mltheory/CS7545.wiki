@@ -4,16 +4,18 @@
 <h3 align=center> February 13, 2024 </h3>
 <h4 align=center> Scribes: Vedaant Shah, Jerry Xiong</h4>
 
-## Rademacher Complexity: Setting
-Recall that in our setting for defining Rademacher complexity, we are working with an input space $X$, distribution $D$ over $X$, and a function class $\mathcal{F}\subseteq \\{f:X\to\mathcal{R}\\}$. One way (not mentioned last time) to interpret $\mathcal{F}$ is to view it as representing a class of loss functions, in which we wish to quantify how complex the our loss function class is using Rademacher complexity.
+## Rademacher Complexity: Setting And Review
+Recall that in our setting for defining Rademacher complexity from last time, we are working with an input space $X$, distribution $D$ over $X$, and a function class $\mathcal{F}\subseteq \\{f:X\to\mathbb{R}\\}$. One way (not mentioned last time) to interpret $\mathcal{F}$ is to view it as representing a class of loss functions, in which we wish to quantify how complex the our loss function class is using Rademacher complexity. 
 
-We then define a Rademacher random variable as $\sigma_i$ which takes values 1 and -1 with probability 0.5 each. A Rademacher random vector is defined as $\sigma=(\sigma_1,...\sigma_m)$ where each $\sigma_i$ is an independent Rademacher random variable. From here, we defined the empirical Rademacher complexity of $\mathcal{F}$ with respect to some iid sample $S=\\{x_1,...x_m\\}\sim D^m$ as 
-$$\hat{R_S}(\mathcal{F})=\mathbb{E}\_{\sigma} [\sup\_{f \in \mathcal{F}}\frac{1}{m}\sum_{i=1}^m \sigma_i f(x_i)]$$ We then defined the general Rademacher complexity of $\mathcal{F}$ on $X$ as $R(F)=\mathbb{E}\_{S\sim D^m}[\hat{R_S}(\mathcal{F})]$.
+We define a Rademacher random variable as $\sigma_i$ which takes values 1 and -1 with probability 0.5 each. A Rademacher random vector is defined as $\sigma=(\sigma_1,...\sigma_m)$ where each $\sigma_i$ is an independent Rademacher random variable. From here, we say the empirical Rademacher complexity of $\mathcal{F}$ with respect to some iid sample $S=\\{x_1,...x_m\\}\sim D^m$ is
+$$\hat{R_S}(\mathcal{F})=\mathbb{E}\_{\sigma} [\sup\_{f \in \mathcal{F}}\frac{1}{m}\sum_{i=1}^m \sigma_i f(x_i)]$$ Likewise, the general Rademacher complexity of $\mathcal{F}$ on $X$ as $R(F)=\mathbb{E}\_{S\sim D^m}[\hat{R_S}(\mathcal{F})]$.
+
+Today, we will use this same setting to analyze some examples and properties of Rademacher complexity.
 
 ## Rademacher Complexity: Basic Examples
 Now, let us consider some basic examples of Rademacher complexity. 
 
-As the first example, let $X\subseteq \mathcal{R}, S=\\{0,1\\}, \mathcal{F}=\\{f\\}$ where $f(x)$ is defined as $1$ when $x\geq 1$ and $-1$ otherwise. Thus, we have $$\hat{R_S}(\mathcal{F})=\mathbb{E}\_{\sigma}[\sup\_{f \in \mathcal{F}}\frac{1}{m}\sum_{i=1}^m \sigma_i f(x_i)]=\frac{1}{2}\mathbb{E}\_{\sigma}[\sum_{i=1}^2 \sigma_i f(x_i)]$$ since $m=2$ and $\mathcal{F}$ only contains $f$, allowing us to remove the sup. From here, note that $\sigma$ can be either $(-1, -1), (-1, 1), (1, -1), (1, 1)$, each with probability $\frac{1}{4}$, allowing us to expand the expectation to get
+As the first example, let $X\subseteq \mathcal{R}, S=\\{0,1\\}, \mathcal{F}=\\{f\\}$ where $f(x)$ is defined as $1$ when $x\geq 1$ and $-1$ otherwise. We have $$\hat{R_S}(\mathcal{F})=\mathbb{E}\_{\sigma}[\sup\_{f \in \mathcal{F}}\frac{1}{m}\sum_{i=1}^m \sigma_i f(x_i)]=\frac{1}{2}\mathbb{E}\_{\sigma}[\sum_{i=1}^2 \sigma_i f(x_i)]$$ since $m=2$ and $\mathcal{F}$ only contains $f$, allowing us to remove the sup. From here, note that $\sigma$ can be either $(-1, -1), (-1, 1), (1, -1), (1, 1)$, each with probability $\frac{1}{4}$, allowing us to expand the expectation to get
 $$\frac{1}{2}(\frac{1}{4}(-1f(0)-1f(1))+\frac{1}{4}(-1f(0)+1f(1))+\frac{1}{4}(1f(0)-1f(1))+\frac{1}{4}(1f(0)+1f(1)))=$$
 $$\frac{1}{2}\*\frac{1}{4}(-1\*(-1)-1\*1-1\*(-1)+1\*1+1\*-1-1\*1+1\*(-1)+1\*1)=\frac{1}{8}(1-1+1+1-1-1-1+1)=\frac{1}{8}(0)=0$$
 
@@ -65,9 +67,27 @@ $$\mathfrak{R}_S(\mathcal{F}) \le \frac{BC}{\sqrt m}.$$
 \end{align*}
 ```
 
-## Why Rademacher Complexity?
-1. Easy to work with, has nice properties (see below)
-2. Lets you get a nearly tight bound on uniform deviations
+## Why Use Rademacher Complexity?
+Although we have seen some examples, you may ask why Rademacher complexity is useful for quantifying the "complexity" of function classes. Below are the two main reasons that we choose to use Rademacher complexity:
+1. Easy to work with, has nice properties (see properties below)
+2. Let's you get a nearly tight bound on uniform deviations, even when $\mathbb{H}$ is not finite (will see in future lectures)
+
+## Rademacher Complexity for Vectors
+A more general form of defining Rademacher complexity is to consider a set of vectors $A\subseteq \mathbb{R}^m$, where the elements $a\in A$ are vectors of the form $a=(a_1,..a_m)\in\mathbb{R}^m$. We then define the Rademacher complexity of $A$ as $$R(A)=\mathbb{E}_{\sigma}[\sup_{a\in A}\frac{1}{m}\sum_{i=1}^m \sigma_i a_i$$. 
+
+Note that this definition is a more general form of the Rademacher complexity for functions since if we have some set $S\sim D^m$ and function class $\mathbb{F}$, we can define a set of vectors $A$ such that each vector $a\in A$ is of the form $a=(f(x_1),..f(x_m))$ for some $f\in\mathbb{F}$. Clearly, we can see that $R(A)= \hat{R_S}(\mathbb{F})$, meaning that the vector definition is more general. As such, we will mention some properties below of Rademacher complexity in the vector form, noting that they still hold for the function form by this reasoning.
+
+## Basic Properties (prove as an exercise)
+1. $R(cA)=|c|R(A)$
+2. If $A'\subseteq A$, then $R(A')\leq R(A)$
+3. Define the [Minkowski Sum](https://en.wikipedia.org/wiki/Minkowski_addition) of two sets of vectors $A, A'$ as $A+A'=\\{a+a'|a\in A, a'\in A'\\}. We have $R(A+A')=R(A)+R(A')$
+4. For a set of vectors $A$, define the [convex hull](https://en.wikipedia.org/wiki/Convex_hull) as $\text{conv}(A)=\\{\sum_{i=1}^{|A|} \lambda_i a^{(i)}|\lambda_i=0, \sum_{i=1}^{|A|} \lambda_i = 1\\}. We have that $R(\text{conv}(A))=R(A)$.
+
+## Key Lemmas
+1. Massart's Finite Class Lemma: If $A$ is finite, then $$R(A)\leq \max_{a\in A} ||a||_2 \frac{\sqrt{2\log |A|}}{m}$$
+2. Talagrand's Contraction Lemma: Recall that we say a function $\Phi$ is [L-Lipchitz](https://en.wikipedia.org/wiki/Lipschitz_continuity) when $|\Phi(x)-\Phi(y)|\leq L(x-y), x, y\in\text{dom}(\Phi)$. Now, if $\Phi$ is from $\mathbb{R}\to\mathbb{R}$, and we have a set of vectors $A\subseteq \mathbb{R}^n$, define $\Phi(A)=\\{(\Phi(a_1),...\Phi(a_n)|a\in A\\}$. It can be shown that $$R(\Phi(A))\leq LR(A)$$
+
+
 
 ## Homework
 In this problem, we will prove a classical bound on the Rademacher complexity of neural networks. Suppose the input space is $\mathcal{X} = \mathbb{R}^n$ and we have a training set $S=\\{(x_i,y_i)\\}\_{i=1}^m$. Let $\phi:\mathbb{R}\to\mathbb{R}$ be an $L$-Lipschitz activation function such that $\phi(0)=0$ (*e.g.*, the ReLU function). Define the class of neural networks of depth $2\leq j \leq D$ and width $H$ with $\ell_1$-bounded weights recursively as
