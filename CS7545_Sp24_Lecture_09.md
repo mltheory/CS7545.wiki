@@ -82,7 +82,7 @@ Note that this definition is a more general form of the Rademacher complexity fo
 1. $R(cA)=|c|R(A)$
 2. If $A'\subseteq A$, then $R(A')\leq R(A)$
 3. Define the [Minkowski Sum](https://en.wikipedia.org/wiki/Minkowski_addition) of two sets of vectors $A, A'$ as $A+A'=\\{a+a'|a\in A, a'\in A'\\}$. We have $R(A+A')=R(A)+R(A')$
-4. For a set of vectors $A$, define the [convex hull](https://en.wikipedia.org/wiki/Convex_hull) of $A$ as $$\text{conv}(A)=\\{\sum\_{i=1}^{|A|} \lambda_i a^{(i)}|\lambda_i=0, \sum\_{i=1}^{|A|} \lambda_i = 1\\}$$ We have that $R(\text{conv}(A))=R(A)$.
+4. For a set of vectors $A$, define the [convex hull](https://en.wikipedia.org/wiki/Convex_hull) of $A$ as $$\text{conv}(A)=\\{\sum\_{i=1}^{|A|} \lambda_i a^{(i)}|\lambda_i\geq0, \sum\_{i=1}^{|A|} \lambda_i = 1\\}$$ We have that $R(\text{conv}(A))=R(A)$.
 
 ## Key Lemmas
 1. Massart's Finite Class Lemma: If $A$ is finite, then $$R(A)\leq \max\_{a\in A} ||a||_2 \frac{\sqrt{2\log |A|}}{m}$$
