@@ -51,6 +51,8 @@ $$= \underset{S,S', \sigma}{\mathbb{E}} \left[\underset{f \in \mathcal{F}}{\sup}
 
 $$\leq \underset{S,S', \sigma}{\mathbb{E}} \left[\left(\underset{f \in \mathcal{F}}{\sup} \frac{1}{m} \underset{i=1}{\sum^m} \sigma_if(x'_i)\right) + \left(\underset{f \in \mathcal{F}}{\sup}\frac{1}{m}\underset{i=1}{\sum^m} -\sigma_if(x_i)\right)\right]$$
 
+$$= \underset{S', \sigma}{\mathbb{E}} \left[\underset{f \in \mathcal{F}}{\sup} \frac{1}{m} \underset{i=1}{\sum^m} \sigma_if(x'_i)\right] + \underset{S \sigma}{\mathbb{E}} \left[\underset{f \in \mathcal{F}}{\sup} \frac{1}{m} \underset{i=1}{\sum^m} -\sigma_if(x_i)\right]$$
+
 ## Homework
 Suppose $A\subseteq \mathbb{R}^m$.
 
