@@ -7,7 +7,7 @@
 ## Recall Setup
 $\mathcal{X}$ is an input space. $\mathcal{D}$ is a distribution on $\mathcal{X}$. Our sample is $S = \\{x_1, ..., x_m\\}$ drawn i.i.d. from $\mathcal{D}$. $\mathcal{F} \subseteq \\{f: \mathcal{X} \rightarrow \mathbb{R}\\}$ is the class of functions. $\sigma = (\sigma_1, ..., \sigma_m)$ is a Rademacher random variable, so each $\sigma_i \in \\{-1, 1\\}$ chosen independently with equal probability. We have the following definitions of the Emperical Rademacher Complexity and Rademacher Complexity respectively.
 
-$$\widehat{R}_S(\mathcal{F}) = \underset{\sigma}{\mathbb{E}} [\sup_{f \in \mathcal{F}} \frac{1}{m} \sum_{i=1}^m \sigma_i f(x_i)]$$
+$$\widehat{R}_S(\mathcal{F}) = \underset{\sigma}{\mathbb{E}} [\underset{f \in \mathcal{F}}{\sup} \frac{1}{m} \sum_{i=1}^m \sigma_i f(x_i)]$$
 
 ## Homework
 Suppose $A\subseteq \mathbb{R}^m$.
