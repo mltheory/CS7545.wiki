@@ -9,7 +9,7 @@ $\mathcal{X}$ is an input space. $\mathcal{D}$ is a distribution on $\mathcal{X}
 
 $$\widehat{R}_S(\mathcal{F}) = \mathbb{E}_\sigma [\sup_{f \in \mathcal{F}} \frac{1}{m} \sum_{i=1}^m \sigma_i f(x_i)]$$
 
-$$\widehat{R}_S(\mathcal{F}) = \mathbb{E}_\sigma$$
+$$\widehat{R}_S(\mathcal{F}) = \underset{\sigma}{\mathbb{E}}$$
 
 ## Homework
 Suppose $A\subseteq \mathbb{R}^m$.
