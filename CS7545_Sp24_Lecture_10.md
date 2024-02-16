@@ -45,7 +45,7 @@ Our second trick is symmetrization. This step is why we use Rademacher random va
 
 $$= \underset{S,S', \sigma}{\mathbb{E}} \left[\underset{f \in \mathcal{F}}{\sup} \frac{1}{m} \underset{i=1}{\sum^m} \sigma_i(f(x'_i) - f(x_i))\right]$$
 
-Why is this true? If $\sigma_i = 1$ then the summand $f(x'_i) - f(x_i)$ stays the same. If $\sigma_i = -1$ then the summand becomes $f(x_i) - f(x'_i)$. We're taking the expectation over both $S$ and $S'$, so we are integrating over all draws of $S,S' \sim \mathcal{D}^m$. For a fixed $\\{z_1, ..., z_m\\}$ and $\\{z'_1, ..., z'_m\\}$, it is equally likely that $S = \\{z_1, ..., z_m\\}$ while $S' = \\{z'_1, ..., z'_m\\}$$ as it is that $S = \\{z'_1, ..., z'_m\}$ and $S' = \{z_1, ..., z_m\}$. This means that the sum of all $S,S'$ is symmetric and all $\sigma_i$ does is change the order of that summation.
+Why is this true? If $\sigma_i = 1$ then the summand $f(x'_i) - f(x_i)$ stays the same. If $\sigma_i = -1$ then the summand becomes $f(x_i) - f(x'_i)$. We're taking the expectation over both $S$ and $S'$, so we are integrating over all draws of $S,S' \sim \mathcal{D}^m$. For a fixed $\\{z_1, ..., z_m\\}$ and $\\{z'_1, ..., z'_m\\}$, it is equally likely that $S = \\{z_1, ..., z_m\\}$ while $S' = \\{z'_1, ..., z'_m\\}$$ as it is that $S = \\{z'_1, ..., z'_m\\}$ and $S' = \\{z_1, ..., z_m\\}$. This means that the sum of all $S,S'$ is symmetric and all $\sigma_i$ does is change the order of that summation.
 
 ## Homework
 Suppose $A\subseteq \mathbb{R}^m$.
