@@ -4,7 +4,7 @@
 <h3 align=center> February 15, 2024 </h3>
 <h4 align=center> Scribes:Meena Nagarajan, Caleb McFarland</h4>
 
-## Recall Setup
+## Setup
 $\mathcal{X}$ is an input space. $\mathcal{D}$ is a distribution on $\mathcal{X}$. Our sample is $S = \\{x_1, ..., x_m\\}$ drawn i.i.d. from $\mathcal{D}$. $\mathcal{F} \subseteq \\{f: \mathcal{X} \rightarrow \mathbb{R}\\}$ is the class of functions. $\sigma = (\sigma_1, ..., \sigma_m)$ is a Rademacher random variable, so each $\sigma_i \in \\{-1, 1\\}$ chosen independently with equal probability. We have the following definitions of the Emperical Rademacher Complexity and Rademacher Complexity respectively.
 
 $$\widehat{\mathfrak{R}}_S(\mathcal{F}) = \underset{\sigma}{\mathbb{E}} \left[\underset{f \in \mathcal{F}}{\sup} \frac{1}{m} \underset{i=1}{\sum^m} \sigma_i f(x_i)\right]$$
@@ -12,6 +12,8 @@ $$\widehat{\mathfrak{R}}_S(\mathcal{F}) = \underset{\sigma}{\mathbb{E}} \left[\u
 $$\mathfrak{R}(\mathcal{F}) = \underset{S \sim \mathcal{D}^m}{\mathbb{E}}[\widehat{\mathfrak{R}}_S(\mathcal{F})]$$
 
 We want to to use the Rademacher Complexity to bound the uniform deviations $\underset{h \in \mathcal{H}}{\sup}|L(h) - \widehat{L}_S(h)|$ when $|H| = \infty$. We will generalize the uniform devations to $f: \mathcal{X} \rightarrow \mathbb{R}$ and get the desired bound as a corollary.
+
+Let $L(f) = \underset{\mathcal{X} \sim \mathcal{D}}{\mathbb{E}}[f(x)]$ and let $\widehat{L}_S(f) = \frac{1}{m} \underset{i=1}{\sum^m}f(x_i)$.
 
 ## Homework
 Suppose $A\subseteq \mathbb{R}^m$.
