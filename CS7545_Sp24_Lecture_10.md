@@ -22,8 +22,8 @@ Here you can think of $L(f)$ as the true mean and $\widehat{L}_S(f)$ as the samp
 ## Symmetrization Theorem
 Suppose $\mathcal{F} \subseteq \\{f: \mathcal{X} \rightarrow \mathbb{R}\\}$. Then $\displaystyle\underset{S \sim \mathcal{D}^m}{\mathbb{E}}\left[\underset{f \in \mathcal{F}}{\sup}L(f) - \widehat{L}_S(f)\right] \leq 2\mathfrak{R}(f)$. Note that there is a close lower bound proved in the homework, so this shows that studying uniform deviations is essentially the same as studying Rademacher complexity.
 
-#proof
-By definition, 
+### proof
+By definition, $\displaystyle L(f) = \underset{S \sim \mathcal{D}^m}{\mathbb{E}}[\widehat{L}_S(f)]$. Our first trick is to introduce a "ghost sample" $S'$ drawn i.i.d. from $\mathcal{D}$ and write $\displaystyle L(f) = \underset{S' \sim \mathcal{D}^m}{\mathbb{E}}[\widehat{L}_S'(f)]
 
 ## Homework
 Suppose $A\subseteq \mathbb{R}^m$.
