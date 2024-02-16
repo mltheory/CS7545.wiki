@@ -102,7 +102,7 @@ $$\widehat{\mathfrak{R}}\_S(\mathcal{F}_1) \leq B_1C \sqrt{\frac{2\log 2n}{m}}.$
 
 2. **Graded.** Prove that $\widehat{\mathfrak{R}}\_S(\mathcal{F}\_j) \leq 2LB\_j \widehat{\mathfrak{R}}\_S(\mathcal{F}\_{j-1})$ for $2 \leq j \leq D$. **Hint.** Use Holder's inequality and Talagrand's contraction lemma. You may use part (4) without proof.
 
-3. **Graded.** Use parts (1) and (2) to show an upper bound on the Rademacher complexity of $\mathfrak{R}_S(\mathcal{F}_D)$. (You must use parts (1) and (2)).
+3. **Graded.** Use parts (1) and (2) to show an upper bound on $\widehat{\mathfrak{R}}_S(\mathcal{F}_D)$. (You must use parts (1) and (2)).
 
 4. **Ungraded, optional.** Prove that if a function class $\mathcal{G}$ contains the zero function, then
 $$\mathbb{E}\_\sigma \left[\sup\_{g\in\mathcal{G}} \frac{1}{m} \left| \sum\_{i=1}^m \sigma\_i g(x_i) \right|\right] \leq 2\widehat{\mathfrak{R}}\_S(\mathcal{G}).$$
