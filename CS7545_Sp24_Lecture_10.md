@@ -13,7 +13,7 @@ $$\mathfrak{R}(\mathcal{F}) = \underset{S \sim \mathcal{D}^m}{\mathbb{E}}[\wideh
 
 We want to to use the Rademacher Complexity to bound the uniform deviations $\underset{h \in \mathcal{H}}{\sup}|L(h) - \widehat{L}_S(h)|$ when $|H| = \infty$. We will generalize the uniform devations to $f: \mathcal{X} \rightarrow \mathbb{R}$ and get the desired bound as a corollary.
 
-Let $L(f) = \underset{\mathcal{X} \sim \mathcal{D}}{\mathbb{E}}[f(x)]$ and let $\widehat{L}_S(f) = \frac{1}{m} \sum_{i=1}^mf(x_i)$.
+Let $L(f) = \underset{\mathcal{X} \sim \mathcal{D}}{\mathbb{E}}[f(x)]$ and let $\widehat{L}_S(f) = \frac{1}{m} \sum_\{i=1\}^mf(x_i)$.
 
 ## Homework
 Suppose $A\subseteq \mathbb{R}^m$.
