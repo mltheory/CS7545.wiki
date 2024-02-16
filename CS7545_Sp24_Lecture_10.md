@@ -33,7 +33,13 @@ $$\underset{S \sim \mathcal{D}^m}{\mathbb{E}} \left[\underset{f \in \mathcal{F}}
 
 $$= \underset{S \sim \mathcal{D}^m}{\mathbb{E}} \left[\underset{f \in \mathcal{F}}{\sup} \underset{S' \sim \mathcal{D}^m}{\mathbb{E}}[\widehat{L}_{S'}(f)] - \widehat{L}_S(f)\right]$$
 
-$$= \underset{S \sim \mathcal{D}^m}{\mathbb{E}} \left[\underset{f \in \mathcal{F}}{\sup} \underset{S' \sim \mathcal{D}^m}{\mathbb{E}}[\widehat{L}_{S'}(f) - \widehat{L}_S(f)]\right]$$ because $S$ and $S'$ are independent
+$$= \underset{S \sim \mathcal{D}^m}{\mathbb{E}} \left[\underset{f \in \mathcal{F}}{\sup} \underset{S' \sim \mathcal{D}^m}{\mathbb{E}}[\widehat{L}_{S'}(f) - \widehat{L}_S(f)]\right]$$
+
+because $S$ and $S'$ are independent. Subadditivity of the supremum states that the supremum of a sum is at most the sum of the supremum, so we proceed as follows.
+
+$$\leq \underset{S,S'}{\mathbb{E}} \left[\underset{f \in \mathcal{F}}{\sup} \widehat{L}_{S'}(f) - \widehat{L}_S(f)\right]$$
+
+$$= \underset{S,S'}{\mathbb{E}} \left[\underset{f \in \mathcal{F}}{\sup} \frac{1}{m} \underset{i=1}{\sum^m} (f(x'_i) - f(x_i))\right]$$
 
 ## Homework
 Suppose $A\subseteq \mathbb{R}^m$.
