@@ -23,7 +23,7 @@ Here you can think of $L(f)$ as the true mean and $\widehat{L}_S(f)$ as the samp
 Suppose $\mathcal{F} \subseteq \\{f: \mathcal{X} \rightarrow \mathbb{R}\\}$. Then $\displaystyle\underset{S \sim \mathcal{D}^m}{\mathbb{E}}\left[\underset{f \in \mathcal{F}}{\sup}L(f) - \widehat{L}_S(f)\right] \leq 2\mathfrak{R}(f)$. Note that there is a close lower bound proved in the homework, so this shows that studying uniform deviations is essentially the same as studying Rademacher complexity.
 
 ### proof
-By definition, $\displaystyle L(f) = \underset{S \sim \mathcal{D}^m}{\mathbb{E}}[\widehat{L}_S(f)]$. Our first trick is to introduce a "ghost sample" $S'$ drawn i.i.d. from $\mathcal{D}$ and write the following.
+By definition, $\displaystyle L(f) = \underset{S \sim \mathcal{D}^m}{\mathbb{E}}[\widehat{L}_S(f)]$. Our first trick is to introduce a "ghost sample" $S' = \\{x'_1, ..., x'_m\\}$ drawn i.i.d. from $\mathcal{D}$ and write the following.
 
 $$L(f) = \underset{S' \sim \mathcal{D}^m}{\mathbb{E}}[\widehat{L}_{S'}(f)]$$
 
@@ -40,6 +40,12 @@ because $S$ and $S'$ are independent. Subadditivity of the supremum states that 
 $$\leq \underset{S,S'}{\mathbb{E}} \left[\underset{f \in \mathcal{F}}{\sup} \widehat{L}_{S'}(f) - \widehat{L}_S(f)\right]$$
 
 $$= \underset{S,S'}{\mathbb{E}} \left[\underset{f \in \mathcal{F}}{\sup} \frac{1}{m} \underset{i=1}{\sum^m} (f(x'_i) - f(x_i))\right]$$
+
+Our second trick is symmetrization. This step is why we use Rademacher random variables as opposed to some other kind of random variable.
+
+$$= \underset{S,S', \sigma}{\mathbb{E}} \left[\underset{f \in \mathcal{F}}{\sup} \frac{1}{m} \underset{i=1}{\sum^m} \sigma_i(f(x'_i) - f(x_i))\right]$$
+
+Why is this true?
 
 ## Homework
 Suppose $A\subseteq \mathbb{R}^m$.
