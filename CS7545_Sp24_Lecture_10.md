@@ -2,7 +2,9 @@
 <h4 align=center> Instructor: Tyler LaBonte</h4>
 <h2 align=center> Notes for Lecture 10</h2>
 <h3 align=center> February 15, 2024 </h3>
-<h4 align=center> Scribes:</h4>
+<h4 align=center> Scribes:Meena Nagarajan, Caleb McFarland</h4>
+##Review
+$\mathcal{X}$ is an input space. $\mathcal{D}$ is a distribution on $\mathcal{X}$. Our sample is $S = \{x_1, ..., x_m\}$ drawn i.i.d. from $\mathcal{D}$.
 
 ## Homework
 Suppose $A\subseteq \mathbb{R}^m$.
