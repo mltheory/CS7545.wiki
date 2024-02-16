@@ -9,7 +9,9 @@ $\mathcal{X}$ is an input space. $\mathcal{D}$ is a distribution on $\mathcal{X}
 
 $$\widehat{\mathfrak{R}}_S(\mathcal{F}) = \underset{\sigma}{\mathbb{E}} \left[\underset{f \in \mathcal{F}}{\sup} \frac{1}{m} \underset{i=1}{\sum^m} \sigma_i f(x_i)\right]$$
 
-$$\mathfrak{R}(\mathcal{F}) = \underset{S \sim \mathcal{D}}{\mathbb{E}}[\widehat{\mathfrak{R}}_S(\mathcal{F})]$$
+$$\mathfrak{R}(\mathcal{F}) = \underset{S \sim \mathcal{D}^m}{\mathbb{E}}[\widehat{\mathfrak{R}}_S(\mathcal{F})]$$
+
+We want to to use the Rademacher Complexity to bound the uniform deviations $\underset{h \in \mathcal{H}}{\sup}|L(h) - \widehat{L}_S(h)|$ when $|H| = \infty$. We will generalize the uniform devations to $f: \mathcal{X} \rightarrow \mathbb{R}$ and get the desired bound as a corollary.
 
 ## Homework
 Suppose $A\subseteq \mathbb{R}^m$.
