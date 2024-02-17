@@ -85,27 +85,27 @@ $$g(S) = \underset{f \in \mathcal{F}}{sup} L(f) - \widehat{L}_{S}(f)$$
 
 We need 
 
-$$g(S') - g(S) \leq C_1$$
+$$ g(S') - g(S) \leq C_1$$
 
-$$\underset{f \in \mathcal{F}}{sup} L(f) - \widehat{L}_{S'}(f) - \underset{f \in \mathcal{F}}{sup} L(f) - \widehat{L}_{S}(f)$$
+$$ \underset{f \in \mathcal{F}}{sup} L(f) - \widehat{L}_{S'}(f) - \underset{f \in \mathcal{F}}{sup} L(f) - \widehat{L}_{S}(f)$$
 
 Using subadditivity,
 
-$$\leq \underset{f \in \mathcal{F}}{sup} L(f) - \widehat{L}_{S'}(f) - L(f) + \widehat{L}_{S}(f)$$
+$$ \leq \underset{f \in \mathcal{F}}{sup} L(f) - \widehat{L}_{S'}(f) - L(f) + \widehat{L}_{S}(f)$$
 
-$$= \underset{f \in \mathcal{F}}{sup} \widehat{L}_{S}(f) - \widehat{L}_{S'}(f)$$
+$$ = \underset{f \in \mathcal{F}}{sup} \widehat{L}_{S}(f) - \widehat{L}_{S'}(f)$$
 
-$$= \underset{f \in \mathcal{F}}{sup} \frac{1}{m} \Sigma_{j = 1}^{m}(f(X_j) - f(X_j')$$
+$$ = \underset{f \in \mathcal{F}}{sup} \frac{1}{m} \Sigma_{j = 1}^{m}(f(X_j) - f(X_j')$$
 
-$$where S = {X_1, ....., X_m}$$
+$$ where S = {X_1, ....., X_m}$$
 
-$$S' = {X_1', ....., X_m'}$$
+$$ S' = {X_1', ....., X_m'}$$
 
 But $S = S'$ except when $X_i \not= X_i'$
 
-$$= \underset{f \in \mathcal{F}}{sup} \frac{f(X_i) - f(X_i')}{m} $$
+$$ = \underset{f \in \mathcal{F}}{sup} \frac{f(X_i) - f(X_i')}{m} $$
 
-$$\leq \frac{1}{m}$$
+$$ \leq \frac{1}{m}$$
 
 
 ## Homework
