@@ -61,41 +61,43 @@ $$= \mathfrak{R}(\mathcal{F}) + \mathfrak{R}(\mathcal{F}) = 2\mathfrak{R}(\mathc
 ### Theorem:
 Suppose $\mathcal{F} \subseteq {f: \mathcal{X} \rightarrow {0, 1}}$
 Then for any $\delta > 0$, with probability at least $1 - \delta$ over $S \sim D^m$, for all $f \in \mathcal{F}$, we have:
-1. $$L(f) \subseteq \widehat{L}_{S}(f) + 2\mathcal{R}(\mathcal{F}) + \sqrt{\frac{log\frac{1}{\delta}}{2m}}$$
+1. $$L(f) \subseteq \widehat{L}_{S}(f) + 2\mathcal{R}(\mathcal{F}) + \sqrt{\frac{\log\frac{1}{\delta}}{2m}}$$
 2. $$L(f) \subseteq \widehat{L}_{S}(f) + 2\widehat{\mathcal{R}}_{S}(\mathcal{F}) + 3\sqrt{\frac{\log\frac{2}{\delta}}{2m}}$$
 
 
 We introduce a new concentration bound called McDiarmid’s inequality.
 Suppose $g: \mathcal{X}^m \rightarrow R$ i.e., $g(S) =$ real number. And there exists $C_1, ......, C_m > 0$ such that for all
 
-$$S = \\{X_1, ....., X_m\\}$$
+$$S = \\{X_1, ..., X_i, ..., X_m\\}$$
 
-$$S' = \\{X_1', ......, X_m'\\}$$
+$$S' = \\{X_1, ..., X'_i, ..., X_m\\}$$
 
-$$|g(S) - g(S')| \leq C_1$$
+where $S$ and $S'$ differ only at position $i$,
+
+$$|g(S) - g(S')| \leq C_i$$.
 
 Then for all $\epsilon > 0$,
 
-$$\underset{S \sim D^m}{Pr}[g(s) - \mathbb{E}[g(s)] \geq \epsilon] \leq exp(\frac{-2\epsilon ^2}{\Sigma_{i=1}^{m}C_i^2})$$
+$$\underset{S \sim D^m}{Pr}[g(s) - \mathbb{E}[g(s)] \geq \epsilon] \leq \exp(\frac{-2\epsilon ^2}{\Sigma_{i=1}^{m}C_i^2})$$
 
 ### Proof:
 Set 
 
-$$g(S) = \underset{f \in \mathcal{F}}{sup} L(f) - \widehat{L}_{S}(f)$$
+$$g(S) = \underset{f \in \mathcal{F}}{\sup} L(f) - \widehat{L}_{S}(f)$$
 
 We need 
 
 $$ g(S') - g(S) \leq C_1$$
 
-$$ \underset{f \in \mathcal{F}}{sup} L(f) - \widehat{L}_{S'}(f) - \underset{f \in \mathcal{F}}{sup} L(f) - \widehat{L}_{S}(f)$$
+$$ \underset{f \in \mathcal{F}}{\sup} L(f) - \widehat{L}_{S'}(f) - \underset{f \in \mathcal{F}}{sup} L(f) - \widehat{L}_{S}(f)$$
 
 Using subadditivity,
 
-$$ \leq \underset{f \in \mathcal{F}}{sup} L(f) - \widehat{L}_{S'}(f) - L(f) + \widehat{L}_{S}(f)$$
+$$ \leq \underset{f \in \mathcal{F}}{\sup} L(f) - \widehat{L}_{S'}(f) - L(f) + \widehat{L}_{S}(f)$$
 
-$$ = \underset{f \in \mathcal{F}}{sup} \widehat{L}_{S}(f) - \widehat{L}_{S'}(f)$$
+$$ = \underset{f \in \mathcal{F}}{\sup} \widehat{L}_{S}(f) - \widehat{L}_{S'}(f)$$
 
-$$ = \underset{f \in \mathcal{F}}{sup} \frac{1}{m} \Sigma_{j = 1}^{m}(f(X_j) - f(X_j')$$
+$$ = \underset{f \in \mathcal{F}}{\sup} \frac{1}{m} \Sigma_{j = 1}^{m}(f(X_j) - f(X_j')$$
 
 $$ where S = {X_1, ....., X_m}$$
 
