@@ -59,8 +59,8 @@ because $S$ and $S'$ have the same distribution and $\sigma_i$ and $-\sigma_i$ h
 $$= \mathfrak{R}(\mathcal{F}) + \mathfrak{R}(\mathcal{F}) = 2\mathfrak{R}(\mathcal{F})$$
 
 ### Theorem:
-Suppose $\mathcal{F} \subseteq \{f: \mathcal{X} \rightarrow \{0, 1\}\}$\\
-Then for any $\delta > 0$, with probability at least $1 - \delta$ over $S \sim D^m$, for all $f \in \mathcal{F}$, we have:\\
+Suppose $\mathcal{F} \subseteq {f: \mathcal{X} \rightarrow {0, 1}}$
+Then for any $\delta > 0$, with probability at least $1 - \delta$ over $S \sim D^m$, for all $f \in \mathcal{F}$, we have:
 \begin{itemize}
     \item $L(f) \subseteq \widehat{L}_{S}(f) + 2\mathcal{R}(\mathcal{F}) + \sqrt{\frac{log\frac{1}{\delta}}{2m}}$ 
     \item $L(f) \subseteq \widehat{L}_{S}(f) + 2\widehat{\mathcal{R}}_{S}(\mathcal{F}) + 3\sqrt{\frac{log\frac{2}{\delta}}{2m}}$ 
