@@ -59,7 +59,7 @@ because $S$ and $S'$ have the same distribution and $\sigma_i$ and $-\sigma_i$ h
 $$= \mathfrak{R}(\mathcal{F}) + \mathfrak{R}(\mathcal{F}) = 2\mathfrak{R}(\mathcal{F})$$
 
 ### Theorem:
-Suppose $\mathcal{F} \subseteq {f: \mathcal{X} \rightarrow {0, 1}}$
+Suppose $\mathcal{F} \subseteq \\{f: \mathcal{X} \rightarrow {0, 1}\\}$
 Then for any $\delta > 0$, with probability at least $1 - \delta$ over $S \sim D^m$, for all $f \in \mathcal{F}$, we have:
 
 1. $$L(f) \leq \widehat{L}_{S}(f) + 2\mathcal{R}(\mathcal{F}) + \sqrt{\frac{\log\frac{1}{\delta}}{2m}}$$
