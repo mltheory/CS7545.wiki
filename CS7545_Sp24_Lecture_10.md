@@ -97,7 +97,7 @@ Using subadditivity,
 
 $$ \leq \underset{f \in \mathcal{F}}{\sup} L(f) - \widehat{L}_{S'}(f) - L(f) + \widehat{L}_S(f)$$
 
-$$ = \underset{f \in \mathcal{F}}{\sup} - \widehat{L}_{S'}(f) + \widehat{L}_S(f)$$
+$$ = \underset{f \in \mathcal{F}}{\sup} \widehat{L}_S(f) - \widehat{L}_{S'}(f)$$
 
 $$ = \underset{f \in \mathcal{F}}{\sup} \widehat{L}_S(f) - \widehat{L}_{S'}(f)$$
 
