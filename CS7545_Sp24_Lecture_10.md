@@ -76,7 +76,7 @@ $$S' = \\{X_1, ..., X'_i, ..., X_m\\}$$
 
 where $S$ and $S'$ differ only at position $i$,
 
-$$|g(S) - g(S')| \leq C_i$$.
+$$|g(S) - g(S')| \leq C_i$$
 
 Then for all $\epsilon > 0$,
 
@@ -91,11 +91,11 @@ We need
 
 $$ g(S') - g(S) \leq C_1$$
 
-$$ \underset{f \in \mathcal{F}}{\sup} L(f) - \widehat{L}_{S'}(f) - \underset{f \in \mathcal{F}}{sup} L(f) - \widehat{L}_{S}(f)$$
+$$ \underset{f \in \mathcal{F}}{\sup} L(f) - \widehat{L}_{S'}(f) - \underset{f \in \mathcal{F}}{sup} L(f) - \widehat{L}_S(f)$$
 
 Using subadditivity,
 
-$$ \leq \underset{f \in \mathcal{F}}{\sup} L(f) - \widehat{L}_{S'}(f) - L(f) + \widehat{L}_{S}(f)$$
+$$ \leq \underset{f \in \mathcal{F}}{\sup} L(f) - \widehat{L}_{S'}(f) - L(f) + \widehat{L}_S(f)$$
 
 $$ = \underset{f \in \mathcal{F}}{\sup} \widehat{L}_{S}(f) - \widehat{L}_{S'}(f)$$
 
