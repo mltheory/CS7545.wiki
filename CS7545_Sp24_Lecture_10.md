@@ -67,8 +67,8 @@ Then for any $\delta > 0$, with probability at least $1 - \delta$ over $S \sim D
 
 We introduce a new concentration bound called McDiarmid’s inequality.
 Suppose $g: \mathcal{X}^m \rightarrow R$ i.e., $g(S) =$ real number. And there exists $C_1, ......, C_m > 0$ such that for all
-$$S = {X_1, ....., X_m}$$
 
+$$S = {X_1, ....., X_m}$$
 
 $$S' = {X_1', ......, X_m'$$
 
@@ -80,6 +80,7 @@ $$\underset{S \sim D^m}{Pr}[g(s) - \mathcal{E}[g(s)] \geq \epsilon] \leq exp(\fr
 
 ### Proof:
 Set 
+
 $$g(S) = \underset{f \in \mathcal{F}}{sup} L(f) - \widehat{L}_{S}(f)$$
 
 We need 
