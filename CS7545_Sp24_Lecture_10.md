@@ -65,8 +65,8 @@ Then for any $\delta > 0$, with probability at least $1 - \delta$ over $S \sim D
 2. $L(f) \subseteq \widehat{L}_{S}(f) + 2\widehat{\mathcal{R}}_{S}(\mathcal{F}) + 3\sqrt{\frac{log\frac{2}{\delta}}{2m}}$ 
 
 
-We introduce a new concentration bound called McDiarmid’s inequality.\\
-Suppose $g: \mathcal{X}^m \rightarrow R$ i.e., g(S) = real number. And there exists C_1, ......, C_m > 0 such that for all
+We introduce a new concentration bound called McDiarmid’s inequality.
+Suppose $g: \mathcal{X}^m \rightarrow R$ i.e., $g(S) =$ real number. And there exists $C_1, ......, C_m > 0$ such that for all
 $$S = {X_1, ....., X_m}$\\ $S' = {X_1', ......, X_m'$$
 $$|g(S) - g(S')| \leq C_1$.$$
 Then for all $\epsilon > 0$,
