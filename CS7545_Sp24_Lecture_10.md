@@ -89,7 +89,7 @@ $$g(S) = \underset{f \in \mathcal{F}}{\sup} L(f) - \widehat{L}_{S}(f)$$
 
 We need 
 
-$$ g(S') - g(S) \leq C_1$$
+$$ g(S') - g(S) \leq C_i$$
 
 $$ \underset{f \in \mathcal{F}}{\sup} (L(f) - \widehat{L}_{S'}(f)) - \underset{f \in \mathcal{F}}{\sup} (L(f) - \widehat{L}_S(f))$$
 
@@ -111,6 +111,7 @@ $$ = \underset{f \in \mathcal{F}}{sup} \frac{f(X_i) - f(X_i')}{m} $$
 
 $$ \leq \frac{1}{m}$$
 
+So we should set $C_i = \frac{1}{m}$ for all $i$.
 
 ## Homework
 Suppose $A\subseteq \mathbb{R}^m$.
