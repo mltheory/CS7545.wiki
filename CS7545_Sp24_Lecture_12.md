@@ -5,10 +5,10 @@
 <h4 align=center> Scribes:</h4>
 
 ## Homework
-In lecture we studied the growth function for classes of functions taking values in the set $\\{-1, 1\\}$, but the same definition applies to classes of functions taking values in the finite set $\mathcal{Y}$. In this case, $\Pi_{\mathcal{H}}(m) \leq |\mathcal{Y}|^m$ (analogous to $2^m$ in the original setup).
+1. **Graded.** What is the VC-dimension of a union of $k$ intervals on the real line?
+        
+2. **Graded.** What is the VC-dimension of axis-aligned hyperrectangles in $\mathbb{R}^n$?
 
-  1. **Graded.** Let $\mathcal{H}\_1 \subseteq \\{h : \mathcal{X} \to \mathcal{Y}\_1\\}$ and $\mathcal{H}\_2 \subseteq \\{h : \mathcal{X} \to \mathcal{Y}\_2\\}$ be function classes and let $\mathcal{H}\_3 \subseteq \\{h : \mathcal{X} \times \mathcal{X} \to \mathcal{Y}\_1 \times \mathcal{Y}\_2\\}$ such that $\mathcal{H}\_3 = \\{(h\_1,h\_2) : h_1 \in \mathcal{H}\_1, h\_2 \in \mathcal{H}\_2\\}$. Show that 
-        $$\Pi\_{\mathcal{H}\_3}(m) = \Pi_{\mathcal{H}\_1}(m) \cdot \Pi\_{\mathcal{H}\_2}(m).$$
+3. **Graded.** A simplex in $\mathbb{R}^n$ is the intersection of $n+1$ halfspaces (not necessarily bounded). Prove that the VC-dimension of simplices in $\mathbb{R}^n$ is $\mathcal{O}(n^2\log n)$. **Hint.** Use the Sauer-Shelah lemma and the VC-dimension of halfspaces in $\mathbb{R}^n$.
 
-  2. **Graded.** Let $\mathcal{H}\_1 \subseteq \\{h : \mathcal{X} \to \mathcal{Y}_1\\}$ and $\mathcal{H}\_2 \subseteq \\{h : \mathcal{Y}\_1 \to \mathcal{Y}\_2\\}$ be function classes and let  $\mathcal{H}\_3 \subseteq \\{h : \mathcal{X} \to \mathcal{Y}\_2\\}$ such that $\mathcal{H}\_3 = \\{h\_2 \circ h\_1 : h\_1 \in \mathcal{H}\_1, h\_2 \in \mathcal{H}\_2\\}$. Show that 
-        $$\Pi\_{\mathcal{H}\_3}(m) \leq \Pi\_{\mathcal{H}\_1}(m) \cdot \Pi\_{\mathcal{H}\_2}(m).$$
+4. **Challenge, optional, 1 extra credit point.** Prove the best lower bound you can on the VC-dimension of simplices in $\mathbb{R}^n$. You will receive the extra credit point if you either (i) prove a lower bound of $\Omega(n)$ and show a reasonable attempt at improving it, or (ii) prove a lower bound better than $\Omega(n)$.
