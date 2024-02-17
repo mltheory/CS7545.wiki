@@ -68,7 +68,7 @@ Then for any $\delta > 0$, with probability at least $1 - \delta$ over $S \sim D
 
 
 We introduce a new concentration bound called McDiarmid’s inequality.
-Suppose $g: \mathcal{X}^m \rightarrow R$ i.e., $g(S) =$ real number. And there exists $C_1, ......, C_m > 0$ such that for all
+Suppose $g: \mathcal{X}^m \rightarrow \mathbb{R}$ i.e., $g(S) =$ real number. And there exists $C_1, ......, C_m > 0$ such that for all
 
 $$S = \\{X_1, ..., X_i, ..., X_m\\}$$
 
@@ -80,7 +80,7 @@ $$|g(S) - g(S')| \leq C_i$$
 
 Then for all $\epsilon > 0$,
 
-$$\underset{S \sim D^m}{Pr}[g(s) - \mathbb{E}[g(s)] \geq \epsilon] \leq \exp(\frac{-2\epsilon ^2}{\Sigma_{i=1}^{m}C_i^2})$$
+$$\underset{S \sim D^m}{Pr}[g(s) - \mathbb{E}[g(s)] \geq \epsilon] \leq \exp\left(\frac{-2\epsilon ^2}{\Sigma_{i=1}^{m}C_i^2}\right)$$
 
 ### Proof:
 Set 
@@ -103,7 +103,7 @@ $$ = \underset{f \in \mathcal{F}}{\sup} \frac{1}{m} \underset{j=1}{\sum^{m}}(f(X
 
 where $S = \\{X_1, ....., X_m\\}$ and $S' = \\{X_1', ....., X_m'\\}$, but $S = S'$ except when $X_i \not= X_i'$
 
-$$ = \underset{f \in \mathcal{F}}{sup} \frac{f(X_i) - f(X_i')}{m} $$
+$$ = \underset{f \in \mathcal{F}}{\sup} \frac{f(X_i) - f(X_i')}{m} $$
 
 $$ \leq \frac{1}{m}$$
 
