@@ -91,13 +91,13 @@ We need
 
 $$ g(S') - g(S) \leq C_1$$
 
-$$ \underset{f \in \mathcal{F}}{\sup} L(f) - \widehat{L}_{S'}(f) - \underset{f \in \mathcal{F}}{sup} L(f) - \widehat{L}_S(f)$$
+$$ \underset{f \in \mathcal{F}}{\sup} (L(f) - \widehat{L}_{S'}(f)) - \underset{f \in \mathcal{F}}{\sup} (L(f) - \widehat{L}_S(f))$$
 
 Using subadditivity,
 
 $$ \leq \underset{f \in \mathcal{F}}{\sup} L(f) - \widehat{L}_{S'}(f) - L(f) + \widehat{L}_S(f)$$
 
-$$ = \underset{f \in \mathcal{F}}{\sup} \widehat{L}_{S}(f) - \widehat{L}_{S'}(f)$$
+$$ = \underset{f \in \mathcal{F}}{\sup} \widehat{L}_S(f) - \widehat{L}_{S'}(f)$$
 
 $$ = \underset{f \in \mathcal{F}}{\sup} \frac{1}{m} \underset{j=1}{\sum^{m}}(f(X_j) - f(X_j')$$
 
