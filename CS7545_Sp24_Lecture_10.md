@@ -58,12 +58,12 @@ because $S$ and $S'$ have the same distribution and $\sigma_i$ and $-\sigma_i$ h
 
 $$= \mathfrak{R}(\mathcal{F}) + \mathfrak{R}(\mathcal{F}) = 2\mathfrak{R}(\mathcal{F})$$
 
-###Theorem:
+### Theorem:
 Suppose $\mathcal{F} \subseteq \{f: \mathcal{X} \rightarrow \{0, 1\}\}$\\
 Then for any $\delta > 0$, with probability at least $1 - \delta$ over $S \sim D^m$, for all $f \in \mathcal{F}$, we have:\\
 \begin{itemize}
-    \item $L(f) \subseteq \^L_S(f) + 2\mathcal{R}(\mathcal{F}) + \sqrt{\frac{log\frac{1}{\delta}}{2m}}$ 
-    \item $L(f) \subseteq \^L_S(f) + 2\^\mathcal{R}_S(\mathcal{F}) + 3\sqrt{\frac{log\frac{2}{\delta}}{2m}}$ 
+    \item $L(f) \subseteq \widehat{L}_{S}(f) + 2\mathcal{R}(\mathcal{F}) + \sqrt{\frac{log\frac{1}{\delta}}{2m}}$ 
+    \item $L(f) \subseteq \widehat{L}_{S}(f) + 2\widehat{\mathcal{R}}_{S}(\mathcal{F}) + 3\sqrt{\frac{log\frac{2}{\delta}}{2m}}$ 
 \end{itemize}
 
 We introduce a new concentration bound called McDiarmid’s inequality.\\
@@ -74,13 +74,13 @@ $$|g(S) - g(S')| \leq C_1$.$$
 Then for all $\epsilon > 0$,
 $$\underset{S \sim D^m}{Pr}[g(s) - \mathcal{E}[g(s)] \geq \epsilon] \leq exp(\frac{-2\epsilon ^2}{\Sigma_{i=1}^{m}C_i^2})$$
 
-###Proof
-Set $g(S) = \underset{f \in \mathcal{F}}{sup} L(f) - \^L_S(f)$
+### Proof:
+Set $g(S) = \underset{f \in \mathcal{F}}{sup} L(f) - \widehat{L}_{S}(f)$
 $$We need $g(S') - g(S) \leq C_1$$$
-$$\underset{f \in \mathcal{F}}{sup} L(f) - \^L_{S'}(f) - \underset{f \in \mathcal{F}}{sup} L(f) - \^L_S(f)$$
+$$\underset{f \in \mathcal{F}}{sup} L(f) - \widehat{L}_{S'}(f) - \underset{f \in \mathcal{F}}{sup} L(f) - \widehat{L}_{S}(f)$$
 Using subadditivity,
-$$\leq \underset{f \in \mathcal{F}}{sup} L(f) - \^L_{S'}(f) - L(f) + \^L_S(f)$$
-$$= \underset{f \in \mathcal{F}}{sup} \^L_S(f) - \^L_{S'}(f)$$
+$$\leq \underset{f \in \mathcal{F}}{sup} L(f) - \widehat{L}_{S'}(f) - L(f) + \widehat{L}_{S}(f)$$
+$$= \underset{f \in \mathcal{F}}{sup} \widehat{L}_{S}(f) - \widehat{L}_{S'}(f)$$
 $$= \underset{f \in \mathcal{F}}{sup} \frac{1}{m} \Sigma_{j = 1}^{m}(f(X_j) - f(X_j')$$
 $$where S = {X_1, ....., X_m}$$
 $$S' = {X_1', ....., X_m'}$$
