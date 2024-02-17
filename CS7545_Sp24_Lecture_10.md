@@ -61,7 +61,9 @@ $$= \mathfrak{R}(\mathcal{F}) + \mathfrak{R}(\mathcal{F}) = 2\mathfrak{R}(\mathc
 ### Theorem:
 Suppose $\mathcal{F} \subseteq {f: \mathcal{X} \rightarrow {0, 1}}$
 Then for any $\delta > 0$, with probability at least $1 - \delta$ over $S \sim D^m$, for all $f \in \mathcal{F}$, we have:
+
 1. $$L(f) \subseteq \widehat{L}_{S}(f) + 2\mathcal{R}(\mathcal{F}) + \sqrt{\frac{\log\frac{1}{\delta}}{2m}}$$
+
 2. $$L(f) \subseteq \widehat{L}_{S}(f) + 2\widehat{\mathcal{R}}_{S}(\mathcal{F}) + 3\sqrt{\frac{\log\frac{2}{\delta}}{2m}}$$
 
 
@@ -97,11 +99,11 @@ $$ \leq \underset{f \in \mathcal{F}}{\sup} L(f) - \widehat{L}_{S'}(f) - L(f) + \
 
 $$ = \underset{f \in \mathcal{F}}{\sup} \widehat{L}_{S}(f) - \widehat{L}_{S'}(f)$$
 
-$$ = \underset{f \in \mathcal{F}}{\sup} \frac{1}{m} \Sigma_{j = 1}^{m}(f(X_j) - f(X_j')$$
+$$ = \underset{f \in \mathcal{F}}{\sup} \frac{1}{m} \underset{j=1}{\sum^{m}}(f(X_j) - f(X_j')$$
 
-$$ where S = {X_1, ....., X_m}$$
+$$ where S = \\{X_1, ....., X_m\\}$$
 
-$$ S' = {X_1', ....., X_m'}$$
+$$ S' = \\{X_1', ....., X_m'\\}$$
 
 But $S = S'$ except when $X_i \not= X_i'$
 
