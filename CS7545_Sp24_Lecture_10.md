@@ -67,14 +67,17 @@ Then for any $\delta > 0$, with probability at least $1 - \delta$ over $S \sim D
 
 We introduce a new concentration bound called McDiarmid’s inequality.
 Suppose $g: \mathcal{X}^m \rightarrow R$ i.e., $g(S) =$ real number. And there exists $C_1, ......, C_m > 0$ such that for all
-$$S = {X_1, ....., X_m}$\\ $S' = {X_1', ......, X_m'$$
-$$|g(S) - g(S')| \leq C_1$.$$
+$$S = {X_1, ....., X_m}$$
+$$S' = {X_1', ......, X_m'$$
+$$|g(S) - g(S')| \leq C_1$$
 Then for all $\epsilon > 0$,
 $$\underset{S \sim D^m}{Pr}[g(s) - \mathcal{E}[g(s)] \geq \epsilon] \leq exp(\frac{-2\epsilon ^2}{\Sigma_{i=1}^{m}C_i^2})$$
 
 ### Proof:
-Set $g(S) = \underset{f \in \mathcal{F}}{sup} L(f) - \widehat{L}_{S}(f)$
-$$We need $g(S') - g(S) \leq C_1$$$
+Set 
+$$g(S) = \underset{f \in \mathcal{F}}{sup} L(f) - \widehat{L}_{S}(f)$$
+We need 
+$$g(S') - g(S) \leq C_1$$
 $$\underset{f \in \mathcal{F}}{sup} L(f) - \widehat{L}_{S'}(f) - \underset{f \in \mathcal{F}}{sup} L(f) - \widehat{L}_{S}(f)$$
 Using subadditivity,
 $$\leq \underset{f \in \mathcal{F}}{sup} L(f) - \widehat{L}_{S'}(f) - L(f) + \widehat{L}_{S}(f)$$
