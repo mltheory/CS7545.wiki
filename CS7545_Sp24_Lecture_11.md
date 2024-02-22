@@ -112,8 +112,8 @@ Some of its important characteristics include:
 * Easy to compute for many interesting classes
 * Can be finite or infinite. Finite-ness characterizes "learnability", which we will not formally define and is outside the scope of the class as it is more related to CLT. However, learnability loosely means our model can reach $\epsilon$-accuracy with a polynomial number of samples.
 
-**Definition.** The **restriction** of $\mathcal{H} = \{ h : \mathcal{X} \rightarrow \{-1, 1\} \}$ on a sample $S \subseteq \mathcal{X}$ of size $m$ is:
-$$\mathcal{H}\rvert_{s} = \{(h(x_1), h(x_2), ..., h(x_m)): h \in \mathcal{H}\}$$
+**Definition.** The **restriction** of $\mathcal{H} = { h : \mathcal{X} \rightarrow {-1, 1} }$ on a sample $S \subseteq \mathcal{X}$ of size $m$ is:
+$$\mathcal{H}\rvert_{s} = {(h(x_1), h(x_2), ..., h(x_m)): h \in \mathcal{H}}$$
 We can think of this as the set of all the ways to classify our sample $S$ using hypotheses from $\mathcal{H}$. Note: this is a finite set with at most $2^m$ elements as this represents the total number of unique ways to classify $m$ points. In general, with a label space of size $y$, $|\mathcal{H}\rvert_s| \leq y^m$. If $y = \infty$, then this becomes regression, which is much more difficult to analyze and methods that we have studied in this course no longer apply.
 
 **Definition.** The **growth function** $\Pi_\mathcal{H}(m): \mathbb{N} \rightarrow \mathbb{N}$ is the maximum number of ways to classify $m$ points using functions in $\mathcal{H}$:
@@ -123,8 +123,7 @@ We can think of this as the biggest possible restriction over the set of possibl
 **Proposition.** $\mathfrak{R}(\mathcal{H}) \leq \sqrt{\frac{2 \log \Pi_\mathcal{H}(m)}{m}}$. Note: this provides a relationship between Rademacher complexity and VC-Dimension (which depends on $\Pi_\mathcal{H}(m)$, as we shall see in a moment).
 
 **Proof.** We will prove this statement using Massart's Finite Class Lemma.
-
-Since every $h \in \mathcal{H}$ takes values in $\{-1, 1\}$, we have that:
+Since every $h \in \mathcal{H}$ takes values in ${-1, 1}$, we have that
 $$\max_{h \in \mathcal{H}}\|(h(x_1), h(x_2), ..., h(x_m))\|_2 = \max_{u \in \mathcal{H}\rvert_s} \|u\|_2 = \sqrt{m}$$
 This is because all vectors of length $m$ containing elements in $\{-1, 1\}$ have l2-norm equal to $\sqrt{m}$. \\
 Using definition of Rademacher Complexity: 
