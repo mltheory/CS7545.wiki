@@ -112,8 +112,8 @@ Some of its important characteristics include:
 * Easy to compute for many interesting classes
 * Can be finite or infinite. Finite-ness characterizes "learnability", which we will not formally define and is outside the scope of the class as it is more related to CLT. However, learnability loosely means our model can reach $\epsilon$-accuracy with a polynomial number of samples.
 
-**Definition.** The **restriction** of $\mathcal{H} = { h : \mathcal{X} \rightarrow {-1, 1} }$ on a sample $S \subseteq \mathcal{X}$ of size $m$ is:
-$$\mathcal{H}\rvert_{s} = {(h(x_1), h(x_2), ..., h(x_m)): h \in \mathcal{H}}$$
+**Definition.** The **restriction** of $\mathcal{H} = \\{ h : \mathcal{X} \rightarrow \\{-1, 1\\} \\}$ on a sample $S \subseteq \mathcal{X}$ of size $m$ is:
+$$\mathcal{H}\rvert_{s} = \\{(h(x_1), h(x_2), ..., h(x_m)): h \in \mathcal{H}\\}$$
 We can think of this as the set of all the ways to classify our sample $S$ using hypotheses from $\mathcal{H}$. Note: this is a finite set with at most $2^m$ elements as this represents the total number of unique ways to classify $m$ points. In general, with a label space of size $y$, $|\mathcal{H}\rvert_s| \leq y^m$. If $y = \infty$, then this becomes regression, which is much more difficult to analyze and methods that we have studied in this course no longer apply.
 
 **Definition.** The **growth function** $\Pi_\mathcal{H}(m): \mathbb{N} \rightarrow \mathbb{N}$ is the maximum number of ways to classify $m$ points using functions in $\mathcal{H}$:
@@ -123,9 +123,9 @@ We can think of this as the biggest possible restriction over the set of possibl
 **Proposition.** $\mathfrak{R}(\mathcal{H}) \leq \sqrt{\frac{2 \log \Pi_\mathcal{H}(m)}{m}}$. Note: this provides a relationship between Rademacher complexity and VC-Dimension (which depends on $\Pi_\mathcal{H}(m)$, as we shall see in a moment).
 
 **Proof.** We will prove this statement using Massart's Finite Class Lemma.
-Since every $h \in \mathcal{H}$ takes values in ${-1, 1}$, we have that
+Since every $h \in \mathcal{H}$ takes values in $\\{-1, 1\\}$, we have that
 $$\max_{h \in \mathcal{H}}\|(h(x_1), h(x_2), ..., h(x_m))\|_2 = \max_{u \in \mathcal{H}\rvert_s} \|u\|_2 = \sqrt{m}$$
-This is because all vectors of length $m$ containing elements in $\{-1, 1\}$ have l2-norm equal to $\sqrt{m}$. \\
+This is because all vectors of length $m$ containing elements in $\{-1, 1\}$ have l2-norm equal to $\sqrt{m}$.
 Using definition of Rademacher Complexity: 
 $$\mathfrak{R}(\mathcal{H}) = \mathbb{E}_s \bigg[\mathbb{E}_\sigma \bigg[\sup_{h \in \mathcal{H}} \frac{1}{m} \sum_{i=1}^m \sigma_i h(x_i)\bigg]\bigg]$$
 $$= \mathbb{E}_s \bigg[\mathbb{E}_\sigma \bigg[\sup_{u \in \mathcal{H}\rvert_s} \frac{1}{m} \sum_{i=1}^m \sigma_i u_i\bigg]\bigg]$$
@@ -137,11 +137,11 @@ $$\leq \mathbb{E}_s \bigg[\sqrt{\frac{2\log \Pi_\mathcal{H}(m)}{m}}\bigg]$$
 Finally, since nothing on the inside of the expectation depends on $S$, we can conclude:
 $$\mathfrak{R}(H) \leq \sqrt{\frac{2\log \Pi_\mathcal{H}(m)}{m}}$$
 
-**Definition.** A set of $m \geq 1$ points is **shattered** by $\mathcal{H}$ if $\Pi_\mathcal{H}(m) = 2^m$. \\
+**Definition.** A set of $m \geq 1$ points is **shattered** by $\mathcal{H}$ if $\Pi_\mathcal{H}(m) = 2^m$.
 This means that the hypothesis class $\mathcal{H}$ is able to classify $S$ in all possible ways.
 
 **Formal Definition of VC-Dimension.** The **VC-Dimension** $VC(\mathcal{H})$ is the size of the largest set that $\mathcal{H}$ can shatter:
-$$VC(\mathcal{H}) = \max \{ m: \Pi_\mathcal{H}(m) = 2^m \}.$$
+$$VC(\mathcal{H}) = \max \\{ m: \Pi_\mathcal{H}(m) = 2^m \\}.$$
 Note about proofs: to conclude that $VC(\mathcal{H}) = d$, one must prove both that $\exists$ a set of size $d$ which is shattered by $\mathcal{H}$ AND $\not\exists$ a set of size $d+1$ which is shattered by $\mathcal{H}$.
 
 ## Homework
