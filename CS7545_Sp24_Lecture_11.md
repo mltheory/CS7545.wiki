@@ -139,14 +139,18 @@ Now, by Massart's Finite Class Lemma:
 ```math
 \begin{align*}
 &\leq \mathbb{E}_s \bigg[\max_{u \in \mathcal{H}\rvert_s} \|u\|_2 \frac{\sqrt{2\log |\mathcal{H}\rvert_s|}}{m}\bigg]\\
-&= \mathbb{E}_s \bigg[\sqrt{\frac{2\log |\mathcal{H}\rvert_s|}{m}}\bigg]$$
+&= \mathbb{E}_s \bigg[\sqrt{\frac{2\log |\mathcal{H}\rvert_s|}{m}}\bigg]
 \end{align*}
 ```
 
 By definition of growth function, since $|\mathcal{H}\rvert_s| \leq \Pi_\mathcal{H}(m)$:
+```math
 $$\leq \mathbb{E}_s \bigg[\sqrt{\frac{2\log \Pi_\mathcal{H}(m)}{m}}\bigg]$$
+```
 Finally, since nothing on the inside of the expectation depends on $S$, we can conclude:
+```math
 $$\mathfrak{R}(H) \leq \sqrt{\frac{2\log \Pi_\mathcal{H}(m)}{m}}$$
+```
 
 **Definition.** A set of $m \geq 1$ points is **shattered** by $\mathcal{H}$ if $\Pi_\mathcal{H}(m) = 2^m$.
 This means that the hypothesis class $\mathcal{H}$ is able to classify $S$ in all possible ways.
