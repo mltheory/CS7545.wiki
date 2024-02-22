@@ -7,4 +7,4 @@
 ## Homework
 1. **Graded.** What is the VC-dimension of a union of $k$ intervals on the real line?
         
-2. **Graded.** What is the VC-dimension of axis-aligned hyperrectangles in $\mathbb{R}^n$? An axis-aligned hyperrectangle $$A$$ is defined by $$A=[x_1,y_1]\times \cdots \times [x_n, y_n]$$ for $$x_1,y_1,\dots,x_n,y_n\in\mathbb{R}$$.
+2. **Graded.** What is the VC-dimension of axis-aligned hyperrectangles in $\mathbb{R}^n$? An axis-aligned hyperrectangle $A$ is defined by $A=[x_1,y_1]\times \cdots \times [x_n, y_n]$ for $x_1,y_1,\dots,x_n,y_n\in\mathbb{R}$.
