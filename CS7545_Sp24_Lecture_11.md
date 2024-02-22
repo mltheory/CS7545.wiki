@@ -124,17 +124,27 @@ We can think of this as the biggest possible restriction over the set of possibl
 
 **Proof.** We will prove this statement using Massart's Finite Class Lemma.
 Since every $h \in \mathcal{H}$ takes values in $\\{-1, 1\\}$, we have that
+
 $$\max_{h \in \mathcal{H}}\|(h(x_1), h(x_2), ..., h(x_m))\|_2 = \max_{u \in \mathcal{H}\rvert_s} \|u\|_2 = \sqrt{m}$$
-This is because all vectors of length $m$ containing elements in $\{-1, 1\}$ have l2-norm equal to $\sqrt{m}$.
+
+This is because all vectors of length $m$ containing elements in $\\{-1, 1\\}$ have l2-norm equal to $\sqrt{m}$.
 Using definition of Rademacher Complexity: 
+
 $$\mathfrak{R}(\mathcal{H}) = \mathbb{E}_s \bigg[\mathbb{E}_\sigma \bigg[\sup_{h \in \mathcal{H}} \frac{1}{m} \sum_{i=1}^m \sigma_i h(x_i)\bigg]\bigg]$$
+
 $$= \mathbb{E}_s \bigg[\mathbb{E}_\sigma \bigg[\sup_{u \in \mathcal{H}\rvert_s} \frac{1}{m} \sum_{i=1}^m \sigma_i u_i\bigg]\bigg]$$
+
 Now, by Massart's Finite Class Lemma:
+
 $$\leq \mathbb{E}_s \bigg[\max_{u \in \mathcal{H}\rvert_s} \|u\|_2 \frac{\sqrt{2\log |\mathcal{H}\rvert_s|}}{m}\bigg]$$
 $$= \mathbb{E}_s \bigg[\sqrt{\frac{2\log |\mathcal{H}\rvert_s|}{m}}\bigg]$$
+
 By definition of growth function, since $|\mathcal{H}\rvert_s| \leq \Pi_\mathcal{H}(m)$:
+
 $$\leq \mathbb{E}_s \bigg[\sqrt{\frac{2\log \Pi_\mathcal{H}(m)}{m}}\bigg]$$
+
 Finally, since nothing on the inside of the expectation depends on $S$, we can conclude:
+
 $$\mathfrak{R}(H) \leq \sqrt{\frac{2\log \Pi_\mathcal{H}(m)}{m}}$$
 
 **Definition.** A set of $m \geq 1$ points is **shattered** by $\mathcal{H}$ if $\Pi_\mathcal{H}(m) = 2^m$.
