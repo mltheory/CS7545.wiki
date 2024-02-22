@@ -123,8 +123,8 @@ We can think of this as the biggest possible restriction over the set of possibl
 **Proposition.** $\mathfrak{R}(\mathcal{H}) \leq \sqrt{\frac{2 \log \Pi_\mathcal{H}(m)}{m}}$. Note: this provides a relationship between Rademacher complexity and VC-Dimension (which depends on $\Pi_\mathcal{H}(m)$, as we shall see in a moment).
 
 **Proof.** We will prove this statement using Massart's Finite Class Lemma.
-Since every $h \in \mathcal{H}$ takes values in $\\{-1, 1\\}$, we have that
-$$\max_{h \in \mathcal{H}}\\|(h(x_1), h(x_2), ..., h(x_m))\\|_2 = \max_{u \in \mathcal{H}\rvert_s} \\|u\\|_2 = \sqrt{m}$$
+Since every $h \in \mathcal{H}$ takes values in $\\{-1, 1\\}$, we have:
+$$\max_{h \in \mathcal{H}}\\|(h(x_1), h(x_2), ..., h(x_m))\\|_2 = \max_{u \in \mathcal{H}\rvert_s} \|u\|_2 = \sqrt{m}$$
 
 This is because all vectors of length $m$ containing elements in $\\{-1, 1\\}$ have l2-norm equal to $\sqrt{m}$.
 Using definition of Rademacher Complexity: 
