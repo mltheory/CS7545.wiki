@@ -124,8 +124,7 @@ We can think of this as the biggest possible restriction over the set of possibl
 
 **Proof.** We will prove this statement using Massart's Finite Class Lemma.
 Since every $h \in \mathcal{H}$ takes values in $\\{-1, 1\\}$, we have that
-
-$$\max_{h \in \mathcal{H}}\|(h(x_1), h(x_2), ..., h(x_m))\|_2 = \max_{u \in \mathcal{H}\rvert_s} \|u\|_2 = \sqrt{m}$$
+$$\max_{h \in \mathcal{H}}\\|(h(x_1), h(x_2), ..., h(x_m))\\|_2 = \max_{u \in \mathcal{H}\rvert_s} \\|u\\|_2 = \sqrt{m}$$
 
 This is because all vectors of length $m$ containing elements in $\\{-1, 1\\}$ have l2-norm equal to $\sqrt{m}$.
 Using definition of Rademacher Complexity: 
