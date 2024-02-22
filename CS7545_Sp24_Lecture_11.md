@@ -120,9 +120,9 @@ We can think of this as the set of all the ways to classify our sample $S$ using
 $$\Pi_\mathcal{H}(m) = \max_{S \subseteq X, |S|=m} |\mathcal{H}\rvert_s|.$$
 We can think of this as the biggest possible restriction over the set of possible samples within our input space.
 
-***Proposition.*** $\mathfrak{R}(\mathcal{H}) \leq \sqrt{\frac{2 \log \Pi_\mathcal{H}(m)}{m}}$. Note: this provides a relationship between Rademacher complexity and VC-Dimension (which depends on $\Pi_\mathcal{H}(m)$, as we shall see in a moment).
+**Proposition.** $\mathfrak{R}(\mathcal{H}) \leq \sqrt{\frac{2 \log \Pi_\mathcal{H}(m)}{m}}$. Note: this provides a relationship between Rademacher complexity and VC-Dimension (which depends on $\Pi_\mathcal{H}(m)$, as we shall see in a moment).
 
-**Proof.** We will prove this statement using Massart's Finite Class Lemma.
+*Proof.* We will prove this statement using Massart's Finite Class Lemma.
 Since every $h \in \mathcal{H}$ takes values in $\\{-1, 1\\}$, we have:
 ```math
 $$\max_{h \in \mathcal{H}}\\|(h(x_1), h(x_2), ..., h(x_m))\\|_2 = \max_{u \in \mathcal{H}\rvert_s} \|u\|_2 = \sqrt{m}$$
@@ -149,13 +149,13 @@ $$\leq \mathbb{E}_s \bigg[\sqrt{\frac{2\log \Pi_\mathcal{H}(m)}{m}}\bigg]$$
 ```
 Finally, since nothing on the inside of the expectation depends on $S$, we can conclude:
 ```math
-$$\mathfrak{R}(H) \leq \sqrt{\frac{2\log \Pi_\mathcal{H}(m)}{m}}$$
+$$\mathfrak{R}(H) \leq \sqrt{\frac{2\log \Pi_\mathcal{H}(m)}{m}}.$$
 ```
 
+### Formal Definition of VC-Dimension
 **Definition.** A set of $m \geq 1$ points is **shattered** by $\mathcal{H}$ if $\Pi_\mathcal{H}(m) = 2^m$.
 This means that the hypothesis class $\mathcal{H}$ is able to classify $S$ in all possible ways.
 
-### Formal Definition of VC-Dimension.
 **Definition.** The **VC-Dimension** $VC(\mathcal{H})$ is the size of the largest set that $\mathcal{H}$ can shatter:
 $$VC(\mathcal{H}) = \max \\{ m: \Pi_\mathcal{H}(m) = 2^m \\}.$$
 Note about proofs: to conclude that $VC(\mathcal{H}) = d$, one must prove both that $\exists$ a set of size $d$ which is shattered by $\mathcal{H}$ AND $\not\exists$ a set of size $d+1$ which is shattered by $\mathcal{H}$.
