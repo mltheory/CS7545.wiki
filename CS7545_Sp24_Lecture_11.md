@@ -25,7 +25,7 @@ In SLT, we solved for $\epsilon$. In CLT, we solve for $m$.
 
 ## Recall from end of Lecture 10
 ### McDiarmid's Inequality
-Suppose $S$ and $S'$ are samples which differ only in the $i$ th element and 
+Suppose that we have a function $g: \mathcal{X}^m \rightarrow \mathbb{R}$, and $\exists c_1, c_2, ..., c_m > 0$ such that $\forall$ samples $S$ and $S'$ which differ only in the $i$ th element:
 
  $$|g(S) - g(S')| \leq c_i \qquad (\Delta)$$
 
@@ -82,7 +82,7 @@ $$ L(f) \leq \hat{L_s}(f) + 2\mathfrak{R}(f) + \sqrt{\frac{\log (1 / \delta)}{2m
 **Question.** Can we get a generalization bound for binary classification for hypothesis classes $\mathcal{H} = \\{ h : \mathcal{X} \rightarrow \\{-1, 1\\} \\}$ when $|\mathcal{H}| = \infty$?
 
 ### Corollary
-Suppose $\mathcal{H} = \\{ h : \mathcal{X} \rightarrow \{-1, 1\} \\}$. Then, $\forall \delta > 0$ with probability $\geq 1 - \delta$, $S \sim D^m$, we have $\forall h \in \mathcal{H}$:
+Suppose $\mathcal{H} = \\{ h : \mathcal{X} \rightarrow \\{-1, 1\\} \\}$. Then, $\forall \delta > 0$ with probability $\geq 1 - \delta$, $S \sim D^m$, we have $\forall h \in \mathcal{H}$:
 
 $$L(h) \leq \hat{L_s}(h) + \mathfrak{R}(\mathcal{F}) + \sqrt{\frac{\log 1 / \delta}{2m}} \qquad (3)$$
 
