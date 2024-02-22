@@ -79,7 +79,7 @@ And finally, we conclude:
 
 $$ L(f) \leq \hat{L_s}(f) + 2\mathfrak{R}(f) + \sqrt{\frac{\log (1 / \delta)}{2m}} $$
 
-**Question.** Can we get a generalization bound for binary classification for hypothesis classes $\mathcal{H} = \\{ h : \mathcal{X} \rightarrow \{-1, 1\} \\}$ when $|\mathcal{H}| = \infty$?
+**Question.** Can we get a generalization bound for binary classification for hypothesis classes $\mathcal{H} = \\{ h : \mathcal{X} \rightarrow \\{-1, 1\\} \\}$ when $|\mathcal{H}| = \infty$?
 
 ### Corollary
 Suppose $\mathcal{H} = \\{ h : \mathcal{X} \rightarrow \{-1, 1\} \\}$. Then, $\forall \delta > 0$ with probability $\geq 1 - \delta$, $S \sim D^m$, we have $\forall h \in \mathcal{H}$:
