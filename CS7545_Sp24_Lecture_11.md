@@ -120,7 +120,8 @@ We can think of this as the set of all the ways to classify our sample $S$ using
 $$\Pi_\mathcal{H}(m) = \max_{S \subseteq X, |S|=m} |\mathcal{H}\rvert_s|.$$
 We can think of this as the biggest possible restriction over the set of possible samples within our input space.
 
-**Proposition.** $\mathfrak{R}(\mathcal{H}) \leq \sqrt{\frac{2 \log \Pi_\mathcal{H}(m)}{m}}$. Note: this provides a relationship between Rademacher complexity and VC-Dimension (which depends on $\Pi_\mathcal{H}(m)$, as we shall see in a moment).
+###Proposition.### 
+$\mathfrak{R}(\mathcal{H}) \leq \sqrt{\frac{2 \log \Pi_\mathcal{H}(m)}{m}}$. Note: this provides a relationship between Rademacher complexity and VC-Dimension (which depends on $\Pi_\mathcal{H}(m)$, as we shall see in a moment).
 
 **Proof.** We will prove this statement using Massart's Finite Class Lemma.
 Since every $h \in \mathcal{H}$ takes values in $\\{-1, 1\\}$, we have:
