@@ -120,8 +120,7 @@ We can think of this as the set of all the ways to classify our sample $S$ using
 $$\Pi_\mathcal{H}(m) = \max_{S \subseteq X, |S|=m} |\mathcal{H}\rvert_s|.$$
 We can think of this as the biggest possible restriction over the set of possible samples within our input space.
 
-### Proposition.
-$\mathfrak{R}(\mathcal{H}) \leq \sqrt{\frac{2 \log \Pi_\mathcal{H}(m)}{m}}$. Note: this provides a relationship between Rademacher complexity and VC-Dimension (which depends on $\Pi_\mathcal{H}(m)$, as we shall see in a moment).
+***Proposition.*** $\mathfrak{R}(\mathcal{H}) \leq \sqrt{\frac{2 \log \Pi_\mathcal{H}(m)}{m}}$. Note: this provides a relationship between Rademacher complexity and VC-Dimension (which depends on $\Pi_\mathcal{H}(m)$, as we shall see in a moment).
 
 **Proof.** We will prove this statement using Massart's Finite Class Lemma.
 Since every $h \in \mathcal{H}$ takes values in $\\{-1, 1\\}$, we have:
@@ -156,7 +155,8 @@ $$\mathfrak{R}(H) \leq \sqrt{\frac{2\log \Pi_\mathcal{H}(m)}{m}}$$
 **Definition.** A set of $m \geq 1$ points is **shattered** by $\mathcal{H}$ if $\Pi_\mathcal{H}(m) = 2^m$.
 This means that the hypothesis class $\mathcal{H}$ is able to classify $S$ in all possible ways.
 
-**Formal Definition of VC-Dimension.** The **VC-Dimension** $VC(\mathcal{H})$ is the size of the largest set that $\mathcal{H}$ can shatter:
+### Formal Definition of VC-Dimension.
+**Definition.** The **VC-Dimension** $VC(\mathcal{H})$ is the size of the largest set that $\mathcal{H}$ can shatter:
 $$VC(\mathcal{H}) = \max \\{ m: \Pi_\mathcal{H}(m) = 2^m \\}.$$
 Note about proofs: to conclude that $VC(\mathcal{H}) = d$, one must prove both that $\exists$ a set of size $d$ which is shattered by $\mathcal{H}$ AND $\not\exists$ a set of size $d+1$ which is shattered by $\mathcal{H}$.
 
