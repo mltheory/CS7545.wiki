@@ -169,4 +169,4 @@ In lecture we studied the growth function for classes of functions taking values
   2. **Graded.** Let $\mathcal{H}\_1 \subseteq \\{h : \mathcal{X} \to \mathcal{Y}_1\\}$ and $\mathcal{H}\_2 \subseteq \\{h : \mathcal{Y}\_1 \to \mathcal{Y}\_2\\}$ be function classes and let  $\mathcal{H}\_3 \subseteq \\{h : \mathcal{X} \to \mathcal{Y}\_2\\}$ such that $\mathcal{H}\_3 = \\{h\_2 \circ h\_1 : h\_1 \in \mathcal{H}\_1, h\_2 \in \mathcal{H}\_2\\}$. Show that 
         $$\Pi\_{\mathcal{H}\_3}(m) \leq \Pi\_{\mathcal{H}\_1}(m) \cdot \Pi\_{\mathcal{H}\_2}(m).$$
 
-  3. **Ungraded, optional.** Prove that (2) is tight, i.e., exhibit $$\mathcal{X}, \mathcal{Y}_1, \mathcal{Y}_2, \mathcal{H}_1, \mathcal{H}_2, m$$ such that $$\Pi\_{\mathcal{H}\_3}(m) \leq \Pi\_{\mathcal{H}\_1}(m) \cdot \Pi\_{\mathcal{H}\_2}(m).$$ \textbf{Hint.} You can take $|\mathcal{X}|=m=1$.
+  3. **Ungraded, optional.** Prove that (2) is tight, i.e., exhibit $$\mathcal{X}, \mathcal{Y}_1, \mathcal{Y}_2, \mathcal{H}_1, \mathcal{H}_2, m$$ such that $$\Pi\_{\mathcal{H}\_3}(m) \leq \Pi\_{\mathcal{H}\_1}(m) \cdot \Pi\_{\mathcal{H}\_2}(m).$$ **Hint.** You can take $|\mathcal{X}|=m=1$.
