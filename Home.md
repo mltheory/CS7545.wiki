@@ -24,7 +24,7 @@ Note: Spring 2023's lecture notes remain on this wiki, and can be found [here](h
 | 2/13/2024  | [Lecture 09](CS7545_Sp24_Lecture_09) |
 | 2/15/2024  | [Lecture 10](CS7545_Sp24_Lecture_10) |
 | 2/20/2024  | [Lecture 11](CS7545_Sp24_Lecture_11) |
-
+| 2/22/2024  | [Lecture 12](CS7545_Sp24_Lecture_12) |
 ## Some other stuff
 
 * Exam 1 [practice problems](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Practice_Exam_1) with solutions to come this weekend!
@@ -36,7 +36,6 @@ Note: Spring 2023's lecture notes remain on this wiki, and can be found [here](h
 
 | Date | Lecture | 
 | :------------: |:-------------: |
-| ??/??/2024  | [Lecture 12](CS7545_Sp24_Lecture_12) |
 | ??/??/2024  | [Lecture 13](CS7545_Sp24_Lecture_13) |
 | ??/??/2024  | [Lecture 14](CS7545_Sp24_Lecture_14) |
 | ??/??/2024  | [Lecture 15](CS7545_Sp24_Lecture_15) |
