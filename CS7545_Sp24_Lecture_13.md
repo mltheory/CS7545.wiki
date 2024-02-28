@@ -78,7 +78,7 @@ We will now make the claim that VC(Halfspaces in $\mathbb{R}^{n}$) = n + 1.
 
 To prove this, we need to show that there does not exist a set of size n + 2 that is shattered with the hypothesis class. To do this, we will introduce a new theorem.
 
-### Radon's Theorem: Any set of n + 2 points in $\mathbb{R}^{n}$ can be partitioned into 2 sets $x_{1}$ and $x_{2}$ such that the convex hull of $x_{1}$ and $x_{2}$ intersect. $Conv(x_{1}) \cap Conv(x_{2})$
+### Radon's Theorem: Any set of n + 2 points in $\mathbb{R}^{n}$ can be partitioned into 2 sets $x_{1}$ and $x_{2}$ such that the convex hull of $x_{1}$ and $x_{2}$ intersect. $Conv(x_{1}) \cap Conv(x_{2}) \neq \empty$
 
 ## Homework
 1. **Graded.** A simplex in $\mathbb{R}^n$ is the intersection of $n+1$ halfspaces (not necessarily bounded). Prove that the VC-dimension of simplices in $\mathbb{R}^n$ is $\mathcal{O}(n^2\log n)$. **Hint.** Use the Sauer-Shelah lemma and the VC-dimension of halfspaces in $\mathbb{R}^n$.
