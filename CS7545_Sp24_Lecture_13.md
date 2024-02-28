@@ -78,7 +78,7 @@ We will now make the claim that VC(Halfspaces in $\mathbb{R}^{n}$) = n + 1.
 
 To prove this, we need to show that there does not exist a set of size n + 2 that is shattered with the hypothesis class. To do this, we will introduce a new theorem.
 
-Radon's Theorem: Any set of n + 2 points in $\mathbb{R}^{n}$ can be partitioned into 2 sets $x_{1}$ and $x_{2}$ such that the convex hull of $x_{1}$ and $x_{2}$ intersect. $Conv(x_{1}) \cap Conv(x_{2}) \neq \emptyset$
+### Radon's Theorem: Any set of n + 2 points in $\mathbb{R}^{n}$ can be partitioned into 2 sets $x_{1}$ and $x_{2}$ such that the convex hull of $x_{1}$ and $x_{2}$ intersect. $Conv(x_{1}) \cap Conv(x_{2}) \neq \emptyset$
 
 We can show an example in 2 dimensions. Let's say we have 4 points in a square. If we put the top-right corner and bottom-left corner in 1 set and the top-left corner and bottom-right corner in 1 set, we have intersecting convex hulls.
 
@@ -95,6 +95,8 @@ We know that by Radon, that there exists a partition, such that $X_{1}, X_{2}$ h
 Theorem: Suppose VC($\mathcal{H}$) = d. For all m, $\Pi_{\mathcal{H}}(m) \leq \Sigma_{i=0}^{d} \binom{m}{i}$
 
 If $d \geq m: \Pi_{\mathcal{H}}(m) = 2^{m}$
+
+Corollary: VC($\mathcal{H}$) = d for $m \geq d$ then $\Pi_{\mathcal{H}}(m) \leq (\frac{em}{d})^{d} = O(m^d)$
 
 ## Homework
 1. **Graded.** A simplex in $\mathbb{R}^n$ is the intersection of $n+1$ halfspaces (not necessarily bounded). Prove that the VC-dimension of simplices in $\mathbb{R}^n$ is $\mathcal{O}(n^2\log n)$. **Hint.** Use the Sauer-Shelah lemma and the VC-dimension of halfspaces in $\mathbb{R}^n$.
