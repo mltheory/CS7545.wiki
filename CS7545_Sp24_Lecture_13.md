@@ -120,7 +120,7 @@ Proof:
 
 We use 3 specific Tools:
 1) Rademacher Generalization Bound: $L(f) \leq \hat{L}_{s}(F) + 2R(F) + \sqrt{\frac{log 1/\delta}{2m}}$
-2) Rademacher Growth Function Connection By Massart: $R(H) \leq \sqrt{\frac{2 log(\Pi_{\mathcal{H}}(m))}{m}}$
+2) Rademacher Growth Function Connection By Massart: $R(\mathcal{H}) \leq \sqrt{\frac{2 log(\Pi_{\mathcal{H}}(m))}{m}}$
 3) Saur Shelah Lemma: $\Pi_{\mathcal{H}}(m) \leq (\frac{em}{d})^{d}$
 
 We can basically plug each of these and staple them together.
@@ -128,6 +128,8 @@ We can basically plug each of these and staple them together.
 The following is with probability of $1 - \delta$
 
 $$L(h) \leq \hat{L}_{s}(\mathcal{H}) + R(\mathcal{H}) + \sqrt{\frac{log 1/\delta}{2m}}$$
+because We can replace 2R(F) = $R(\mathcal{H})$
+$$L(h) \leq \hat{L}_{s}(\mathcal{H}) + \sqrt{\frac{2 log(\Pi_{\mathcal{H}}(m))}{m}} + \sqrt{\frac{log 1/\delta}{2m}}$$
 
 ## Homework
 1. **Graded.** A simplex in $\mathbb{R}^n$ is the intersection of $n+1$ halfspaces (not necessarily bounded). Prove that the VC-dimension of simplices in $\mathbb{R}^n$ is $\mathcal{O}(n^2\log n)$. **Hint.** Use the Sauer-Shelah lemma and the VC-dimension of halfspaces in $\mathbb{R}^n$.
