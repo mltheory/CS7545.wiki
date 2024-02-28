@@ -90,7 +90,7 @@ Given: If $X_{1}, X_{2}$ are separated by a hyperplane, where points in $X_{1}$ 
 
 We know that by Radon, that there exists a partition, such that $X_{1}, X_{2}$ have intersecting hulls. This means that we cannot separate the points by a hyperplane, which means this partition(permutation of classification of points) cannot be achieved by the hypothesis class. This shows that not all permutations are possible, and therefore VC($\mathcal{H}$) = n + 1
 
-###Sauer-Shelah Lemma
+### Sauer-Shelah Lemma
 
 Theorem: Suppose VC($\mathcal{H}$) = d. For all m, $\Pi_{\mathcal{H}}(m) \leq \Sigma_{i=0}^{d} \binom{m}{i}$
 
