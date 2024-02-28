@@ -44,7 +44,7 @@ Part 1: Exhibit a set of size d that is shattered
 
 3 points that are non-collinear can be shattered. If we want to classify them as all positive, we have our separating boundary below all the points, and if we want to classify them as all positive, we have our separating boundary above all the points. Since we have 3 non-collinear points, we can draw a line to separate any point from the other 2 points, which allows for all the possible classifications. Since all 8 classifications are possible, we say that for half-spaces in $\mathbb{R}^{2}$, a set of size 3 is shattered.
 
-Let's make the claim that VC(\mathcal{H}) = 3.
+Let's make the claim that VC($\mathcal{H}$) = 3.
 
 We now need to prove that a set of size d + 1 is not shattered.
 
@@ -60,7 +60,7 @@ Case 2:
 
 If we have at least one point inside the convex hull, you cannot do +1 on the vertices of the convex hull, and -1 on the point(s) inside the convex hull.
 
-Since these are the two points, we have proven that no set of size 4 is shattered for the hypothesis class, so with that we have proven that the VC(\mathcal{H}) = 3
+Since these are the two points, we have proven that no set of size 4 is shattered for the hypothesis class, so with that we have proven that the VC($\mathcal{H}$) = 3
 
 ## Homework
 1. **Graded.** A simplex in $\mathbb{R}^n$ is the intersection of $n+1$ halfspaces (not necessarily bounded). Prove that the VC-dimension of simplices in $\mathbb{R}^n$ is $\mathcal{O}(n^2\log n)$. **Hint.** Use the Sauer-Shelah lemma and the VC-dimension of halfspaces in $\mathbb{R}^n$.
