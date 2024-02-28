@@ -110,6 +110,12 @@ For $\delta > 0$, with probability $\geq 1 - \delta$ over $S ~ D^{m}$ for all $h
 
 $L(h) \leq \hat{L}_{s}(h) + \sqrt{\frac{2d log(\frac{em}{d})}{m}} + \sqrt{\frac{log(1/\delta)}{2m}}$
 
+They key term is $\frac{d}{m}$. To get a good bound, we need $m >> d$. We know that the generalization error is bound by 1, anyways. If m and d are relatively equal, our upper bound will be so high that it will not give us any meaningful information. This shows us why we need $m >> d$.
+
+We can also remove the log factors, but that it is outside the scope of this class and is very hard, but removing the logs leads us to:
+
+$L(h) \leq \hat{L}_{s}(h) + O(\sqrt{\frac{d}{m}})$
+
 ## Homework
 1. **Graded.** A simplex in $\mathbb{R}^n$ is the intersection of $n+1$ halfspaces (not necessarily bounded). Prove that the VC-dimension of simplices in $\mathbb{R}^n$ is $\mathcal{O}(n^2\log n)$. **Hint.** Use the Sauer-Shelah lemma and the VC-dimension of halfspaces in $\mathbb{R}^n$.
 
