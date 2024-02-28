@@ -8,8 +8,10 @@ Next Tuesday, we have an exam!
 
 Quick Refresher:
 
-$$\mathcal{H}|s = \{(H(x_{1}), ..., H(s_{m}| h \in \mathcal{H}\}$$
+$$\mathcal{H}|s = \{(H(x_{1}), ..., H(s_{m}| h \in \mathcal{H}\})$$
+
 $$\Pi_{\mathcal{H}}(m) = \max_{{S \subset X, |S| = m}} |\mathcal{H}|s|$$
+
 $$\Pi_{\mathcal{H}}(m) \leq 2^{m}$$
 
 ## Homework
