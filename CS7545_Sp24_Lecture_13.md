@@ -92,7 +92,7 @@ We know that by Radon, that there exists a partition, such that $X_{1}, X_{2}$ h
 
 ###Sauer-Shelah Lemma
 
-Theorem Suppose VC($\mathcal{H}$) = d. For all m, $\Pi_{\mathcal{H}}(m) \leq \sum_{i=0} \binom{m}{i}$
+Theorem Suppose VC($\mathcal{H}$) = d. For all m, $\Pi_{\mathcal{H}}(m) \leq \sum_{i=0} \sum_{n=1}^{\infty} 2^{-n} \binom{m}{i}$
 
 ## Homework
 1. **Graded.** A simplex in $\mathbb{R}^n$ is the intersection of $n+1$ halfspaces (not necessarily bounded). Prove that the VC-dimension of simplices in $\mathbb{R}^n$ is $\mathcal{O}(n^2\log n)$. **Hint.** Use the Sauer-Shelah lemma and the VC-dimension of halfspaces in $\mathbb{R}^n$.
