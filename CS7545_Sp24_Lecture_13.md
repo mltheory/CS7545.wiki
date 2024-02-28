@@ -100,6 +100,10 @@ Corollary: VC($\mathcal{H}$) = d for $m \geq d$ then $\Pi_{\mathcal{H}}(m) \leq 
 
 Why is this important? This tells us that the growth function after the VC dimension grows polynomially as a function of m, rather than exponentially as a function of m. If the VC dimension is infinite, then the growth function will just grow exponentially forever.
 
+Theorem: Uniform Convergence VC Dimension Bound
+
+Let $\mathcal{H} \subset {h: X -> {-1, 1}$
+
 ## Homework
 1. **Graded.** A simplex in $\mathbb{R}^n$ is the intersection of $n+1$ halfspaces (not necessarily bounded). Prove that the VC-dimension of simplices in $\mathbb{R}^n$ is $\mathcal{O}(n^2\log n)$. **Hint.** Use the Sauer-Shelah lemma and the VC-dimension of halfspaces in $\mathbb{R}^n$.
 
