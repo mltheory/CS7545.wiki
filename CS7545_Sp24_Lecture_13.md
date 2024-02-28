@@ -36,7 +36,7 @@ Let's say we have a sample of size D that is shattered. This means that for ever
 
 ## Half-Space VC-Dimension Example
 
-1) Half-Spaces in $\mathbb{R}^{2}$ -> $sgn(w^{t}x + b), where w, x in $\mathbb{R}^{2}$ and b in $\mathbb{R}$
+1) Half-Spaces in $\mathbb{R}^{2}$ -> $sgn(w^{t}x + b)$, where w, x in $\mathbb{R}^{2}$ and b in $\mathbb{R}$
 
 What is the VC dimension?
 
