@@ -4,7 +4,7 @@
 <h3 align=center> February 27, 2024 </h3>
 <h4 align=center> Scribes: Raj Janardhan, Anshul Mittal</h4>
 
-Next Tuesday, we have an exam!
+Next Tuesday, we have an exam Yash!
 
 Quick Refresher:
 
