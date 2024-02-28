@@ -2,8 +2,15 @@
 <h4 align=center> Instructor: Tyler LaBonte</h4>
 <h2 align=center> Notes for Lecture 13</h2>
 <h3 align=center> February 27, 2024 </h3>
-<h4 align=center> Scribes:</h4>
+<h4 align=center> Scribes: Raj Janardhan, Anshul Mittal</h4>
 
+Next Tuesday, we have an exam!
+
+Quick Refresher:
+
+$$\mathcal{H}|s = \{(H(x_{1}), ..., H(s_{m}| h \in \mathcal{H}\}$$
+$$\Pi_{\mathcal{H}}(m) = \max_{{S \subset X, |S| = m}} |\mathcal{H}|s|$$
+$$\Pi_{\mathcal{H}}(m) \leq 2^{m}$$
 
 ## Homework
 1. **Graded.** A simplex in $\mathbb{R}^n$ is the intersection of $n+1$ halfspaces (not necessarily bounded). Prove that the VC-dimension of simplices in $\mathbb{R}^n$ is $\mathcal{O}(n^2\log n)$. **Hint.** Use the Sauer-Shelah lemma and the VC-dimension of halfspaces in $\mathbb{R}^n$.
