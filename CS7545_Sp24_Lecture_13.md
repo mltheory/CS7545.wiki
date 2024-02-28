@@ -14,13 +14,19 @@ $$\Pi_{\mathcal{H}}(m) = \max_{{S \subset X, |S| = m}} |\mathcal{H}|s|$$
 
 $$\Pi_{\mathcal{H}}(m) \leq 2^{m}$$ 
 
-This is for binary classification. You can replace the 2 with the number of classes for classification
+This is for binary classification. You can replace the 2 with the number of classes for classification.
 
 $$|\mathcal{H}|s| = 2^{m}$$
 
-The above means that the set S is shattered 
+The above means that the set S is shattered.
 
 VC(H) is the maximum value d in which there exists a sample of size d which is shattered.
+
+To prove $VC(\mathcal{H}) = d$:
+
+1) $\exists$ a set of size $d$ which is shattered by $\mathcal{H}$.
+
+2) $\nexists$ a set of size $d + 1$ which is shattered by $\mathcal{H}$.
 
 ## Homework
 1. **Graded.** A simplex in $\mathbb{R}^n$ is the intersection of $n+1$ halfspaces (not necessarily bounded). Prove that the VC-dimension of simplices in $\mathbb{R}^n$ is $\mathcal{O}(n^2\log n)$. **Hint.** Use the Sauer-Shelah lemma and the VC-dimension of halfspaces in $\mathbb{R}^n$.
