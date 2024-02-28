@@ -16,11 +16,11 @@ $$\Pi_{\mathcal{H}}(m) \leq 2^{m}$$
 
 This is for binary classification. You can replace the 2 with the number of classes for classification.
 
-$$|{\mathcal{H}}|s| = 2^{m}$$
+$$|\mathcal{H}|s| = 2^{m}$$
 
 The above means that the set S is shattered.
 
-VC({\mathcal{H}}) is the maximum value d in which there exists a sample of size d which is shattered.
+$VC(\mathcal{H})$ is the maximum value d in which there exists a sample of size d which is shattered.
 
 To prove $VC(\mathcal{H}) = d$:
 
