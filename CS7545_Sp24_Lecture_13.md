@@ -36,7 +36,7 @@ Let's say we have a sample of size D that is shattered. This means that for ever
 
 ## Half-Space VC-Dimension Example
 
-1) Half-Spaces in $\mathbb{R}$
+1) Half-Spaces in $\mathbb{R}^{2}$ -> 
 
 ## Homework
 1. **Graded.** A simplex in $\mathbb{R}^n$ is the intersection of $n+1$ halfspaces (not necessarily bounded). Prove that the VC-dimension of simplices in $\mathbb{R}^n$ is $\mathcal{O}(n^2\log n)$. **Hint.** Use the Sauer-Shelah lemma and the VC-dimension of halfspaces in $\mathbb{R}^n$.
