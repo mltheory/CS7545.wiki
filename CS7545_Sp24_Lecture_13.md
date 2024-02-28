@@ -108,7 +108,7 @@ and VC($\mathcal{H}$) = d, where $d < \infty$
 
 For $\delta > 0$, with probability $\geq 1 - \delta$ over $S ~ D^{m}$ for all $h \in \mathcal{H}$
 
-$L(h) \leq \hat{L}_{s}(h) + \sqrt{\frac{2d log(\frac{em}{d})}{m}}$
+$L(h) \leq \hat{L}_{s}(h) + \sqrt{\frac{2d log(\frac{em}{d})}{m}} + \sqrt{\frac{log(1/\delta)}{2m}}$
 
 ## Homework
 1. **Graded.** A simplex in $\mathbb{R}^n$ is the intersection of $n+1$ halfspaces (not necessarily bounded). Prove that the VC-dimension of simplices in $\mathbb{R}^n$ is $\mathcal{O}(n^2\log n)$. **Hint.** Use the Sauer-Shelah lemma and the VC-dimension of halfspaces in $\mathbb{R}^n$.
