@@ -12,9 +12,13 @@ $$\mathcal{H}|s = \{(H(x_{1}), ..., H(s_{m}| h \in \mathcal{H}\})$$
 
 $$\Pi_{\mathcal{H}}(m) = \max_{{S \subset X, |S| = m}} |\mathcal{H}|s|$$
 
-$$\Pi_{\mathcal{H}}(m) \leq 2^{m}$$ (for binary classification)
+$$\Pi_{\mathcal{H}}(m) \leq 2^{m}$$ 
 
-$$\Pi_{\mathcal{H}}(m) = 2^{m}$$ means that S is shattered
+This is for binary classification. You can replace the 2 with the number of classes for classification
+
+$$\Pi_{\mathcal{H}}(m) = 2^{m}$$
+
+The above means that the set 
 
 VC(H) is the maximum sets size S in which there exists a sample of size S in which $$\Pi_{\mathcal{H}}(m) = 2^{m}$$
 
