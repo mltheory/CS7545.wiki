@@ -64,6 +64,22 @@ Since these are the two points, we have proven that no set of size 4 is shattere
 
 ### Extension: Halfspaces in $\mathbb{R}^{n}$
 
+Let's start by seeing if we can shatter n points.
+
+We will have n points: $e_{i} = (0, ..., 1, ..., 0)$, where the ith coordinate is 1 and the rest are 0.
+
+Our prediction is still $sgn(w^{T}x + b)$. For every classification, we can set the $w_{i} = y_{i}$, where $y_{i}$ is 1 or -1, based on the classification that we are trying to get. If we do this for all permutations, we have shown that all permutations are positive with this set of points, so we can say that for this hypothesis class, the set of size n is shattered.
+
+Let's see if we can shatter n + 1 points.
+
+We can take the same example as with n points with adjustments. We have it, such that the point we added is the origin. The weights we keep the same as with n points, except now, we add a bias of $y_{0}/2$, where $y_{0}$ is what the classification for the origin needs to be in the permutation. Why does this work? This works for the n points that are not the origin, because $|y_{0}/2| < 1$, so it will never change the sign. Therefore, we can do all classifications on the n points. We can also do all permutations for the origin because $sgn(y_{0}/2) = y_{0}$. We have shown that all permutations are positive with this set of points, so we can say that for this hypothesis class, the set of size n + 1 is shattered.
+
+We will now make the claim that VC(Halfspaces in $\mathbb{R}^{n}$) = n + 1.
+
+To prove this, we need to show that there does not exist a set of size n + 2 that is shattered with the hypothesis class. To do this, we will introduce a new theorem.
+
+### Radon's Theorem: Any set of n + 2 points in $\mathbb{R}^{n}$ can be partitioned into 2 sets $x_{1}$ and $x_{2}$ such that the convex hull of $x_{1}$ and $x_{2}$ intersect. $Conv(x_{1}) \cap Conv(x_{2})$
+
 ## Homework
 1. **Graded.** A simplex in $\mathbb{R}^n$ is the intersection of $n+1$ halfspaces (not necessarily bounded). Prove that the VC-dimension of simplices in $\mathbb{R}^n$ is $\mathcal{O}(n^2\log n)$. **Hint.** Use the Sauer-Shelah lemma and the VC-dimension of halfspaces in $\mathbb{R}^n$.
 
