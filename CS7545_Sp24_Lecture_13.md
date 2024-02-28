@@ -16,11 +16,11 @@ $$\Pi_{\mathcal{H}}(m) \leq 2^{m}$$
 
 This is for binary classification. You can replace the 2 with the number of classes for classification
 
-$$\Pi_{\mathcal{H}}(m) = 2^{m}$$
+$$|\mathcal{H}|s| = 2^{m}$$
 
-The above means that the set 
+The above means that the set S is shattered 
 
-VC(H) is the maximum sets size S in which there exists a sample of size S in which $$\Pi_{\mathcal{H}}(m) = 2^{m}$$
+VC(H) is the maximum value d in which there exists a sample of size d which is shattered.
 
 ## Homework
 1. **Graded.** A simplex in $\mathbb{R}^n$ is the intersection of $n+1$ halfspaces (not necessarily bounded). Prove that the VC-dimension of simplices in $\mathbb{R}^n$ is $\mathcal{O}(n^2\log n)$. **Hint.** Use the Sauer-Shelah lemma and the VC-dimension of halfspaces in $\mathbb{R}^n$.
