@@ -39,8 +39,22 @@ Let's say we have a sample of size D that is shattered. This means that for ever
 1) Half-Spaces in $\mathbb{R}^{2}$ -> $sgn(w^{t}x + b), where w, x in $\mathbb{R}^{2}$ and b in $\mathbb{R}$
 
 What is the VC dimension?
+
 Part 1: Exhibit a set of size d that is shattered
+
 3 points that are non-collinear can be shattered. If we want to classify them as all positive, we have our separating boundary below all the points, and if we want to classify them as all positive, we have our separating boundary above all the points. Since we have 3 non-collinear points, we can draw a line to separate any point from the other 2 points, which allows for all the possible classifications. Since all 8 classifications are possible, we say that for half-spaces in $\mathbb{R}^{2}$, a set of size 3 is shattered.
+
+Let's make the claim that VC(H) = 3.
+
+We now need to prove that a set of size d + 1 is not shattered.
+
+Let's take a set of 4 points; can we shatter them?
+
+With 4 points, there are 2 cases: all 4 points lie on the convex hull, or at least one point is inside the convex hull.
+
+Case 1:
+
+If 4 points lie on a convex hull, you cannot do an alternating classifications(+, -, +, -, ..)
 
 ## Homework
 1. **Graded.** A simplex in $\mathbb{R}^n$ is the intersection of $n+1$ halfspaces (not necessarily bounded). Prove that the VC-dimension of simplices in $\mathbb{R}^n$ is $\mathcal{O}(n^2\log n)$. **Hint.** Use the Sauer-Shelah lemma and the VC-dimension of halfspaces in $\mathbb{R}^n$.
