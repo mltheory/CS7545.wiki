@@ -36,7 +36,7 @@ Let's say we have a sample of size D that is shattered. This means that for ever
 
 ## Half-Space VC-Dimension Example
 
-1) Half-Spaces in $\mathbb{R}^{2}$ -> $sgn(w^{t}x + b)$, where w, x in $\mathbb{R}^{2}$ and b in $\mathbb{R}$
+1) Half-Spaces in $\mathbb{R}^{2}$ -> $sgn(w^{T}x + b)$, where w, x in $\mathbb{R}^{2}$ and b in $\mathbb{R}$
 
 What is the VC dimension?
 
@@ -54,7 +54,13 @@ With 4 points, there are 2 cases: all 4 points lie on the convex hull, or at lea
 
 Case 1:
 
-If 4 points lie on a convex hull, you cannot do an alternating classifications(+, -, +, -, ..)
+If 4 points lie on a convex hull, you cannot do an alternating classifications(+, -, +, -, ..). If you have less than 4 vertices, you cannot do +1 on the vertices and -1 on everything else.
+
+Case 2:
+
+If we have at least one point inside the convex hull, you cannot do +1 on the vertices of the convex hull, and -1 on the point(s) inside the convex hull.
+
+Since these are the two points, we have proven that no set of size 4 is shattered for the hypothesis class, so with that we have proven that the VC(H) = 3
 
 ## Homework
 1. **Graded.** A simplex in $\mathbb{R}^n$ is the intersection of $n+1$ halfspaces (not necessarily bounded). Prove that the VC-dimension of simplices in $\mathbb{R}^n$ is $\mathcal{O}(n^2\log n)$. **Hint.** Use the Sauer-Shelah lemma and the VC-dimension of halfspaces in $\mathbb{R}^n$.
