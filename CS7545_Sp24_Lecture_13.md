@@ -34,6 +34,10 @@ Answer: Yes!
 
 Let's say we have a sample of size D that is shattered. This means that for every $x_{1}, x_{2}, x_{3}, ..., x_{d}$, every possibility is possible. All we have to do is remove a single element, and we have a sample of size D-1 that is shattered. We can do this for every value less than d, so we now know that if a set of size d is shattered for a given hypothesis class, there exists a set of size d-1, d-2, d-3, .. that is also shattered for the same hypothesis class.
 
+## Half-Space VC-Dimension Example
+
+1) Half-Spaces in $\mathbb{R}$
+
 ## Homework
 1. **Graded.** A simplex in $\mathbb{R}^n$ is the intersection of $n+1$ halfspaces (not necessarily bounded). Prove that the VC-dimension of simplices in $\mathbb{R}^n$ is $\mathcal{O}(n^2\log n)$. **Hint.** Use the Sauer-Shelah lemma and the VC-dimension of halfspaces in $\mathbb{R}^n$.
 
