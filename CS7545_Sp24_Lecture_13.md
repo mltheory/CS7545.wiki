@@ -90,6 +90,10 @@ Given: If $X_{1}, X_{2}$ are separated by a hyperplane, where points in $X_{1}$ 
 
 We know that by Radon, that there exists a partition, such that $X_{1}, X_{2}$ have intersecting hulls. This means that we cannot separate the points by a hyperplane, which means this partition(permutation of classification of points) cannot be achieved by the hypothesis class. This shows that not all permutations are possible, and therefore VC($\mathcal{H}$) = n + 1
 
+###Sauer-Shelah Lemma
+
+Theorem Suppose VC($\mathcal{H}$) = d. For all m, $\Pi_{\mathcal{H}}(m) \leq \sum_{i=0}^{d} \binom{m}{i}$
+
 ## Homework
 1. **Graded.** A simplex in $\mathbb{R}^n$ is the intersection of $n+1$ halfspaces (not necessarily bounded). Prove that the VC-dimension of simplices in $\mathbb{R}^n$ is $\mathcal{O}(n^2\log n)$. **Hint.** Use the Sauer-Shelah lemma and the VC-dimension of halfspaces in $\mathbb{R}^n$.
 
