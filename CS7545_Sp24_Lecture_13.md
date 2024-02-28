@@ -28,6 +28,8 @@ To prove $VC(\mathcal{H}) = d$:
 
 2) $\nexists$ a set of size $d + 1$ which is shattered by $\mathcal{H}$.
 
+Question supposed: For a given hypothesis class, if a set of size d is shattered, does that imply for all values less than d, that there exists a set of that size that is shattered?
+
 ## Homework
 1. **Graded.** A simplex in $\mathbb{R}^n$ is the intersection of $n+1$ halfspaces (not necessarily bounded). Prove that the VC-dimension of simplices in $\mathbb{R}^n$ is $\mathcal{O}(n^2\log n)$. **Hint.** Use the Sauer-Shelah lemma and the VC-dimension of halfspaces in $\mathbb{R}^n$.
 
