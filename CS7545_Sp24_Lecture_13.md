@@ -120,6 +120,8 @@ Proof:
 
 We use 3 specific Tools:
 1) Rademacher Generalization Bound $L(f) \leq \hat{L}_{s}(F) + 2R(F). + \sqrt{\frac{log 1/\delta}{2m}}$
+2) Rademacher Growth Function Connection By Massart $R(H) \leq \sqrt{\frac{2 log(\Pi_{\mathcal{H}}(m))}{m}}$
+3) Saur Shelah Lemma 
 
 ## Homework
 1. **Graded.** A simplex in $\mathbb{R}^n$ is the intersection of $n+1$ halfspaces (not necessarily bounded). Prove that the VC-dimension of simplices in $\mathbb{R}^n$ is $\mathcal{O}(n^2\log n)$. **Hint.** Use the Sauer-Shelah lemma and the VC-dimension of halfspaces in $\mathbb{R}^n$.
