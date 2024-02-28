@@ -62,6 +62,8 @@ If we have at least one point inside the convex hull, you cannot do +1 on the ve
 
 Since these are the two points, we have proven that no set of size 4 is shattered for the hypothesis class, so with that we have proven that the VC($\mathcal{H}$) = 3
 
+2) Extension: Halfspaces in $\mathbb{R}^{n}$
+
 ## Homework
 1. **Graded.** A simplex in $\mathbb{R}^n$ is the intersection of $n+1$ halfspaces (not necessarily bounded). Prove that the VC-dimension of simplices in $\mathbb{R}^n$ is $\mathcal{O}(n^2\log n)$. **Hint.** Use the Sauer-Shelah lemma and the VC-dimension of halfspaces in $\mathbb{R}^n$.
 
