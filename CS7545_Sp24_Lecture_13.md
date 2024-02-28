@@ -127,7 +127,7 @@ We can basically plug each of these and staple them together.
 
 The following is with probability of $1 - \delta$
 
-$$L(h) \leq \hat{L}_{s}(\mathcal{H}) + R(\mathcal{H}) + \sqrt{\frac{log 1/\delta}{2m}}$$
+$L(h) \leq \hat{L}_{s}(\mathcal{H}) + R(\mathcal{H}) + \sqrt{\frac{log 1/\delta}{2m}}$
 
 because We can replace 2R(F) = $R(\mathcal{H})$
 
