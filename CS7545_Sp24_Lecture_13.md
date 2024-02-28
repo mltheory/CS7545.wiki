@@ -131,7 +131,7 @@ $$L(h) \leq \hat{L}_{s}(\mathcal{H}) + R(\mathcal{H}) + \sqrt{\frac{log 1/\delta
 
 because We can replace 2R(F) = $R(\mathcal{H})$
 
-$$L(h) \leq \hat{L}_{s}(\mathcal{H}) + \sqrt{\frac{2log(\prod_{H}(m))}{m}} + \sqrt{\frac{log 1/\delta}{2m}}$$
+$$L(h) \leq \hat{L}_{s}(\mathcal{H}) + \sqrt{\frac{2log((m))}{m}} + \sqrt{\frac{log 1/\delta}{2m}}$$
 
 ## Homework
 1. **Graded.** A simplex in $\mathbb{R}^n$ is the intersection of $n+1$ halfspaces (not necessarily bounded). Prove that the VC-dimension of simplices in $\mathbb{R}^n$ is $\mathcal{O}(n^2\log n)$. **Hint.** Use the Sauer-Shelah lemma and the VC-dimension of halfspaces in $\mathbb{R}^n$.
