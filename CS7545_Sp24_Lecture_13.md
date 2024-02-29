@@ -87,7 +87,7 @@ We know that by Radon, that there exists a partition such that $X_{1}, X_{2}$ ha
 
 ## Sauer-Shelah Lemma
 
-**Theorem: Suppose VC($\mathcal{H}) = d < \infty$. Then for all m, $\Pi_{\mathcal{H}}(m) \leq \sum_{i=0}^{d} \binom{m}{i}$**
+**Theorem: Suppose VC($\mathcal{H}) = d < \infty$. Then for all m, $\Pi_{\mathcal{H}}(m) \leq \sum_{i=0}^{d} \binom {m}{i}$**
 
 - This provides a much better bound for $\Pi_{\mathcal{H}}(m)$ than $2^{m} \rightarrow \sum_{i=0}^{m} \binom{m}{i} = 2^m$
 
