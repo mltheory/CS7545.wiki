@@ -21,7 +21,7 @@ $$|\mathcal{H}|s| = 2^{m}$$
 
 The above means that the set S is shattered.
 
-$VC(\mathcal H) = \max \left\{m: \Pi_{\mathcal H}(m) = 2^m \right\}$ is the maximum value d in which there exists a sample of size d which is shattered.
+$VC(\mathcal H) = \max \left{m: \Pi_{\mathcal H}(m) = 2^m \right\}$ is the maximum value d in which there exists a sample of size d which is shattered.
 
 To prove $VC(\mathcal{H}) = d$:
 
