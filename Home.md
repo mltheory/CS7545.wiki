@@ -26,6 +26,7 @@ Note: Spring 2023's lecture notes remain on this wiki, and can be found [here](h
 | 2/20/2024  | [Lecture 11](CS7545_Sp24_Lecture_11) |
 | 2/22/2024  | [Lecture 12](CS7545_Sp24_Lecture_12) |
 | 2/27/2024  | [Lecture 13](CS7545_Sp24_Lecture_13) |
+| 2/29/2024  | [Lecture 14](CS7545_Sp24_Lecture_14) |
 ## Some other stuff
 
 * Exam 1 [practice problems](CS7545_Sp24_Practice_Exam_1).
@@ -38,7 +39,6 @@ Note: Spring 2023's lecture notes remain on this wiki, and can be found [here](h
 
 | Date | Lecture | 
 | :------------: |:-------------: |
-| ??/??/2024  | [Lecture 14](CS7545_Sp24_Lecture_14) |
 | ??/??/2024  | [Lecture 15](CS7545_Sp24_Lecture_15) |
 | ??/??/2024  | [Lecture 16](CS7545_Sp24_Lecture_16) |
 | ??/??/2024  | [Lecture 17](CS7545_Sp24_Lecture_17) |
