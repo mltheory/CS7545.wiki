@@ -114,8 +114,8 @@ The first term is known as the **estimation error**, and it measures how good ou
 **Definition: Bias-Complexity Tradeoff**
 
 Suppose we plot a graph of the upper bound on the error compared to the **complexity** of our hypothesis class (defined later). For now, we will define the complexity of our hypothesis class as the size of the class.
-- As we plot the approximation error versus complexity, the approximation error in general will tend to increase. This is because as our hypothesis class gets larger, the upper bound on the error between the optimal hypothesis in the class, and a given fixed hypothesis will increase, as we get better and better optimal hypotheses.
-- Similarly, as we plot the estimation error versus complexity, the estimation error in general will tend to decrease. This is because as our hypothesis class gets larger, it becomes increasingly likely that we include a model in our class that has increasingly comparable performance to the Bayes Classifier.
+- As we plot the estimation error versus complexity, the estimation error in general will tend to increase. This is because as our hypothesis class gets larger, the upper bound on the error between the optimal hypothesis in the class, and a given fixed hypothesis will increase, as we get better and better optimal hypotheses.
+- Similarly, as we plot the approximation error versus complexity, the approximation error in general will tend to decrease. This is because as our hypothesis class gets larger, it becomes increasingly likely that we include a model in our class that has increasingly comparable performance to the Bayes Classifier.
 - The excess error is the sum of the estimation error and the approximation error. If this is graphed, you'll notice that there exists a minimum value for this error, which is the optimum hypothesis class. 
   - Any model with a complexity greater than this optimum class results in a model that is **overfit**.
   - Any model with a complexity less than this optimum class results in a model that is **underfit**.
