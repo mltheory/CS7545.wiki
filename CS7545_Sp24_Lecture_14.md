@@ -2,7 +2,7 @@
 <h4 align=center> Instructor: Guanghui Wang </h4>
 <h2 align=center> Notes for Lecture 14: Online Learning</h2>
 <h3 align=center> February 29, 2024 </h3>
-<h4 align=center> Scribes: Maya Iyer </h4>
+<h4 align=center> Scribes: Maya Iyer, Devanshi Gupta</h4>
 
 This is the introductory lecture on Online Learning. We began with a recap of our last topic: statistical learning theory, then have a brief introduction to the topic of Online Learning.
 
@@ -74,6 +74,8 @@ $$\min \sum_{t=1}^T f_t(w_t)$$
         - Pick $h_t \in \mathcal{H}$
         - Observe loss vector $p_t \in [0, 1]^N$
             - Notice that we only suffer loss $f_t(h_t)$, but we get to see the loss value for all of our $N$ predictors during each time step.
+        - Update Decision
+
     * Think of the set $\mathcal{H}$ as a set of $N$ experts. During each time step we get to see the loss values for all of our experts.
     * The experts remain consistent between rounds, and instead each round, we update the strategy used to select experts (policy). 
     * We can also maintain a distribution over our experts instead of picking just one.
