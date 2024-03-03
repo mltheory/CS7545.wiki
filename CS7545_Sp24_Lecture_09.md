@@ -88,7 +88,7 @@ Here are a few properties of Rademacher complexity. While we do not prove them h
 ## Key Lemmas
 In addition to the basic properties above, we have 2 key lemmas regarding Rademacher complexity. These are more complex and difficult to prove. 
 1. Massart's Finite Class Lemma: If $A$ is finite, then $$R(A)\leq \max\_{a\in A} ||a||_2 \frac{\sqrt{2\log |A|}}{m}$$
-2. Talagrand's Contraction Lemma: Recall that we say a function $\Phi$ is [L-Lipchitz](https://en.wikipedia.org/wiki/Lipschitz_continuity) when $|\Phi(x)-\Phi(y)|\leq L(x-y), x, y\in\text{dom}(\Phi)$. Now, if $\Phi$ is from $\mathbb{R}\to\mathbb{R}$, and we have a set of vectors $A\subseteq \mathbb{R}^n$, define $\Phi(A)=\\{(\Phi(a_1),...\Phi(a_n)|a\in A\\}$. It can be shown that $$R(\Phi(A))\leq L\*R(A)$$
+2. Talagrand's Contraction Lemma: Recall that we say a function $\Phi$ is [L-Lipchitz](https://en.wikipedia.org/wiki/Lipschitz_continuity) when $||\Phi(x)-\Phi(y)||\leq L||x-y||, x, y\in\text{dom}(\Phi)$. Now, if $\Phi$ is from $\mathbb{R}\to\mathbb{R}$, and we have a set of vectors $A\subseteq \mathbb{R}^n$, define $\Phi(A)=\\{(\Phi(a_1),...\Phi(a_m)|a\in A\\}$. It can be shown that $$R(\Phi(A))\leq L\*R(A)$$
 
 
 
