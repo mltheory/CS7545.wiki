@@ -75,7 +75,7 @@ $$Pr[\cup x_i] \leq \sum Pr[x_i]$$
 $$\textbf{** } Pr[\cup_{h \in \mathbb{H}} (L(h) - \hat{L}_S(h) \geq \epsilon)] \leq \sum_h Pr[(L(h) - \hat{L}_S(h) \geq \epsilon)]$$
 
 Recall Hoeffding's $z_1, ..., z_m$ are independent random variables in $[a_i, b_i]$, 
-$$Pr[\mathbb{E}[\frac{1}{m}\sum z_i] - \frac{1}{m} \sum z_i \geq \epsilon] \leq exp(\frac{-2(m \epsilon^2)}{\sum_m (a_i - b_i)^2})$$
+$$Pr[\mathbb{E}[\frac{1}{m}\sum z_i] - \frac{1}{m} \sum z_i \geq \epsilon] \leq exp(\frac{-2(m \epsilon)^2}{\sum_m (a_i - b_i)^2})$$
 
 For us, $z_i = \mathbb{1}(h(z_i) \neq y_i)$ and $[a_i, b_i] = [0, 1] \forall i$
 
