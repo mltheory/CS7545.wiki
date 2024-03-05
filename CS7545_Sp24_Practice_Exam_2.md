@@ -6,7 +6,7 @@
     3. There exists a hypothesis class with infinite VC-dimension but finite Rademacher complexity.
     4. If a hypothesis class $\mathcal{H}$ has $|\mathcal{H}|<\infty$, then its Rademacher complexity is upper bounded by a constant times $\sqrt{\log |\mathcal{H}|}$ (ignoring possible other factors that do not include $|\mathcal{H}|$).
 
-*Solution.* The correct answer is (a). The guarantee should instead depend on $d/m$ where $m$ is the number of data. (b) is true because Rademacher complexity is always finite. (c) is true because Rademacher complexity is always finite. (d) is true by Massart's finite class lemma and the Sauer-Shelah lemma.
+*Solution.* The correct answer is (a). The guarantee should instead depend on $d/m$ where $m$ is the number of data. (b) is true because Rademacher complexity is always finite. (c) is true because Rademacher complexity is always finite. (d) is true by Massart's finite class lemma.
 
 2. Which of the following statements is **true**? Please choose only one!
     1. The ERM hypothesis attains zero error on the training set.
