@@ -14,7 +14,7 @@ Consider an online learning process over discrete time steps $\(t = 1, 2, \ldots
 The performance of the learner is measured using the concept of regret, defined as
 
 $$
-R_T = \sum_{t=1}^{T} f_t(w_t) - \sum_{t=1}^{T} f_t(w^*),
+R_T = \sum_{t=1:T} f_t(w_t) - \sum_{t=1}^{T} f_t(w^*),
 $$
 
 where $\(w^* = \arg\min_{w \in W} \sum_{t=1}^{T} f_t(w)\)$ represents the best fixed decision in hindsight. The goal is to achieve sublinear regret, such that $\(R_T = O(\sqrt{T})\)$ or $\(O(\log T)\)$, indicating that the average regret per time step vanishes as $\(T \rightarrow \infty\)$.
@@ -81,7 +81,7 @@ The proof consists of two main steps:
 
 **Step 1:** Show that for all $\(t \in \{1, 2, \ldots, T\}\)$, we have $\(f_t(w_t) - f_t(w^*) \leq m(t)\)$, where $m(t)$ will be defined based on the convexity of $f_t$ and the update rule of P-OGD.
 
-**Step 2:** Demonstrate that $R_T^{\text{P-OGD}} \leq \sum_{t=1}^{T} m(t) \leq GD\sqrt{T}$.
+**Step 2:** Demonstrate that $R_T^{\text{P-OGD}} \leq \sum_{t=1:T} m(t) \leq GD\sqrt{T}$.
 
 ## Detailed Proof
 
@@ -110,7 +110,11 @@ $$
 $$
 
 $$ 
-=\frac{1}{2\eta} ( ||w_t - w'_{t+1}||^2 + ||w_t - w^\*||^2 - ||w'_{t+1} - w^\*||^2 )
+=\frac{1}{2\eta} (||w_t - w'_{t+1}||^2 + ||w_t - w^\*||^2
+$$
+
+$$
+-||w'_{t+1} - w^\*||^2)
 $$
 
 Applying the lemma and the update rule, this can be simplified to:
