@@ -116,11 +116,13 @@ $$
 
 Summing $m(t)$ over all $T$ steps and applying the telescoping property, we get:
 
+$$
 \begin{align}
 R_T &\leq \sum_{t=1}^{T} m(t) \\
 &\leq \frac{\eta G^2 T}{2} + \frac{1}{2\eta} \left( \|w_1 - w^*\|^2 - \|w_{T+1} - w^*\|^2 \right) \\
 &\leq \frac{\eta G^2 T}{2} + \frac{D^2}{2\eta}.
 \end{align}
+$$
 
 Choosing $\eta^* = D/(G\sqrt{T})$, we conclude:
 
