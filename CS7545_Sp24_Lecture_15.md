@@ -102,22 +102,27 @@ $$
 
 Hence, we obtain:
 
-$$f_t(w_t) - f_t(w^*) \leq \langle \nabla f_t(w_t), w_t - w^* \rangle = \frac{1}{\eta} \langle w_t - w'_{t+1}, w_t - w^* \rangle = \frac{1}{2\eta} (\|w_t - w'_{t+1}\|^2 + \|w_t - w^*\|^2 - \|w'_{t+1} - w^*\|^2).$$
+$$
+f_t(w_t) - f_t(w^*) \leq \langle \nabla f_t(w_t), w_t - w^* \rangle = \frac{1}{\eta} \langle w_t - w'_{t+1}, w_t - w^* \rangle = \frac{1}{2\eta} (\|w_t - w'_{t+1}\|^2 + \|w_t - w^*\|^2 - \|w'_{t+1} - w^*\|^2)
+$$
 
 Applying the lemma and the update rule, this can be simplified to:
 
-$$f_t(w_t) - f_t(w^*) \leq \frac{\eta G^2}{2} + \frac{1}{2\eta} ( \|w_t - w^*\|^2 - \|w_{t+1} - w^*\|^2 ) = m(t).$$
+$$
+f_t(w_t) - f_t(w^*) \leq \frac{\eta G^2}{2} + \frac{1}{2\eta} ( \|w_t - w^*\|^2 - \|w_{t+1} - w^*\|^2 ) = m(t)
+$$
 
 **Step 2: Summation and Regret Bound**
 
 Summing $m(t)$ over all $T$ steps and applying the telescoping property, we get:
 
-$$R_T \leq \sum_{t=1}^{T} m(t) \leq \frac{\eta G^2 T}{2} + \frac{1}{2\eta} ( \|w_1 - w^*\|^2 - \|w_{T+1} - w^*\|^2 ) \leq \frac{\eta G^2 T}{2} + \frac{D^2}{2\eta}.$$
+$$
+R_T \leq \sum_{t=1}^{T} m(t) \leq \frac{\eta G^2 T}{2} + \frac{1}{2\eta} ( \|w_1 - w^*\|^2 - \|w_{T+1} - w^*\|^2 ) \leq \frac{\eta G^2 T}{2} + \frac{D^2}{2\eta}
+$$
 
 Choosing $\eta^* = D/(G\sqrt{T})$, we conclude:
 
 $R_T^{\text{P-OGD}} \leq GD\sqrt{T}.$
-
 
 ## Homework: The Doubling trick
 (**Graded**) In class, we proved the regret bound of P-OGD. In the last step of the proof, we showed that the regret is upper bounded by (Last line of Step 2 in the proof): 
