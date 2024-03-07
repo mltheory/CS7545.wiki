@@ -110,7 +110,7 @@ $$
 $$
 
 $$ 
-=\frac{1}{2\eta} (||w_t - w'_{t+1}||^2 + ||w_t - w^{\*}||^2 - ||w'_{t+1} - w^{\*}||^2)
+=\frac{1}{2\eta} ( ||w_t - w'_{t+1}||^2 + ||w_t - w^\*||^2 - ||w'_{t+1} - w^\*||^2 )
 $$
 
 Applying the lemma and the update rule, this can be simplified to:
