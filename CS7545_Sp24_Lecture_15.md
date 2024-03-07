@@ -79,15 +79,15 @@ $$
 
 The proof consists of two main steps:
 
-**Step 1:** Show that for all $\(t \in \{1, 2, \ldots, T\}\)$, we have $\(f_t(w_t) - f_t(w^*) \leq m(t)\)$, where $\(m(t)\)$ will be defined based on the convexity of $\(f_t\)$ and the update rule of P-OGD.
+**Step 1:** Show that for all $\(t \in \{1, 2, \ldots, T\}\)$, we have $\(f_t(w_t) - f_t(w^*) \leq m(t)\)$, where $m(t)$ will be defined based on the convexity of $f_t$ and the update rule of P-OGD.
 
-**Step 2:** Demonstrate that $\(R_T^{\text{P-OGD}} \leq \sum_{t=1}^{T} m(t) \leq GD\sqrt{T}\)$.
+**Step 2:** Demonstrate that $R_T^{\text{P-OGD}} \leq \sum_{t=1}^{T} m(t) \leq GD\sqrt{T}$.
 
 ## Detailed Proof
 
 **Step 1: Convexity and Update Rule**
 
-Given the convexity of $\(f_t\)$, for any $\(x, y \in W\)$, we have:
+Given the convexity of $f_t$, for any $x, y \in W$, we have:
 
 $$
 f(y) \geq f(x) + \langle \nabla f(x), y-x \rangle.
