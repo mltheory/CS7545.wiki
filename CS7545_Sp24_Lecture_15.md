@@ -64,3 +64,63 @@ where $\(w'_{t+1} = w_t - \eta \nabla f_t(w_t)\)$. With $\(\eta = \frac{D}{G\sqr
 $$
 R_T^{\text{P-OGD}} \leq GD\sqrt{T}.
 $$
+
+# Proof of Regret Bound for P-OGD
+
+## Goal
+
+We aim to demonstrate that the regret of P-OGD, denoted as \(R_T^{\text{P-OGD}}\), satisfies:
+
+$$
+R_T^{\text{P-OGD}} = \sum_{t=1}^{T} (f_t(w_t) - f_t(w^*)) \leq GD\sqrt{T}.
+$$
+
+## Proof Outline
+
+The proof consists of two main steps:
+
+**Step 1:** Show that for all \(t \in \{1, 2, \ldots, T\}\), we have \(f_t(w_t) - f_t(w^*) \leq m(t)\), where \(m(t)\) will be defined based on the convexity of \(f_t\) and the update rule of P-OGD.
+
+**Step 2:** Demonstrate that \(R_T^{\text{P-OGD}} \leq \sum_{t=1}^{T} m(t) \leq GD\sqrt{T}\).
+
+## Detailed Proof
+
+**Step 1: Convexity and Update Rule**
+
+Given the convexity of \(f_t\), for any \(x, y \in W\), we have:
+
+$$
+f(y) \geq f(x) + \langle \nabla f(x), y-x \rangle.
+$$
+
+From the P-OGD update rule, it follows that:
+
+$$
+\nabla f_t(w_t) = \frac{1}{\eta} (w_t - w'_{t+1}).
+$$
+
+Hence, we obtain:
+
+$$
+f_t(w_t) - f_t(w^*) \leq \langle \nabla f_t(w_t), w_t - w^* \rangle = \frac{1}{\eta} \langle w_t - w'_{t+1}, w_t - w^* \rangle = \frac{1}{2\eta} \left[ \|w_t - w'_{t+1}\|^2 + \|w_t - w^*\|^2 - \|w'_{t+1} - w^*\|^2 \right].
+$$
+
+Applying the lemma and the update rule, this can be simplified to:
+
+$$
+f_t(w_t) - f_t(w^*) \leq \frac{\eta G^2}{2} + \frac{1}{2\eta} \left( \|w_t - w^*\|^2 - \|w_{t+1} - w^*\|^2 \right) = m(t).
+$$
+
+**Step 2: Summation and Regret Bound**
+
+Summing \(m(t)\) over all \(T\) steps and applying the telescoping property, we get:
+
+$$
+R_T \leq \sum_{t=1}^{T} m(t) \leq \frac{\eta G^2 T}{2} + \frac{1}{2\eta} \left( \|w_1 - w^*\|^2 - \|w_{T+1} - w^*\|^2 \right) \leq \frac{\eta G^2 T}{2} + \frac{D^2}{2\eta}.
+$$
+
+Choosing \(\eta^* = D/(G\sqrt{T})\), we conclude:
+
+$$
+R_T^{\text{P-OGD}} \leq GD\sqrt{T}.
+
