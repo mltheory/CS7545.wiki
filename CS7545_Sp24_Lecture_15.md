@@ -120,7 +120,7 @@ $R_T^{\text{P-OGD}} \leq GD\sqrt{T}.$
 
 
 ## Homework
-In class, we proved the regret of OGD. In the last step of the proof, we showed that the regret is upper bounded by (Last line of Step 2 in the proof): 
+In class, we proved the regret bound of P-OGD. In the last step of the proof, we showed that the regret is upper bounded by (Last line of Step 2 in the proof): 
 $${R}^{\text{POGD}}_T\leq \frac{\eta G^2T}{2}+\frac{D^2}{2\eta}.$$ By optimally tuning $\eta$ as $\eta=\frac{D}{G\sqrt{T}}$, we obtain a bound of the form $DG\sqrt{T}$. The problem with this approach is that it requires us to know $T$ in advance. Is there a way around this issue?
 
 Imagine constructing a modified algorithm $\mathcal{A}$ that does the following iterative procedure. $\mathcal{A}$ starts with an initial parameter $\eta_1$, implements the P-OGD algorithm using this step size for $T_1$ rounds, then adjusts the parameter to $\eta_2$, and runs $\mathcal{A}$ for $T_2$ rounds, and so forth. Let's say $\eta$ gets updated $k$ times, where $T_1 + T_2 + \ldots + T_k = T$. 
