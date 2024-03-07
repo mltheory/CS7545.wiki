@@ -102,7 +102,7 @@ $$
 
 Hence, we obtain:
 
-$f_t(w_t) - f_t(w^*) \leq \langle \nabla f_t(w_t), w_t - w^* \rangle = \frac{1}{\eta} \langle w_t - w'_{t+1}, w_t - w^* \rangle = \frac{1}{2\eta} [ \|w_t - w'_{t+1}\|^2 + \|w_t - w^*\|^2 - \|w'_{t+1} - w^*\|^2 ].$
+$f_t(w_t) - f_t(w^*) \leq \langle \nabla f_t(w_t), w_t - w^* \rangle = \frac{1}{\eta} \langle w_t - w'_{t+1}, w_t - w^* \rangle = \frac{1}{2\eta} (\|w_t - w'_{t+1}\|^2 + \|w_t - w^*\|^2 - \|w'_{t+1} - w^*\|^2).$
 
 Applying the lemma and the update rule, this can be simplified to:
 
