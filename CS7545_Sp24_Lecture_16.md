@@ -87,14 +87,26 @@ $$\sum_{t=1}^{T-1} f_t(w_{t+1}) \leq \sum_{t=1}^{T-1} f_t(U)$$
 
 We want to show that this statement holds for $T = T$. 
 
-$$\sum_{t=1}^{T-1} f_t(w_{t+1}) + f_T(w_{T+1}) \leq \sum_{t=1}^{T-1} f_t(U) + f_T(w_{T+1}) \quad \quad \quad \quad \text{Add a fixed term to both sides}$$
+$$\text{Step 1: Add a fixed term to both sides}$$
 
-$$\sum_{t=1}^{T} f_t(w_{t+1}) \leq \sum_{t=1}^{T-1} f_t(U) + f_T(w_{T+1}) \quad \quad \quad \quad \text{Merge the LHS into one summation}$$
+$$\sum_{t=1}^{T-1} f_t(w_{t+1}) + f_T(w_{T+1}) \leq \sum_{t=1}^{T-1} f_t(U) + f_T(w_{T+1})$$
 
-$$\sum_{t=1}^{T} f_t(w_{t+1}) \leq \sum_{t=1}^{T-1} f_t(w_{T+1}) + f_T(w_{T+1}) \quad \quad \quad \quad \text{Use the inductive hypothesis to replace $U$ with $w_{T+1}$ because the hypothesis applies to all } U \in W \text{, which includes $w_{T+1}$}$$
 
-$$\sum_{t=1}^{T} f_t(w_{t+1}) \leq \sum_{t=1}^{T} f_t(w_{T+1}) \quad \quad \quad \quad \text{Merge the RHS into one summation}$$
+$$\text{Step 2: Merge the LHS into one summation}$$
 
-We know that by our earlier definition of $w_{T+1}$, which is the decision from FTL, $w_{T+1}$ is the minimizer of the cumulative loss. Thus, we can say that any competitor $U$ will have a higher cumulative loss than that of $w_{T+1}$. We state the final step of this proof: 
+$$\sum_{t=1}^{T} f_t(w_{t+1}) \leq \sum_{t=1}^{T-1} f_t(U) + f_T(w_{T+1})$$
+
+
+$$\text{Step 3: Use the inductive hypothesis to replace $U$ with $w_{T+1}$ because the hypothesis applies to all } U \in W \text{, which includes $w_{T+1}$}$$
+
+$$\sum_{t=1}^{T} f_t(w_{t+1}) \leq \sum_{t=1}^{T-1} f_t(w_{T+1}) + f_T(w_{T+1})$$
+
+
+$$\text{Step 4: Merge the RHS into one summation}$$
+
+$$\sum_{t=1}^{T} f_t(w_{t+1}) \leq \sum_{t=1}^{T} f_t(w_{T+1})$$
+
+
+We know that by our earlier definition of $w_{T+1}$, which is the decision from FTL, $w_{T+1}$ is the minimizer of the cumulative loss. Thus, we can say that any competitor $U$ will have a higher cumulative loss than that of $w_{T+1}$. We state the final step of this proof using this property: 
 
 $$\sum_{t=1}^{T} f_t(w_{t+1}) \leq \sum_{t=1}^{T} f_t(U) \text{\quad} \forall \text{ } U \in W$$
