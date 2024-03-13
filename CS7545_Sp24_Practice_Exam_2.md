@@ -34,7 +34,7 @@ Consider a set $S$ with $|S|=4$. Let $x\_{min},x\_{max},y\_{min},y\_{max}$ denot
 
 6. Let $\mathcal{F}\subseteq \\{f:\mathcal{X}\to [-1,1]\\}$ and define a loss function $\ell:\mathbb{R}\to\mathbb{R}$ by $\ell(z)=\frac{1}{2}|z|$. Set $L(f)=\mathbb{E}\_{(x,y)\sim \mathcal{D}} [\ell(y-f(x))]$ and $\widehat{L}\_S(f)=\frac{1}{m}\sum\limits_{i=1}^m \ell(y\_i-f(x\_i))$ for a set $S=\\{(x\_i,y\_i)\\}_{i=1}^m$ where $y\in\\{-1,1\\}$. Prove that with probability at least $1-\delta$ over $S\sim \mathcal{D}^m$, for all $f\in\mathcal{F}$, $$L(f)\leq \widehat{L}\_S(f)+\mathfrak{R}(\mathcal{F})+\sqrt{\frac{\log 1/\delta}{2m}}.$$ **Hint.** First, define a class for functions $(x,y)\mapsto y-f(x)$ and compute its Rademacher complexity. Then, use the property that $\ell(\cdot)$ is a $\frac{1}{2}$-Lipschitz function.
 
-*Solution.* Define $\mathcal{L}=\\{(x,y)\mapsto \frac{1}{2}|y-f(x)|\\}$ and $\mathcal{G}=\\{(x,y)\mapsto y-f(x)\\}$. We have
+*Solution.* Define $\mathcal{L}=\\{(x,y)\mapsto \frac{1}{2}|y-f(x)|:f\in\mathcal{F}\\}$ and $\mathcal{G}=\\{(x,y)\mapsto y-f(x):f\in\mathcal{F}\\}$. We have
 $$\mathfrak{R}(\mathcal{G})=\mathbb{E}\_{S,\sigma}\left[\sup\_{g\in\mathcal{G}}\frac{1}{m}\sum_{i=1}^m \sigma_i g(x_i)\right]=\mathbb{E}\_{S,\sigma}\left[\sup\_{f\in\mathcal{F}}\frac{1}{m}\sum_{i=1}^m \sigma_i (y_i-f(x_i))\right]$$
 $$=\mathbb{E}\_{S,\sigma}\left[\sup\_{f\in\mathcal{F}}\frac{1}{m}\sum_{i=1}^m \sigma_i y_i -\sigma_i f(x_i)\right]=\mathbb{E}\_{S,\sigma}\left[\sup\_{f\in\mathcal{F}}\frac{1}{m}\sum_{i=1}^m \sigma_i f(x_i))\right]=\mathfrak{R}(\mathcal{F}).$$
    
