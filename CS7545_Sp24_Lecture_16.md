@@ -14,12 +14,62 @@ For t = 1...T do:
 End for
 
 ## Assumptions 
-1. Bounded Sets: $\forall w, w' \in W, ||w-w'||_2 \leq D$
-2. Bounded Gradients: $\forall w \in W, \forall t \in \lbrace 1,...,T \rbrace, ||\nabla f_t(w)|| \leq G$
+1. Bounded Sets: $\forall \text{ } w, w' \in W, ||w-w'||_2 \leq D$
+2. Bounded Gradients: $\forall \text{ } w \in W, \forall \text{ } t \in \lbrace 1,...,T \rbrace, ||\nabla f_t(w)|| \leq G$
 
 ## Goals and Algorithms
-The gal of Online Convex Optimization (OCO) is to minimize the regret $R_T$. We compare the cumulative loss of our decisions with the best loss of the decision that minimizes the cumulative loss. 
+The goal of Online Convex Optimization (OCO) is to minimize the regret $R_T$. We compare the cumulative loss of our decisions with the loss of the best decision $w^\*$ which minimizes the cumulative loss.
 
-$$R_T = \sum_{t=1}^T f_t(w_t) - \sum_{t=1}^T f_t(w^*)$$
+$$R_T = \sum_{t=1}^T f_t(w_t) - \sum_{t=1}^T f_t(w^\*)$$
 
-$$ w^* = \text{argmin}_{w \in W} $$
+$$ w^\* = argmin_{w \in W} $$ 
+
+In the last lecture, we discussed the Projected Online Gradient Descent (P-OGD) algorithm to solve the problem of minimizing regret. The update rule for P-OGD is as follows: 
+
+$$ w'_{t+1} = w_t - \eta * \nabla f_t(w_t)$$
+
+$$ w_{t+1} = \Pi_w (w'_{t+1})$$
+
+We also proved a bound on the P-OGD regret. Assume that the bounded set and bounded gradient assumptions hold. Then, P-OGD with $\eta = \frac{D}{G \sqrt{T}}$ has a regret as follows: 
+
+$$ R_T^{P-OGD} = DG \sqrt{T} $$
+
+# Follow the Leader
+## Introduction 
+We introduce a new approach to defining the regret as a function of competitors. We compare our decisions with those of the competitor to calculate the regret: 
+
+$$ R_T(U) = \sum_{t=1}^T f_t(w_t) - \sum_{t=1}^T f_t(U) $$
+
+This definition of regret is equivalent to our original definition. If we can guarantee that the regret w.r.t. $w^\*$ is sublinear w.r.t. T, then we can equivalently say that the regret of our algorithm is sublinear w.r.t. T for any competitor $U$. Essentially, we are able to state the following:
+
+$$ R_T(w^\*) = \mathcal{O}(T) \text{ } ^&larr;_&rarr; \text{ } R_T(U) = \mathcal{O}(T), \forall \text{ } U \in W $$ 
+
+Using the definition of regret, we can relate $R_T(w^\*)$ and $R_T(U)$. We know that by definition, $w^\*$ is the minimizer of cumulative loss, which maximizes the regret. Thus, for any competitor $U \in W$, the cumulative loss of the competitor can only be equal to or worse than that of $w^\*$:
+
+$$ R_T(U) = \sum_{t=1}^T f_t(w_t) - \sum_{t=1}^T f_t(U) \leq \sum_{t=1}^T f_t(w_t) - \sum_{t=1}^T f_t(w^\*) = R_T(w^\*) = \mathcal{O}(T) $$
+
+## FTL Algorithm 
+Now, we want to define a new algorithm that solves the problem of minimizing regret, but from a learning perspective.
+- We know that in an offline setting, we have the following sets:
+  - Training set on which we perform Empirical Risk Minimization (ERM)
+  - Testing set to which we hope the ERM can generalize well
+- We want to utilize this same framework in an online setting. We define the following sets with loss functions $f_t$: 
+  - Training set: $f_{1,...,t}$
+  - Testing set: $f_{t+1}(\cdot)$  
+
+We want to pick $w_{t+1}$ such that it minimizes the cumulative loss from rounds 1 to $t$, which is the Follow The Leader (FTL) algorithm. This is a computationally expensive process. Potential workarounds are to use first-order approximations or transform efficient offline algorithms to work online, but this will be further discussed in future lectures. The FTL algorithm chooses $w_{t+1}$ as follows: 
+
+$$w_{t+1} = argmin_{w \in W} \sum_{i=1}^T f_i(w) $$
+
+## Lemma: Be The Leader 
+How do we know that FTL is a good algorithm? To evaluate this, we introduce the Be The Leader (BTL) lemma for the regret of FTL. We have, $\forall \text{ } U \in W$: 
+
+$$ R_T^{FTL} = \sum_{t=1}^T f_t(w_t) - \sum_{t=1}^T f_t(U) \leq \sum_{t=1}^T (f_t(w_t) - f_t(w_{t+1})) $$
+
+$$\text{where $f_t(w_t)$ is the loss at round $t$ with $w_t$ and $f_t(w_{t+1})$ is the loss at round t with $w_{t+1}$ }$$
+
+The stability of the FTL algorithm is given by $f_t(w_t) - f_t(w_{t+1})$. The regret of an algorithm is based on how stable it is.
+- If decisions are changed often, then the algorithm is unstable. Thus, the regret is hard to control.
+- If decisions are fairly consistent, then the algorithm is stable because decisions do not vary much. Thus, the regret will be small or 0.
+
+## Proof of BTL Lemma
