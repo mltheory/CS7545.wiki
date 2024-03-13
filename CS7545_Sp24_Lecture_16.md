@@ -73,3 +73,28 @@ The stability of the FTL algorithm is given by $f_t(w_t) - f_t(w_{t+1})$. The re
 - If decisions are fairly consistent, then the algorithm is stable because decisions do not vary much. Thus, the regret will be small or 0.
 
 ## Proof of BTL Lemma
+We will use induction for this proof. Our goal is to show, $\forall \text{ } U \in W$, 
+
+$$\sum_{t=1}^T f_t(w_{t+1}) \leq \sum_{t=1}^T f_t(U) \text{ which is equivalent to saying } \sum_{t=1}^T f_t(w_{t+1}) - \sum_{t=1}^T f_t(U) \leq 0$$
+
+There is an algorithm with regret of 0, but this is cheating because we use the decision of $w_{t+1}$ to reach this regret. Thus, we can force $w_t$ to be close to $w_{t+1}$ in order to make the regret smaller. If $w_t$ and $w_{t+1}$ are far apart, then the regret is larger.
+
+For $T=1$, we know that $f_1(w_2) \leq f_1(U)$. This holds by the definition of $w_2$, which minimizes $f_1$. $f_1(w_2)$ should be less than $f_1(U) \forall \text{ } U \in W$ because $w_2$ is the minimizer of all elements in $W$ for $f_1$. 
+
+For $T=T-1$, we assume the following, which we define as our inductive hypothesis. 
+
+$$\sum_{t=1}^{T-1} f_t(w_{t+1}) \leq \sum_{t=1}^{T-1} f_t(U)$$
+
+We want to show that this statement holds for $T = T$. 
+
+$$\sum_{t=1}^{T-1} f_t(w_{t+1}) + f_T(w_{T+1}) \leq \sum_{t=1}^{T-1} f_t(U) + f_T(w_{T+1}) \quad \quad \quad \quad \text{Add a fixed term to both sides}$$
+
+$$\sum_{t=1}^{T} f_t(w_{t+1}) \leq \sum_{t=1}^{T-1} f_t(U) + f_T(w_{T+1}) \quad \quad \quad \quad \text{Merge the LHS into one summation}$$
+
+$$\sum_{t=1}^{T} f_t(w_{t+1}) \leq \sum_{t=1}^{T-1} f_t(w_{T+1}) + f_T(w_{T+1}) \quad \quad \quad \quad \text{Use the inductive hypothesis to replace $U$ with $w_{T+1}$ because the hypothesis applies to all } U \in W \text{, which includes $w_{T+1}$}$$
+
+$$\sum_{t=1}^{T} f_t(w_{t+1}) \leq \sum_{t=1}^{T} f_t(w_{T+1}) \quad \quad \quad \quad \text{Merge the RHS into one summation}$$
+
+We know that by our earlier definition of $w_{T+1}$, which is the decision from FTL, $w_{T+1}$ is the minimizer of the cumulative loss. Thus, we can say that any competitor $U$ will have a higher cumulative loss than that of $w_{T+1}$. We state the final step of this proof: 
+
+$$\sum_{t=1}^{T} f_t(w_{t+1}) \leq \sum_{t=1}^{T} f_t(U) \text{\quad} \forall \text{ } U \in W$$
