@@ -155,7 +155,8 @@ $$
 $$\text{Let's substitute for $w_{t+1} - z_t$ using our previous result.}$$
 
 $$
-\implies R_T^{FTL} \leq \frac{1}{2}\Sigma_{t=1}^T ||w_t - z_t||_2^2
+\implies R_T^{FTL} \leq \frac{1}{2} \Sigma_{t=1}^T ||w_t - z_t||_2^2- (1 - \frac{1}{t})^2 ||w_t - z_t||_2^2
+$$
 
 $$
 \implies R_T^{FTL} \leq \frac{1}{2} \Sigma_{t=1}^T ||w_t - z_t||_2^2- (1 - \frac{1}{t})^2 ||w_t - z_t||_2^2
