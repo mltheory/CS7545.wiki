@@ -110,3 +110,22 @@ $$\sum_{t=1}^{T} f_t(w_{t+1}) \leq \sum_{t=1}^{T} f_t(w_{T+1})$$
 We know that by our earlier definition of $w_{T+1}$, which is the decision from FTL, $w_{T+1}$ is the minimizer of the cumulative loss. Thus, we can say that any competitor $U$ will have a higher cumulative loss than that of $w_{T+1}$. We state the final step of this proof using this property: 
 
 $$\sum_{t=1}^{T} f_t(w_{t+1}) \leq \sum_{t=1}^{T} f_t(U) \text{\quad} \forall \text{ } U \in W$$
+
+
+
+## Homework: Dynamic Regret
+(**Graded**) In class, we learned how to get the **regret** guarantee of convex functions by P-OGD and FTL. Note that in regret, the competitor $w^\*$ is fixed. In this problem, we consider a generalized notation of regret: dynamic regret, which is defined as
+
+$$
+R_T:=\sum_{t=1}^T f_t (w_t)-\sum_{t=1}^T{f_t(w_t^\*)} 
+$$
+
+where $w_t^\*\in W$ is a sequence of competitors and $$\sum_{t=2}^T ||w_t^\*-w_{t-1}^\*||_2\leq P_T.$$ For convenience we assume $0\in W$. Can you get the regret guarantee in terms of $G,D,T$, and $P_T$? What is the optimal $\eta$ in this scenario? 
+
+Hints: 1) you can start from
+
+$$
+R_T \leq \sum_{t=1}^T \frac{\eta G^2}{2} + \sum_{t=1}^T \frac{||w_t - w^\*||^2 - ||w_{t+1} - w^{\*}||^2}{2\eta},
+$$
+
+extending the square norm, and consider how to use the definitions of $D$ and $P_T$  to finish the telescoping sum. 2) When tuning $\eta$ in the final step, consider the upper bound as a function of $\eta$, and then try to find the optimal configuration.
