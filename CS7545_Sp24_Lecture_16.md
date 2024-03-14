@@ -114,12 +114,12 @@ $$\sum_{t=1}^{T} f_t(w_{t+1}) \leq \sum_{t=1}^{T} f_t(U) \text{\quad} \forall \t
 ## Good cases for FTL
 1. $f_1 = f_2 = \dots f_T \implies R_T^{FTL} = O(1)$
 2. Leader does not switch too much $\Sigma_{t=1}^T \mathbb{1} (w_t \neq w_{t+1}) \leq O(k) \implies R_T^{FTL} = O(1)$
-3. Online Quadratic Optimization: OCO + adversary picks quadratic loss function $f_t(w) = \frac{1}{2} \|w - z_t\|_2^2$.
+3. Online Quadratic Optimization: OCO + adversary picks quadratic loss function $f_t(w) = \frac{1}{2} \|\|w - z_t\|\|_2^2$.
 
 ## Bad Cases for FTL
 Let $W = [-1, 1], f_1(w) = \frac{1}{2}w$ and $\forall t \in \lbrace 2 \dots T \rbrace$ 
 
-$$\f_t(w) = \begin{cases} 
+$$f_t(w) = \begin{cases} 
 -w & \text{t even} \\
 w & \text{t odd}
 \end{cases}$$
