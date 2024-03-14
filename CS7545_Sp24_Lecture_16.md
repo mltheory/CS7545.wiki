@@ -117,7 +117,7 @@ $$\sum_{t=1}^{T} f_t(w_{t+1}) \leq \sum_{t=1}^{T} f_t(U) \text{\quad} \forall \t
 3. Online Quadratic Optimization
 
 ## Bad Cases for FTL
-Let $W = [-1, 1], f_1(w) = \frac{1}{2}w$ and $\forall t \in \{2 \dots T \}$
+Let $W = [-1, 1], f_1(w) = \frac{1}{2}w$ and $\forall t \in {2 \dots T }$
 
 ## Homework: Dynamic Regret
 (**Graded**) In class, we learned how to get the **regret** guarantee of convex functions by P-OGD and FTL. Note that in regret, the competitor $w^\*$ is fixed. In this problem, we consider a generalized notation of regret: dynamic regret, which is defined as
