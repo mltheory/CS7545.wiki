@@ -113,7 +113,7 @@ $$\sum_{t=1}^{T} f_t(w_{t+1}) \leq \sum_{t=1}^{T} f_t(U) \text{\quad} \forall \t
 
 ## Good cases for FTL
 1. $f_1 = f_2 = \dots f_T \implies R_T^{FTL} = O(1)$
-2. Leader does not switch too much (i.e. $\Sigma_{i=1}^T \mathbbm{1}$
+2. Leader does not switch too much (i.e. $\Sigma_{i=1}^T \mathbm{1}$
 
 ## Homework: Dynamic Regret
 (**Graded**) In class, we learned how to get the **regret** guarantee of convex functions by P-OGD and FTL. Note that in regret, the competitor $w^\*$ is fixed. In this problem, we consider a generalized notation of regret: dynamic regret, which is defined as
