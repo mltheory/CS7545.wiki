@@ -116,8 +116,8 @@ $$\sum_{t=1}^{T} f_t(w_{t+1}) \leq \sum_{t=1}^{T} f_t(U) \text{\quad} \forall \t
 2. Leader does not switch too much $\Sigma_{t=1}^T \mathbb{1} (w_t \neq w_{t+1}) \leq O(k) \implies R_T^{FTL} = O(1)$
 3. Online Quadratic Optimization: OCO + adversary picks quadratic loss function $f_t(w) = \frac{1}{2} \|\|w - z_t\|\|_2^2$.
 
-\textbf{Theorem} for Online Quadratic Optimization: Assume $\|\|z_t \|\|_2 \leq L$, then $R_T^{FTL} = O(L^2 log T)$.
-\textbf{Proof}: $$ w_{t + 1} = argmin_{w \in \mathbb{R}^d} \frac{1}{2} \Sigma_{i =1}^t \|\|w - z_i\|\|_2^2$$.
+*Theorem* for Online Quadratic Optimization: Assume $\|\|z_t \|\|_2 \leq L$, then $R_T^{FTL} = O(L^2 log T)$.
+*Proof*: $w_{t + 1} = argmin_{w \in \mathbb{R}^d} \frac{1}{2} \Sigma_{i =1}^t \|\|w - z_i\|\|_2^2$.
 
 $$w_{t + 1} = \frac{1}{t}|Sigma_{i=1}^t z_i$$
 
