@@ -112,7 +112,7 @@ We know that by our earlier definition of $w_{T+1}$, which is the decision from 
 $$\sum_{t=1}^{T} f_t(w_{t+1}) \leq \sum_{t=1}^{T} f_t(U) \text{\quad} \forall \text{ } U \in W$$
 
 ## Good cases for FTL
-1. $$f_1 = f_2 = \dots f_T \implies R_T^{FTL} = O(1)$$
+1. $f_1 = f_2 = \dots f_T \implies R_T^{FTL} = O(1)$
 
 ## Homework: Dynamic Regret
 (**Graded**) In class, we learned how to get the **regret** guarantee of convex functions by P-OGD and FTL. Note that in regret, the competitor $w^\*$ is fixed. In this problem, we consider a generalized notation of regret: dynamic regret, which is defined as
