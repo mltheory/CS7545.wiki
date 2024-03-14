@@ -119,11 +119,21 @@ $$\sum_{t=1}^{T} f_t(w_{t+1}) \leq \sum_{t=1}^{T} f_t(U) \text{\quad} \forall \t
 ## Bad Cases for FTL
 Let $W = [-1, 1], f_1(w) = \frac{1}{2}w$ and $\forall t \in \lbrace 2 \dots T \rbrace$ 
 
-$$\sigma_i = \begin{cases} 
-+1 & \text{with prob } 1/2 \\
--1 & \text{otherwise }
+$$\f_t(w) = \begin{cases} 
+-w & \text{t even} \\
+w & \text{t odd}
 \end{cases}$$
 
+Observe that
+
+$$\Sigma_{i = 1}^t f_i(w) = \begin{cases} 
+-\frac{1}{2}w & \text{t even} \\
+\frac{1}{2}w & \text{t odd}
+\end{cases}$$
+
+because $f_1(w) = \frac{1}{2}w$ and the remaining terms will form a telescoping sum where every even term cancels out every odd term.
+
+Recall $w_{t + 1} = argmin_w \Sigma_{i = 1}^t f_t(w)$.
 
 ## Homework: Dynamic Regret
 (**Graded**) In class, we learned how to get the **regret** guarantee of convex functions by P-OGD and FTL. Note that in regret, the competitor $w^\*$ is fixed. In this problem, we consider a generalized notation of regret: dynamic regret, which is defined as
