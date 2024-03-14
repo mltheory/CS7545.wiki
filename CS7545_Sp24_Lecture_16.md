@@ -140,16 +140,14 @@ $$\text{Therefore, we can say that}$$
 
 $$w_{t+1} - z_t = (1 - \frac{1}{t})(w_t - z_t)$$
 
-$$\text{We will use this result to bound the regret term $R_T^{FTL}$.}$$ 
-
-$$\text{From the BTL Lemma, we have that}$$
+$$\text{We will use this result to bound the regret term $R_T^{FTL}$. From the BTL Lemma, we have that}$$
 
 $$R_T^{FTL} \leq \Sigma_{t=1}^T (f_t(w_t) - f_t(w_{t+1}))$$
 
 $$\text{We can apply the definition of $f_t$.}$$
 
 $$
-\implies R_T^{FTL} \leq \frac{1}{2} \Sigma_{t=1}^T ||w_t - z_t||_2^2- ||w_{t+1} - z_t||_2^2
+\implies R_T^{FTL} \leq \frac{1}{2} \Sigma_{t=1}^T ||w_t - z_t||_2^2- ||w_t - z_t||_2^2
 $$
 
 $$\text{Let's substitute for $w_{t+1} - z_t$ using our previous result.}$$
