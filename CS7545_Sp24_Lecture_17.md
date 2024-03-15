@@ -46,3 +46,7 @@ In the worst case of the FTL algorithm, $R_T^{FTL}=\Theta(T)$
 # This lecture
 
 ## Algorithm 3. Follow the Regularized Leader (FTRL)
+
+$$w_{t+1} = \argmin_{w \in W} + \eta\cdot R(w)$$
+
+where $R(w)$ is the regularization term, in many cases $R(w) = \frac{1}{2}||w||_2^2$.
