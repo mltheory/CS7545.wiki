@@ -13,4 +13,6 @@ For t = 1...T do:
 End for
 
 ## Regret
-$R_T(u) = \sum_{t=1}^Tf_t(w_t)$
+$$R_T(u) = \sum_{t=1}^Tf_t(w_t)-\sum_{t=1}^Tf_t(u), \forall u\in W$$
+$$R_T = \sum_{t=1}^T f_t(w_t) - \sum_{t=1}^T f_t(w^\*)$$
+$$= \sum_{t=1}^Tf_t(w_t)-\sum_{t=1}^Tf_t(w^\*), w^\* =argmin_{w \in W}$$
