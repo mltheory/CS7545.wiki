@@ -26,4 +26,16 @@ w_{t+1}^{\'} = w_t - \eta \cdot \nabla f_t(w_t)\\
 w_{t+1} = \Pi_W[w_{t+1}^{\'}]
 \end{cases}$$
 
+### Theorem.
+If $\eta = \dfrac{D}{G\sqrt{T}}$ then $R_{t}^{P-OGD} = O(DG\sqrt{T})$, where $D$ is the upper bound of the decision set and $G$ is the upper bound of the gradient.
+
 ## Algorithm 2. Follow-The-Leader (FTL)
+$$w_{t+1} =argmin_{w \in W}\sum_{t=1}^Tf_i(w)$$
+
+### Lemma: Be-The-Leader (BTL).
+$$R_{T}^{FTL}\leq \sum_{t=1}^T[f_t(w_t)-f_t(w_{t+1})]$$
+
+Good cases of the FTL algorithms include：
+
+1. $f_1 = f_2 = ... = f_T$
+2. $\Sigma_{t=1}^{T}\mathbb{1}[w_t\neq w_{t+1}]\leq O(k)$
