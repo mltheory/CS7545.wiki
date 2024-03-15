@@ -166,7 +166,7 @@ $$
 
 Let's consider the two terms inside the sum separately.
 
-Let $A = ||w_t - z_t||_2^2$. To bound this result, we will rely on our initial assumption that $||z_t||_2 \leq L$ and the fact that each $w_t$ is an average of $z_i$s. 
+Let $A = ||w_t - z_t||_2^2$. To bound this result, we will rely on our initial assumption that $||z_t||_2 \leq L$ and the fact that each $w_t$ is an average of $z_i$'s. 
 
 $$
 A = \|\|w_t - z_t\|_2^2 \leq 2||w_t||_2^2 + 2||z_t||^2 \leq 2L^2 + 2L^2 = 4L^2
