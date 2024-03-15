@@ -165,7 +165,7 @@ $$
 $$
 
 $$
-\text{Let's consider the two terms inside the sum separately.} \text{Let} A = ||w_t - z_t||_2^2 \text{and} B = (1 - (1 - \frac{1}[t})^2)$.
+\text{Let's consider the two terms inside the sum separately.}
 $$
 
 ## Bad Cases for FTL
