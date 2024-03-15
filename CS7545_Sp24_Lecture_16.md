@@ -160,12 +160,9 @@ $$
 \implies R_T^{FTL} \leq \frac{1}{2} \Sigma_{t=1}^T ||w_t - z_t||_2^2- (1 - \frac{1}{t})^2 ||w_t - z_t||_2^2
 $$
 
-
 $$
-R_T^{FTL} \leq \frac{1}{2} \Sigma_{t=1}^T (||w_t - z_t||_2^2) (1 - (1 - \frac{1}[t})^2)
+\implies R\_T^{FTL} \leq \frac{1}{2} \Sigma_{t=1}^T (||w\_t - z\_t||_2^2) (1 - (1 - \frac{1}[t})^2)
 $$
-
-$$\text{Let's break this result into two terms, A and B.}$$
 
 ## Bad Cases for FTL
 Let $W = [-1, 1], f_1(w) = \frac{1}{2}w$ and $\forall t \in \lbrace 2 \dots T \rbrace$ 
