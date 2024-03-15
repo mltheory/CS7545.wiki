@@ -3,3 +3,11 @@
 <h2 align=center> Notes for Lecture 17 Online Learning</h2>
 <h3 align=center> March 14, 2024 </h3>
 <h4 align=center> Scribes: Weilong Shen, 
+
+# Recap
+## Online Comvex Optimization
+For t = 1...T do:
+1. Learner picks $w_{t}$ from convex set $W \subseteq \mathbb{R}^d$. Adversary picks convex loss $f_t: W &rarr; \mathbb{R}$.
+2. Learner observes $f_t$ and suffers $f_t(w_t)$.
+
+End for
