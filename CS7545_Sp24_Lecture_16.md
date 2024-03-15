@@ -161,19 +161,27 @@ $$
 $$
 
 $$
-\implies R_T^{FTL} \leq \frac{1}{2} \Sigma_{t=1}^T ||w_t - z_t||_2^2(1 - (1 - \frac{1}{t})^2)
+\implies R_T^{FTL} \leq \Sigma_{t=1}^T ||w_t - z_t||_2^2 \frac{1}{2}(1 - (1 - \frac{1}{t})^2)
 $$
 
 $$
 \text{Let's consider the two terms inside the sum separately.}
 $$
 
+Let $A = ||w_t - z_t||_2^2$. To bound this result, we will rely on our initial assumption that $||z_t||_2 \leq L$ and the fact that each $w_t$ is an average of $z_i$s. 
+
 $$
 A = \|\|w_t - z_t\|_2^2 \leq 2||w_t||_2^2 + 2||z_t||^2 \leq 2L^2 + 2L^2 = 4L^2
 $$
 
+Let $B = \frac{1}{2}(1 - (1 - \frac{1}{t})^2)$.
+
 $$
 B = \frac{1}{2}(1 - (1 - \frac{1}{t})^2) = \frac{1}{2}(1 - (1 - \frac{2}{t} + \frac{1}{t^2})) = \frac{1}{2}(\frac{2}{t} - \frac{1}{t^2}) \leq \frac{1}{t}
+$$
+
+$$
+\text{Now, combining our results, we see that}
 $$
 
 ## Bad Cases for FTL
