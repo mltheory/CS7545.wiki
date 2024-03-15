@@ -164,7 +164,9 @@ $$
 \implies R_T^{FTL} \leq \frac{1}{2} \Sigma_{t=1}^T ||w_t - z_t||_2^2(1 - (1 - \frac{1}{t})^2)
 $$
 
-$$\text{Let's consider the two terms inside the sum separately. Let $A = ||w_t - z_t||_2^2$ and $B = (1 - (1 - \frac{1}[t})^2)$.}}$$
+$$
+\text{Let's consider the two terms inside the sum separately.} \text{Let} A = ||w_t - z_t||_2^2 \text{and} B = (1 - (1 - \frac{1}[t})^2)$.
+$$
 
 ## Bad Cases for FTL
 Let $W = [-1, 1], f_1(w) = \frac{1}{2}w$ and $\forall t \in \lbrace 2 \dots T \rbrace$ 
