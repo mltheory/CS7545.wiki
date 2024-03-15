@@ -120,15 +120,15 @@ $$\sum_{t=1}^{T} f_t(w_{t+1}) \leq \sum_{t=1}^{T} f_t(U) \text{\quad} \forall \t
 
 **Proof**: Recall that we define $w_{t+1} = argmin_{w \in W} \Sigma_{i =1}^t f_i(w)$. In this case, we have that $w_{t + 1} = argmin_{w \in \mathbb{R}^d} \frac{1}{2} \Sigma_{i =1}^t \|\|w - z_i\|\|_2^2$.
 
-$$\text{Solve the optimization problem using the first derivative test}$$
+W solve the optimization problem using the first derivative test and find that
 
 $$w_{t + 1} = \frac{1}{t}\Sigma_{i=1}^t z_i$$
 
-$$\text{It follows from this definition that}$$
+It follows from this definition that
 
 $$w_t = \frac{1}{t-1}\Sigma_{i=1}^{t-1} z_i$$
 
-$$\text{Now we write $w_{t+1}$ in terms of $w_t$}$$
+Now we write $w_{t+1}$ in terms of $w_t$
 
 $$w_{t+1} = \frac{1}{t}\Sigma_{i = 1}^{t - 1} z_i + \frac{1}{t}z_t$$
 
@@ -140,17 +140,17 @@ $$\text{Therefore, we can say that}$$
 
 $$w_{t+1} - z_t = (1 - \frac{1}{t})(w_t - z_t)$$
 
-$$\text{We will use this result to bound the regret term $R_T^{FTL}$. From the BTL Lemma, we have that}$$
+We will use this result to bound the regret term $R_T^{FTL}$. From the BTL Lemma, we have that
 
 $$R_T^{FTL} \leq \Sigma_{t=1}^T (f_t(w_t) - f_t(w_{t+1}))$$
 
-$$\text{We can apply the definition of $f_t$.}$$
+We can apply the definition of $f_t$.
 
 $$
 \implies R_T^{FTL} \leq \frac{1}{2} \Sigma_{t=1}^T (||w_t - z_t||_2^2 - ||w\_{t+1} - z_t||_2^2
 $$
 
-$$\text{Let's substitute for $w_{t+1} - z_t$ using our previous result.}$$
+Let's substitute for $w_{t+1} - z_t$ using our previous result.
 
 $$
 \implies R_T^{FTL} \leq \frac{1}{2} \Sigma_{t=1}^T ||w_t - z_t||_2^2- ||(1 - \frac{1}{t})(w_t - z_t)||_2^2
@@ -164,9 +164,7 @@ $$
 \implies R_T^{FTL} \leq \Sigma_{t=1}^T ||w_t - z_t||_2^2 \frac{1}{2}(1 - (1 - \frac{1}{t})^2)
 $$
 
-$$
-\text{Let's consider the two terms inside the sum separately.}
-$$
+Let's consider the two terms inside the sum separately.
 
 Let $A = ||w_t - z_t||_2^2$. To bound this result, we will rely on our initial assumption that $||z_t||_2 \leq L$ and the fact that each $w_t$ is an average of $z_i$s. 
 
@@ -180,8 +178,10 @@ $$
 B = \frac{1}{2}(1 - (1 - \frac{1}{t})^2) = \frac{1}{2}(1 - (1 - \frac{2}{t} + \frac{1}{t^2})) = \frac{1}{2}(\frac{2}{t} - \frac{1}{t^2}) \leq \frac{1}{t}
 $$
 
+Now, combining our results, we see that
+
 $$
-\text{Now, combining our results, we see that}
+R\_T^{FTL} \leq \Sigma_{i=1}^T \frac{4L^2}{t} = 4L^2 \Sigma_{i=1}^T \frac{1}{t} \leq 4L^2 (\log T + 1) = O(L^2 \log T)
 $$
 
 ## Bad Cases for FTL
