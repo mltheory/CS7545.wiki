@@ -234,7 +234,7 @@ where $w_t^\*\in W$ is a sequence of competitors and $$\sum_{t=2}^T ||w_t^\*-w_{
 Hints: 1) you can start from
 
 $$
-R_T \leq \sum_{t=1}^T \frac{\eta G^2}{2} + \sum_{t=1}^T \frac{||w_t - w^\*||^2 - ||w_{t+1} - w^{\*}||^2}{2\eta},
+R_T \leq \sum_{t=1}^T \frac{\eta G^2}{2} + \sum_{t=1}^T \frac{||w_t - w_t^\*||^2 - ||w_{t+1} - w_t^{\*}||^2}{2\eta},
 $$
 
 extending the square norm, and consider how to use the definitions of $D$ and $P_T$  to finish the telescoping sum. 2) When tuning $\eta$ in the final step, consider the upper bound as a function of $\eta$, and then try to find the optimal configuration.
