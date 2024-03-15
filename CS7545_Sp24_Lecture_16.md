@@ -136,7 +136,7 @@ $$\implies w_{t+1} = \frac{t-1}{t}\frac{1}{t-1} \Sigma_{i=1}^{t-1} z_i + \frac{1
 
 $$\implies w_{t+1} = \frac{t-1}{t} w_t + \frac{1}{t}z_t$$
 
-$$\text{Therefore, we can say that}$$
+Therefore, we can say that
 
 $$w_{t+1} - z_t = (1 - \frac{1}{t})(w_t - z_t)$$
 
