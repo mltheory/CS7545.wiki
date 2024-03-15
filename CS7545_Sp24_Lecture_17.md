@@ -81,5 +81,25 @@ $$R_{T}^{FTRL} = O(D_RG\sqrt{T})$$
 $f_0(w) = \eta\cdot R(w)$, and $f_1, f_2, ..., f_T$ remain the same. We call this problem $P'$ while the original OCO problem $P$.
 
 Apply FTL on $P'$:
-$$w_{t+1} = argmin_{w \in W} \sum_{i=0}^{t}f_i(w) + \eta\cdot R(w)$$
+$$w_{t+1} = argmin_{w \in W} \sum_{i=0}^{t}f_i(w)$$
 
+$$= argmin_{w \in W} \sum_{i=1}^{t}f_i(w) + \eta\cdot R(w)$$
+which shows us that applying FTL on $P'$ is equivalent to applying FTRL on $P$.
+
+From the definition of regret we have:
+
+$$R_{T}^{FTL, P^{'}} = \sum_{t=0}^{T}f_t(w_t)-\sum_{t=0}^{T}f_t(u)$$
+
+$$= \sum_{t=1}^{T}f_t(w_t)-\sum_{t=1}^{T}f_t(u)+f_0(w_0)-f_0(u)$$
+
+$$= R_{T}^{FTRL, P} + \eta\cdot R(w_0) - \eta\cdot R(u)$$
+
+From the BTL Lemma we have:
+$$R_{T}^{FTL, P^{'}} \leq \sum_{t=0}^{T}[f_t(w_t)-f_t(w_{t+1})]$$
+
+Therefore,
+$$R_{T}^{FTRL, P} \leq \sum_{t=0}^{T}[f_t(w_t)-f_t(w_{t+1})] - \eta\cdot [R(w_0)-R(u)]$$
+
+The second term can be bounded by $\eta\cdot D_R^2$.
+
+(rest of the proof to be finished by the other scribe)
