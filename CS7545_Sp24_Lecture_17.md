@@ -11,3 +11,6 @@ For t = 1...T do:
 2. Learner observes $f_t$ and suffers $f_t(w_t)$.
 
 End for
+
+## Regret
+$R_T(u) = \sum_{t=1}^Tf_t(w_t)$
