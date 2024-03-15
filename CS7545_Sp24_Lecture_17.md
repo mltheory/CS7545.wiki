@@ -55,12 +55,31 @@ We would like to analyze the algorithm by bounding its regret. First we need to 
 
 Assume without loss of generality that $R(w)$ is 1-strongly convex w.r.t. $||\cdot||$
 
-A differentiable function $l: W &rarr; \mathbb{R}$ is $\lambda$-strongly convex w.r.t. $||\cdot||$ if and only if:
+**Theorem.** A differentiable function $l: W &rarr; \mathbb{R}$ is $\lambda$-strongly convex w.r.t. $||\cdot||$ if and only if:
 
 $$\forall w, w^{'} \in W, l(w^{'})\geq l(w) + \langle \nabla l(w), w^{'} - w \rangle + \dfrac{\lambda}{2}||w^{'} - w||^2$$
 
-A corollary of the above is that, let $w = argmin_{w \in W}l(w)$, then:
+**Corollary.** let $w = argmin_{w \in W}l(w)$, then:
 
 $$\forall w^{'} \in W, l(w^{'})\geq l(w) + \dfrac{\lambda}{2}||w^{'} - w||^2$$
 
-Then we make two assumptions. Assumption 1 [Bounded Sets]
+Then we make two assumptions. 
+
+**Assumption 1 [Bounded Sets]**
+$$\forall w, w^{'} \in W, (R(w) - R(w^{'}))\leq D_R^2$$
+
+**Assumption 2 [Bounded Gradients]**
+$$\forall w\in W, \forall t\geq 1, ||\nabla f_t(w)||_{\*}\leq G$$
+
+where $||\cdot||$ and $||\cdot||_\*$  are dual norms.
+
+## Theorem.
+Suppose Assumptions 1 and 2 hold, then FTRL with $\eta = \dfrac{G}{D_R\sqrt{T}}$ achieves:
+$$R_{T}^{FTRL} = O(D_RG\sqrt{T})$$
+
+**Proof.** We first define a new OCO problem, which features:
+$f_0(w) = \eta\cdot R(w)$, and $f_1, f_2, ..., f_T$ remain the same. We call this problem $P'$ while the original OCO problem $P$.
+
+Apply FTL on $P'$:
+$$w_{t+1} = argmin_{w \in W} \sum_{i=0}^{t}f_i(w) + \eta\cdot R(w)$$
+
