@@ -220,7 +220,7 @@ by the definition of $f_t$.
 Now, to compute the regret we see that $\Sigma_{t=1}^T f_t(w_t) = T$ and $min_w \Sigma_{t=1}^T f_t(w_t) = -\frac{1}{2}$. Therefore, $R_T^{FTL} = T + \frac{1}{2}$ which is linear in $T$ and over enough iterations our algorithm does not converge to the best decision.
 
 ### Foreshadowing
-In the next lecture, we will demonstrate a way to handle this bad case by "stabilizing" the function $f_t$. We will call this new algorithm Follow the Regularized Leader and choose each next decision $w\_{t + 1}$ such that $w\_{t + 1} = argmin_{w \in W} \Sigma_{i=1}^t f_i(w) + \eta R(w)$, where $R(w)$ is the regularization term.
+In the next lecture, we will demonstrate a way to handle this bad case by "stabilizing" the function $f_t$. We will call this new algorithm Follow The Regularized Leader (FTRL) and choose each next decision $w\_{t + 1}$ such that $w\_{t + 1} = argmin_{w \in W} \Sigma_{i=1}^t f_i(w) + \eta R(w)$, where $R(w)$ is the regularization term.
 
 ## Homework: Dynamic Regret
 (**Graded**) In class, we learned how to get the **regret** guarantee of convex functions by P-OGD and FTL. Note that in regret, the competitor $w^\*$ is fixed. In this problem, we consider a generalized notation of regret: dynamic regret, which is defined as
