@@ -47,6 +47,20 @@ In the worst case of the FTL algorithm, $R_T^{FTL}=\Theta(T)$
 
 ## Algorithm 3. Follow the Regularized Leader (FTRL)
 
-$$w_{t+1} = \argmin_{w \in W} + \eta\cdot R(w)$$
+$$w_{t+1} = argmin_{w \in W} + \eta\cdot R(w)$$
 
 where $R(w)$ is the regularization term, in many cases $R(w) = \frac{1}{2}||w||_2^2$.
+
+We would like to analyze the algorithm by bounding its regret. First we need to do some preparation.
+
+Assume without loss of generality that $R(w)$ is 1-strongly convex w.r.t. $||\cdot||$
+
+A differentiable function $l: W &rarr; \mathbb{R}$ is $\lambda$-strongly convex w.r.t. $||\cdot||$ if and only if:
+
+$$\forall w, w^{'} \in W, l(w^{'})\geq l(w) + \langle \nabla l(w), w^{'} - w \rangle + \dfrac{\lambda}{2}||w^{'} - w||^2$$
+
+A corollary of the above is that, let $w = argmin_{w \in W}l(w)$, then:
+
+$$\forall w^{'} \in W, l(w^{'})\geq l(w) + \dfrac{\lambda}{2}||w^{'} - w||^2$$
+
+Then we make two assumptions. Assumption 1 [Bounded Sets]
