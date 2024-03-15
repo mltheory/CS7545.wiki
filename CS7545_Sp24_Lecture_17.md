@@ -16,3 +16,14 @@ End for
 $$R_T(u) = \sum_{t=1}^Tf_t(w_t)-\sum_{t=1}^Tf_t(u), \forall u\in W$$
 
 $$R_T(w^\*)= \sum_{t=1}^Tf_t(w_t)-\sum_{t=1}^Tf_t(w^\*), w^\* =argmin_{w \in W}\sum_{t=1}^Tf_t(w)$$
+
+The two forms of regret are equivalent, as shown in the last lecture.
+
+## Algorithm 1. Projected Online Gradient Descent (P-OGD)
+
+$$\begin{cases} 
+w_{t+1}^{\'} = w_t - \eta \cdot \nabla f_t(w_t)\\
+w_{t+1} = \Pi_W[w_{t+1}^{\'}]
+\end{cases}$$
+
+## Algorithm 2. Follow-The-Leader (FTL)
