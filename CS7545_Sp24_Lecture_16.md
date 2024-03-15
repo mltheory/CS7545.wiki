@@ -185,7 +185,7 @@ R\_T^{FTL} \leq \Sigma_{i=1}^T \frac{4L^2}{t} = 4L^2 \Sigma_{i=1}^T \frac{1}{t} 
 $$
 
 ## Bad Cases for FTL
-Let $W = [-1, 1], f_1(w) = \frac{1}{2}w$ and $\forall t \in \lbrace 2 \dots T \rbrace$ 
+We do not achieve the same bound as we did for the $P-OGD$ algorithm if our loss function $f_t$ is unstable. Consider the following example. Let $W = [-1, 1], f_1(w) = \frac{1}{2}w$ and $\forall t \in \lbrace 2 \dots T \rbrace$ 
 
 $$f_t(w) = \begin{cases} 
 -w & \text{t even} \\
@@ -199,9 +199,28 @@ $$\Sigma_{i = 1}^t f_i(w) = \begin{cases}
 \frac{1}{2}w & \text{t odd}
 \end{cases}$$
 
-because $f_1(w) = \frac{1}{2}w$ and the remaining terms will form a telescoping sum where every even term cancels out every odd term.
+because $f_1(w) = \frac{1}{2}w$ and the remaining terms will form a telescoping sum where every odd term cancels out every even term.
 
-Recall $w_{t + 1} = argmin_w \Sigma_{i = 1}^t f_t(w)$.
+Recall $w_{t + 1} = argmin_w \Sigma_{i = 1}^t f_t(w)$. Therefore,
+
+$$w_{t + 1} = \begin{cases} 
+1 & \text{t even} \\
+-1 & \text{t odd}
+\end{cases}$$
+
+Because on the domain $[-1, 1]$, $1$ minimizes $-\frac{1}{2}w$ and $-1$ minimizes $\frac{1}{2}w$. We can also see that 
+
+$$f_{t+1}(w_{t + 1}) = \begin{cases} 
+1 & \text{t even} \\
+1 & \text{t odd}
+\end{cases}$$
+
+by the definition of $f_t$.
+
+Now, to compute the regret we see that $\Sigma_{t=1}^T f_t(w_t) = T$ and $min_w \Sigma_{t=1}^T f_t(w_t) = -\frac{1}{2}$. Therefore, $R_T^{FTL} = T + \frac{1}{2}$ which is linear in $T$ and over enough iterations our algorithm does not converge to the best decision.
+
+### Foreshadowing
+In the next lecture, we will demonstrate a way to handle this bad case by "stabilizing" the function $f_t$. We will call this new algorithm Follow the Regularized Leader and choose each next decision $w\_{t + 1}$ such that $w\_{t + 1} = argmin_{w \in W} \Sigma_{i=1}^t f_i(w) + \eta R(w)$, where $R(w)$ is the regularization term.
 
 ## Homework: Dynamic Regret
 (**Graded**) In class, we learned how to get the **regret** guarantee of convex functions by P-OGD and FTL. Note that in regret, the competitor $w^\*$ is fixed. In this problem, we consider a generalized notation of regret: dynamic regret, which is defined as
