@@ -103,3 +103,21 @@ $$R_{T}^{FTRL, P} \leq \sum_{t=0}^{T}[f_t(w_t)-f_t(w_{t+1})] - \eta\cdot [R(w_0)
 The second term can be bounded by $\eta\cdot D_R^2$.
 
 (rest of the proof to be finished by the other scribe)
+
+## Homework: Tuning Parameters
+
+We are going to imagine we have some algorithm $\mathcal{A}$ with a performance bound that depends on some input values (which can not be adjusted) and some tuning parameters (which can be optimized). We will use greek letters ($\alpha, \eta, \zeta,$ etc.) for the tuning parameters and capital letters ($T, D, N, $ etc.) for inputs. We would like the bound to be the tightest possible, up to multiplicative constants. For each of the following, tune the parameters to obtain the optimal bound. Using *big-Oh* notation is fine to hide constants, but you *must not* ignore the dependence on the input parameters. For example, assuming $M,T > 0$, imagine we have a performance guarantee of the form:
+	
+$$\text{Performance}(\mathcal{A}; M,T, \epsilon) \leq M \epsilon + \frac{T}{\epsilon},$$
+and we know $\epsilon > 0$. Then by optimizing the above expression with respect to the free parameter we can set $\epsilon = \sqrt{\frac{T}{M}}$. With this value we obtain $\text{Performance}(\mathcal{A}; M,T, \epsilon) = O(\sqrt{MT})$
+	
+NOTE: We didn't have to make up this problem, We actually pulled all the bounds below from different papers!
+
+
+
+
+1. $\textnormal{Performance}(\mathcal{A}; T, \eta) \leq \max(T \eta, \eta^{-2})$
+2. $\textnormal{Performance}(\mathcal{A}; T, \eta) \leq \frac T \eta + \exp(\eta)$. (Note: you needn't obtain the optimal choice of $\eta$ here or the tightest possible bound, but try to tune in order to get a bound that is $o(T)$ -- i.e. the bound should grow strictly slower than linear in $T$.)
+3. $\textnormal{Performance}(\mathcal{A}; N, T, \eta, \epsilon) \leq \frac{ T \epsilon }{\eta} + \frac{N}{\epsilon} + T \eta$
+4. $\textnormal{Performance}(\mathcal{A}; N, T, \eta, \epsilon) \leq \frac{\log N}{\eta} + \frac{\eta T}{\epsilon^2}+\epsilon T.$
+5. $\textnormal{Performance}(\mathcal{A}; T, N, \eta) \leq \frac{\log N + \eta T}{1 - \exp(-\eta)}$
