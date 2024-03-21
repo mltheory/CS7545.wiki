@@ -163,7 +163,7 @@ Sum up those two inequalities gives
 That is
 ```math
 \begin{align*}
- \|w_{t+1}-w_{t}\| \leq \sqrt{\frac{1}{\eta}(f_t(w_t)-f_t(w_{t+1}))}
+ \|w_{t+1}-w_{t}\| \leq \sqrt{\frac{1}{\eta}\big(f_t(w_t)-f_t(w_{t+1})\big)}
 \end{align*}
 ```
 
@@ -171,7 +171,7 @@ Combining the inequality from convexity, we have
 
 ```math
 \begin{align*}
-f_t(w_t)-f_t(w_{t+1}) \leq G \|w_{t+1}-w_{t}\| \leq G\sqrt{\frac{1}{\eta}(f_t(w_t)-f_t(w_{t+1}))},
+f_t(w_t)-f_t(w_{t+1}) \leq G \|w_{t+1}-w_{t}\| \leq G\sqrt{\frac{1}{\eta}\big(f_t(w_t)-f_t(w_{t+1})\big)},
 \end{align*}
 ```
 
@@ -182,6 +182,17 @@ f_t(w_t)-f_t(w_{t+1}) \leq \frac{G^2}{\eta}.
 \end{align*}
 ```
 
+Now put everything together,
+
+```math
+\begin{align*}
+R_{T}^{FTRL, P} &\leq \sum_{t=0}^{T}[f_t(w_t)-f_t(w_{t+1})] - \eta \big(R(w_0)-R(u)\big) \\
+&\leq \sum_{t=1}^{T}[f_t(w_t)-f_t(w_{t+1})] + \big(f_0(w_0)-f_0(w_{1})\big) + \eta D_R^2 \\
+&\leq \sum_{t=1}^{T}[f_t(w_t)-f_t(w_{t+1})] + \big(R(w_0)-R(w_{1})\big) + \eta D_R^2 \\
+&\leq T \cdot  \frac{G^2}{\eta}+ \eta D_R^2. \\
+\end{align*}
+```
+Plug in $\eta = \frac{G}{D_R \sqrt{T}}$ shows that $R_{T}^{FTRL, P} = O(D_R G \sqrt{T})$, which completes the proof.
 
 ## Homework: Tuning Parameters
 
