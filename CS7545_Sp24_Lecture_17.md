@@ -204,13 +204,14 @@ In the FTRL algorithm, find $w_{t+1}$ may be not very easy since it is solving a
 \end{align*}
 ```
 
-Now apply FTRL on 
+Now apply FTRL on the new set
 ```math
 \begin{align*}
-\{\tilde{f}_{1}, \cdots, \tilde{f}_{T}\}\end{align*}
+\{\tilde{f}_{1}, \cdots, \tilde{f}_{T}\},
+\end{align*}
 ```
 
-
+we have, 
 ```math
 \begin{align*}
 w_{t+1} &= argmin_{w \in W} \sum_{i=1}^t \tilde{f}_{i}(w)+ \eta R(w) \\
