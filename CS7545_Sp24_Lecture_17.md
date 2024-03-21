@@ -204,7 +204,11 @@ In the FTRL algorithm, find $w_{t+1}$ may be not very easy since it is solving a
 \end{align*}
 ```
 
-Now apply FTRL on $$\{\tilde{f}_{1}, \cdots, \tilde{f}_{T}\}$$,
+Now apply FTRL on 
+```math
+\begin{align*}
+\{\tilde{f}_{1}, \cdots, \tilde{f}_{T}\}\end{align*}
+```
 
 
 ```math
