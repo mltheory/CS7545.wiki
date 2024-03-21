@@ -53,29 +53,30 @@ where $R(w)$ is the regularization term, in many cases $R(w) = \frac{1}{2}||w||_
 
 We would like to analyze the algorithm by bounding its regret. First we need to do some preparation.
 
-Assume without loss of generality that $R(w)$ is 1-strongly convex w.r.t. $||\cdot||$
+Assume without loss of generality that $R(w)$ is 1-strongly convex w.r.t. some norm $||\cdot||$
 
-**Theorem.** A differentiable function $l: W &rarr; \mathbb{R}$ is $\lambda$-strongly convex w.r.t. $||\cdot||$ if and only if:
-
+Recall that for any $\lambda>0$, we say a differentiable function $l: W &rarr; \mathbb{R}$ is $\lambda$-strongly convex w.r.t. $||\cdot||$ if 
 $$\forall w, w^{'} \in W, l(w^{'})\geq l(w) + \langle \nabla l(w), w^{'} - w \rangle + \dfrac{\lambda}{2}||w^{'} - w||^2$$
 
-**Corollary.** let $w = argmin_{w \in W}l(w)$, then:
+**Observation** If $w = \argmin_{w \in W}l(w)$, then:
 
 $$\forall w^{'} \in W, l(w^{'})\geq l(w) + \dfrac{\lambda}{2}||w^{'} - w||^2$$
 
 Then we make two assumptions. 
 
 **Assumption 1 [Bounded Sets]**
-$$\forall w, w^{'} \in W, (R(w) - R(w^{'}))\leq D_R^2$$
+$$\forall w, w^{'} \in W, R(w) - R(w^{'})\leq D_R^2$$
 
 **Assumption 2 [Bounded Gradients]**
-$$\forall w\in W, \forall t\geq 1, ||\nabla f_t(w)||_{\*}\leq G$$
+$$\forall w\in W, \forall t\geq 1, \left\|\nabla f_t(w)\right\|_{\*}\leq G$$
 
 where $||\cdot||$ and $||\cdot||_\*$  are dual norms.
 
+**Remark $D_R^2$ is some constant depends on $R(\omega)$, and $G$ is also some constant. 
+
 ## Theorem.
 Suppose Assumptions 1 and 2 hold, then FTRL with $\eta = \dfrac{G}{D_R\sqrt{T}}$ achieves:
-$$R_{T}^{FTRL} = O(D_RG\sqrt{T})$$
+$$R_{T}^{FTRL} = O\left(D_RG\sqrt{T}\right)$$
 
 **Proof.** We first define a new OCO problem, which features:
 $f_0(w) = \eta\cdot R(w)$, and $f_1, f_2, ..., f_T$ remain the same. We call this problem $P'$ while the original OCO problem $P$.
@@ -86,7 +87,7 @@ $$w_{t+1} = argmin_{w \in W} \sum_{i=0}^{t}f_i(w)$$
 $$= argmin_{w \in W} \sum_{i=1}^{t}f_i(w) + \eta\cdot R(w)$$
 which shows us that applying FTL on $P'$ is equivalent to applying FTRL on $P$.
 
-From the definition of regret we have:
+By the definition of regret we have:
 
 $$R_{T}^{FTL, P^{'}} = \sum_{t=0}^{T}f_t(w_t)-\sum_{t=0}^{T}f_t(u)$$
 
