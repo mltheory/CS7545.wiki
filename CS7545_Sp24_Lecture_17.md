@@ -58,7 +58,7 @@ Assume without loss of generality that $R(w)$ is 1-strongly convex w.r.t. some n
 Recall that for any $\lambda>0$, we say a differentiable function $l: W &rarr; \mathbb{R}$ is $\lambda$-strongly convex w.r.t. $||\cdot||$ if 
 $$\forall w, w^{'} \in W, l(w^{'})\geq l(w) + \langle \nabla l(w), w^{'} - w \rangle + \dfrac{\lambda}{2}||w^{'} - w||^2$$
 
-**Observation** If $w = \argmin_{w \in W}l(w)$, then:
+**Observation:** If $w = argmin_{w \in W}l(w)$, then:
 
 $$\forall w^{'} \in W, l(w^{'})\geq l(w) + \dfrac{\lambda}{2}||w^{'} - w||^2$$
 
@@ -103,7 +103,29 @@ $$R_{T}^{FTRL, P} \leq \sum_{t=0}^{T}[f_t(w_t)-f_t(w_{t+1})] - \eta\cdot [R(w_0)
 
 The second term can be bounded by $\eta\cdot D_R^2$.
 
-(rest of the proof to be finished by the other scribe)
+Now for any $t\geq 1$, by convexity we have
+\begin{align*}
+
+f_{t}(w_t)-f_{t}(w_{t+1}) 
+
+&\leq \langle \nabla f_t(w_t), w_t - w_{t+1}\rangle$ \\
+
+&\leq \left\|\nabla  f_t(w_t) \right\| \cdot \| w_t - w_{t+1}\| \\
+
+&\leq G \| w_t - w_{t+1}\|
+
+\end{align*}
+
+
+
+
+
+
+
+
+
+
+
 
 ## Homework: Tuning Parameters
 
