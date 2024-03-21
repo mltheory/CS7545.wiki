@@ -199,7 +199,7 @@ Plug in $\eta = \frac{G}{D_R \sqrt{T}}$ shows that $R_{T}^{FTRL, P} = O\Big(D_R 
 In the FTRL algorithm, find $w_{t+1}$ may be not very easy since it is solving a hard optimization problem. To make the algorithm more efficient, can we approximate (first order approximation) $f_t$ by $\tilde{f}_{t}$ as follows:
 $$\tilde{f}_{t}(w) = f_t(w_t)+\langle \nabla f_t(w_t), w-w_t\rangle.$$
 
-Now apply FTRL on $\{\tilde{f}_{1}, \cdots, \tilde{f}_{T}\} gives, for each $t$,
+Now apply FTRL on $\{\tilde{f}_{1}, \cdots, \tilde{f}_{T}\}$ gives, for each $t$,
 
 
 ```math
@@ -210,7 +210,7 @@ w_{t+1} &= argmin_{w \in W} \sum_{i=1}^t \tilde{f}_{i}(w)+ \eta R(w) \\
 &= argmin_{w \in W} \left\langle  \sum_{i=1}^t \nabla f_i(w_i), w \right \rangle + \eta R(w),
 \end{align*}
 ```
-which is much easier since ```math $ \left\langle \nabla  \sum_{i=1}^t f_i(w_i), w \right \rangle$``` is just a linear function in $w$. In the next lecture, we will show that we actually don't lose much using this approximation.  
+which is much easier since the first term is just a linear function in $w$. In the next lecture, we will show that we actually don't lose much using this approximation.  
 
 
 
