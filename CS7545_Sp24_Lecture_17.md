@@ -147,8 +147,19 @@ F_t(w_{t+1})-F_t(w_t) \geq \frac{\eta}{2}\|w_{t+1}-w_{t}\|^{2}
 \end{align*}
 ```
 
+Sum up those two inequalities gives
 
 
+```math
+\begin{align*}
+\eta \|w_{t+1}-w_{t}\|^{2} &\leq F_t(w_t)-F_t(w_{t+1}+F_{t-1}(w_{t+1})-F_{t-1}(w_t) \\
+
+&= \Big(F_{t}(w_t)- F_{t-1}(w_t)\Big)-\Big(F_{t}(w_{t+1})- F_{t-1}(w_{t+1})\Big) \\
+
+&= f_{t}(w_t)-f_{t}(w_{t+1})
+
+\end{align*}
+```
 
 
 
