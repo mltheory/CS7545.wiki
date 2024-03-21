@@ -207,10 +207,10 @@ Now apply FTRL on $\{\tilde{f}_{1}, \cdots, \tilde{f}_{T}\} gives, for each $t$,
 w_{t+1} &= argmin_{w \in W} \sum_{i=1}^t \tilde{f}_{i}(w)+ \eta R(w) \\
 &= argmin_{w \in W} \sum_{i=1}^t f_i(w_i)+\langle \nabla f_i(w_i), w-w_i\rangle + \eta R(w) \\
 &= argmin_{w \in W} \sum_{i=1}^t \langle \nabla f_i(w_i), w-w_i\rangle + \eta R(w) \\
-&= argmin_{w \in W} \left\langle \nabla  \sum_{i=1}^t f_i(w_i), w \right \rangle + \eta R(w),
+&= argmin_{w \in W} \left\langle  \sum_{i=1}^t \nabla f_i(w_i), w \right \rangle + \eta R(w),
 \end{align*}
 ```
-which is much easier since $ \left\langle \nabla  \sum_{i=1}^t f_i(w_i), w \right \rangle$ is just a linear function in $w$. In the next lecture, we will show that we actually don't lose much using this approximation.  
+which is much easier since ```math $ \left\langle \nabla  \sum_{i=1}^t f_i(w_i), w \right \rangle$``` is just a linear function in $w$. In the next lecture, we will show that we actually don't lose much using this approximation.  
 
 
 
