@@ -152,7 +152,7 @@ Sum up those two inequalities gives
 
 ```math
 \begin{align*}
-\eta \|w_{t+1}-w_{t}\|^{2} &\leq F_t(w_t)-F_t(w_{t+1}+F_{t-1}(w_{t+1})-F_{t-1}(w_t) \\
+\eta \|w_{t+1}-w_{t}\|^{2} &\leq F_t(w_t)-F_t(w_{t+1})+F_{t-1}(w_{t+1})-F_{t-1}(w_t) \\
 
 &= \Big(F_{t}(w_t)- F_{t-1}(w_t)\Big)-\Big(F_{t}(w_{t+1})- F_{t-1}(w_{t+1})\Big) \\
 
@@ -160,10 +160,27 @@ Sum up those two inequalities gives
 
 \end{align*}
 ```
+That is
+```math
+\begin{align*}
+ \|w_{t+1}-w_{t}\| \leq \sqrt{\frac{1}{\eta}(f_t(w_t)-f_t(w_{t+1}))}
+\end{align*}
+```
 
+Combining the inequality from convexity, we have
 
+```math
+\begin{align*}
+f_t(w_t)-f_t(w_{t+1}) \leq G \|w_{t+1}-w_{t}\| \leq G\sqrt{\frac{1}{\eta}(f_t(w_t)-f_t(w_{t+1}))},
+\end{align*}
+```
 
-
+Which gives
+```math
+\begin{align*}
+f_t(w_t)-f_t(w_{t+1}) \leq \frac{G^2}{\eta}.
+\end{align*}
+```
 
 
 ## Homework: Tuning Parameters
