@@ -124,7 +124,7 @@ Note that by definition $w_{t+1} = argmin_{w \in W}F_{t}(w)$. By previous observ
 $$F_t(w')-F_t(w_{t+1}) \geq \frac{\eta}{2}\|w'-w_{t+1}\|^{2}$$
 
 Similarly, $\forall w' \in W$ we have
-$$F_t(w')-F_{t-1}(w_{t}) \geq \frac{\eta}{2}\|w'-w_{t}\|^{2}$$
+$$F_t(w')-F_{t-1}(w_{t}) \geq \frac{\eta}{2}\|w'-w_{t}\|$$
 
 
 
