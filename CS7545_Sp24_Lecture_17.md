@@ -189,10 +189,33 @@ Now put everything together,
 R_{T}^{FTRL, P} &\leq \sum_{t=0}^{T}[f_t(w_t)-f_t(w_{t+1})] - \eta \big(R(w_0)-R(u)\big) \\
 &\leq \sum_{t=1}^{T}[f_t(w_t)-f_t(w_{t+1})] + \big(f_0(w_0)-f_0(w_{1})\big) + \eta D_R^2 \\
 &\leq \sum_{t=1}^{T}[f_t(w_t)-f_t(w_{t+1})] + \big(R(w_0)-R(w_{1})\big) + \eta D_R^2 \\
-&\leq T \cdot  \frac{G^2}{\eta}+ \eta D_R^2. \\
+&\leq T \cdot  \frac{G^2}{\eta}+ 2\eta D_R^2. \\
 \end{align*}
 ```
-Plug in $\eta = \frac{G}{D_R \sqrt{T}}$ shows that $R_{T}^{FTRL, P} = O(D_R G \sqrt{T})$, which completes the proof.
+Plug in $\eta = \frac{G}{D_R \sqrt{T}}$ shows that $R_{T}^{FTRL, P} = O\Big(D_R G \sqrt{T}\Big)$, which completes the proof.
+
+## Remark.
+
+In the FTRL algorithm, find $w_{t+1}$ may be not very easy since it is solving a hard optimization problem. To make the algorithm more efficient, can we approximate (first order approximation) $f_t$ by $\tilde{f}_{t}$ as follows:
+$$\tilde{f}_{t}(w) = f_t(w_t)+\langle \nabla f_t(w_t), w-w_t\rangle.$$
+
+Now apply FTRL on $\{\tilde{f}_{1}, \cdots, \tilde{f}_{T}\} gives, for each $t$,
+
+
+```math
+\begin{align*}
+w_{t+1} &= argmin_{w \in W} \sum_{i=1}^t \tilde{f}_{i}(w)+ \eta R(w) \\
+&= argmin_{w \in W} \sum_{i=1}^t f_i(w_i)+\langle \nabla f_i(w_i), w-w_i\rangle + \eta R(w) \\
+&= argmin_{w \in W} \sum_{i=1}^t \langle \nabla f_i(w_i), w-w_i\rangle + \eta R(w) \\
+&= argmin_{w \in W} \left\langle \nabla  \sum_{i=1}^t f_i(w_i), w \right \rangle + \eta R(w),
+\end{align*}
+```
+which is much easier since $ \left\langle \nabla  \sum_{i=1}^t f_i(w_i), w \right \rangle$ is just a linear function in $w$. In the next lecture, we will show that we actually don't lose much using this approximation.  
+
+
+
+
+
 
 ## Homework: Tuning Parameters
 
