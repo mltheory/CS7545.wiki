@@ -109,14 +109,18 @@ Now for any $t\geq 1$, by convexity we have
 
 f_{t}(w_t)-f_{t}(w_{t+1}) 
 
-&\leq \langle \nabla f_t(w_t), w_t - w_{t+1}\rangle$ \\
+&\leq \langle \nabla f_t(w_t), w_t - w_{t+1}\rangle \\
 
 &\leq \left\|\nabla  f_t(w_t) \right\| \cdot \| w_t - w_{t+1}\| \\
 
-&\leq G \| w_t - w_{t+1}\|
+&\leq G \| w_t - w_{t+1}\|.
 
 \end{align*}
 ```
+Now let $F_t(w) = \sum_{i=1}^tf_i(w)+ \eta R(w)$, it is easy to check that $F_t(w)$ is $\eta$-strongly convex. By previous observation, $\forall w' \in W$
+
+$$F_t(w')-F_t(w_{t+1}) \geq \frac{\eta}{2}\|w'-w_{t+1}\|^2;$$
+$$F_t(w')-F_{t-1}(w_{t}) \geq \frac{\eta}{2}\|w'-w_{t}\|^2.$$
 
 
 
