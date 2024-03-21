@@ -2,7 +2,7 @@
 <h4 align=center> Instructor: Guanghui Wang </h4>
 <h2 align=center> Notes for Lecture 17: Online Learning</h2>
 <h3 align=center> March 14, 2024 </h3>
-<h4 align=center> Scribes: Weilong Shen, 
+<h4 align=center> Scribes: Weilong Shen, Yuzhou Wang
 
 # Recap
 ## Online Convex Optimization
@@ -104,6 +104,7 @@ $$R_{T}^{FTRL, P} \leq \sum_{t=0}^{T}[f_t(w_t)-f_t(w_{t+1})] - \eta\cdot [R(w_0)
 The second term can be bounded by $\eta\cdot D_R^2$.
 
 Now for any $t\geq 1$, by convexity we have
+```math
 \begin{align*}
 
 f_{t}(w_t)-f_{t}(w_{t+1}) 
@@ -115,8 +116,7 @@ f_{t}(w_t)-f_{t}(w_{t+1})
 &\leq G \| w_t - w_{t+1}\|
 
 \end{align*}
-
-
+```
 
 
 
