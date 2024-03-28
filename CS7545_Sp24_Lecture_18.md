@@ -4,4 +4,54 @@
 <h3 align=center> March 26, 2024 </h3>
 <h4 align=center> Scribes: Anton Lavrouk, Wentao Yue </h4>
 
+## Framework
+Assume we have $N$ experts.
 
+For $t = 1, \ldots, T$, do:
+
+1.  Each expert $i \in \{1, \ldots, n\} oreducts $z_t^i \in [0,1]$
+
+2. Learner predicts $\hat{y_t} \in [0,1]$
+
+3. Learner suffers loss $l\left(\hat{y_t}, y_t\right)$
+
+End-for
+
+**Goal**: 
+$$\text{Minimize Regret} = R_T = L_T - \min_{i \in N}L_T^i \quad \text{where} \quad L_T = \sum_{t=1}^T l\left(\hat{y_t}, y_t\right) \quad \text{and} \quad L_T^i = \sum_{t=1}^T l\left(z_t^i, y_t\right.$$
+However, we still want to achieve sublinear regret $R_T = \mathcal{O}(T)$. If this is the case, then 
+$$\lim_{t \rightarrow \infty} \frac{R_T}{T} = \frac{1}{T}L_T - \frac{1}{T}\min_{i \in N}L_T^i \longrightarrow 0$$
+We also make one **assumption:** $l\left(\hat{y}, y\right)$ is convex with respect to $\hat{y}$. 
+
+## Follow the Leader
+
+Coming soon
+
+## Exponential Weights Algorithm
+### Idea
+Compute a score for each expert. in FTL, our score is the lowest cumulative loss. But here we want to do it in a better way. $\hat{y_t}$ is a weighted combination of all experts, $z_t^i$. This way every expert has a way to contribute to the final decision. 
+
+### Algorithm
+
+*Initialize*: For each expert $i$, set their score, $w_{t = 1}^i = 1$
+
+For $t \in \{1, \ldots, T\}$ do:
+1. Each expert predicts $z_t^i \in [0,1]$.
+
+2. Learner will pick $$\hat{y_t} = \sum_{i=1}^N \frac{w_t^i}{W_t}z_t^i.$$
+
+3. Submit our decision $\hat{y_t}$ and suffer a loss $l(\hat{y_t}, y)$.
+
+4. Update weights: $$\forall i \in [N], w_{t+1}^i = w_t^i \exp(-\eta \cdot l(z_t^i, y_t)).$$
+
+
+You may notice that since the weight calculation is recursive, it has a closed form, which is 
+
+$$w_{t+1}^i = w_1^i \cdot \exp \left( -\eta\sum_{j=1}^t l\left( z_j^i,y^t \right) \right)$$
+
+### Theorem 
+For Exponential Weights, we have $\forall i \in [N]$ $L_T \leq \frac{\eta L_T^i + \log N}{1 - e^{- \eta}}$. By tuning $\eta$ appropriately,
+$$L_T - L_T^i \leq \sqrt{T\log N} + \log N = \mathcal{O}(\sqrt{T \log N})$$
+
+### Proof
+Other scribe
