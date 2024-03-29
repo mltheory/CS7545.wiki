@@ -55,3 +55,13 @@ For $t = 1, \ldots, T$, do:
 2. Learner observes $\boldsymbol{l}_t = (l^1_t,\ldots,l^N_t)$
 
 End-for
+
+$$
+R_T = \sum_{t=1}^T l_t^{i_t} - \min_{i\in \{1,\ldots,N\}}\sum_{t=1}^T l^i_t
+$$
+
+Note. The second term is the cumulative loss of best expert
+
+$$
+\mathbb{E} R_T = \sum_{t=1}^T \boldsymbol{p}_t^T \boldsymbol{l}_t - \min_{i\in \{1,\ldots,N\}}\sum_{t=1}^T l^i_t
+$$
