@@ -62,3 +62,14 @@ $$L_T - L_T^i \leq \sqrt{T\log N} + \log N = \mathcal{O}(\sqrt{T \log N})$$
 
 ### Proof
 Other scribe
+
+
+
+
+### Homework 3-4: Online Non-Convex Optimization
+
+Sometimes our nice assumptions don't always hold. But maybe things will still work out just fine. For the rest of this problem assume that $W \subset \mathbb{R}^n$ is the learner's decision set, and the learner observes a sequence of functions $f_1, f_2, \ldots, f_T$ mapping $W \rightarrow \mathbb{R}.$ The regret of an algorithm choosing a sequence of $w_1, w_2, \dots$ is defined in the usual way:
+
+$$R_T:=\sum_{t=1}^T f_t\left(w_t\right)-\min_{w \in W} \sum_{t=1}^T f_t(w)$$
+
+Wouldn't it ruin your lovely day if the functions $f_t$ were not convex? Maybe the only two conditions you can guarantee is that the functions $f_t$ are bounded (say in $[0,1]$ ) and are 1-Lipschitz: they satisfy that $|f_t(w)-f_t(w')| \leq\left\|w-w'\right\|_2$. Prove that, assuming $W$ is convex and bounded, there exists a randomized algorithm with a reasonable expected-regret bound. Something like $\mathbb{E}[R_T] \leq O(\sqrt{n T \log T})$ would be admirable. (Hint: Always good to ask the experts for ideas. And you needn't worry about efficiency.)
