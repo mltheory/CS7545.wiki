@@ -57,11 +57,11 @@ For $t = 1, \ldots, T$, do:
 End-for
 
 $$
-R_T = \sum_{t=1}^T l_t^{i_t} - \min_{i\in \{1,\ldots,N\}}\sum_{t=1}^T l^i_t
+R_T = \sum_{t=1}^T l_t^{i_t} - \min_{i\in N}\sum_{t=1}^T l^i_t
 $$
 
-Note. The second term is the cumulative loss of best expert
+Note. The second term above is the cumulative loss of best expert
 
 $$
-\mathbb{E} R_T = \sum_{t=1}^T \boldsymbol{p}_t^T \boldsymbol{l}_t - \min_{i\in \{1,\ldots,N\}}\sum_{t=1}^T l^i_t
+\mathbb{E} [R_T] = \sum_{t=1}^T \boldsymbol{p}_t^T \boldsymbol{l}_t 
 $$
