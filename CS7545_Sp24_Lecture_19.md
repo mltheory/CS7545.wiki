@@ -40,6 +40,8 @@ This can also be interpreted as selecting the action according to the policy $\b
 
 4. Update weights: $$\forall i \in [N], w_{t+1}^i = w_t^i \exp(-\eta \cdot l(z_t^i, y_t))= w_1^i \cdot \exp \left( -\eta\sum_{j=1}^t l\left( z_j^i,y^t \right) \right).$$
 
+With $w_1^i = 1$, we have $$w_{t+1}^i = \exp \left( -\eta\sum_{j=1}^t l\left( z_j^i,y^t \right) \right)$$
+
 Regret Rate:
 
 $RT^{EW}_T = O(\sqrt{T \log{N}})$
@@ -63,5 +65,54 @@ $$
 Note. The second term above is the cumulative loss of best expert
 
 $$
-\mathbb{E} [R_T] = \sum_{t=1}^T \boldsymbol{p}_t^T \boldsymbol{l}_t 
+\mathbb{E} [R_T] = \sum_{t=1}^T \boldsymbol p_t^T \boldsymbol l_t - \min_{i\in N}\sum_{t=1}^T l^i_t
 $$
+
+**Algorithm: Hedge
+
+$$p^i_t = \frac{w^i_t}{W_t}$$
+
+$$w_{t}^i = \exp \left( -\eta\sum_{j=1}^{t-1} l^{i_t}_t \right)$$
+
+$$i_t\sim\boldsymbol p_t$$
+
+## Bandits
+
+For $t = 1, \ldots, T$, do:
+
+1. Learner picks an expert $i_t$ to follow by sampling from the distribution $\boldsymbol{p}_t\in\triangle^N$, i.e., $i_t\sim \boldsymbol{p}_t$
+
+2. Adversary picks $\boldsymbol l_t = (l^1_t,\ldots,l^N_t)$
+
+2. Learner observes $l^{i_t}_t$
+
+End-for
+
+Note Hedge needs full information, i.e., the whole vector $\boldsymbol l_t$ should be observed. The procedure above, however, only observes $l^{i_t}_t$ which is the loss for the selected action. Hence, to apply hedge, we need to find an estimated loss vector $\tilde{\boldsymbol{l_t}}$ by exploiting the observed loss $l^{i_t}_t$.
+
+**Estimation Method: Importance Weighting (IW)**
+
+$\tilde{\boldsymbol{l_t}} = (\tilde{l}^1_t,\ldots,\tilde{l}^N_t)$, where $\tilde{l}^i_t = \frac{l^{i_t}_t}{p^i_t}$ if $i=i_t$ and $\tilde{l}^i_t = 0$ if $i\neq i_t$
+
+Property: $\tilde{\boldsymbol{l_t}}$ is the unbiased estimator of $\boldsymbol{l_t}$
+
+Proof:
+
+$$\mathbb E [\tilde{l}^i_t] = \mathbb P(i=i_t) \mathbb E [\tilde{l}^i_t|i=i_t] + \mathbb P(i \neq i_t) \mathbb E [\tilde{l}^i_t|i\neq i_t]$$
+
+$$=\mathbb P(i=i_t) \mathbb E [\tilde{l}^i_t|i=i_t]$$
+
+$$=p^i_t \frac{l^i_t}{p^i_t}$$
+
+$$ = l^i_t$$
+
+**Algorithm for bandits: EXP3(Hedge+IW)**
+
+$$p^i_t = \frac{w^i_t}{W_t}$$
+
+$$w_{t}^i = \exp \left( -\eta \tilde{L}^i_{t-1} \right)$$
+
+$$\tilde{L}^i_{t-1} = \sum_{j=1}^{t-1} \tilde{l}^{i}_t$$
+
+$$i_t\sim\boldsymbol p_t$$
+
