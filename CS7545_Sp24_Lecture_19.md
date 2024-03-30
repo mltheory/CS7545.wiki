@@ -72,7 +72,7 @@ $$
 
 $$p^i_t = \frac{w^i_t}{W_t}$$
 
-$$w_{t}^i = \exp \left( -\eta\sum_{j=1}^{t-1} l^{i_t}_t \right)$$
+$$w_{t}^i = \exp \left( -\eta\sum_{j=1}^{t-1} l^{i}_t \right)$$
 
 $$i_t\sim\boldsymbol p_t$$
 
@@ -116,3 +116,12 @@ $$\tilde{L}^i_{t-1} = \sum_{j=1}^{t-1} \tilde{l}^{i}_t$$
 
 $$i_t\sim\boldsymbol p_t$$
 
+Regret: $R^{EXP3}_T =  O(\sqrt{NT log(N)})$
+
+Proof.
+
+Define $\Phi(t) = -\frac{1}{\eta} log(W_t)$
+
+$$\Phi(t+1)-\Phi(t) = -\frac{1}{\eta} log(\frac{W_{t+1}}{W_{t}})$$
+
+$$=-\frac{1}{\eta}\log(\frac{\sum^N_{i=1} w^i_{t+1}}{W_t}) = =-\frac{1}{\eta}\log(\frac{\sum_{i=1}^N w^i_{t}\exp(-\eta \tilde{l}^i_t)}{W_t})$$
