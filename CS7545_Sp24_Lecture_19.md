@@ -120,8 +120,18 @@ Regret: $R^{EXP3}_T =  O(\sqrt{NT log(N)})$
 
 Proof.
 
-Define $\Phi(t) = -\frac{1}{\eta} log(W_t)$
+Define $\Phi(t) = -\frac{1}{\eta} \log(W_t)$,
 
-$$\Phi(t+1)-\Phi(t) = -\frac{1}{\eta} log(\frac{W_{t+1}}{W_{t}})$$
+$$\Phi(t+1)-\Phi(t) = -\frac{1}{\eta} \log(\frac{W_{t+1}}{W_{t}})$$
 
-$$=-\frac{1}{\eta}\log(\frac{\sum^N_{i=1} w^i_{t+1}}{W_t}) = =-\frac{1}{\eta}\log(\frac{\sum_{i=1}^N w^i_{t}\exp(-\eta \tilde{l}^i_t)}{W_t})$$
+$$=-\frac{1}{\eta}\log(\frac{\sum_{i\in N} w^i_{t+1}}{W_t}) = =-\frac{1}{\eta}\log(\frac{\sum_{i\in N} w^i_{t}\exp(-\eta \tilde{l}^i_t)}{W_t})$$
+
+$$=-\frac{1}{\eta}\log(\sum_{i\in N} \frac{w^i_{t}}{W_t}\exp(-\eta \tilde{l}^i_t)) = -\frac{1}{\eta}\log(\sum_{i\in N} p^i_t \exp(-\eta \tilde{l}^i_t))$$ 
+
+$$=-\frac{1}{\eta}\log(\mathbb E_{i\sim \boldsymbol p_t}[\exp(-\eta \tilde{l}^i_t)])$$
+
+$$\geq -\frac{1}{\eta}\log(\mathbb E_{i\sim \boldsymbol p_t}[1-\eta \tilde{l}^i_t + \frac{\eta^2 (\tilde{l}^i_t)^2}{2}])$$
+
+$$\geq \mathbb E_{i\sim \boldsymbol p_t}[\tilde{l}^i_t - \frac{\eta}{2}(\tilde{l}^i_t)^2] $$
+
+$$=\boldsymbol p_t^T \boldsymbol l_t - \frac{\eta}{2}\sum_{i\in N}p^i_t (\tilde{l}^i_t)^2$$
