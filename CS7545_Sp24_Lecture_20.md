@@ -40,7 +40,7 @@ $N_{c, l} = O(T^{.5}K^{.5}) \rightarrow Õ(K) \rightarrow Õ(K^{1/2})$ or $Õ(K^
 "Local SGD converges fast and communicates little" (Sebastian Stich, 2019).
 
 **Problem Setup (convex)**
-1. General Form: $min_{x \in \R} f(x) \overset{\Delta}{=} 1/k \sum_{i=1}^{k}f_{i}(x)$
+1. General Form: $min_{x \in \R} f(x) \overset{\Delta}{=} \frac{1}{k} \sum_{i=1}^{k}f_{i}(x)$
 
 4. Update weights: $$\forall i \in [N], w_{t+1}^i = w_t^i \exp(-\eta \cdot l(z_t^i, y_t))= w_1^i \cdot \exp \left( -\eta\sum_{j=1}^t l\left( z_j^i,y^t \right) \right).$$
 
