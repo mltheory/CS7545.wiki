@@ -54,8 +54,8 @@ $K$: Number of Devices, $T$ = total number of steps
 
 $L_{T} \subseteq [T]$, $T \in L_{T}$, where $L_{T}$ is the set of communication rounds.
 
-$x_{t+1}^{k} \coloneq x_{t}^{k} - \nu_{t} \nabla f_{it^{k}}(x_{t}^{k})$ if $t+1 \notin L_{T}$
-$x_{t+1}^{k} \coloneq \frac{1}{k} \sum_{i=1}^{k}(x_{T}^{k} - \nu_{T} \nabla f_{it^{k} (x_{T}^{k})$ if $t+1 \in L_{T}$
+$x_{t+1}^{k} \coloneq x_{t}^{k} - \eta_{t} \nabla f_{it^{k}}(x_{t}^{k})$ if $t+1 \notin L_{T}$
+$x_{t+1}^{k} \coloneq \frac{1}{k} \sum_{i=1}^{k}(x_{T}^{k} - \eta_{T} \nabla f_{it^{k} (x_{T}^{k})$ if $t+1 \in L_{T}$
 
 $p \coloneq {p_{0}, \cdots, p_{t}}$, where there are $t+1$ integers, $p_{i} \leq p_{i+1}$
 $gap(p_{i}) = max_{1 \leq i \leq t} (p_{i} - p_{i+1})$
@@ -75,6 +75,6 @@ Perturbed iterate analysis (Mania et. al, 2019)
 
 Define a virtual sequence ${ \bar{x_{T}}}_{t \geq 0} \Longrightarrow { \bar_x_{0}} = x_{0}, {\bar_x_{T}} = \frac{1}{k} \sum_{j=1}^{k} \nabla f(x_{T}^{j}}$
 
-$\bar{x_{t+1}} = \bar{x_{t}} - \nu_{t}g_{t}$ and $E[g_{t}] = \bar{g_{t}}$
+$\bar{x_{t+1}} = \bar{x_{t}} - \eta_{t}g_{t}$ and $E[g_{t}] = \bar{g_{t}}$
 
 
