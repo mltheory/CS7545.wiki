@@ -27,8 +27,14 @@ Assume there are $K$ devices. Let $N_{c, m}$ = the number of communication round
 
 SGD is strongly convex and smooth. It takes $O(1/T)$ time for 1 local device. It takes $O(1/KT)$ time for K local devices. This is known as Linear Speedup.
 
-Local SGD: $N_{c, l}$ = the number of communication rounds for local SGD. 
+Local SGD: $N_{c, l}$ = the number of communication rounds for local SGD. Let $T$ = the total number of iterations. 
 
+Then, $N_{c, l} = T/H$. 
+
+Local SGD: $N_{c, l} = T/H$. Thus, $H * N_{c, l} = T$. 
+Minibatch SGD: 1 update * $N_{c, m} = T$ => $T = N_{c}$. 
+
+$N_{c, l} = O(T^{.5}K^{.5}) \rightarrow Õ(K) \rightarrow Õ(K^{1/2})$ or Õ(K^{1/3})
 3. Submit our decision $\hat{y_t}$ and suffer a loss $l(\hat{y_t}, y)$.
 
 4. Update weights: $$\forall i \in [N], w_{t+1}^i = w_t^i \exp(-\eta \cdot l(z_t^i, y_t))= w_1^i \cdot \exp \left( -\eta\sum_{j=1}^t l\left( z_j^i,y^t \right) \right).$$
