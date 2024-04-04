@@ -20,19 +20,19 @@ The focus for this lecture is on 1.
 
 **Minibatch SGD vs Local SGD**
 
-Minibatch: There is 1 local update.
-Local: There are $h$ local updates.
+Minibatch: There is 1 local update. \
+Local: There are $h$ local updates. \
 
-Assume there are $K$ devices. Let $N_{c, m}$ = the number of communication rounds for minibatch SGD.
+Assume there are $K$ devices. Let $N_{c, m}$ = the number of communication rounds for minibatch SGD. \
 
-SGD is strongly convex and smooth. It takes $O(1/T)$ time for 1 local device. It takes $O(1/KT)$ time for K local devices. This is known as Linear Speedup.
+SGD is strongly convex and smooth. It takes $O(1/T)$ time for 1 local device. It takes $O(1/KT)$ time for K local devices. This is known as Linear Speedup. \
 
 Local SGD: $N_{c, l}$ = the number of communication rounds for local SGD. Let $T$ = the total number of iterations. 
 
 Then, $N_{c, l} = T/H$. 
 
-Local SGD: $N_{c, l} = T/H$. Thus, $H * N_{c, l} = T$. 
-Minibatch SGD: 1 update * $N_{c, m} = T$ => $T = N_{c}$. 
+Local SGD: $N_{c, l} = T/H$. Thus, $H * N_{c, l} = T$. \
+Minibatch SGD: 1 update * $N_{c, m} = T$ => $T = N_{c}$. \
 
 $N_{c, l} = O(T^{.5}K^{.5}) \rightarrow Õ(K) \rightarrow Õ(K^{1/2})$ or $Õ(K^{1/3})$
 
@@ -52,21 +52,21 @@ Homogeneous Setting: $D_{1} = \ldots = D_{k}$, $l_{1} = \cdots = l_{k}$
 
 $K$: Number of Devices, $T$ = total number of steps
 
-$L_{T} \subseteq [T]$, $T \in L_{T}$, where $L_{T}$ is the set of communication rounds.
+$L_{T} \subseteq [T]$, $T \in L_{T}$, where $L_{T}$ is the set of communication rounds. \
 
-$x_{t+1}^{k} \coloneq x_{t}^{k} - \eta_{t} \nabla f_{it^{k}}(x_{t}^{k})$ if $t+1 \notin L_{T}$
-$x_{t+1}^{k} \coloneq \frac{1}{k} \sum_{i=1}^{k}(x_{T}^{k} - \eta_{T} \nabla f_{it^{k}} (x_{T}^{k}))$ if $t+1 \in L_{T}$
+$x_{t+1}^{k} \coloneq x_{t}^{k} - \eta_{t} \nabla f_{it^{k}}(x_{t}^{k})$ if $t+1 \notin L_{T}$ \
+$x_{t+1}^{k} \coloneq \frac{1}{k} \sum_{i=1}^{k}(x_{T}^{k} - \eta_{T} \nabla f_{it^{k}} (x_{T}^{k}))$ if $t+1 \in L_{T}$ \
 
-$p \coloneq {p_{0}, \cdots, p_{t}}$, where there are $t+1$ integers, $p_{i} \leq p_{i+1}$
+$p \coloneq {p_{0}, \cdots, p_{t}}$, where there are $t+1$ integers, $p_{i} \leq p_{i+1}$ \
 $gap(p_{i}) = max_{1 \leq i \leq t} (p_{i} - p_{i+1})$
 
 **Assumptions**
-(a) $f$ is $\mu$-strongly convex $(f(x) \geq f(y) + <\nabla f(y), x-y> + \frac{1}{2} \mu ||x-y||^{2}$
-(b) $L$-smooth, $f(x) \leq f(y) + \langle \nabla f(y), x-y \rangle + \frac{1}{2} L ||x-y||^{2} \rightarrow f(x) \geq f(y) + \langle x-y, \nabla f(y) \rangle + \frac{1}{2L} ||\nabla f(x) - \nabla f(y)^{2}$
+(a) $f$ is $\mu$-strongly convex $(f(x) \geq f(y) + <\nabla f(y), x-y> + \frac{1}{2} \mu ||x-y||^{2}$ \
+(b) $L$-smooth, $f(x) \leq f(y) + \langle \nabla f(y), x-y \rangle + \frac{1}{2} L ||x-y||^{2} \rightarrow f(x) \geq f(y) + \langle x-y, \nabla f(y) \rangle + \frac{1}{2L} ||\nabla f(x) - \nabla f(y)^{2}$ \
 (c) The variance of stochastic gradients is uniformly banned.
-$E_{i} || \nabla f_{i} (x_{t}^{k}) - \nabla f(x_{t}^{k}||^{2} \leq \sigma^{2}$
+$E_{i} || \nabla f_{i} (x_{t}^{k}) - \nabla f(x_{t}^{k}||^{2} \leq \sigma^{2}$ \
 (d) The expected squared norm of stochastic gradients is uniformly bounded.
-$E_{i} || \nabla f_{i} (x_{t}^{k})||^{2} \leq G^{2}$
+$E_{i} || \nabla f_{i} (x_{t}^{k})||^{2} \leq G^{2}$ \
 
 **Convergence Analysis**:
 Virtual Sequence: Average of models at time t
