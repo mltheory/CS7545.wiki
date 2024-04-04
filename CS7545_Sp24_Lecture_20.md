@@ -58,7 +58,7 @@ $x_{t+1}^{k} \coloneq x_{t}^{k} - \nu_{t} \nabla f_{it^{k}}(x_{t}^{k})$ if $t+1 
 $x_{t+1}^{k} \coloneq \frac{1}{k} \sum_{i=1}^{k}(x_{T}^{k} - \nu_{T} \nabla f_{it^{k} (x_{T}^{k})$ if $t+1 \in L_{T}$
 
 $p \coloneq {p_{0}, \cdots, p_{t}}$, where there are $t+1$ integers, $p_{i} \leq p_{i+1}$
-$gap(p_{i}) = max_{1 \leq i \leq t} (p_{i} - p_{i+1})
+$gap(p_{i}) = max_{1 \leq i \leq t} (p_{i} - p_{i+1})$
 
 **Assumptions**
 (a) $f$ is $\mu$-strongly convex $(f(x) \geq f(y) + <\nabla f(y), x-y> + \frac{1}{2} \mu ||x-y||^{2}$
