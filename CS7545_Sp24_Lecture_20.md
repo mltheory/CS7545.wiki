@@ -6,6 +6,7 @@
 
 **Goal**: 
 Federated Learning: Privacy-preserving model training in heterogeneous and distributed networks.
+Distributed optimization + large-scale ML, privacy sensitive data.
 
 **Exponential Weights Algorithm**
 
