@@ -5,7 +5,7 @@
 <h4 align=center> Scribes: Yash Arora, Amit Singh </h4>
 
 **Goal**: 
-$$\text{Minimize Regret} = R_T = L_T - \min_{i \in N}L_T^i \quad \text{where} \quad L_T = \sum_{t=1}^T l\left(\hat{y_t}, y_t\right) \quad \text{and} \quad L_T^i = \sum_{t=1}^T l\left(z_t^i, y_t\right).$$
+Federated Learning: Privacy-preserving model training in heterogeneous and distributed networks.
 
 **Exponential Weights Algorithm**
 
