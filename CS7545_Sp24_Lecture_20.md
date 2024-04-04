@@ -73,7 +73,7 @@ Virtual Sequence: Average of models at time t
 
 Perturbed iterate analysis (Mania et. al, 2019)
 
-Define a virtual sequence $\bar{x}$ $\Longrightarrow { \bar_x_{0}} = x_{0}, {\bar_x_{T}} = \frac{1}{k} \sum_{j=1}^{k} \nabla f(x_{T}^{j}}$
+Define a virtual sequence $\bar{x_T}$ $\Longrightarrow { \bar_x_{0}} = x_{0}, {\bar_x_{T}} = \frac{1}{k} \sum_{j=1}^{k} \nabla f(x_{T}^{j}}$
 
 $\bar{x_{t+1}} = \bar{x_{t}} - \eta_{t}g_{t}$ and $E[g_{t}] = \bar{g_{t}}$
 
