@@ -8,18 +8,26 @@
 Federated Learning: Privacy-preserving model training in heterogeneous and distributed networks.
 Distributed optimization + large-scale ML, privacy sensitive data.
 
-**Exponential Weights Algorithm**
 
-Idea : Maintain cumulative loss of all the experts.
+There is a slideshow that is linked which gives an introduction to federated learning. We cover the FedAvg algorithm, which is the first and simplest federated learning algorithm.
+**Communication Efficiency**
 
-Algorithm:
+1. Multiple local updates; local SGD (the FedAvg algorithm)
 
-For $t \in \{1, \ldots, T\}$ do:
-1. Each expert predicts $z_t^i \in [0,1]$.
+2. Compression Techniques: sparsification and quantization. Reducing transmitted bits from the server to client. 
 
-2. Learner will pick $$\hat{y_t} = \sum_{i=1}^N \dfrac{w_t^i}{W_t}z_t^i. \quad \text{where} \quad W_t = \sum_{i=1}^N w_t^i$$ 
+The focus for this lecture is on 1. 
 
-This can also be interpreted as selecting the action according to the policy $\boldsymbol{p}_t = (p^1_t,\ldots,p^N_t)$ where $p^i_t = \dfrac{w_t^i}{W_t}$.
+**Minibatch SGD vs Local SGD**
+
+Minibatch: There is 1 local update.
+Local: There are $h$ local updates.
+
+Assume there are $K$ devices. Let $N_{c, m}$ = the number of communication rounds for minibatch SGD.
+
+SGD is strongly convex and smooth. It takes $O(1/T)$ time for 1 local device. It takes $O(1/KT)$ time for K local devices. This is known as Linear Speedup.
+
+Local SGD: $N_{c, l}$ = the number of communication rounds for local SGD. 
 
 3. Submit our decision $\hat{y_t}$ and suffer a loss $l(\hat{y_t}, y)$.
 
