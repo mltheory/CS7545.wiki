@@ -45,7 +45,7 @@ $N_{c, l} = O(T^{.5}K^{.5}) \rightarrow Õ(K) \rightarrow Õ(K^{1/2})$ or $Õ(K^
 Homogeneous Setting: $D_{1} = \ldots = D_{k}$, $l_{1} = \cdots = l_{k}$
 
 $min_{x} f(x)$
-2. Assume IID. $min_{x \in \mathbb{R}^{d}} f(x) = E_{ZD) f(x, z)$. 
+2. Assume IID. $\min_{x \in \mathbb{R}^{d}} f(x) = E_{Z \sim D) [f(x, z)]$. 
 
 3. Full Participation
 
