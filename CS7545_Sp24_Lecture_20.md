@@ -44,7 +44,6 @@ $N_{c, l} = O(T^{.5}K^{.5}) \rightarrow Õ(K) \rightarrow Õ(K^{1/2})$ or $Õ(K^
 
 Homogeneous Setting: $D_{1} = \ldots = D_{k}$, $l_{1} = \cdots = l_{k}$
 
-$min_{x} f(x)$
 2. Assume IID. $\min_{x \in \mathbb{R}^{d}} f(x) = E_{Z \sim D} [f(x, z)]$. 
 
 3. Full Participation
@@ -56,7 +55,7 @@ $K$: Number of Devices, $T$ = total number of steps
 $L_{T} \subseteq [T]$, $T \in L_{T}$, where $L_{T}$ is the set of communication rounds.
 
 $x_{t+1}^{k} \coloneq x_{t}^{k} - \eta_{t} \nabla f_{it^{k}}(x_{t}^{k})$ if $t+1 \notin L_{T}$
-$x_{t+1}^{k} \coloneq \frac{1}{k} \sum_{i=1}^{k}(x_{T}^{k} - \eta_{T} \nabla f_{it^{k} (x_{T}^{k})$ if $t+1 \in L_{T}$
+$x_{t+1}^{k} \coloneq \frac{1}{k} \sum_{i=1}^{k}(x_{T}^{k} - \eta_{T} \nabla f_{it^{k}} (x_{T}^{k})$ if $t+1 \in L_{T}$
 
 $p \coloneq {p_{0}, \cdots, p_{t}}$, where there are $t+1$ integers, $p_{i} \leq p_{i+1}$
 $gap(p_{i}) = max_{1 \leq i \leq t} (p_{i} - p_{i+1})$
