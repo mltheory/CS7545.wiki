@@ -35,8 +35,12 @@ Local SGD: $N_{c, l} = T/H$. Thus, $H * N_{c, l} = T$.
 Minibatch SGD: 1 update * $N_{c, m} = T$ => $T = N_{c}$. 
 
 $N_{c, l} = O(T^{.5}K^{.5}) \rightarrow Õ(K) \rightarrow Õ(K^{1/2})$ or $Õ(K^{1/3})$
-\\
+
 Õ can be thought of as a smaller approximation of O that we use to get rid of T.
+"Local SGD converges fast and communicates little" (Sebastian Stich, 2019).
+
+**Problem Setup (convex)**
+1. General Form: $min_{x \in \R} f(x)$
 
 4. Update weights: $$\forall i \in [N], w_{t+1}^i = w_t^i \exp(-\eta \cdot l(z_t^i, y_t))= w_1^i \cdot \exp \left( -\eta\sum_{j=1}^t l\left( z_j^i,y^t \right) \right).$$
 
