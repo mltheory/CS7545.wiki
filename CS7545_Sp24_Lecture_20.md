@@ -40,11 +40,42 @@ $N_{c, l} = O(T^{.5}K^{.5}) \rightarrow Õ(K) \rightarrow Õ(K^{1/2})$ or $Õ(K^
 "Local SGD converges fast and communicates little" (Sebastian Stich, 2019).
 
 **Problem Setup (convex)**
-1. General Form: $min_{x \in \R} f(x) \overset{\Delta}{=} \frac{1}{k} \sum_{i=1}^{k}f_{i}(x)$
+1. General Form: $min_{x \in \R} f(x) \overset{\Delta}{=} \frac{1}{k} * \sum_{i=1}^{k}f_{i}(x)$, where $f_{i}(x) = E_{z ~ D_i}[l_{i}(x, z)]
 
-4. Update weights: $$\forall i \in [N], w_{t+1}^i = w_t^i \exp(-\eta \cdot l(z_t^i, y_t))= w_1^i \cdot \exp \left( -\eta\sum_{j=1}^t l\left( z_j^i,y^t \right) \right).$$
+Homogeneous Setting: $D_{1} = \ldots = D_{k}$, $l_{1} = \cdots = l_{k}$
 
-With $w_1^i = 1$, we have $$w_{t+1}^i = \exp \left( -\eta\sum_{j=1}^t l\left( z_j^i,y^t \right) \right)$$
+2. Assume IID. $min_{x \in \R^{d}} f(x) = E_{Z~D) f(x, z)$. $x_{i}^{*} = argmin_{x \in \R^{d}} f(x)$. $f^{k} = f(x^{*}).
+
+3. Full Participation
+
+**Local SGD Algorithm**
+
+$K$: Number of Devices, $T$ = total number of steps
+
+$L_{T} \subseteq [T]$, $T \in L_{T}$, where $L_{T}$ is the set of communication rounds.
+
+$x_{t+1}^{k} \coloneq x_{t}^{k} - \nu_{t} \nabla f_{it^{k}}(x_{t}^{k})$ if $t+1 \notin L_{T}$
+$x_{t+1}^{k} \coloneq \frac{1}{k} \sum_{i=1}^{k}(x_{T}^{k} - \nu_{T} \nabla f_{it^{k} (x_{T}^{k})$ if $t+1 \in L_{T}$
+
+$p \coloneq {p_{0}, \cdots, p_{t}}$, where there are $t+1$ integers, $p_{i} \leq p_{i+1}$
+$gap(p_{i}) = max_{1 \leq i \leq t} (p_{i} - p_{i+1})
+
+**Assumptions**
+(a) $f$ is $\mu$-strongly convex $(f(x) \geq f(y) + <\nabla f(y), x-y> + \frac{1}{2} \mu ||x-y||^{2}$
+(b) $L$-smooth, $(f(x) \leq f(y) + <\nabla f(y), x-y> + \frac{1}{2} L ||x-y||^{2} \rightarrow f(x) \geq f(y) + <x-y, \nabla f(y)> + \frac{1}{2L} ||\nabla f(x) - \nabla f(y)}}^{2}$
+(c) The variance of stochastic gradients is uniformly banned.
+$E_{i} || \nabla f_{i} (x_{t}^{k}) - \nabla f(x_{t}^{k}||^{2} \leq \sigma^{2}$
+(d) The expected squared norm of stochastic gradients is uniformly bounded.
+$E_{i} || \nabla f_{i} (x_{t}^{k})||^{2} \leq G^{2}$
+
+**Convergence Analysis**:
+Virtual Sequence: Average of models at time t
+
+Perturbed iterate analysis (Mania et. al, 2019)
+
+Define a virtual sequence ${ \bar{x_{T}}}_{t \geq 0} \Longrightarrow { \bar_x_{0}} = x_{0}, {\bar_x_{T}} = \frac{1}{k} \sum_{j=1}^{k} \nabla f(x_{T}^{j}}$
+
+
 
 Regret Rate:
 
