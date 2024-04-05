@@ -8,6 +8,15 @@
 Federated Learning: Privacy-preserving model training in heterogeneous and distributed networks.
 Distributed optimization + large-scale ML, privacy sensitive data.
 
+We have a server model to each local device from hich we receive local updates, however local data must stay within the device because that is private.
+
+Application of Federated Learning:
+Can be used in finance for money laundering detection, financial fraud detection since issues that arise here are that other banks data is sensitive and cannot be shared across banks, however we have some level of central data which can receive local updates from each bank so federated learning allows for some collective/collaborative effort to prevent financial crime.
+
+**Question:** How are Clients selected virtually?
+**Answer:** Basic method is to select clients randomly, however we can do weighted selections and this can either be done heuristically on in a more algorithmic way (i.e. loss of each local device)
+
+
 
 There is a slideshow that is linked which gives an introduction to federated learning. We cover the FedAvg algorithm, which is the first and simplest federated learning algorithm.
 **Communication Efficiency**
