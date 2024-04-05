@@ -60,8 +60,14 @@ Minibatch SGD: 1 update * $N_{c, m} = T$ => $T = N_{c}$. \
 
 $N_{c, l} = O(T^{.5}K^{.5}) \rightarrow Õ(K) \rightarrow Õ(K^{1/2})$ or $Õ(K^{1/3})$
 
-Question: What is Õ?
-Õ can be thought of as a smaller approximation of O that we use to get rid of T.
+**Question: **What is Õ?
+
+**Answer:** Õ can be thought of as a smaller approximation of O that we use to get rid of T.
+
+**Question:** Do we have to load models onto local clients?
+
+**Answer:** We can update the server model on the local device and then send local updates. If the server model is too big for local clients then we could use compression possibly to reduce model sizes.
+
 "Local SGD converges fast and communicates little" (Sebastian Stich, 2019).
 
 **Problem Setup (convex)**
