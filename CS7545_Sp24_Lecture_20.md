@@ -34,7 +34,11 @@ Now let's speak on the challenges of Federated Learning:
 
 1. Multiple local updates; local SGD (the FedAvg algorithm)
 
+These techniques serve to reduce the number of communicated rounds
+
 2. Compression Techniques: sparsification and quantization. Reducing transmitted bits from the server to client. 
+
+Compression techniques can involve either Sparsification or Quantization which essentially serve to reduce the # of communicated bits.
 
 The focus for this lecture is on 1. 
 
