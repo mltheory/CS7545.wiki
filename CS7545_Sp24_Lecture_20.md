@@ -60,6 +60,7 @@ Minibatch SGD: 1 update * $N_{c, m} = T$ => $T = N_{c}$. \
 
 $N_{c, l} = O(T^{.5}K^{.5}) \rightarrow Õ(K) \rightarrow Õ(K^{1/2})$ or $Õ(K^{1/3})$
 
+Question: What is Õ?
 Õ can be thought of as a smaller approximation of O that we use to get rid of T.
 "Local SGD converges fast and communicates little" (Sebastian Stich, 2019).
 
