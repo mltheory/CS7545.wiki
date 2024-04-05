@@ -40,7 +40,7 @@ $$
 and then project $w'_{t+1}$ back into the decision set W if necessary, using the projection
 
 $$
-\Pi_W(w) = \arg\min_{u \in W} \|u-w\|_2.
+\Pi_W(w'_{t+1}) = \arg\min_{u \in W} \|u-w'_{t+1}\|_2.
 $$
 
 ## Lemma
