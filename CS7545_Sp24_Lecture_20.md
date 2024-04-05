@@ -23,6 +23,13 @@ Can be used in finance for money laundering detection, financial fraud detection
 
 
 There is a slideshow that is linked which gives an introduction to federated learning. We cover the FedAvg algorithm, which is the first and simplest federated learning algorithm. This concept was introduced by [Google in a research paper](https://arxiv.org/abs/1602.05629).
+
+Now let's speak on the challenges of Federated Learning:
+* Expensive Communication: much more $$ than that in classical
+* Statistical Heterogeneity: Non i.i.d data, amount of data can vary a lot as well
+* System Heterogeneity: Differences in devices such as iPhone, iPad, laptop results in different net connectivity etc.
+* Privacy Concerns: Reconstructing client data partially from model gradients is possible which creates privacy concerns
+
 **Communication Efficiency**
 
 1. Multiple local updates; local SGD (the FedAvg algorithm)
