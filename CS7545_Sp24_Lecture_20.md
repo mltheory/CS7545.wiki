@@ -22,7 +22,7 @@ Can be used in finance for money laundering detection, financial fraud detection
 
 
 
-There is a slideshow that is linked which gives an introduction to federated learning. We cover the FedAvg algorithm, which is the first and simplest federated learning algorithm.
+There is a slideshow that is linked which gives an introduction to federated learning. We cover the FedAvg algorithm, which is the first and simplest federated learning algorithm. This concept was introduced by [Google in a research paper](https://arxiv.org/abs/1602.05629).
 **Communication Efficiency**
 
 1. Multiple local updates; local SGD (the FedAvg algorithm)
