@@ -71,7 +71,7 @@ $N_{c, l} = O(T^{.5}K^{.5}) \rightarrow Õ(K) \rightarrow Õ(K^{1/2})$ or $Õ(K^
 The paper the remainder of the lecture is derived from is "Local SGD converges fast and communicates little" [(Sebastian Stich, 2019)](https://arxiv.org/abs/1805.09767).
 
 **Problem Setup (convex)**
-1. General Form: $min_{x \in \R} f(x) \overset{\Delta}{=} \frac{1}{k} * \sum_{i=1}^{k}f_{i}(x)$, where $f_{i}(x) = E_{z ~ D_i}[l_{i}(x, z)]
+1. General Form: $min_{x \in \mathbb{R}} f(x) \overset{\Delta}{=} \frac{1}{k} * \sum_{i=1}^{k}f_{i}(x)$, where $f_{i}(x) = E_{z ~ D_i}[l_{i}(x, z)]
 
 Homogeneous Setting: $D_{1} = \ldots = D_{k}$, $l_{1} = \cdots = l_{k}$
 
