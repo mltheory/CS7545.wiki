@@ -105,6 +105,10 @@ $E_{i} || \nabla f_{i} (x_{t}^{k}) - \nabla f(x_{t}^{k}||^{2} \leq \sigma^{2}$
 * (d) The expected squared norm of stochastic gradients is uniformly bounded.
 $E_{i} || \nabla f_{i} (x_{t}^{k})||^{2} \leq G^{2}$ \
 
+Question: Is this bound saying we have an unbiased value?
+
+Answer: Essentially, yes.
+
 **Convergence Analysis**:
 Virtual Sequence: Average of models at time t
 
