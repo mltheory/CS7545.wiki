@@ -95,14 +95,14 @@ $gap(p_{i}) = max_{1 \leq i \leq t} (p_{i} - p_{i+1})$
 
 **Assumptions**
 
-(a) $f$ is $\mu$-strongly convex $(f(x) \geq f(y) + <\nabla f(y), x-y> + \frac{1}{2} \mu ||x-y||^{2}$
+* (a) $f$ is $\mu$-strongly convex $(f(x) \geq f(y) + <\nabla f(y), x-y> + \frac{1}{2} \mu ||x-y||^{2}$
 
-(b) $L$-smooth, $f(x) \leq f(y) + \langle \nabla f(y), x-y \rangle + \frac{1}{2} L ||x-y||^{2} \rightarrow f(x) \geq f(y) + \langle x-y, \nabla f(y) \rangle + \frac{1}{2L} ||\nabla f(x) - \nabla f(y)^{2}$ 
+* (b) $L$-smooth, $f(x) \leq f(y) + \langle \nabla f(y), x-y \rangle + \frac{1}{2} L ||x-y||^{2} \rightarrow f(x) \geq f(y) + \langle x-y, \nabla f(y) \rangle + \frac{1}{2L} ||\nabla f(x) - \nabla f(y)^{2}$ 
 
-(c) The variance of stochastic gradients is uniformly banned.
+* (c) The variance of stochastic gradients is uniformly banned.
 $E_{i} || \nabla f_{i} (x_{t}^{k}) - \nabla f(x_{t}^{k}||^{2} \leq \sigma^{2}$
 
-(d) The expected squared norm of stochastic gradients is uniformly bounded.
+* (d) The expected squared norm of stochastic gradients is uniformly bounded.
 $E_{i} || \nabla f_{i} (x_{t}^{k})||^{2} \leq G^{2}$ \
 
 **Convergence Analysis**:
