@@ -103,9 +103,10 @@ $E_{i} || \nabla f_{i} (x_{t}^{k})||^{2} \leq G^{2}$ \
 **Convergence Analysis**:
 Virtual Sequence: Average of models at time t
 
-Perturbed iterate analysis (Mania et. al, 2019)
+[Perturbed iterate analysis (Mania et. al, 2019)](https://arxiv.org/abs/1507.06970)
 
-Define a virtual sequence $\bar{x}_T$ $\Longrightarrow { \bar_x_{0}} = x_{0}, {\bar_x_{T}} = \frac{1}{k} \sum_{j=1}^{k} \nabla f(x_{T}^{j}}$
+We define a virtual sequence $\bar{x}_T$ 
+$\longrightarrow { \bar_x_{0}} = x_{0}, {\bar_x_{T}} = \frac{1}{k} \sum_{j=1}^{k} \nabla f(x_{T}^{j}}$
 
 $\bar{x_{t+1}} = \bar{x_{t}} - \eta_{t}g_{t}$ and $E[g_{t}] = \bar{g_{t}}$
 
