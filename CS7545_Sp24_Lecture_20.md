@@ -55,8 +55,8 @@ Local SGD: $N_{c, l}$ = the number of communication rounds for local SGD. Let $T
 
 Then, $N_{c, l} = T/H$. 
 
-Local SGD: $N_{c, l} = T/H$. Thus, $H * N_{c, l} = T$. \
-Minibatch SGD: 1 update * $N_{c, m} = T$ => $T = N_{c}$. \
+Local SGD: $N_{c, l} = T/H$. Thus, $H * N_{c, l} = T$. 
+Minibatch SGD: 1 update * $N_{c, m} = T$ => $T = N_{c}$. 
 
 The goal is to ultimately reduce communication rounds to achieve desired convergence rate. This was reduced over time to $Õ(K^{1/3})$. Specifically:
 $N_{c, l} = O(T^{.5}K^{.5}) \rightarrow Õ(K) \rightarrow Õ(K^{1/2})$ or $Õ(K^{1/3})$
