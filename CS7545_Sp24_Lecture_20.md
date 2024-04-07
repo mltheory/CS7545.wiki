@@ -106,7 +106,16 @@ Virtual Sequence: Average of models at time t
 [Perturbed iterate analysis (Mania et. al, 2019)](https://arxiv.org/abs/1507.06970)
 
 We define a virtual sequence $\bar{x}_T$ 
-$\longrightarrow { \bar_x_{0}} = x_{0}, {\bar_x_{T}} = \frac{1}{k} \sum_{j=1}^{k} \nabla f(x_{T}^{j}}$
+$\longrightarrow {\bar{x_{0}} = x_{0}, {\bar_x_{T}} = \frac{1}{k} \sum_{j=1}^{k} \nabla f(x_{T}^{j}}$
+
+$$
+\begin{aligned}
+&\tilde{x}_0 = x_0, \\
+&\tilde{z}_{t+1} = \frac{1}{k} \sum_{i=1}^{k} \nabla f_{i}(x_{t}^i) + \xi_{t+1}, \quad (\xi_{t} \sim \xi(\tilde{x}_t)) \\
+&\tilde{g}_{t+1} = \frac{1}{k} \sum_{i=1}^{k} \nabla f(\tilde{x}_{t}^i) \\
+&\tilde{x}_{t+1} = \tilde{x}_{t} - \eta \tilde{g}_{t+1}, \quad &\mathbb{E} \tilde{g}_{t+1} = \tilde{g}_{t}
+\end{aligned}
+$$
 
 $\bar{x_{t+1}} = \bar{x_{t}} - \eta_{t}g_{t}$ and $E[g_{t}] = \bar{g_{t}}$
 
