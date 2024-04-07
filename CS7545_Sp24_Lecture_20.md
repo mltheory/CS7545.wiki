@@ -72,7 +72,8 @@ $N_{c, l} = O(T^{.5}K^{.5}) \rightarrow Õ(K) \rightarrow Õ(K^{1/2})$ or $Õ(K^
 The paper the remainder of the lecture is derived from is "Local SGD converges fast and communicates little" [(Sebastian Stich, 2019)](https://arxiv.org/abs/1805.09767).
 
 **Problem Setup (convex)**
-1. General Form: $min_{x \in \mathbb{R}} f(x) \overset{\Delta}{=} \frac{1}{k} * \sum_{i=1}^{k}f_{i}(x)$, where $f_{i}(x) = E_{z ~ D_i}[l_{i}(x, z)]$
+1. General Form: $min_{x \in \mathbb{R}} f(x) \overset{\Delta}{=} \frac{1}{k} * \sum\limits_{i=1}^kf_{i}(x)$, where $f_{i}(x) = E_{z ~ D_i}[l_{i}(x, z)]$
+
 
 Homogeneous Setting: $D_{1} = \ldots = D_{k}$, $l_{1} = \cdots = l_{k}$
 
@@ -94,9 +95,9 @@ $gap(p_{i}) = max_{1 \leq i \leq t} (p_{i} - p_{i+1})$
 
 **Assumptions**
 (a) $f$ is $\mu$-strongly convex $(f(x) \geq f(y) + <\nabla f(y), x-y> + \frac{1}{2} \mu ||x-y||^{2}$ \
-(b) $L$-smooth, $f(x) \leq f(y) + \langle \nabla f(y), x-y \rangle + \frac{1}{2} L ||x-y||^{2} \rightarrow f(x) \geq f(y) + \langle x-y, \nabla f(y) \rangle + \frac{1}{2L} ||\nabla f(x) - \nabla f(y)^{2}$ \
+(b) $L$-smooth, $f(x) \leq f(y) + \langle \nabla f(y), x-y \rangle + \frac{1}{2} L ||x-y||^{2} \rightarrow f(x) \geq f(y) + \langle x-y, \nabla f(y) \rangle + \frac{1}{2L} ||\nabla f(x) - \nabla f(y)^{2}$ 
 (c) The variance of stochastic gradients is uniformly banned.
-$E_{i} || \nabla f_{i} (x_{t}^{k}) - \nabla f(x_{t}^{k}||^{2} \leq \sigma^{2}$ \
+$E_{i} || \nabla f_{i} (x_{t}^{k}) - \nabla f(x_{t}^{k}||^{2} \leq \sigma^{2}$ 
 (d) The expected squared norm of stochastic gradients is uniformly bounded.
 $E_{i} || \nabla f_{i} (x_{t}^{k})||^{2} \leq G^{2}$ \
 
