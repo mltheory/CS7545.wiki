@@ -11,7 +11,7 @@ Distributed optimization + large-scale ML, privacy sensitive data.
 The first section of these lecture notes will be derived from the presentation on the slides for the first half of class:
 
 
-We have a server model to each local device from hich we receive local updates, however local data must stay within the device because that is private.
+We have a server model to each local device from which we receive local updates, however local data must stay within the device because that is private.
 
 Application of Federated Learning:
 Can be used in finance for money laundering detection, financial fraud detection since issues that arise here are that other banks data is sensitive and cannot be shared across banks, however we have some level of central data which can receive local updates from each bank so federated learning allows for some collective/collaborative effort to prevent financial crime.
@@ -44,12 +44,12 @@ The focus for this lecture is on 1.
 
 **Minibatch SGD vs Local SGD**
 
-Minibatch: There is 1 local update. \
-Local: There are $h$ local updates. \
+Minibatch: There is 1 local update. 
+Local: There are $h$ local updates. 
 
-Assume there are $K$ devices. Let $N_{c, m}$ = the number of communication rounds for minibatch SGD. \
+Assume there are $K$ devices. Let $N_{c, m}$ = the number of communication rounds for minibatch SGD. 
 
-SGD is strongly convex and smooth. It takes $O(1/T)$ time for 1 local device. It takes $O(1/KT)$ time for K local devices. This is known as Linear Speedup. \
+SGD is strongly convex and smooth. It takes $O(1/T)$ time for 1 local device. It takes $O(1/KT)$ time for K local devices. This is known as Linear Speedup. For additional context, the whole purpose of local SGD is to reduce the number of communication rounds while achieving the same SGD.
 
 Local SGD: $N_{c, l}$ = the number of communication rounds for local SGD. Let $T$ = the total number of iterations. 
 
@@ -58,6 +58,7 @@ Then, $N_{c, l} = T/H$.
 Local SGD: $N_{c, l} = T/H$. Thus, $H * N_{c, l} = T$. \
 Minibatch SGD: 1 update * $N_{c, m} = T$ => $T = N_{c}$. \
 
+The goal is to ultimately reduce communication rounds to achieve desired convergence rate. This was reduced over time to $Õ(K^{1/3})$. Specifically:
 $N_{c, l} = O(T^{.5}K^{.5}) \rightarrow Õ(K) \rightarrow Õ(K^{1/2})$ or $Õ(K^{1/3})$
 
 **Question:** What is Õ?
