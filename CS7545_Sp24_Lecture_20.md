@@ -9,7 +9,7 @@ Federated Learning: Privacy-preserving model training in heterogeneous and distr
 Distributed optimization + large-scale ML, privacy sensitive data.
 
 The first section of these lecture notes will be derived from the presentation on the slides for the first half of class:
-
+The presentation is linked in Canvas files [here](https://gatech.instructure.com/courses/358096/files?preview=50592887).
 
 We have a server model to each local device from which we receive local updates, however local data must stay within the device because that is private.
 
