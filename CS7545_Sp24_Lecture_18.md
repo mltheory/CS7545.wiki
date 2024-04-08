@@ -63,6 +63,8 @@ $$L_T - L_T^i \leq \sqrt{T\log N} + \log N = \mathcal{O}(\sqrt{T \log N})$$
 ### Proof
 Other scribe
 
+Please look at Lecture 19 last year.
+
 
 
 
