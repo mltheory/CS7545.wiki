@@ -192,7 +192,7 @@ R_{T}^{FTRL, P} &\leq \sum_{t=0}^{T}[f_t(w_t)-f_t(w_{t+1})] - \eta \big(R(w_0)-R
 &\leq T \cdot  \frac{G^2}{\eta}+ 2\eta D_R^2. \\
 \end{align*}
 ```
-Plug in $\eta = \frac{G}{D_R \sqrt{T}}$ shows that $R_{T}^{FTRL, P} = O\Big(D_R G \sqrt{T}\Big)$, which completes the proof.
+Plug in $\eta = \frac{G\sqrt{T}}{D_R}$ shows that $R_{T}^{FTRL, P} = O\Big(D_R G \sqrt{T}\Big)$, which completes the proof.
 
 ## Remark.
 
