@@ -136,14 +136,14 @@ F_t(w_t)-F_t(w_{t+1}) \geq \frac{\eta}{2}\|w_t-w_{t+1}\|^{2}
 Similarly, $\forall w' \in W$ we have
 ```math
 \begin{align*}
-F_t(w')-F_{t-1}(w_{t}) \geq \frac{\eta}{2}\|w'-w_{t}\|^{2}
+F_{t-1}(w')-F_{t-1}(w_{t}) \geq \frac{\eta}{2}\|w'-w_{t}\|^{2}
 \end{align*}
 ```
 
 and Plug in $w' = w_{t+1}$, we have
 ```math
 \begin{align*}
-F_t(w_{t+1})-F_t(w_t) \geq \frac{\eta}{2}\|w_{t+1}-w_{t}\|^{2}
+F_{t-1}(w_{t+1})-F_{t-1}(w_t) \geq \frac{\eta}{2}\|w_{t+1}-w_{t}\|^{2}
 \end{align*}
 ```
 
