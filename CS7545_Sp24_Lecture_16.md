@@ -59,7 +59,7 @@ Now, we want to define a new algorithm that solves the problem of minimizing reg
 
 We want to pick $w_{t+1}$ such that it minimizes the cumulative loss from rounds 1 to $t$, which is the Follow The Leader (FTL) algorithm. This is a computationally expensive process. Potential workarounds are to use first-order approximations or transform efficient offline algorithms to work online, but this will be further discussed in future lectures. The FTL algorithm chooses $w_{t+1}$ as follows: 
 
-$$w_{t+1} = argmin_{w \in W} \sum_{i=1}^T f_i(w) $$
+$$w_{t+1} = argmin_{w \in W} \sum_{i=1}^t f_i(w) $$
 
 ## Lemma: Be The Leader 
 How do we know that FTL is a good algorithm? To evaluate this, we introduce the Be The Leader (BTL) lemma for the regret of FTL. We have, $\forall \text{ } U \in W$: 
