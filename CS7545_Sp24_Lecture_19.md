@@ -76,6 +76,10 @@ $$w_{t}^i = \exp \left( -\eta\sum_{j=1}^{t-1} l^{i}_t \right)$$
 
 $$i_t\sim\boldsymbol p_t$$
 
+Regret:
+
+$RT^{Hedge}_T = O(\sqrt{T \log{N}})$
+
 ## Bandits
 
 For $t = 1, \ldots, T$, do:
