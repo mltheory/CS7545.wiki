@@ -78,7 +78,7 @@ $$i_t\sim\boldsymbol p_t$$
 
 Regret:
 
-$RT^{Hedge}_T = O(\sqrt{T \log{N}})$
+$\mathbb{E} [R_T] = O(\sqrt{T \log{N}})$
 
 ## Bandits
 
