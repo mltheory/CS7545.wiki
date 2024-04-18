@@ -37,10 +37,13 @@ $$
 
 If you have no information about your opponent,  the optimal strategy is to randomize your actions uniformly, meaning putting equal weight on rock paper and scissors.
 
-Consider that a "mixed strategy" for either player is a distribution $$\vec{p} \in \Delta_n (\Delta_m) $$. Is there a notion of optimality for both players when it comes to choosing their next strategy? We observe that if row player plays $$ \vec{p} \in \Delta_n $$ and the column player plays $$ \vec{q} \in \Delta_m $$, the expected payoff to column player  is 
+Consider that a "mixed strategy" for either player is a distribution 
+$$\vec{p} \in \Delta_n (\Delta_m)$$ .
+
+ Is there a notion of optimality for both players when it comes to choosing their next strategy? We observe that if row player plays $$ \vec{p} \in \Delta_n $$ and the column player plays $$\vec{q} \in \Delta_m$$, the expected payoff to column player  is 
 
 
-$$ \mathbb{E}_{i \in \Delta_p, j in \Delta_q} M_{ij} = \sum_{i=1}^n \sum_{i=1}^m p_i q_i M_{ij} = p^T M q $$
+$$\mathbb{E}_{i \in \Delta_p, j in \Delta_q} M_{ij} = \sum_{i=1}^n \sum_{i=1}^m p_i q_i M_{ij} = p^T M q$$
 
 We can write this quantity (nested optimization) in matrix notation. We can write the following:
 
