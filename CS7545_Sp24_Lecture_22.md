@@ -16,7 +16,7 @@ The simplest version of this is the two player zero-sum game. Every zero-sum gam
 - $M_{ij}$ is the gain to the column player 
 - $M_{ij}$ is also called the loss to the to the row player (so that $-M_{ij}$ is the gain to the to the row player)
 
-This applies to lots of games; every finite action space zero-sum game is defined by a matrix and every matrix can be thought of as as representing a zero-sum game. With zero-sum games there is just one matrix because the gain of one player is the loss to another player. If 1 player gains $m_{ij}$ then the other player loses $m_{ij}$.
+This applies to lots of games; every finite action space zero-sum game is defined by a matrix and every matrix can be thought of as as representing a zero-sum game. With zero-sum games there is just one matrix because the gain of one player is the loss to another player. If one player gains $M_{ij}$ then the other player loses $M_{ij}$.
 
 #### Example: Rock, Paper, Scissors
 
@@ -42,7 +42,7 @@ Consider that a "mixed strategy" for either player is a distribution $$ \vec{p} 
 
 $$ \mathbb{E}_{i \in \Delta_p, j in \Delta_q} M_{ij} = \sum_{i=1}^n \sum_{i=1}^m p_i q_i M_{ij} = p^T M q $$
 
-we can write this quantity (nested optimization) in matrix notation. We can write the following:
+We can write this quantity (nested optimization) in matrix notation. We can write the following:
 
 %This is equal to the expectation i drawn from p j, drawn from a q $M_ij$  E. Let's go back to considering ourgameplay strategy. 
 
@@ -58,4 +58,3 @@ $$ \max_q \min_p p^TMq  $$
 
 $$ \min_p (\max_q p^TMq) = \max_q (\min_p p^TMq) $$
 
-It turns out that there is an obvious inequality here... 
