@@ -11,12 +11,10 @@ Game theory generally involves trying to understand the behavior of multiple pla
 
 The simplest version of this is the two player zero-sum game. Every zero-sum game can be represented by a matrix where:
 
-\begin{itemize}
-    \item a row player chooses actions from the rows of this matrix $i \in n$
-    \item a column player who chooses some option of an action $j \in 1... m$
-    \item $M_{ij}$ is the gain to the column player 
-    \item $M_{ij}$ is also called the loss to the to the row player (so that $-M_{ij}$ is the gain to the to the row player)
-\end{itemize}
+- a row player chooses actions from the rows of this matrix $i \in n$
+- a column player who chooses some option of an action $j \in 1... m$
+- $M_{ij}$ is the gain to the column player 
+- $M_{ij}$ is also called the loss to the to the row player (so that $-M_{ij}$ is the gain to the to the row player)
 
 This applies to lots of games; every finite action space zero-sum game is defined by a matrix and every matrix can be thought of as as representing a zero-sum game. With zero-sum games there is just one matrix because the gain of one player is the loss to another player. If 1 player gains $m_{ij}$ then the other player loses $m_{ij}$.
 
