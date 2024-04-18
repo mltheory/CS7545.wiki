@@ -26,33 +26,29 @@ A simple example of a common zero-sum game is Rock, Paper, Scissors.
 
 If a row player plays rock, and the column player plays scissors, rock beats scissors, so the column player lost and gets a -1. The row player's loss is -1 and his gain is 1. The column player's gain is -1 (and loss is 1). $M_{ij}$ is the gain to the column player. You can think of Rock, Paper, Scissors through the lens of the matrix by writing the payoffs.
 
-\begin{equation}
+$$
     M=\begin{bmatrix}
         & R & P & S \\
         R & 0 &+1 & -1 \\
         P  & -1 & 0 & +1 \\
         S   & +1 & -1 & 0\\
-    \end{bmatrix}\nonumber
-\end{equation} \nonumber
+    \end{bmatrix}
+$$
 
 
-%For rock, paper, scissors, and equals 0s on the diagonal. And now we have to do + 1 or -1 here. -1 here . Last 1 here, this 1 here.  this is R P, S, R, P S. 
 
 If you have no information about your opponent,  the optimal strategy is to randomize your actions uniformly, meaning putting equal weight on rock paper and scissors.
 
 Consider that a "mixed strategy" for either player is a distribution $\Vec{p} \in \Delta_n (\text{ on } \Delta_m)$. Is there a notion of optimality for both players when it comes to choosing their next strategy? We observe that if row player plays $\Vec{p} \in \Delta_n$ and the column player plays $\Vec{q} \in \Delta_m$, the expected payoff to column player  is 
 
-\begin{equation}
-    \mathbb{E}_{i \in \Delta_p, j in \Delta_q} M_{ij} = \sum_{i=1}^n \sum_{i=1}^m p_i q_i M_{ij} = p^T M q \nonumber
-\end{equation} \nonumber
+
+$$ \mathbb{E}_{i \in \Delta_p, j in \Delta_q} M_{ij} = \sum_{i=1}^n \sum_{i=1}^m p_i q_i M_{ij} = p^T M q $$
 
 we can write this quantity (nested optimization) in matrix notation. We can write the following:
 
 %This is equal to the expectation i drawn from p j, drawn from a q $M_ij$  E. Let's go back to considering ourgameplay strategy. 
 
-\begin{equation}
-    \min_{p \in \Delta_n} (\max_{q \in \Delta_m } p^TMq) \geq \max_{q \in \Delta_m } (\min_{p \in \Delta_n}  p^TMq) \nonumber 
-\end{equation} \nonumber
+$$ \min_{p \in \Delta_n} (\max_{q \in \Delta_m } p^TMq) \geq \max_{q \in \Delta_m } (\min_{p \in \Delta_n}  p^TMq) $$
 
 
 There's two optimizations happening. First, we optimize the inner quantity and then the outer quantity.(Because the, the optimizing the inner piece, we've sort of "committed" to some $p$ and subsequently optimize the $q$ as a function of this outcome. Thus we have that the P player is playing first in this expression. 
@@ -60,12 +56,8 @@ There's two optimizations happening. First, we optimize the inner quantity and t
 
 Now, if I wrote over here 
 
-\begin{equation}
-    \max_q \min_p p^TMq  \nonumber
-\end{equation}
+$$ \max_q \min_p p^TMq  $$
 
- \begin{equation}
-    \min_p (\max_q p^TMq) = \max_q (\min_p p^TMq) \nonumber
-\end{equation} 
+$$ \min_p (\max_q p^TMq) = \max_q (\min_p p^TMq) $$
 
 It turns out that there is an obvious inequality here... 
