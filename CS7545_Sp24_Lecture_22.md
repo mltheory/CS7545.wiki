@@ -2,7 +2,7 @@
 
 An application of online learning which we have not previously discussed is for solving min-max problems and in particular solving Zero-Sum games. It's a little bit surprising because you would not think about there being a connection naturally.  
 
-# Game Theory
+### Game Theory
 
 Game theory generally involves trying to understand the behavior of multiple players that interact. Through a function of the actions that they take, the players receive rewards or losses (real numbers) during the game. It's a way to understand their behavior when multiple parties get loss or gain as a function of the actions of all of the parties in question. (In this analogy optimization looks at how one party can choose an action (vector) or number to minimize some function. And oftentimes, the single agent view is the standard view that we take. Game theory is more of a multi-agent view in comparison, where the gain to the players can depend on others players in the game. 
 
