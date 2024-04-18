@@ -1,12 +1,12 @@
-\textbf{Problem Pretext}
+**Problem Pretext**
 
 An application of online learning which we have not previously discussed is for solving min-max problems and in particular solving Zero-Sum games. It's a little bit surprising because you would not think about there being a connection naturally.  
 
-\subsection{Game Theory}
+# Game Theory
 
 Game theory generally involves trying to understand the behavior of multiple players that interact. Through a function of the actions that they take, the players receive rewards or losses (real numbers) during the game. It's a way to understand their behavior when multiple parties get loss or gain as a function of the actions of all of the parties in question. (In this analogy optimization looks at how one party can choose an action (vector) or number to minimize some function. And oftentimes, the single agent view is the standard view that we take. Game theory is more of a multi-agent view in comparison, where the gain to the players can depend on others players in the game. 
 
-\textbf{Zero sum games}
+#### Zero sum games
 
 
 The simplest version of this is the two player zero-sum game. Every zero-sum game can be represented by a matrix where:
@@ -20,7 +20,7 @@ The simplest version of this is the two player zero-sum game. Every zero-sum gam
 
 This applies to lots of games; every finite action space zero-sum game is defined by a matrix and every matrix can be thought of as as representing a zero-sum game. With zero-sum games there is just one matrix because the gain of one player is the loss to another player. If 1 player gains $m_{ij}$ then the other player loses $m_{ij}$.
 
-\textbf{Example: Rock, Paper, Scissors}
+#### Example: Rock, Paper, Scissors
 
 A simple example of a common zero-sum game is Rock, Paper, Scissors.
 
@@ -55,15 +55,10 @@ we can write this quantity (nested optimization) in matrix notation. We can writ
 \end{equation} \nonumber
 
 
-% $\sum_{i=1}^n \sum_{j=1}^m p_i q_j m_{ij} $ which also equals $P^T M Q$. 
-
-
 There's two optimizations happening. First, we optimize the inner quantity and then the outer quantity.(Because the, the optimizing the inner piece, we've sort of "committed" to some $p$ and subsequently optimize the $q$ as a function of this outcome. Thus we have that the P player is playing first in this expression. 
 
 
 Now, if I wrote over here 
-
-% MAX OVER Q \min_{} P P^T N Q, 
 
 \begin{equation}
     \max_q \min_p p^TMq  \nonumber
