@@ -1,6 +1,10 @@
+Lecture 22
+Scribes: Alexandra Stewart
+
+
 **Problem Pretext**
 
-An application of online learning which we have not previously discussed is for solving min-max problems and in particular solving Zero-Sum games. It's a little bit surprising because you would not think about there being a connection naturally.  
+An application of online learning which we have not previously discussed is for solving min-max problems and in particular solving zero-sum games. It's a little bit surprising because you would not think about there being a connection naturally.  
 
 ### Game Theory
 
