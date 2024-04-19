@@ -18,4 +18,4 @@ This means that on the $T$-th day, you have a total stock value of $\Pi_{t=1}^T 
 
 The Constant Rebalanced Portfolio (CRP) says that based on a distribution $\vec{b}$, you should redistribute your balance of stocks every day so that the distribution of value equals $\vec{b}$. Even if a stock's price doubles and halves every term, because a stock can go up infinitely but can only go down to a total loss, CRPs are generally good.
 
-Cover's Universal Portfolio proposes to 
+Cover's Universal Portfolio (CUP) proposes to combine multiple CRPs. This method achieves polynomially worse performance than the best CRP, which is exponential. This means that CUP is polynomial. The difference between CUP and the best CRP worsens as the number of CRPs used increases.
