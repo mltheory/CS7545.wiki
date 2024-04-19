@@ -12,6 +12,10 @@ This does not necessarily mean that this is the best strategy. There is always t
 
 ## Part 2: The Universal Portfolio
 
-Suppose that there are $N$ stocks that you can invest in. You want to maximize your returns over time. Let $\vec{p}_t$
+Suppose that there are $N$ stocks that you can invest in. You want to maximize your returns over time. Let $\vec{p}_t$ be how much each stock goes up proportionally on each stock (50% down for $p_t(i)$ means -0.5 for stock $i$ on day $t$, 100% up means 1). Let $\vec{w}_t$ be how much value you have in stocks on day $t$, and let $w_t(i)$ be how much value you have in stock $i$ on day $t$. 
 
-The Constant Rebalanced Portfolio (CRP) 
+This means that on the $T$-th day, you have a total stock value of $\Pi_{t=1}^T (\vec{w}_t \cdot \vec{p}_t)$. 
+
+The Constant Rebalanced Portfolio (CRP) says that based on a distribution $\vec{b}$, you should redistribute your balance of stocks every day so that the distribution of value equals $\vec{b}$. Even if a stock's price doubles and halves every term, because a stock can go up infinitely but can only go down to a total loss, CRPs are generally good.
+
+Cover's Universal Portfolio proposes to 
