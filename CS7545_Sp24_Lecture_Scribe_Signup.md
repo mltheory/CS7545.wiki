@@ -23,5 +23,5 @@
 | 4/11/2024    |  Alexandra Stewart | Jackson Dike   |
 | 4/16/2024    |Zhisen An   |Guanfeng Chen    |
 | 4/18/2024    |Richik Vivek Sen| Matthew So   |
-| 4/23/2024    |  Sheraz Hassan | Yinan Huang    |
+| 4/23/2024    |  OPEN_SLOT | Yinan Huang    |
 
