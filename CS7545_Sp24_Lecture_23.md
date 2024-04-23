@@ -50,4 +50,4 @@ Thus, the wealth of this strategy is at least
 $$\text{val} (B_\epsilon (w^\*)) \Pi_{t=1}^T ((1 - \epsilon) (1 + r_t^T w^\*) \geq \text{val} (\Delta_n) \epsilon^{n-1} (1 - \epsilon)^T \text{wealth}_{1:T} (w^\*) $$
 
 Letting $\epsilon = \frac{1}{T}$, and taking the negative log, we get that
-$$- \log \text{wealth} \leq (n-1) \log \frac{1}{\epsilon} - T \log (1 - \epsilon) \leq (n-1) \log T - T \log (1 - \frac{1}{T}) = O(n \log T)$$
+$$Reg_T = -\log \text{wealth} \leq (n-1) \log \frac{1}{\epsilon} - T \log (1 - \epsilon) \leq (n-1) \log T - T \log (1 - \frac{1}{T}) = O(n \log T)$$
