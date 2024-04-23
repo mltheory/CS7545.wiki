@@ -36,7 +36,7 @@ Theorem: there exists an algorithm s.t. for any $r_1, ..., r_T$, $Reg_T \leq n \
 
 Algorithm: $\forall w \in \Delta_n$, invest in the average of all constant-weighted portfolios weighted by their performances. This is equivalent to buying an infinitesimally small part of every possible CRP, weighted by performance.
 
-After T steps,
+After $T$ steps,
 
 1. For any $w \in \Delta_n, \epsilon \in (0, 1)$, consider $B_\epsilon (w) = \{ \epsilon v + (1 - \epsilon) w: v \in \Delta_n \}$.
 
