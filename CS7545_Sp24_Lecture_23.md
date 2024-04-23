@@ -46,10 +46,10 @@ Lemma:
 Let $w^\*$ be the optimal portfolio. Then for all $w \in B_\epsilon (w^\*)$, $(1 + w^T r_t) \geq (1 - \epsilon) (1 + w^{\*T} r_t)$
 
 Lemma 2: 
-$$\frac{\text{vol}(B_\epsilon(w^\*))}{\text{vol}(\Delta_n)} \geq \epsilon^{n-1}$$
+$$\frac{\text{val}(B_\epsilon(w^\*))}{\text{val}(\Delta_n)} \geq \epsilon^{n-1}$$
 
 Thus, the wealth of this strategy is at least
-$$\text{vol} (B_\epsilon (w^\*)) \Pi_{t=1}^T ((1 - \epsilon) (1 + r_t^T w^\*) \geq \text{vol} (\Delta_n) \epsilon^{n-1} (1 - \epsilon)^T \text{wealth}_{1:T} (w^\*) $$
+$$\text{val} (B_\epsilon (w^\*)) \Pi_{t=1}^T ((1 - \epsilon) (1 + r_t^T w^\*) \geq \text{val} (\Delta_n) \epsilon^{n-1} (1 - \epsilon)^T \text{wealth}_{1:T} (w^\*) $$
 
 Let $\epsilon = \frac{1}{T}$, and taking the negative log, we get that
 $$- \log \text{wealth} \leq (n-1) \log \frac{1}{\epsilon} - T \log (1 - \epsilon) \leq (n-1) \log T - T \log (1 - \frac{1}{T}) = O(n \log T)$$
