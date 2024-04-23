@@ -40,7 +40,7 @@ For every investment, rebalance according to w, then balance across w's.
 
 After T steps,
 
-1. For any $w \in Delta_n, \epsilon \in (0, 1)$, consider $B_\epsilon (w) = \{ \epsilon v + (1 - \epsilon) w: v \in \Delta_n \}$.
+1. For any $w \in \Delta_n, \epsilon \in (0, 1)$, consider $B_\epsilon (w) = \{ \epsilon v + (1 - \epsilon) w: v \in \Delta_n \}$.
 
 Lemma:
 Let $w^\*$ be the optimal portfolio. Then for all $w \in B_\epsilon (w^\*)$, $(1 + w^T r_t) \geq (1 - \epsilon) (1 + w^{\*T} r_t)$
