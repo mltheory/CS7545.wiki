@@ -22,9 +22,9 @@ Cover's Universal Portfolio (CUP) proposes to combine multiple CRPs. This method
 
 The proof is below.
 
-CUP is designed to optimize 
+Define $r_t$ as the reward for each stock at time T and $w_t$ as the percent of each stock held at time T (note that $w_t$ sums to 1). Then CUP is designed to optimize 
 
-$$\frac{\Pi_{t=1}^T (1 + r_t^T w_t)}{\max_{w \in \Delta_n} \Pi_{t=1}^T (1  + r_t^T w)}$$
+$$\frac{\Pi_{t=1}^T (1 + r_t^T w_t)}{\max_{w \in \Delta_n} \Pi_{t=1}^T (1 + r_t^T w)}$$
 
 or in other words, the portfolio's wealth ratio.
 
