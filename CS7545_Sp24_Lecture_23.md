@@ -30,7 +30,7 @@ or in other words, the portfolio's wealth ratio.
 
 We can treat this like an online convex optimization problem by noting that
 
-$$- \log \text{ratio} := \text{Reg}_T = \sum_{t=1}^T - \log (1 + r_t^T w_t) - \min_{w \in \Delta_n} \sum_{t=1}^T - \log (1 + r_t^T w)$$
+$$- \log \text{ratio} := Reg_T = \sum_{t=1}^T - \log (1 + r_t^T w_t) - \min_{w \in \Delta_n} \sum_{t=1}^T - \log (1 + r_t^T w)$$
 
 Theorem: there exists an algorithm s.t. for any $r_1, ..., r_T$, $Reg_T \leq n \log T$. 
 
