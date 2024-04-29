@@ -24,3 +24,10 @@ $${|| \bar{x_{t+1}} - x^* || }^2 = { || \bar{x_t} - \eta_t g_t - x^* || }^2$$
 $$= {|| \bar{x_t} - \eta_t g_t - x^* + \eta_t \bar{g_t} - \eta_t\bar{g_t} ||}^2$$
 
 $$= {|| \bar{x_t} - x^* - \eta_t \bar{g_t} ||}^2 + \eta_t^2 ||g_t - \bar{g_t}||^2 + 2 \eta_t \left( \bar{x_t} - x^* - \eta_t \bar{g_t}, \bar{g_t} - g_t \right)$$
+
+##### L-smoothness
+$$f(y) \geq f(x) + \<y-x, \nabla f(x) \> + \frac{1}{2L} ||\nabla f(x) - \nabla f(y)||^2$$
+
+$$f(y) - f(x) = f(z) - f(x) - (f(z) - f(y))$$
+
+$$\leq \<z-x, \nabla f(x)\> - (\< z-y, \nabla f(y) \> + \frac{L}{2} ||z-y||^2)$$
