@@ -8,8 +8,8 @@
 # Online Learning Recap
 ## Framework
 For t = 1...T do:
-1. Learner picks $w_{t}$ from convex set $W \subseteq \mathbb{R}^d$. Adversary picks convex loss $f_t: W &rarr; \mathbb{R}^d$.
-2. Learner observes $f_t$ and suffers $f_t(w_t)$.
+1. Learner picks $w_{t}$ from convex set $W \subseteq \mathbb{R}^d$. Adversary picks convex loss $f_t: W &rarr; \mathbb{R}$.
+2. Learner observes $f_t$, suffers $f_t(w_t)$ and updates $w_{t}$.
 
 End for
 
