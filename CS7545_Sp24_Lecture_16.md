@@ -30,7 +30,7 @@ $$ w'_{t+1} = w_t - \eta * \nabla f_t(w_t)$$
 
 $$ w_{t+1} = \Pi_w (w'_{t+1})$$
 
-We also proved a bound on the P-OGD regret. Assume that the bounded set and bounded gradient assumptions hold. Then, P-OGD with $\eta = \frac{D}{G \sqrt{T}}$ has a regret as follows: 
+We also proved [a bound on the P-OGD regret](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_15). Assume that the bounded set and bounded gradient assumptions hold. Then, P-OGD with $\eta = \frac{D}{G \sqrt{T}}$ has a regret as follows: 
 
 $$ R_T^{P-OGD} = DG \sqrt{T} $$
 
