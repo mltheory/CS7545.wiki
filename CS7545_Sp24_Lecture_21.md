@@ -79,3 +79,7 @@ $$||\bar{x_t} - x^* -\eta_t \bar{g_t}||^2 \leq (1-\mu \eta_t) ||\bar{x_t} - x^* 
 #### Lemma 2
 
 $$E||\eta_t - \bar{g_t}|| ^2 = E||\frac{1}{K} \sum\_{k=1}{K} (\nabla f_{i_t^k}(x_t^k)) - \nabla f(x_t^k)||^2$$
+
+$$= \frac{1}{k^2} \sum\_{k=1}^{K} E ||\nabla f_{i_t^k}(x_t^k) - \nabla f(x_t^k)||^2 \leq \frac{6^2}{k}$$
+
+$$\text{for }x_1, ..., x_k \text{, }Var(\sum\_{k=1}^{K} x_k) = \sum Var(x_k)$$
