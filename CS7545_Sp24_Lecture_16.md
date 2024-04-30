@@ -40,7 +40,7 @@ We introduce a new approach to defining the regret as a function of competitors.
 
 $$ R_T(U) = \sum_{t=1}^T f_t(w_t) - \sum_{t=1}^T f_t(U) $$
 
-This definition of regret is equivalent to our original definition. If we can guarantee that the regret w.r.t. $w^\*$ is sublinear w.r.t. T, then we can equivalently say that the regret of our algorithm is sublinear w.r.t. T for any competitor $U$. Essentially, we are able to state the following:
+This definition of regret is equivalent to our original definition. If we can guarantee that the regret w.r.t. $w^\*$ is sublinear w.r.t. $T$, then we can equivalently say that the regret of our algorithm is sublinear w.r.t. $T$ for any competitor $U$. Essentially, we are able to state the following:
 
 $$ R_T(w^\*) = \mathcal{O}(T) \text{ } ^&larr;_&rarr; \text{ } R_T(U) = \mathcal{O}(T), \forall \text{ } U \in W $$ 
 
@@ -57,12 +57,12 @@ Now, we want to define a new algorithm that solves the problem of minimizing reg
   - Training set: $f_{1,...,t}$
   - Testing set: $f_{t+1}(\cdot)$  
 
-We want to pick $w_{t+1}$ such that it minimizes the cumulative loss from rounds 1 to $t$, which is the Follow The Leader (FTL) algorithm. This is a computationally expensive process. Potential workarounds are to use first-order approximations or transform efficient offline algorithms to work online, but this will be further discussed in future lectures. The FTL algorithm chooses $w_{t+1}$ as follows: 
+We want to pick $w_{t+1}$ such that it minimizes the cumulative loss from rounds 1 to $t$, which is the **Follow The Leader (FTL)** algorithm. This is a computationally expensive process. Potential workarounds are to use first-order approximations or transform efficient offline algorithms to work online, but this will be further discussed in future lectures. The FTL algorithm chooses $w_{t+1}$ as follows: 
 
 $$w_{t+1} = argmin_{w \in W} \sum_{i=1}^t f_i(w) $$
 
 ## Lemma: Be The Leader 
-How do we know that FTL is a good algorithm? To evaluate this, we introduce the Be The Leader (BTL) lemma for the regret of FTL. We have, $\forall \text{ } U \in W$: 
+How do we know that FTL is a good algorithm? To evaluate this, we introduce the **Be The Leader (BTL)** lemma for the regret of FTL. We have, $\forall \text{ } U \in W$: 
 
 $$ R_T^{FTL} = \sum_{t=1}^T f_t(w_t) - \sum_{t=1}^T f_t(U) \leq \sum_{t=1}^T (f_t(w_t) - f_t(w_{t+1})) $$
 
@@ -97,7 +97,7 @@ $$\text{Step 2: Merge the LHS into one summation}$$
 $$\sum_{t=1}^{T} f_t(w_{t+1}) \leq \sum_{t=1}^{T-1} f_t(U) + f_T(w_{T+1})$$
 
 
-$$\text{Step 3: Use the inductive hypothesis to replace $U$ with $w_{T+1}$ because the hypothesis applies to all } U \in W \text{, which includes $w_{T+1}$}$$
+$$\text{Step 3: Use the inductive hypothesis to replace $U$ with $w_{T+1}$ because the hypothesis applies } \forall U \in W \text{, and $w_{T+1} \in W$}$$
 
 $$\sum_{t=1}^{T} f_t(w_{t+1}) \leq \sum_{t=1}^{T-1} f_t(w_{T+1}) + f_T(w_{T+1})$$
 
@@ -120,19 +120,19 @@ $$\sum_{t=1}^{T} f_t(w_{t+1}) \leq \sum_{t=1}^{T} f_t(U) \text{\quad} \forall \t
 
 **Proof**: Recall that we define $w_{t+1} = argmin_{w \in W} \Sigma_{i =1}^t f_i(w)$. In this case, we have that $w_{t + 1} = argmin_{w \in \mathbb{R}^d} \frac{1}{2} \Sigma_{i =1}^t \|\|w - z_i\|\|_2^2$.
 
-W solve the optimization problem using the first derivative test and find that
+We solve the optimization problem using the first derivative test and find that
 
-$$w_{t + 1} = \frac{1}{t}\Sigma_{i=1}^t z_i$$
+$$w_{t + 1} = \frac{1}{t}\sum_{i=1}^t z_i$$
 
 It follows from this definition that
 
-$$w_t = \frac{1}{t-1}\Sigma_{i=1}^{t-1} z_i$$
+$$w_t = \frac{1}{t-1}\sum_{i=1}^{t-1} z_i$$
 
 Now we write $w_{t+1}$ in terms of $w_t$
 
-$$w_{t+1} = \frac{1}{t}\Sigma_{i = 1}^{t - 1} z_i + \frac{1}{t}z_t$$
+$$w_{t+1} = \frac{1}{t}\sum_{i = 1}^{t - 1} z_i + \frac{1}{t}z_t$$
 
-$$\implies w_{t+1} = \frac{t-1}{t}\frac{1}{t-1} \Sigma_{i=1}^{t-1} z_i + \frac{1}{t}z_t$$
+$$\implies w_{t+1} = \frac{t-1}{t}\frac{1}{t-1} \sum_{i=1}^{t-1} z_i + \frac{1}{t}z_t$$
 
 $$\implies w_{t+1} = \frac{t-1}{t} w_t + \frac{1}{t}z_t$$
 
@@ -142,26 +142,26 @@ $$w_{t+1} - z_t = (1 - \frac{1}{t})(w_t - z_t)$$
 
 We will use this result to bound the regret term $R_T^{FTL}$. From the BTL Lemma, we have that
 
-$$R_T^{FTL} \leq \Sigma_{t=1}^T (f_t(w_t) - f_t(w_{t+1}))$$
+$$R_T^{FTL} \leq \sum_{t=1}^T (f_t(w_t) - f_t(w_{t+1}))$$
 
 We can apply the definition of $f_t$.
 
 $$
-\implies R_T^{FTL} \leq \frac{1}{2} \Sigma_{t=1}^T (||w_t - z_t||_2^2 - ||w\_{t+1} - z_t||_2^2
+\implies R_T^{FTL} \leq \frac{1}{2} \sum_{t=1}^T (||w_t - z_t||_2^2 - ||w\_{t+1} - z_t||_2^2
 $$
 
 Let's substitute for $w_{t+1} - z_t$ using our previous result.
 
 $$
-\implies R_T^{FTL} \leq \frac{1}{2} \Sigma_{t=1}^T ||w_t - z_t||_2^2- ||(1 - \frac{1}{t})(w_t - z_t)||_2^2
+\implies R_T^{FTL} \leq \frac{1}{2} \sum_{t=1}^T ||w_t - z_t||_2^2- ||(1 - \frac{1}{t})(w_t - z_t)||_2^2
 $$
 
 $$
-\implies R_T^{FTL} \leq \frac{1}{2} \Sigma_{t=1}^T ||w_t - z_t||_2^2- (1 - \frac{1}{t})^2 ||w_t - z_t||_2^2
+\implies R_T^{FTL} \leq \frac{1}{2} \sum_{t=1}^T ||w_t - z_t||_2^2- (1 - \frac{1}{t})^2 ||w_t - z_t||_2^2
 $$
 
 $$
-\implies R_T^{FTL} \leq \Sigma_{t=1}^T ||w_t - z_t||_2^2 \frac{1}{2}(1 - (1 - \frac{1}{t})^2)
+\implies R_T^{FTL} \leq \sum_{t=1}^T ||w_t - z_t||_2^2 \frac{1}{2}(1 - (1 - \frac{1}{t})^2)
 $$
 
 Let's consider the two terms inside the sum separately.
@@ -181,7 +181,7 @@ $$
 Now, combining our results, we see that
 
 $$
-R\_T^{FTL} \leq \Sigma_{i=1}^T \frac{4L^2}{t} = 4L^2 \Sigma_{i=1}^T \frac{1}{t} \leq 4L^2 (\log T + 1) = O(L^2 \log T)
+R\_T^{FTL} \leq \sum_{i=1}^T \frac{4L^2}{t} = 4L^2 \sum_{i=1}^T \frac{1}{t} \leq 4L^2 (\log T + 1) = O(L^2 \log T)
 $$
 
 ## Bad Cases for FTL
