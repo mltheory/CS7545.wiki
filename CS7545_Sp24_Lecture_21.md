@@ -2,7 +2,7 @@
 <h4 align=center> Instructor: Guanghui Wang </h4>
 <h2 align=center> Notes for Lecture 21</h2>
 <h3 align=center> April 4, 2024 </h3>
-<h4 align=center> Scribes: Praharsh Patel, Qihang Hu </h4>
+<h4 align=center> Scribes: Qihang Hu </h4>
 
 
 ### Proof Intuition
