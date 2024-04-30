@@ -19,7 +19,7 @@ $$R_T(w^\*)= \sum_{t=1}^Tf_t(w_t)-\sum_{t=1}^Tf_t(w^\*), w^\* =argmin_{w \in W}\
 
 The two forms of regret are equivalent, as shown in the last lecture.
 
-## Algorithm 1. Projected Online Gradient Descent (P-OGD)
+## Algorithm 1. Projected Online Gradient Descent ([P-OGD](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_15))
 
 $$\begin{cases} 
 w_{t+1}^{\'} = w_t - \eta \cdot \nabla f_t(w_t)\\
@@ -29,7 +29,7 @@ w_{t+1} = \Pi_W[w_{t+1}^{\'}]
 ### Theorem.
 If $\eta = \dfrac{D}{G\sqrt{T}}$ then $R_{t}^{P-OGD} = O(DG\sqrt{T})$, where $D$ is the upper bound of the decision set and $G$ is the upper bound of the gradient.
 
-## Algorithm 2. Follow-The-Leader (FTL)
+## Algorithm 2. Follow-The-Leader ([FTL](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_16))
 $$w_{t+1} =argmin_{w \in W}\sum_{t=1}^Tf_i(w)$$
 
 ### Lemma: Be-The-Leader (BTL).
