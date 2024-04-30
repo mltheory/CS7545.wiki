@@ -8,16 +8,14 @@
 # Online Learning Recap
 ## Framework
 For t = 1...T do:
-**1.** Learner picks $w_{t}$ from convex set $W \subseteq \mathbb{R}^d$. Adversary picks convex loss $f_t: W &rarr; \mathbb{R}$.
-
-**2.** Learner observes $f_t$, suffers $f_t(w_t)$ and updates $w_{t}$.
+1. Learner picks $w_{t}$ from convex set $W \subseteq \mathbb{R}^d$. Adversary picks convex loss $f_t: W &rarr; \mathbb{R}$.
+2. Learner observes $f_t$, suffers $f_t(w_t)$ and updates $w_{t}$.
 
 End for
 
 ## Assumptions 
-**1.** Bounded Sets: $\forall \text{ } w, w' \in W, ||w-w'||_2 \leq D$
-
-**2.** Bounded Gradients: $\forall \text{ } w \in W, \forall \text{ } t \in \lbrace 1,...,T \rbrace, ||\nabla f_t(w)|| \leq G$
+1. Bounded Sets: $\forall \text{ } w, w' \in W, ||w-w'||_2 \leq D$
+2. Bounded Gradients: $\forall \text{ } w \in W, \forall \text{ } t \in \lbrace 1,...,T \rbrace, ||\nabla f_t(w)|| \leq G$
 
 ## Goals and Algorithms
 The goal of Online Convex Optimization (OCO) is to minimize the regret $R_T$. We compare the cumulative loss of our decisions with the loss of the best decision $w^\*$ which minimizes the cumulative loss.
