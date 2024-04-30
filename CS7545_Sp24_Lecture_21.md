@@ -31,3 +31,31 @@ $$f(y) \geq f(x) + \<y-x, \nabla f(x) \> + \frac{1}{2L} ||\nabla f(x) - \nabla f
 $$f(y) - f(x) = f(z) - f(x) - (f(z) - f(y))$$
 
 $$\leq \<z-x, \nabla f(x)\> - (\< z-y, \nabla f(y) \> + \frac{L}{2} ||z-y||^2)$$
+
+$$= \<y-x + z-y, \nabla f(x)\> - (\< z-y, \nabla f(y) \> + \frac{L}{2} ||z-y||^2)$$
+
+$$= \<y-x, \nabla f(x)\> + \<z-y, \nabla f(x) - \nabla f(y)\> - \frac{L}{2} ||z-y||_2^2$$
+
+$$z = y- \frac{1}{L}(\nabla f(y) - \nabla f(x))$$
+
+##### Continued proof of lemma 1
+
+$$||\bar{x_t} - x^* -\eta_t \bar{g_t}||^2$$
+
+$$= ||\bar{x_t} - x^* ||^2 +\eta_t^2 ||\bar{g_t}||^2 - 2\eta_t \<\bar{x_t} - x^* ,\bar{g_t}\> $$
+
+$$= ||\bar{x_t} - x^* ||^2 +\eta_t^2 ||\bar{g_t}||^2 - 2\eta_t \frac{1}{K} \sum\_{k=1}^{K} \<\bar{x_t} - x^*, \nabla f(x_t^k)\>$$
+
+$$\leq ||\bar{x_t} - x^* ||^2 + \eta_t^2 \frac{1}{K} \sum\_{k=1}^{K} ||\nabla f(x_t^k)||^2 - 2\eta_t \frac{1}{k} \sum\_{k=1}^{K} \<\bar{x_t} - x_t^k + x_k^t - x^* , \nabla f(x_t^k)\>$$
+
+$$||\sum\_{i=1}^{K} a_i||^2 \leq ||\sum\_{i=1}^{K} ||a_i||||^2 \text{Triangular Ineq}$$
+
+$$\leq k\sum\_{i=1}^{K} ||a_i||^2 \text{Cauchy Shwartz}$$
+
+##### Continued proof of lemma 1
+
+$$$$
+
+
+
+
