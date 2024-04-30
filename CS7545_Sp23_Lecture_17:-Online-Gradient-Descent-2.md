@@ -53,7 +53,7 @@ In each round t:
 1. Learner picks a decision $w_T \in K \subseteq \mathbb{R}^d$  
    Let $K = \{w \vert \Vert w \Vert_2 \leq \frac{D}{2} \}$ (Assumption 1)
 2. Environment chooses $l_t \in \mathbb{R^d}$  
-   Let $\Vert l_t \Vert_2 = G$, $l_t \perp w_t$, $l_t$ $\perp$ $\sum_{i=1}^{t-1} l_i$
+   Let $\Vert l_t \Vert_2 = G$, $l_t \perp w_t$, $l_t$ $\perp$ $\Sigma_{i=1}^{t-1} l_i$
 3. Learner observes $l_t$ and suffers a loss $f_t(w_t)=w_t^T l_t$ and updates $w_t$.
    
    $$Reg^A_T = \sum_{t=1}^T w_t^T l_t - \min_{w \in K} \sum_{t=1}^T w^T l_t$$
@@ -80,7 +80,7 @@ In each round t:
   \end{align*}
   $$
   
-  Consider $\left \Vert \sum_{t=1}^T l_t \right \Vert_2^2$ and we have the following:
+  Consider $\left \Vert \Sigma_{t=1}^T l_t \right \Vert_2^2$ and we have the following:
 
   $$
   \begin{align*}
