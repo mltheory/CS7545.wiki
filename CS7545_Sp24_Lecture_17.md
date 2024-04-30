@@ -26,13 +26,13 @@ w_{t+1}^{\'} = w_t - \eta \cdot \nabla f_t(w_t)\\
 w_{t+1} = \Pi_W[w_{t+1}^{\'}]
 \end{cases}$$
 
-### Theorem.
+### Theorem:
 If $\eta = \dfrac{D}{G\sqrt{T}}$ then $R_{t}^{P-OGD} = O(DG\sqrt{T})$, where $D$ is the upper bound of the decision set and $G$ is the upper bound of the gradient.
 
 ## Algorithm 2. Follow-The-Leader ([FTL](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_16))
 $$w_{t+1} =argmin_{w \in W}\sum_{t=1}^Tf_i(w)$$
 
-### Lemma: Be-The-Leader (BTL).
+### Lemma: Be-The-Leader (BTL):
 $$R_{T}^{FTL}\leq \sum_{t=1}^T[f_t(w_t)-f_t(w_{t+1})]$$
 
 Good cases of the FTL algorithm include：
@@ -64,21 +64,21 @@ $$\forall w^{'} \in W, l(w^{'})\geq l(w) + \dfrac{\lambda}{2}||w^{'} - w||^2$$
 
 Then we make two assumptions. 
 
-**Assumption 1 [Bounded Sets]**
+**Assumption 1: Bounded Sets**
 $$\forall w, w^{'} \in W, R(w) - R(w^{'})\leq D_R^2$$
 
-**Assumption 2 [Bounded Gradients]**
+**Assumption 2: Bounded Gradients**
 $$\forall w\in W, \forall t\geq 1, \left\|\nabla f_t(w)\right\|_{\*}\leq G$$
 
 where $||\cdot||$ and $||\cdot||_\*$  are dual norms.
 
 **Remark $D_R^2$ is some constant depends on $R(\omega)$, and $G$ is also some constant. 
 
-## Theorem.
+## Theorem:
 Suppose Assumptions 1 and 2 hold, then FTRL with $\eta = \dfrac{G}{D_R\sqrt{T}}$ achieves:
 $$R_{T}^{FTRL} = O\left(D_RG\sqrt{T}\right)$$
 
-**Proof.** We first define a new OCO problem, which features:
+**Proof:** We first define a new OCO problem, which features:
 $f_0(w) = \eta\cdot R(w)$, and $f_1, f_2, ..., f_T$ remain the same. We call this problem $P'$ while the original OCO problem $P$.
 
 Apply FTL on $P'$:
@@ -194,7 +194,7 @@ R_{T}^{FTRL, P} &\leq \sum_{t=0}^{T}[f_t(w_t)-f_t(w_{t+1})] - \eta \big(R(w_0)-R
 ```
 Plug in $\eta = \frac{G\sqrt{T}}{D_R}$ shows that $R_{T}^{FTRL, P} = O\Big(D_R G \sqrt{T}\Big)$, which completes the proof.
 
-## Remark.
+## Remark:
 
 In the FTRL algorithm, find $w_{t+1}$ may be not very easy since it is solving a hard optimization problem. To make the algorithm more efficient, can we approximate (first order approximation) $f_t$ as follows:
 
