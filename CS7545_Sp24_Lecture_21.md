@@ -54,8 +54,24 @@ $$\leq k\sum\_{i=1}^{K} ||a_i||^2 \text{Cauchy Shwartz}$$
 
 ##### Continued proof of lemma 1
 
-$$$$
+$$=||\bar{x_t} - x^* ||^2 + \eta_t^2 \frac{1}{K} \sum\_{k=1}^{K} ||\nabla f(x_t^k) - \nabla f(x^* ) ||^2 - 2\eta_t \frac{1}{K} \sum\_{k=1}^{K}\<x_t^k -x^* , \nabla f(x_t^k)\> -2\eta_t \frac{1}{K} \sum\_{k=1}^{K} \<\bar{x_t} - x_k^t, \nabla f(x_t^k)\>$$
 
+##### By $\mu$-strong cvx
 
+2\<a, b\> \leq \gamma ||a||^2 + \frac{1}{\gamma} ||b||^2 \Leftrightarrow ||\sqrt{\gamma} a - \frac{1}{\sqrt{\gamma}}b ||^2
 
+$$-\<x_t^k - x^* , \nabla f(x_t^k)\> \leq -(f(x_t^k) - f^* ) - \frac{\mu}{2} ||x_t^k - x^* ||^2$$
 
+$$-2 \<\bar{x_t} - x_k^t, \nabla f(x_t^k)\> \leq 2L ||\bar{x_t} - x_k^t||^2 + \frac{1}{2L} ||\nabla f(x_t^k)||^2$$
+
+$$= \leq 2L ||\bar{x_t} - x_k^t||^2 + \frac{1}{2L} ||\nabla f(x_t^k) - \nabla f(x^* )||^2$$
+
+$$= \leq 2L ||\bar{x_t} - x_k^t||^2 + f(x_t^k) - f^* $$
+
+$$||\bar{x_t} - x^* - \eta_t \bar{g_t}||^2 \leq ||\bar{x_t} - x^* ||^2 + 2\eta_t \frac{L}{K} \sum\_{k=1}^{K} ||\bar{x_t} - x_t^k ||^2 + 2\eta_t \frac{1}{K} \sum\_{k=1}^{K} ((\eta_t L - \frac{1}{2})(f(x_t^k)-f^* ) - \frac{\mu}{2} ||x_t^k - x^* ||^2$$
+
+$$\eta_t L - \frac{1}{2} \leq -\frac{1}{4}$$
+
+$$\leq -\frac{1}{2} (f(\frac{1}{K} \sum\_{k=1}^{K} x_t^k) - f^* ) - \eta_t \mu ||\frac{1}{K} \sum\_{k=1}{K} x_t^k - x^* ||^2$$
+
+$$||\bar{x_t} - x^* -\eta_t \bar{g_t}||^2 \leq (1-\mu \eta_t) ||\bar{x_t} - x^* ||^2 - \frac{1}{2} \eta_t (f(\bar{x_t}) - f^* ) + 2\eta_t \frac{L}{K} \sum\_{k=1}{K} ||\bar{x_t} - x_t^k||^2$$
