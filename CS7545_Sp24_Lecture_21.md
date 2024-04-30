@@ -75,3 +75,7 @@ $$\eta_t L - \frac{1}{2} \leq -\frac{1}{4}$$
 $$\leq -\frac{1}{2} (f(\frac{1}{K} \sum\_{k=1}^{K} x_t^k) - f^* ) - \eta_t \mu ||\frac{1}{K} \sum\_{k=1}{K} x_t^k - x^* ||^2$$
 
 $$||\bar{x_t} - x^* -\eta_t \bar{g_t}||^2 \leq (1-\mu \eta_t) ||\bar{x_t} - x^* ||^2 - \frac{1}{2} \eta_t (f(\bar{x_t}) - f^* ) + 2\eta_t \frac{L}{K} \sum\_{k=1}{K} ||\bar{x_t} - x_t^k||^2$$
+
+#### Lemma 2
+
+$$E||\eta_t - \bar{g_t}|| ^2 = E||\frac{1}{K} \sum\_{k=1}{K} (\nabla f_{i_t^k}(x_t^k)) - \nabla f(x_t^k)||^2$$
