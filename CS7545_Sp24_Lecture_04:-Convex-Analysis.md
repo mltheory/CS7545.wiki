@@ -4,11 +4,11 @@
 <h3 align=center> January 18, 2024 </h3>
 <h4 align=center> Scribes: Siddharth M. Sundaram, Ricardo J. Velasquez</h4>
 
-## Announcements
+# Announcements
 
 * Tuesday ($\text{23}^{\text{rd}}$ January 2024) may be virtual as Prof. Jake may be out of town. 
 
-## Homework Problem (discussed in class)
+# Homework Problem (discussed in class)
 
 **Problem**: 
 
@@ -40,7 +40,7 @@ $$\iff N \le \left(\sum_{i=1}^{N}\frac{1}{p_i^{r-1}}\right)^{1/r} \Rightarrow \b
 
 In the above, we use the fact that $\frac{r - 1}{r} = 1 - \frac{1}{r} = \frac{1}{q}$, and $\sum_\limits{i=1}^{N}p_i = 1$.
 
-# Lecture 4: Convex Analysis (continued)
+# Convex Analysis (continued)
 
 ## Fenchel Conjugates
 
@@ -105,7 +105,7 @@ Observe that we can rewrite the Bregman divergence equation as $f(x) - (f(y) + \
 * Let $f(p) = \sum\limits_{i=1}^n p_i \log(p_i)$. Then, $D_f(p,q) = \sum\limits_{i=1}^n p_i \log(\frac{p_i}{q_i})$
   * $f$ in this case is the negation of the [entropy](https://en.wikipedia.org/wiki/Entropy_in_thermodynamics_and_information_theory) function used in information theory. Also, $D_f$ in this case is the relative entropy or [Kullback-Leibler divergence](https://en.wikipedia.org/wiki/Kullback%E2%80%93Leibler_divergence).
 
-## Homework
+# Homework
 
 **(a)** Let $f, g$ be convex functions such that $f^* = g$. Write the convex conjugate of $f_{\alpha}(\cdot) = \alpha f(\cdot)$ (where $\alpha \in \mathbb{R}^+$) in terms of $\alpha$ and $g$.
 
