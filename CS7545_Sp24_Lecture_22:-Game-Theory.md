@@ -27,7 +27,7 @@ This applies to lots of games; every finite action space zero-sum game is define
 
 A simple example of a common zero-sum game is Rock, Paper, Scissors.
 
-If a row player plays rock, and the column player plays scissors, rock beats scissors, so the column player lost and gets a -1. The row player's loss is -1 and his gain is 1. The column player's gain is -1 (and loss is 1). $$M_{ij}$$  is the gain to the column player. You can think of Rock, Paper, Scissors through the lens of the matrix by writing the payoffs.
+If a row player plays rock, and the column player plays scissors, rock beats scissors, so the column player lost and gets a -1. The row player's loss is -1 and his gain is 1. The column player's gain is -1 (and loss is 1). $M_{ij}$  is the gain to the column player. You can think of Rock, Paper, Scissors through the lens of the matrix by writing the payoffs.
 
 $$
     M=\begin{bmatrix}
@@ -42,7 +42,7 @@ $$
 
 If you have no information about your opponent,  the optimal strategy is to randomize your actions uniformly, meaning putting equal weight on rock paper and scissors.
 
-Consider that a "mixed strategy" for either player is a distribution $$\vec{p} \in \Delta_n (\Delta_m)$$. Is there a notion of optimality for both players when it comes to choosing their next strategy? We observe that if row player plays $$\vec{p} \in \Delta_n$$ and the column player plays $$\vec{q} \in \Delta_m$$, the expected payoff to column player is 
+Consider that a "mixed strategy" for either player is the distribution: $$\vec{p} \in \Delta_n (\Delta_m)$$ Is there a notion of optimality for both players when it comes to choosing their next strategy? We observe that if row player plays $\vec{p} \in \Delta_n$ and the column player plays $\vec{q} \in \Delta_m$, the expected payoff to column player is:
 
 ```math
 \mathbb{E}_{i \in \Delta_p , j in \Delta_q} M_{ij} = \sum_{i=1}^n \sum_{i=1}^m p_i q_i M_{ij} = p^T M q 
@@ -52,9 +52,11 @@ We can write this quantity (nested optimization) in matrix notation. We can writ
 ```math
 \min_{p \in \Delta_n} (\max_{q \in \Delta_m } p^TMq) \geq \max_{q \in \Delta_m } (\min_{p \in \Delta_n}  p^TMq)
 ```
-There's two optimizations happening. First, we optimize the inner quantity and then the outer quantity.(Because the, the optimizing the inner piece, we've sort of "committed" to some $p$ and subsequently optimize the $q$ as a function of this outcome. Thus we have that the P player is playing first in this expression. 
+Two optimizations are happening here. First, we optimize the inner quantity and then the outer quantity. (Because, by optimizing the inner piece, we've sort of "committed" to some $p$ and subsequently optimize the $q$ as a function of this outcome. Thus we have that the P player is playing first in this expression. 
 
 $$\max_q \min_p p^TMq$$
 
 $$\min_p (\max_q p^TMq) = \max_q (\min_p p^TMq)$$
+
+This result is also known as the [Minimax Theorem](https://en.wikipedia.org/wiki/Minimax_theorem).
 
