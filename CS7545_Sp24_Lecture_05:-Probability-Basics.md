@@ -8,21 +8,23 @@
 
 # Basics of Probability
 
-**Definition 5.1 (Random Variable)**
+**Definition 5.1 ([Random Variable](https://en.wikipedia.org/wiki/Random_variable))**
 
 A random variable $X$ is a function on some sample space $\Omega \rightarrow \mathbb{R}$. We need measure theory to rigorously define a random variable.
 
-**Definition 5.2 (Cumulative Distribution Function)**
+**Definition 5.2 ([Cumulative Distribution Function](https://en.wikipedia.org/wiki/Cumulative_distribution_function))**
 
 Given a random variable $X$, cumulative distribution function (CDF) of $X$ is defined as
 
 $F(x) = P(X \leq x)$.
 
-**Definition 5.3 (Probability Density Function)**
+**Definition 5.3 ([Probability Density Function](https://en.wikipedia.org/wiki/Probability_density_function))**
 
-Given a random variable $X$ with a differentiable CDF $F(x)$, then the probability density function (PDF) of $X$ is defined as $f(x) = F'(x)$. Note it is possible to have a random variable without a PDF (when the CDF is not differentiable).
+Given a random variable $X$ with a differentiable CDF $F(x)$, then the probability density function (PDF) of $X$ is defined as $f(x) = F'(x)$. 
 
-**Definition 5.4 (Expectation)**
+_Note: it is possible to have a random variable without a PDF (when the CDF is not differentiable)._
+
+**Definition 5.4 ([Expectation](https://en.wikipedia.org/wiki/Expected_value))**
 
 Given a random variable $X$, we define the expectation $E[X]$ as follows:
 
@@ -37,7 +39,7 @@ $$E[\alpha X + \beta Y] = \alpha E[X] + \beta E[Y],$$
 where $\alpha, \beta \in \mathbb{R}$ and $X$ and $Y$ are random variables. This is often referred to as the principle of Linearity of Expectation.
 
 
-**Definition 5.5 (Independence)**
+**Definition 5.5 ([Independence](https://en.wikipedia.org/wiki/Independence_(probability_theory)))**
 
 We call two random variables $X, Y$ independent when
 
@@ -49,7 +51,7 @@ for all measurable $A, B \subseteq \mathbb{R}$.
 
 **Note:** It should be carefully noted that $E[XY] = E[X]E[Y]$ does not generally imply that $X$ and $Y$ are independent.
 
-**Definition 5.6 (Variance):** Variance measures the spread in a distribution and mathematically it is given as $Var(X) := E[(X - E[X])^2]$
+**Definition 5.6 ([Variance](https://en.wikipedia.org/wiki/Variance)):** Variance measures the spread in a distribution and mathematically it is given as $Var(X) := E[(X - E[X])^2]$
 
 **Fact:** If $X, Y$ are independent random variables then
 
@@ -106,7 +108,7 @@ The MGF of a random variable $X$ is defined as $M_X(t) = E[e^{tX}]$, provided th
 Intuitively, from my understanding, the MGF is a way of encapsulating all the moments (mean, variance, skewness, kurtosis, etc.) of a probability distribution in one function. By taking derivatives of the MGF and evaluating at $t=0$, we can find all the moments of the distribution.
 
 
-**Definition 5.7 ($\sigma$-subgaussian):**
+**Definition 5.7 ($\sigma$[-subgaussian](https://en.wikipedia.org/wiki/Sub-Gaussian_distribution)):**
 
 Let X be a random variable with $E[X] = 0$ that satisfies, for all $\lambda$:
 
