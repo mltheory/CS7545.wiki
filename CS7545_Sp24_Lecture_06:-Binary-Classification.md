@@ -4,7 +4,7 @@
 <h3 align=center> January 25, 2024 </h3>
 <h4 align=center> Scribes: Daniel Zhang and Jade Lintott</h4>
 
-## The Connection to Machine Learning
+# The Connection to Machine Learning
 Our first task is going to be to connect Hoeffding's inequality to machine learning. But to do that we need a couple concepts and a problem set-up. First we define IID. IID means independent and identically distributed. For example, $X_1,\ldots,X_n\overset{i.i.d.}{\sim}D$ means that $X_1,\ldots,X_n$ are jointly independent, and drawn from the same distribution. 
 Note that the independence here is not just for pairs of variables. Random variables can be pairwise independent but one may not be independent from all of the rest. 
  
@@ -57,7 +57,7 @@ $$|\hat{L}_n(\theta)-\overline{L}(\theta)|\le O\left(\sqrt{\dfrac{\log 1/\delta}
 Now, we are going to propose a wrong thing as an illustrative example. What if we let $\theta=\hat{\theta}=\text{argmin}\_{\theta\in\Theta}\dfrac{1}{n}\sum l(f_{\theta}(x_i),y_i)$? It looks right, since our $\theta$ was arbitrary, but it does not work. The issue is, the $Z_i=l(f_\theta(X_i),\theta_i)$ are no longer independent, so we cannot use Hoeffding's inequality directly. (As a way to illustrate this, imagine you knew the loss on $X_1$ was actually pretty high. Then you would expect the loss on the other data points to be that much lower since otherwise the predictor is not fitting the data very well). Also, it is no longer clear that $\mathbb{E}[\hat{L}_n(\theta)]=\overline{L}(\theta)$.
 So we need more than this to get the kinds of results we want. 
 
-## Binary Classification and the Bayes Classifier
+# Binary Classification and the Bayes Classifier
 
 The ultimate goal is to show that $\hat{\theta}_n$ is good on the test set. We will get to this in a later lecture.
 This is a difference between statistics and learning theory. In statistics, we would be happy, since we have a provably good estimate of the mean. But, like we saw in the earlier example, that is different from having a provably good predictor that we learned from the data. 
@@ -151,7 +151,7 @@ $$
 But this is exactly the Bayes classifier, which gives us the desired result. 
 
 
-## Homework
+# Homework
 In this problem we will study an example of the Bayes classifier in a binary classification setting where $\mathcal{X}=\mathbb{R}$. Let $Y=1$ with probability $1/2$ and $Y=-1$ otherwise. Then, we draw $X$ as follows: if $Y=1$ let $X\sim \mathcal{N}(\mu/2,\sigma^2)$ and if $Y=-1$ let $X\sim \mathcal{N}(-\mu/2,\sigma^2)$ where $\mathcal{N}(\mu,\sigma^2)$ is the Gaussian distribution with mean $\mu$ and variance $\sigma^2$.
 
 1. **Graded.** Recall that $\eta(x)=\Pr[Y=1|X=x]$. Show that
