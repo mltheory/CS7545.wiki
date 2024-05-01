@@ -65,7 +65,7 @@ This is a difference between statistics and learning theory. In statistics, we w
 To start, we will pare down our example from a general predictor to binary classification. 
 Let $\chi$ be the input space. Let $D$ be a distribution on $\chi\times\\{-1,1\\}$. Let $h:\chi\to\\{-1,1\\}$ be a hypothesis. We then define the following
 
-**Definition: generalization error**
+**Definition 6.1: Generalization Error**
 
 $$L(h)=\mathbb{P}\_{(x,y)\in D}(h(x)\ne y)=\mathbb{E}\_{(x,y)\sim D}[\mathbb{1}(h(x)\ne y)]$$
 
@@ -84,7 +84,7 @@ This gives a metric for how good our hypothesis is on average over distribution 
 We would like a hypothesis that gives low generalization error. If every $x$ yields a unique $y$, it is possible to get a generalization error of $0$. If two inputs can yield the same output, then the generalization error will necessarily be nonzero.
 We define the following the capture that idea about the uncertainty of the distributions:
 
-**Definition: Label Noise Function**
+**Definition 6.2: Label Noise Function**
 
 $$\eta(x)=\mathbb{P}(y=1|x)$$
 
@@ -92,7 +92,7 @@ If we are in a deterministic setting, $\eta(x)$ will be $0$ or $1$ for all $x$.
 
 Now it turns out, we already know the best possible predictor. For any distribution, the best binary classifier is the Bayes classifier:
 
-**Definition: Bayes Classifier**
+**Definition 6.3: Bayes Classifier**
 
 $$
 h_{\text{Bayes}}(x) =
@@ -102,7 +102,7 @@ h_{\text{Bayes}}(x) =
 \end{cases}
 $$
 
-**Definition: Bayes Error**
+**Definition 6.4: Bayes Error**
 
 The Bayes error is $L(h_{Bayes})$
 
@@ -117,7 +117,7 @@ $$L(h\_{Bayes})=\min\_h L(h)$$
 
 Now we will prove this. For that we will use the following fact:
 
-**Law of Total Expectation**
+**Definition 6.5: Law of Total Expectation**
 
 $\mathbb{E}[Y]=\mathbb{E}_x(\mathbb{E}_y(Y|X))$
 
