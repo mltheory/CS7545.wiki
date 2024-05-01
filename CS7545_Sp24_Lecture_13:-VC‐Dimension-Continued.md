@@ -7,7 +7,7 @@
 
 Next Tuesday, we have an exam!
 
-## Quick Refresher:
+# Quick Refresher:
 
 $$\mathcal H|_s = \{ (h(x_1),...,h(x_m)):h \in \mathcal H\}$$
 
@@ -35,9 +35,9 @@ Answer: Yes!
 
 Let's say we have a sample of size d that is shattered. This means that for every $x_{1}, x_{2}, x_{3}, ..., x_{d}$, every possibility is possible. All we have to do is remove a single element, and we have a sample of size d-1 that is shattered. We can do this for every value less than d, so we now know that if a set of size d is shattered for a given hypothesis class, there exists a set of size d-1, d-2, d-3, .. that is also shattered for the same hypothesis class.
 
-## Half-Space VC-Dimension Example
+# Half-Space VC-Dimension Example
 
-### VC Dimension of Half-Spaces in $\mathbb{R}^{2}: sgn(w^{T}x + b)$, where w, x $\in \mathbb{R}^{2}$ and $b \in \mathbb{R}$
+## VC Dimension of Half-Spaces in $\mathbb{R}^{2}: sgn(w^{T}x + b)$, where w, x $\in \mathbb{R}^{2}$ and $b \in \mathbb{R}$
 
 Part 1: Exhibit a set of size d that is shattered
 
@@ -59,7 +59,7 @@ Case 2: If we have at least one point inside the convex hull, you cannot do +1 o
 
 Therefore, no set of size 4 is shattered for this hypothesis class, so we have proven that the VC($\mathcal{H}$) = 3
 
-### Extension: Halfspaces in $\mathbb{R}^{n}$
+## Extension: Halfspaces in $\mathbb{R}^{n}$
 
 We will have n points: $e_{i} = (0, ..., 1, ..., 0)$, where the ith coordinate is 1 and the rest are 0.
 
@@ -85,7 +85,7 @@ Given: If $X_{1}, X_{2}$ are separated by a hyperplane, where points in $X_{1}$ 
 
 We know that by Radon, that there exists a partition such that $X_{1}, X_{2}$ have intersecting hulls. This means that we cannot separate the points by a hyperplane, which means this partition (permutation of classification of points) cannot be achieved by the hypothesis class. This shows that not all permutations are possible, and therefore VC($\mathcal{H}$) = n + 1
 
-## Sauer-Shelah Lemma
+# Sauer-Shelah Lemma
 
 **Theorem: Suppose VC($\mathcal{H}) = d < \infty$. Then for all m, $\Pi_{\mathcal{H}}(m) \leq \Sigma_{i=0}^{d} \binom {m}{i}$**
 
@@ -99,7 +99,7 @@ The growth function has 2 behaviors:
 
 Why is this important? This tells us that the growth function after the VC dimension grows polynomially as a function of m, rather than exponentially as a function of m. If the VC dimension is infinite, then the growth function will just grow exponentially forever.
 
-## Rachemacher Complexity and VC-Dimension
+# Rachemacher Complexity and VC-Dimension
 
 **Theorem: Uniform Convergence VC Dimension Bound**
 
@@ -143,7 +143,7 @@ Key Takeaways:
 1. If $VC(\mathcal H)=\infty$, there is no guarantee for a generalization bound. 
 2. If $VC(\mathcal H)=d$ there is no real guarantee of generalization bound if $m\leq d$. However, there is a guarantee if $m >> d$.
 
-### Why do we study this? State of MLT Research
+## Why do we study this? State of MLT Research
 
 Rademacher variables have been there since the 2000s, and VC-dimension has been known since the 1970s. These were created pre-deep learning, as deep learning broke everything. How does it break everything? Let's take a neural network. There is a way to compute the VC(NN) approximately be equal to O(width * depth), where width is the number of parameters per layer and depth is the depth of the network. When looking at networks life GPT, Llama, etc., the VC-dimension is massive (into the quadrillions and more). When looking at the training data for these deep models, they are large but they are still less than the VC-dimension. With these DL models, we do not get the situation where $m >> d$, which is where our generalization bound with VC makes a difference. However, these models still show great performance. 
 
@@ -151,7 +151,7 @@ This tells us a couple things. These bounds analyze in a very worst case scenari
 1. How does gradient descent find the best ERM?
 2. How does gradient descent find a solution that shows great generalization?
 
-## Homework
+# Homework
 1. **Graded.** A simplex in $\mathbb{R}^n$ is the intersection of $n+1$ halfspaces (not necessarily bounded). Prove that the VC-dimension of simplices in $\mathbb{R}^n$ is $\mathcal{O}(n^2\log n)$. **Hint.** Use the Sauer-Shelah lemma and the VC-dimension of halfspaces in $\mathbb{R}^n$.
 
 2. **Challenge, optional, 1 point extra credit.** Prove the best lower bound you can on the VC-dimension of simplices in $\mathbb{R}^n$. You will receive the extra credit point if you either (i) prove a lower bound of $\Omega(n)$ and show a reasonable attempt at improving it, or (ii) prove a lower bound better than $\Omega(n)$.
