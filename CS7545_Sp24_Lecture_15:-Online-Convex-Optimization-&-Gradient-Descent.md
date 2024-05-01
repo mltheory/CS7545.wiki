@@ -43,9 +43,7 @@ $$
 \Pi\_W(w'\_{t+1}) = \arg\min\_{u \in W} \|u-w'\_{t+1}\|\_2.
 $$
 
-## Lemma
-
-Let $K \subset \mathbb{R}^d$ be a convex set, $w \in K$, and $z \in \mathbb{R}^d$ with $z' = \Pi_K(z)$ (the projection of $z$ onto $K)$. Then
+**Lemma:** Let $K \subset \mathbb{R}^d$ be a convex set, $w \in K$, and $z \in \mathbb{R}^d$ with $z' = \Pi_K(z)$ (the projection of $z$ onto $K)$. Then
 
 $$
 \|z-w\| \geq \|z'-w\|.
