@@ -114,7 +114,7 @@ We can also remove the log factors (outside the scope of this class and is very 
 
 $L(h) \leq \hat{L}_{s}(h) + O(\sqrt{\frac{d}{m}})$
 
-Proof:
+**Proof:**
 
 We use 3 specific Tools:
 1) Rademacher Generalization Bound: $L(f) \leq \hat{L}_{s}(F) + 2R(F) + \sqrt{\frac{\log 1/\delta}{2m}}$
