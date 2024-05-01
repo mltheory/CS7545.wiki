@@ -47,9 +47,9 @@ $$L(h) - \widehat{L}(h) \leq \sqrt{\frac{\log \frac{1}{\delta} + \log |\mathcal{
 # Framework: Online Learning
 
 For t = 1, 2, ..., T do: \
-    * Learner picks a decision $w_t$ from a set W \
-    * Simultaneously, environment chooses a loss function $f_t:\mathbb W\to\mathbb N$ \
-    * Learner then suffer loss $f_t(w_t)$ and updates $w_t$ \
+    - Learner picks a decision $w_t$ from a set W \
+    - Simultaneously, environment chooses a loss function $f_t:\mathbb W\to\mathbb N$ \
+    - Learner then suffer loss $f_t(w_t)$ and updates $w_t$ \
 End For 
 
 **Goal: Minimize the cumulative loss**
