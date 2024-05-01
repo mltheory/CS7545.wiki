@@ -94,7 +94,7 @@ $$L(h) \leq \hat{L_s}(h) + \hat{R_s}(\mathcal{F}) + 3\sqrt{\frac{\log 2 / \delta
     This is what we wanted! A bound on binary classification!
 
 **Remark 2.**
-    This works for any bounded loss $l$, just set $f = \\{(x, y) \mapsto c \cdot l(h(x), y) : h \in \mathcal{H}\\}$. Importantly, it must be bounded so that $c$ can scale the loss outputs to be within the [0, 1] range.
+    This works for any bounded loss $l$, just set $f = \\{(x, y) \mapsto c \cdot l(h(x), y) : h \in \mathcal{H}\\}$. Importantly, it must be bounded so that $c$ can scale the loss outputs to be within the $[0, 1]$ range.
 
 **Remark 3.**
     History lesson: This technique of using Rademacher Complexity to form a generalization bound was pioneered by Vladimir Koltchinskii, a professor at Georgia Tech, as well as others including Peter Bartlett, Prof. Abernethy's advisor.
