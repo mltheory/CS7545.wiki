@@ -37,7 +37,7 @@ $(\Delta)$ is called the "Bounded Differences Condition."
 
 We then set out to prove:
 ### Theorem
-Suppose $\mathcal{F} \subseteq \{ f: \mathcal{X} \rightarrow [0, 1]\}$. Then, $\forall \delta \geq 0$ with probability $\geq 1 - \delta$ over $S \sim D^m$, $\forall f \in F$, we have:
+Suppose $\mathcal{F} \subseteq \{ f: \mathcal{X} \rightarrow [0, 1]\}$. Then, $\forall \delta > 0$ with probability at least $1 - \delta$ over $S \sim D^m$, $\forall f \in F$, we have:
 
 $$L(f) \leq \hat{L_s}(f) + 2\mathfrak{R}(\mathcal{F}) + \sqrt{\frac{\log \frac{1}{\delta} }{2m}} \qquad (1) $$
 
