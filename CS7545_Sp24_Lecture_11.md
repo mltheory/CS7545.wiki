@@ -41,7 +41,7 @@ Suppose $\mathcal{F} \subseteq \{ f: \mathcal{X} \rightarrow [0, 1]\}$. Then, $\
 
 $$L(f) \leq \hat{L_s}(f) + 2\mathfrak{R}(\mathcal{F}) + \sqrt{\frac{\log \frac{1}{\delta} }{2m}} \qquad (1) $$
 
-$$L(f) \leq \hat{L_s}(f) + 2\hat{\mathfrak{R}_s}(\mathcal{F}) + 3\sqrt{\frac{\log 2 / \delta}{2m}} \qquad (2)$$
+$$L(f) \leq \hat{L_s}(f) + 2\hat{\mathfrak{R}_s}(\mathcal{F}) + 3\sqrt{\frac{\log \frac{2}{\delta}}{2m}} \qquad (2)$$
 
 
 ## Resumed Proof
