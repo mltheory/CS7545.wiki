@@ -81,9 +81,9 @@ $\exists$ a set of 3 shattered points? Yes! Can shatter 3 points as long as they
 
 $\exists$ a set of 4 shattered points? Yes! (choose a rhombus that is not aligned with an axis).
 
-The convex hull is the smallest convex set containing all points. We prove that no 5 points can be shattered. 
+The convex hull is the smallest convex set containing all points. We prove that no $5$ points can be shattered. 
 
-Claim: a point inside the convex hull cannot be made -1 if others are +1 or if all points are on the convex hull. Additionally, you cannot make one of them -1 and others +1.
+Claim: a point inside the convex hull cannot be made $-1$ if others are $+1$ or if all points are on the convex hull. Additionally, you cannot make one of them $-1$ and others $+1$.
 
 Thus, $VC(\mathcal{H}) = 4$.
 
