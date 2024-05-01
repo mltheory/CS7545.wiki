@@ -6,9 +6,7 @@
 
 This is the introductory lecture on Online Learning. We began with a recap of our last topic: statistical learning theory, then have a brief introduction to the topic of Online Learning.
 
-# Online-Learning (OL)
-
-## Recap: Statistical Learning Theory
+# Recap: Statistical Learning Theory
 
 **Ultimate Goal: Minimize the generalization error:**
 
@@ -30,7 +28,7 @@ $\forall h \in \mathcal{H}$ , with probability greater than $1-\delta$,
 
 $$L(h) - \widehat{L}(h) \leq \sqrt{\frac{\log \frac{1}{\delta} + \log |\mathcal{H}| }{2m}}$$
 
-### Limitations of the Statistical Learning Theory Framework
+## Limitations of the Statistical Learning Theory Framework
 
 1. Relies on the iid assumption (independent and identically distributed)
     - The assumption that our training set is sampled iid from an unchanging underlying distribution is often not true in practice.
@@ -46,7 +44,7 @@ $$L(h) - \widehat{L}(h) \leq \sqrt{\frac{\log \frac{1}{\delta} + \log |\mathcal{
 3. Memory inefficient
     - Since we need to re-train any new models from scratch we are required to keep all of our previous data stored in memory. This means we'll end up storing a lot of data, using up a ton of memory.
 
-## Framework: Online Learning
+# Framework: Online Learning
 
 For t = 1, 2, ..., T do: \
     - Learner picks a decision $w_t$ from a set W \
@@ -58,7 +56,7 @@ End For
 
 $$\min \sum_{t=1}^T f_t(w_t)$$ 
 
-## Examples
+# Examples
 
 1. Online Linear Classification:
     * In each round $t$: 
@@ -88,7 +86,7 @@ $$\min \sum_{t=1}^T f_t(w_t)$$
         - Suffer loss $f_t(i_t)$, where $f_t : \mathcal{M} \rightarrow \mathbb{R}$
     * In the example, we only get feedback for the the video recommendation that we actually made. This differs from example 2 (Prediction with Expert Advice) where we got feedback for every potential decision during each time step.
 
-## Types of Online Learning
+# Types of Online Learning
 
 1. Feedback model: Bandit / Full-information Online Learning
     - Bandit: Only know the loss of the chosen decision (e.g., Video Recommendation).
@@ -99,7 +97,7 @@ $$\min \sum_{t=1}^T f_t(w_t)$$
     - Oblivious: Adversary can change their plan over time, but they do not have access to your past decisions.
     - Non-oblivious: Adversary can change their plan over time AND they have access to your past decisions.
 
-## Online Convex Optimization
+# Online Convex Optimization
 
 * Special class of full-information online learning, in which the following assumption is made:
 
