@@ -30,7 +30,7 @@ We use $l_2$-regularization and design a loss function $l(w, s) = \widehat{L}_S(
 
 For a hypothesis class $\mathcal{H}$ and sample $S$ of $m$ points, the **restriction** $\mathcal{H|}_S = \\{(h(x_1), \ldots, h(x_m)): h \in \mathcal{H}\\}$. (Total \# of ways to classify $S$). We noticed that while $|\mathcal{H}|$ may be $\infty$, $|\mathcal{H|}_S| \leq 2^m.$ 
 
-We define the **growth function** of $\mathcal{H}$ as the max number of ways to classify m points:
+We define the **growth function** of $\mathcal{H}$ as the max number of ways to classify $m$ points:
 $$\Pi_{\mathcal{H}}(m) = \max_{S \subseteq X, |S| = m} |\mathcal{H|}_S|$$
 
 The **VC Dimension** of $\mathcal{H}$ is:
