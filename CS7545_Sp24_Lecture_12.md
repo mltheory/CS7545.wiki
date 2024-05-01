@@ -68,7 +68,7 @@ $\exists$ a set of size $1$ which is shattered? Yes! (interval includes the poin
 
 $\exists$ a set of size $2$ which is shattered? Yes! (interval includes both points, excludes both points, and 2 cases where includes one point but excludes the other.)
 
-No set of size 3 is shattered. Along the number line, a set of 3 points with labels $+1, -1, +1$ cannot occur because you cannot use multiple intervals. Thus, $VC(\mathcal{H}) = 2$.
+No set of size $3$ is shattered. Along the number line, a set of $3$ points with labels $+1, -1, +1$ cannot occur because you cannot use multiple intervals. Thus, $VC(\mathcal{H}) = 2$.
 
 3) $\mathcal{H} = \\{\text{axis-aligned rectangles in } \mathbb{R}^2 \\}$ For some $a, b, c, d \in \mathbb{R}$.
 
