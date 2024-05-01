@@ -65,7 +65,7 @@ This is a difference between statistics and learning theory. In statistics, we w
 To start, we will pare down our example from a general predictor to binary classification. 
 Let $\chi$ be the input space. Let $D$ be a distribution on $\chi\times\\{-1,1\\}$. Let $h:\chi\to\\{-1,1\\}$ be a hypothesis. We then define the following
 
-**Definition 6.1: Generalization Error**
+**Definition 6.1: [Generalization Error](https://en.wikipedia.org/wiki/Generalization_error#:~:text=For%20supervised%20learning%20applications%20in,values%20for%20previously%20unseen%20data.)**
 
 $$L(h)=\mathbb{P}\_{(x,y)\in D}(h(x)\ne y)=\mathbb{E}\_{(x,y)\sim D}[\mathbb{1}(h(x)\ne y)]$$
 
@@ -92,7 +92,7 @@ If we are in a deterministic setting, $\eta(x)$ will be $0$ or $1$ for all $x$.
 
 Now it turns out, we already know the best possible predictor. For any distribution, the best binary classifier is the Bayes classifier:
 
-**Definition 6.3: Bayes Classifier**
+**Definition 6.3: [Bayes Classifier](https://en.wikipedia.org/wiki/Bayes_classifier#:~:text=In%20statistical%20classification%2C%20the%20Bayes,the%20same%20set%20of%20features.)**
 
 $$
 h_{\text{Bayes}}(x) =
@@ -102,7 +102,7 @@ h_{\text{Bayes}}(x) =
 \end{cases}
 $$
 
-**Definition 6.4: Bayes Error**
+**Definition 6.4: [Bayes Error](https://en.wikipedia.org/wiki/Bayes_error_rate#:~:text=In%20statistical%20classification%2C%20Bayes%20error,the%20Bayes%20error%20rate%20exist.)**
 
 The Bayes error is $L(h_{Bayes})$
 
@@ -117,7 +117,7 @@ $$L(h\_{Bayes})=\min\_h L(h)$$
 
 Now we will prove this. For that we will use the following fact:
 
-**Definition 6.5: Law of Total Expectation**
+**Definition 6.5: [Law of Total Expectation](https://en.wikipedia.org/wiki/Law_of_total_expectation)**
 
 $\mathbb{E}[Y]=\mathbb{E}_x(\mathbb{E}_y(Y|X))$
 
