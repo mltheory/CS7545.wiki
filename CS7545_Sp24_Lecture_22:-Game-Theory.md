@@ -1,26 +1,27 @@
-Lecture 22
-Scribes: Alexandra Stewart
-
+<h1 align=center> CS 7545: Machine Learning Theory -- Spring 2024 </h1>
+<h4 align=center> Instructor: Jacob Abernethy </h4>
+<h2 align=center> Notes for Lecture 22</h2>
+<h3 align=center> April 11, 2024 </h3>
+<h4 align=center> Scribes: Alexandra Stewart </h4>
 
 **Problem Pretext**
 
-An application of online learning which we have not previously discussed is for solving min-max problems and in particular solving zero-sum games. It's a little bit surprising because you would not think about there being a connection naturally.  
+An application of online learning that we have not previously discussed is for solving min-max problems and in particular solving zero-sum games. It's a little bit surprising because you would not think about there being a connection naturally.  
 
 ### Game Theory
 
-Game theory generally involves trying to understand the behavior of multiple players that interact. Through a function of the actions that they take, the players receive rewards or losses (real numbers) during the game. It's a way to understand their behavior when multiple parties get loss or gain as a function of the actions of all of the parties in question. (In this analogy optimization looks at how one party can choose an action (vector) or number to minimize some function. And oftentimes, the single agent view is the standard view that we take. Game theory is more of a multi-agent view in comparison, where the gain to the players can depend on others players in the game. 
+Game theory generally involves trying to understand the behavior of multiple players that interact. Through a function of the actions that they take, the players receive rewards or losses (real numbers) during the game. It's a way to understand their behavior when multiple parties get loss or gain as a function of the actions of all of the parties in question. (In this analogy optimization looks at how one party can choose an action (vector) or number to minimize some function. And often, the single agent view is the standard view that we take. Game theory is more of a multi-agent view in comparison, where the gain to the players can depend on other players in the game. 
 
-### Zero sum games
-
+### Zero-sum games
 
 The simplest version of this is the two player zero-sum game. Every zero-sum game can be represented by a matrix where:
 
 - a row player chooses actions from the rows of this matrix $i \in n$
-- a column player who chooses some option of an action $j \in 1... m$
+- a column player who chooses some option of action $j \in 1... m$
 - $M_{ij}$ is the gain to the column player 
 - $M_{ij}$ is also called the loss to the to the row player (so that $-M_{ij}$ is the gain to the to the row player)
 
-This applies to lots of games; every finite action space zero-sum game is defined by a matrix and every matrix can be thought of as as representing a zero-sum game. With zero-sum games there is just one matrix because the gain of one player is the loss to another player. If one player gains $M_{ij}$ then the other player loses $M_{ij}$.
+This applies to lots of games; every finite action space zero-sum game is defined by a matrix and every matrix can be thought of as as representing a zero-sum game. With zero-sum games, there is just one matrix because the gain of one player is the loss to another player. If one player gains $M_{ij}$ then the other player loses $M_{ij}$.
 
 #### Example: Rock, Paper, Scissors
 
