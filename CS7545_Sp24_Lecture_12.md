@@ -37,7 +37,7 @@ The **VC Dimension** of $\mathcal{H}$ is:
 
 $$VC(\mathcal{H}) = \max\{m: \Pi_{\mathcal{H}}(m) = 2^m\}$$
 
-S is shattered if $|\mathcal{H|}_S| = 2^m$. 
+$S$ is shattered if $|\mathcal{H|}_S| = 2^m$. 
 
 Note: if instead of $h: X \rightarrow \\{-1, 1\\}$, we had $h: X \rightarrow Y$, $|Y| < \infty$, then replace all $2^m$ with $|Y|^m$.
 
