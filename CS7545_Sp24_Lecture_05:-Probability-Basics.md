@@ -4,9 +4,9 @@
 <h3 align=center> January 23, 2024 </h3>
 <h4 align=center> Scribes: Stephanie Henderson, Rishit Mohan Ahuja </h4>
 
-## [Pre-recorded lecture on YouTube!](https://youtu.be/4oMdDsGuqC0?si=2K3jNlf20RFY9xZr)
+[**Pre-recorded lecture on YouTube!**](https://youtu.be/4oMdDsGuqC0?si=2K3jNlf20RFY9xZr)
 
-## Basics of Probability
+# Basics of Probability
 
 **Definition 5.1 (Random Variable)**
 
@@ -165,7 +165,7 @@ This is what we wanted to prove! We found the right hand side of Hoeffding's Ine
 
 
 
-## Homework Problem
+# Homework Problem
 
 Often Hoeffding's Inequality is stated in a different way. Make sure to use Hoeffding to prove this version.
 
