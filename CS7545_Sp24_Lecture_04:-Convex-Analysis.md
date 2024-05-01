@@ -20,7 +20,7 @@ where $r > 1$, $p \in \Delta_N$, and $p_i > 0$ for $i= 1,\dots, N$, where:
 
 $$\Delta_N := \\{ v \in \mathbb{R}^{N}: \sum_{i=1}^{N} v_i = 1, v_i \ge 0 \text{ for } i = 1, \dots, N \\}$$
 
-Recall Holder's Inequality: $x^Ty = \langle x, y\rangle \le \lVert x \rVert_a \lVert y \rVert_b$ where $\frac{1}{a} + \frac{1}{b} = 1$. 
+Recall [Holder's Inequality](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_03#h%C3%B6lders-inequality): $x^Ty = \langle x, y\rangle \le \lVert x \rVert_a \lVert y \rVert_b$ where $\frac{1}{a} + \frac{1}{b} = 1$. 
 
 
 
@@ -57,7 +57,7 @@ $$f^\*(\theta) = \sup_{x\in \text{dom}(f)}(\langle x, \theta \rangle - f(x))$$
 
 Let $M \in \mathbb{R}^{n \times n}$ be a positive definite matrix. Define $f(x) = \frac{1}{2} x^TMx$. Then, the Fenchel conjugate of $f$ is $f^*(\theta) = \frac{1}{2} \theta^TM^{-1}\theta$
 
-_Proof:_
+**Proof:**
 
 By definition we have
 $$f^\*(\theta) = \sup_{x\in \text{dom}(f)}(x^T\theta-\frac{1}{2} x^TMx)$$
@@ -70,7 +70,7 @@ Having obtained the value in which the function achieves its maximum, we can plu
 $$f^\*(\theta) = (M^{-1}\theta)^T\theta-\frac{1}{2} (M^{-1}\theta)^TM(M^{-1}\theta) = \frac{1}{2} \theta^TM^{-1}\theta$$
 
 **Remarks:**
-* To easily observe that the function $x^T\theta-\frac{1}{2} x^TMx$ is concave it suffices to note that the Hessian of its negation is $\nabla_x^2(-x^T\theta+\frac{1}{2} x^TMx) = \nabla_x^2(-x^T\theta)+\nabla_x^2(\frac{1}{2} x^TMx)=M$. Since we assumed in the previous proof that $M$ is symmetric positive definite, then $-x^T\theta+\frac{1}{2} x^TMx$ is convex, which implies that $x^T\theta-\frac{1}{2} x^TMx$ is concave.
+* To easily observe that the function $x^T\theta-\frac{1}{2} x^TMx$ is concave it suffices to note that the Hessian of its negation is $\nabla_x^2(-x^T\theta+\frac{1}{2} x^TMx) = \nabla_x^2(-x^T\theta)+\nabla_x^2(\frac{1}{2} x^TMx)=M$. Since we assumed in the previous proof that $M$ is [symmetric positive definite](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_03#h%C3%B6lders-inequality), then $-x^T\theta+\frac{1}{2} x^TMx$ is convex, which implies that $x^T\theta-\frac{1}{2} x^TMx$ is concave.
 * Recall that the inverse of a symmetric matrix is symmetric. Thus, $(M^{-1})^{T} = M^{-1}$
 * Every positive definite matrix $M$ has an [eigendecomposition](https://en.wikipedia.org/wiki/Eigendecomposition_of_a_matrix), i.e. there exists some [orthogonal matrix](https://en.wikipedia.org/wiki/Orthogonal_matrix) $U$ such that $M = U^T\Sigma U$, where $\Sigma$ is a diagonal matrix containing the eigenvalues of $M$. Therefore, it follows that $M^{-1} = U^T\Sigma^{-1}U$, where $\Sigma^{-1}$ consists of the corresponding multiplicative inverses of the eigenvalues of $M$.
 
@@ -81,7 +81,7 @@ $f(x)$ is convex if and only if $f(x) + \langle x,\theta \rangle$ is convex.
 **Facts about Fenchel Conjugates:**
 * If $f$ is a [closed convex function](https://en.wikipedia.org/wiki/Closed_convex_function), then $(f^\*)^\* = f$
 * $\text{dom}(f^\*) = \\{ \nabla f(x) : x \in \text{dom}(f)\\}$
-* If $f$ is [smooth](https://en.wikipedia.org/wiki/Smoothness) and strictly convex, then the map $x \mapsto \nabla f(x)$ is injective. In this case, $\nabla f^\*$ is the inverse map of $\nabla f$. In other words, for all $x \in \text{dom}(f)$, $\nabla f^\*(\nabla f(x)) = x$ and for all $\theta \in \text{dom}(f^\*)$, $\nabla f(\nabla f^\*(\theta))=\theta$.
+* If $f$ is [smooth](https://en.wikipedia.org/wiki/Smoothness) and [strictly convex](https://en.wikipedia.org/wiki/Convex_function), then the map $x \mapsto \nabla f(x)$ is injective. In this case, $\nabla f^\*$ is the inverse map of $\nabla f$. In other words, for all $x \in \text{dom}(f)$, $\nabla f^\*(\nabla f(x)) = x$ and for all $\theta \in \text{dom}(f^\*)$, $\nabla f(\nabla f^\*(\theta))=\theta$.
 
 ## Bregman Divergence
 
