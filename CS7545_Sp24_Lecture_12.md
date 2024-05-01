@@ -24,7 +24,7 @@ $$L(f) \leq \widehat{L}_S(f) + \frac{2BC}{\sqrt{m}}$$
 
 Fix the values $C, m$. How should we minimize this upper bound on $L(f)$? 
 
-We use $l2$-regularization and design a loss function $l(w, s) = \widehat{L}_S(w) + \lambda \\\| w\\\|_2^2, \lambda > 0$. This is the **SVM**.
+We use $l_2$-regularization and design a loss function $l(w, s) = \widehat{L}_S(w) + \lambda \\\| w\\\|_2^2, \lambda > 0$. This is the **SVM**.
 
 ## VC-Dimension
 
