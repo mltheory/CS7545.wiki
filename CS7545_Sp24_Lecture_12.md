@@ -51,7 +51,7 @@ Examples:
 
 1) $\mathcal{H}$ with $|\mathcal{H}| < \infty$.  
 
-We want to shatter $r$ points. How many hypotheses do are needed? 
+We want to shatter $r$ points. How many hypotheses are needed? 
 
 We need at least $2^r$ different hypotheses as there are $2^r$ possible classifications of $r$ points.
 
