@@ -43,13 +43,14 @@ If you have no information about your opponent,  the optimal strategy is to rand
 
 Consider that a "mixed strategy" for either player is a distribution $$\vec{p} \in \Delta_n (\Delta_m)$$. Is there a notion of optimality for both players when it comes to choosing their next strategy? We observe that if row player plays $$\vec{p} \in \Delta_n$$ and the column player plays $$\vec{q} \in \Delta_m$$, the expected payoff to column player is 
 
-
-$$\mathbb{E}_{i \in \Delta_p, j in \Delta_q} M_{ij} = \sum_{i=1}^n \sum_{i=1}^m p_i q_i M_{ij} = p^T M q$$
+```math
+\mathbb{E}_{i \in \Delta_p , j in \Delta_q} M_{ij} = \sum_{i=1}^n \sum_{i=1}^m p_i q_i M_{ij} = p^T M q 
+```
 
 We can write this quantity (nested optimization) in matrix notation. We can write the following:
-
-$$\min_{p \in \Delta_n} (\max_{q \in \Delta_m } p^TMq) \geq \max_{q \in \Delta_m } (\min_{p \in \Delta_n}  p^TMq)$$
-
+```math
+\min_{p \in \Delta_n} (\max_{q \in \Delta_m } p^TMq) \geq \max_{q \in \Delta_m } (\min_{p \in \Delta_n}  p^TMq)
+```
 There's two optimizations happening. First, we optimize the inner quantity and then the outer quantity.(Because the, the optimizing the inner piece, we've sort of "committed" to some $p$ and subsequently optimize the $q$ as a function of this outcome. Thus we have that the P player is playing first in this expression. 
 
 $$\max_q \min_p p^TMq$$
