@@ -1,6 +1,6 @@
 <h1 align=center> CS 7545: Machine Learning Theory -- Spring 2023 </h1>
 <h4 align=center> Instructor: Guanghui Wang </h4>
-<h2 align=center> Notes for Lecture 14: Online Learning</h2>
+<h2 align=center> Notes for Lecture 14: Introduction to Online Learning</h2>
 <h3 align=center> February 29, 2024 </h3>
 <h4 align=center> Scribes: Maya Iyer, Devanshi Gupta</h4>
 
@@ -47,9 +47,9 @@ $$L(h) - \widehat{L}(h) \leq \sqrt{\frac{\log \frac{1}{\delta} + \log |\mathcal{
 # Framework: Online Learning
 
 For t = 1, 2, ..., T do: \
-    - Learner picks a decision $w_t$ from a set W \
-    - Simultaneously, environment chooses a loss function $f_t:\mathbb W\to\mathbb N$ \
-    - Learner then suffer loss $f_t(w_t)$ and updates $w_t$ \
+    * Learner picks a decision $w_t$ from a set W \
+    * Simultaneously, environment chooses a loss function $f_t:\mathbb W\to\mathbb N$ \
+    * Learner then suffer loss $f_t(w_t)$ and updates $w_t$ \
 End For 
 
 **Goal: Minimize the cumulative loss**
