@@ -95,13 +95,8 @@ $$ \underset{f \in \mathcal{F}}{\sup} (L(f) - \widehat{L}_{S'}(f)) - \underset{f
 
 Using subadditivity,
 
-$$ 
-\begin{aligned}
-& \leq \underset{f \in \mathcal{F}}{\sup} L(f) - \widehat{L}_{S'}(f) - L(f) + \widehat{L}_S(f) \\
-& = \underset{f \in \mathcal{F}}{\sup} (-\widehat{L}_{S'}(f) + \widehat{L}_S(f)) \\
-& = \underset{f \in \mathcal{F}}{\sup} \frac{1}{m} \underset{j=1}{\sum^{m}}(f(X_j) - f(X_j'))
-\end{aligned} 
-$$
+$$ \begin{aligned} & \leq \underset{f \in \mathcal{F}}{\sup} L(f) - \widehat{L}_{S'}(f) - L(f) + \widehat{L}_S(f) \\ & = \underset{f \in \mathcal{F}}{\sup} (-\widehat{L}_{S'}(f) + \widehat{L}_S(f)) \\ & = \underset{f \in \mathcal{F}}{\sup} \frac{1}{m} \underset{j=1}{\sum^{m}}(f(X_j) - f(X_j'))
+\end{aligned} $$
 
 $$ \leq \underset{f \in \mathcal{F}}{\sup} L(f) - \widehat{L}_{S'}(f) - L(f) + \widehat{L}_S(f)$$
 
