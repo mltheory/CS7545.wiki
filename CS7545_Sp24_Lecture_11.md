@@ -25,7 +25,7 @@ In SLT, we solved for $\epsilon$. In CLT, we solve for $m$.
 
 ## Recall from end of Lecture 10
 ### McDiarmid's Inequality
-Suppose that we have a function $g: \mathcal{X}^m \rightarrow \mathbb{R}$, and $\exists c_1, c_2, ..., c_m > 0$ such that $\forall$ samples $S$ and $S'$ which differ only in the $i$ th element:
+Suppose that we have a function $g: \mathcal{X}^m \rightarrow \mathbb{R}$, and $\exists c_1, c_2, ..., c_m > 0$ such that $\forall$ samples $S$ and $S'$ which differ only in the $i$'th element:
 
  $$|g(S) - g(S')| \leq c_i \qquad (\Delta)$$
 
