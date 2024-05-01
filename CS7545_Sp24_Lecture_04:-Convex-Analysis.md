@@ -44,11 +44,11 @@ In the above, we use the fact that $\frac{r - 1}{r} = 1 - \frac{1}{r} = \frac{1}
 
 ## Fenchel Conjugates
 
-**Definition 4.1**  ([Concave Function](https://en.wikipedia.org/wiki/Concave_function))
+**Definition 4.1  ([Concave Function](https://en.wikipedia.org/wiki/Concave_function))**
 
 A function $f$ is concave if and only if $-f$ is convex.
 
-**Definition 4.2**  ([Fenchel Conjugate](https://en.wikipedia.org/wiki/Convex_conjugate#Fenchel's_inequality))
+**Definition 4.2  ([Fenchel Conjugate](https://en.wikipedia.org/wiki/Convex_conjugate#Fenchel's_inequality))**
 
 Let $f$ be a convex function on a subset of $\mathbb{R}^n$. The Fenchel conjugate of $f$ is defined as
 $$f^\*(\theta) = \sup_{x\in \text{dom}(f)}(\langle x, \theta \rangle - f(x))$$
@@ -85,7 +85,7 @@ $f(x)$ is convex if and only if $f(x) + \langle x,\theta \rangle$ is convex.
 
 ## Bregman Divergence
 
-**Definition 4.3** ([Bregman Divergence](https://en.wikipedia.org/wiki/Bregman_divergence))
+**Definition 4.3 ([Bregman Divergence](https://en.wikipedia.org/wiki/Bregman_divergence))**
 
 Let $f$ be a convex function. The Bregman divergence of $f$ is defined as
 $$D_f: \text{dom}(f) \times \text{dom}(f) \rightarrow \mathbb{R}$$
