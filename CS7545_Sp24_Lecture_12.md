@@ -77,9 +77,9 @@ $$h(x) = \begin{cases}
 -1, \text{else. }
 \end{cases}$$
 
-$\exists$ a set of 3 shattered points? Yes! Can shatter 3 points as long as they are not colinear (A set of 3 points that form a triangle can be classified all 8 ways).
+$\exists$ a set of $3$ shattered points? Yes! Can shatter $3$ points as long as they are not colinear (A set of $3$ points that form a triangle can be classified all $8$ ways).
 
-$\exists$ a set of 4 shattered points? Yes! (choose a rhombus that is not aligned with an axis).
+$\exists$ a set of $4$ shattered points? Yes! (choose a rhombus that is not aligned with an axis).
 
 The convex hull is the smallest convex set containing all points. We prove that no $5$ points can be shattered. 
 
@@ -98,7 +98,7 @@ Put all points on a circle and create a polygon where the number of sides is $\m
 
 $VC(\mathcal{H}) = \infty$. We can adjust the frequency to shatter any number of points.
 
-This is interesting! We only have 1 parameter $\alpha$ in the class, yet the complexity of the class with VC dimension is $\infty.$
+This is interesting! We only have $1$ parameter $\alpha$ in the class, yet the complexity of the class with VC dimension is $\infty.$
 
 ## Homework
 1. **Graded.** What is the VC-dimension of a union of $k$ intervals on the real line?
