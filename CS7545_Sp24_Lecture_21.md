@@ -58,7 +58,7 @@ $$=||\bar{x_t} - x^* ||^2 + \eta_t^2 \frac{1}{K} \sum\_{k=1}^{K} ||\nabla f(x_t^
 
 ##### By $\mu$-strong cvx
 
-2\<a, b\> \leq \gamma ||a||^2 + \frac{1}{\gamma} ||b||^2 \Leftrightarrow ||\sqrt{\gamma} a - \frac{1}{\sqrt{\gamma}}b ||^2
+$$2\< a, b \> \leq \gamma ||a||^2 + \frac{1}{\gamma} ||b||^2 \Leftrightarrow ||\sqrt{ \gamma} a - \frac{1}{\sqrt{\gamma}} b ||^2$$
 
 $$-\<x_t^k - x^* , \nabla f(x_t^k)\> \leq -(f(x_t^k) - f^* ) - \frac{\mu}{2} ||x_t^k - x^* ||^2$$
 
