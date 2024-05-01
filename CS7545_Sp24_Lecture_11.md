@@ -127,7 +127,7 @@ Since every $h \in \mathcal{H}$ takes values in $\\{-1, 1\\}$, we have:
 ```math
 $$\max_{h \in \mathcal{H}}\\|(h(x_1), h(x_2), ..., h(x_m))\\|_2 = \max_{u \in \mathcal{H}\rvert_s} \|u\|_2 = \sqrt{m}$$
 ```
-This is because all vectors of length $m$ containing elements in $\\{-1, 1\\}$ have l2-norm equal to $\sqrt{m}$.
+This is because all vectors of length $m$ containing elements in $\\{-1, 1\\}$ have $\ell_2$-norm equal to $\sqrt{m}$.
 Using definition of Rademacher Complexity: 
 ```math
 \begin{align*}
