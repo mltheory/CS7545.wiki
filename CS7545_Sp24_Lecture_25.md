@@ -1,7 +1,7 @@
 <h1 align=center> CS 7545: Machine Learning Theory -- Spring 2024 </h1>
 <h4 align=center> Instructor: Tyler LaBonte</h4>
 <h4 align=center> Lecturer: Santosh S. Vempala</h4>
-<h2 align=center> Notes based on lecture 25 and the paper "Calibration Language Models Must Hallucinate"</h2>
+<h2 align=center> Notes based on lecture 25 and the paper "Calibrated Language Models Must Hallucinate"</h2>
 <h3 align=center> April 24, 2024 </h3>
 <h4 align=center> Scribes: Hoang Ho, Yinan Huang</h4>
 
