@@ -104,10 +104,10 @@ f(x)-f(y)&\leq \lVert\nabla f(z)\rVert_* \lVert x-y\rVert && \text{by Hölder's 
 &\leq c\lVert x-y\rVert && \text{by the assumption} 
 \end{align*}$$  
 
-$$\begin{align}f_t(w_t) - f_t(w^{\*}) &\leq \langle \nabla f_t(w_t), w_t - w^{\*} \rangle \\
+$$\begin{align*}f_t(w_t) - f_t(w^{\*}) &\leq \langle \nabla f_t(w_t), w_t - w^{\*} \rangle \\
 &=\frac{1}{\eta} \langle w_t - w'_{t+1}, w_t - w^{\*} \rangle \\
 &=\frac{1}{2\eta} (||w_t - w'_{t+1}||^2 + ||w_t - w^\*||^2 -||w'_{t+1} - w^\*||^2)
-\end{align}$$
+\end{align*}$$
 
 Applying the lemma and the update rule, this can be simplified to:
 
