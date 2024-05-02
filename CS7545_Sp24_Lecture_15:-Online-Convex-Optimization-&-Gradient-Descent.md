@@ -99,6 +99,11 @@ $$
 
 Hence, we obtain:
 
+$$\begin{align*}f(x)-f(y)&=\nabla f(z)^\top (x-y) && \text{for some $z$ by Intermediate Value Theorem} \\ 
+f(x)-f(y)&\leq \lVert\nabla f(z)\rVert_* \lVert x-y\rVert && \text{by Hölder's inequality}\\
+&\leq c\lVert x-y\rVert && \text{by the assumption} 
+\end{align*}$$  
+
 $$\begin{align*}
 f_t(w_t) - f_t(w^{\*}) &\leq \langle \nabla f_t(w_t), w_t - w^{\*} \rangle \\
 &=\frac{1}{\eta} \langle w_t - w'_{t+1}, w_t - w^{\*} \rangle \\
