@@ -5,10 +5,22 @@
 <h4 align=center> Scribes: Daniel Zhang and Jade Lintott</h4>
  
 # The Connection to Machine Learning
-Our first task is going to be to connect Hoeffding's inequality to machine learning. But to do that we need a couple concepts and a problem set-up. First we define IID. IID means independent and identically distributed. For example, $X_1,\ldots,X_n\overset{i.i.d.}{\sim}D$ means that $X_1,\ldots,X_n$ are jointly independent, and drawn from the same distribution. 
-Note that the independence here is not just for pairs of variables. Random variables can be pairwise independent but one may not be independent from all of the rest. 
+Our first task is going to be to connect Hoeffding's inequality to machine learning. But to do that we need a couple concepts and a problem set-up. 
+
+**Definition 6.1 Independent and Identically Distributed ([IID](https://en.wikipedia.org/wiki/Independent_and_identically_distributed_random_variables)):** 
+A collection of random variables is independent and identically distributed if each random variable has the same probability distribution as the others and all are mutually independent. 
+
+For example, $X_1,\ldots,X_n\overset{i.i.d.}{\sim}D$ means that $X_1,\ldots,X_n$ are jointly independent, and drawn from the same distribution.  Note that the independence here is not just for pairs of variables. Random variables can be pairwise independent but one may not be independent from all of the rest. 
  
-Now we introduce a regime that is clearly related to sampling, and thus gets us closer to machine learning. Suppose a distribution $D$ has mean $\mu$ and variance $\sigma^2$. Now suppose we draw samples $X_1,\ldots,X_n\overset{i.i.d.}{\sim}D$. Then we can define our sample mean   $\hat{\mu}\_n :=\frac{1}{n}\sum X_i$. An extremely natural question to ask is how big is $|\hat{\mu}-\mu|$? In other words, how far is the mean we observed from the actual mean? We do the following calculation in an attempt to answer that question.
+Now we introduce a regime that is clearly related to sampling, and thus gets us closer to machine learning. 
+
+**Definition 6.2 [Sample mean](https://en.wikipedia.org/wiki/Sample_mean_and_covariance#:~:text=The%20sample%20mean%20is%20the,data%2C%20whether%20collected%20or%20not.):**
+
+$\hat{\mu}\_n :=\frac{1}{n}\sum X_i$
+
+Given a distribution $D$ has mean $\mu$ and variance $\sigma^2$, and suppose we draw samples $X_1,\ldots,X_n\overset{i.i.d.}{\sim}D$. 
+
+An extremely natural question to ask is how big is $|\hat{\mu}-\mu|$? In other words, how far is the mean we observed from the actual mean? We do the following calculation in an attempt to answer that question.
 
 By Jensen's inequality applied to the convex function $f(\cdot)=\cdot^2$ and random variable $Z=|\hat{\mu}_n-\mu|$,
 
@@ -65,7 +77,7 @@ This is a difference between statistics and learning theory. In statistics, we w
 To start, we will pare down our example from a general predictor to binary classification. 
 Let $\chi$ be the input space. Let $D$ be a distribution on $\chi\times\\{-1,1\\}$. Let $h:\chi\to\\{-1,1\\}$ be a hypothesis. We then define the following
 
-**Definition 6.1: [Generalization Error](https://en.wikipedia.org/wiki/Generalization_error#:~:text=For%20supervised%20learning%20applications%20in,values%20for%20previously%20unseen%20data.)**
+**Definition 6.3: [Generalization Error](https://en.wikipedia.org/wiki/Generalization_error#:~:text=For%20supervised%20learning%20applications%20in,values%20for%20previously%20unseen%20data.)**
 
 $$L(h)=\mathbb{P}\_{(x,y)\in D}(h(x)\ne y)=\mathbb{E}\_{(x,y)\sim D}[\mathbb{1}(h(x)\ne y)]$$
 
@@ -84,7 +96,7 @@ This gives a metric for how good our hypothesis is on average over distribution 
 We would like a hypothesis that gives low generalization error. If every $x$ yields a unique $y$, it is possible to get a generalization error of $0$. If two inputs can yield the same output, then the generalization error will necessarily be nonzero.
 We define the following the capture that idea about the uncertainty of the distributions:
 
-**Definition 6.2: Label Noise Function**
+**Definition 6.4: Label Noise Function**
 
 $$\eta(x)=\mathbb{P}(y=1|x)$$
 
@@ -92,7 +104,7 @@ If we are in a deterministic setting, $\eta(x)$ will be $0$ or $1$ for all $x$.
 
 Now it turns out, we already know the best possible predictor. For any distribution, the best binary classifier is the Bayes classifier:
 
-**Definition 6.3: [Bayes Classifier](https://en.wikipedia.org/wiki/Bayes_classifier#:~:text=In%20statistical%20classification%2C%20the%20Bayes,the%20same%20set%20of%20features.)**
+**Definition 6.5: [Bayes Classifier](https://en.wikipedia.org/wiki/Bayes_classifier#:~:text=In%20statistical%20classification%2C%20the%20Bayes,the%20same%20set%20of%20features.)**
 
 $$
 h_{\text{Bayes}}(x) =
@@ -102,7 +114,7 @@ h_{\text{Bayes}}(x) =
 \end{cases}
 $$
 
-**Definition 6.4: [Bayes Error](https://en.wikipedia.org/wiki/Bayes_error_rate#:~:text=In%20statistical%20classification%2C%20Bayes%20error,the%20Bayes%20error%20rate%20exist.)**
+**Definition 6.6: [Bayes Error](https://en.wikipedia.org/wiki/Bayes_error_rate#:~:text=In%20statistical%20classification%2C%20Bayes%20error,the%20Bayes%20error%20rate%20exist.)**
 
 The Bayes error is $L(h_{Bayes})$
 
@@ -117,7 +129,7 @@ $$L(h\_{Bayes})=\min\_h L(h)$$
 
 Now we will prove this. For that we will use the following fact:
 
-**Definition 6.5: [Law of Total Expectation](https://en.wikipedia.org/wiki/Law_of_total_expectation)**
+**Definition 6.7: [Law of Total Expectation](https://en.wikipedia.org/wiki/Law_of_total_expectation)**
 
 $\mathbb{E}[Y]=\mathbb{E}_x(\mathbb{E}_y(Y|X))$
 
