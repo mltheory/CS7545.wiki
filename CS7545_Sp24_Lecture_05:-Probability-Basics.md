@@ -71,7 +71,7 @@ This is an equivalent statement, simply replace $t$ with $\frac{t}{E[X]}$ for $E
 
 When $E[X] = 0$, the result is trivially true from the definition of probability. Note that the new $t$ is still positive because $X$ is non-negative and we have already considered the case when $E[X] = 0$.
 
-Let $Z_t := t\mathbb{1}_{[X \geq t]}$. (Indicator function is $1$ if statement true, 0 otherwise)
+Let $Z_t := t\mathbb{1}_{[X \geq t]}$. ([Indicator function](https://en.wikipedia.org/wiki/Indicator_function) is $1$ if statement true, 0 otherwise)
 
 Note: $Z_t \leq X$. This is easy to show using the two cases below:
 
