@@ -1,7 +1,7 @@
 <h1 align=center> CS 7545: Machine Learning Theory -- Spring 2024 </h1>
 <h4 align=center> Instructor: Tyler LaBonte</h4>
 <h4 align=center> Lecturer: Santosh S. Vempala</h4>
-<h2 align=center> Notes based on lecture 25 and the paper "Calibrated Language Models Must Hallucinate"</h2>
+<h2 align=center> Notes based on Lecture 25 and the paper <a href="https://arxiv.org/abs/2311.14648">"Calibrated Language Models Must Hallucinate</a>"</h2>
 <h3 align=center> April 24, 2024 </h3>
 <h4 align=center> Scribes: Hoang Ho, Yinan Huang</h4>
 
@@ -23,11 +23,11 @@ We assume that each document has at most 1 factor and all training documents are
 
 Some factoids assumptions:
 1. 1 factoid for one doc: $f: X \rightarrow Y$ where $X$ is documents, $Y$ is factoids.
-2. Training distribution $p$: $F := supp(p) \cup \{⊥\}$ where $F$ is facts, $\supp(p) =$ { $y \in Y | p(y) > 0$ }
+2. Training distribution $p$: $F := supp(p) \cup \{⊥\}$ where $F$ is facts, $supp(p) =$ { $y \in Y | p(y) > 0$ }
 3. Spare facts: There exists $s \in R$ such that, with probability 1 over $D_L ∼ D_{world}$:
 $$|F| \leq e^{-s}|H|, s \geq 0$$
-where $H=Y\F$ which is hallucination.
-4. Regularity: $D_{world}$ has regular facts if for all $x_{train} \in \supp(D_{train})$:
+where $H=YF$ which is hallucination.
+4. Regularity: $D_{world}$ has regular facts if for all $x_{train} \in supp(D_{train})$:
 $$Pr[y \in F |x_{train}] = Pr[y′ \in F | x_{train}], \forall y, y' \in U$$
 
 For $r \geq 1$, $D_{world}$ has r-regular-facts if for all $x_{train} \in supp(D_{train})$,
