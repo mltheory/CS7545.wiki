@@ -22,7 +22,7 @@ $F(x) = P(X \leq x)$.
 
 Given a random variable $X$ with a differentiable CDF $F(x)$, then the probability density function (PDF) of $X$ is defined as $f(x) = F'(x)$. 
 
-_Note: it is possible to have a random variable without a PDF (when the CDF is not differentiable)._
+**Note**: it is possible to have a random variable without a PDF (when the CDF is not differentiable).
 
 **Definition 5.4 ([Expectation](https://en.wikipedia.org/wiki/Expected_value))**
 
@@ -59,15 +59,17 @@ $Var(X+Y) = Var(X) + Var(Y)$
 
 The proof of the fact is rather straightforward using the definition of variance given above and then using the fact that $E[XY] = E[X]E[Y]$ when $X$ and $Y$ are independent. This fact will be used since ${(X+Y)}^2$ term will have an $XY$ term.
 
-**Theorem (Markov's Inequality):** For any non-negative random variable $X$,
+**Theorem ([Markov's Inequality](https://en.wikipedia.org/wiki/Markov%27s_inequality)):** For any non-negative random variable $X$,
 
 $$P(X \geq tE[X]) \leq \frac{1}{t} \quad \forall t > 0$$
 
-Below is the motivation for this theorem. Please be aware that the Motivation statements discussed in this notebook will be non-precise and is only to build an intuition.
+**Motivation:** The probability of obtaining a value of $X$ far away from the mean should be lesser (and can be upper bounded) if the obtained value of the random variable is far away from the mean, compared to if the obtained value is closer to the mean. _Example_: If I eat $2$ burgers a day then the probability that I will eat $10$ burgers on a given day will be lesser than 20%.
 
-**Motivation:** The probability of obtaining a value of $X$ far away from the mean should be lesser (and can be upper bounded) if the obtained value of the random variable is far away from the mean, compared to if the obtained value is closer to the mean. Professor gave an example to illustrate this point: If I eat $2$ burgers a day then the probability that I will eat $10$ burgers on a given day will be lesser than 20%.
+**Proof:** We will show $P(X \geq t) \leq \frac{E[X]}{t}$. 
 
-**Proof:** We will show $P(X \geq t) \leq \frac{E[X]}{t}$. This is an equivalent statement, simply replace $t$ with $\frac{t}{E[X]}$ for $E[X] \neq 0$. When $E[X] = 0$, the result is trivially true from the definition of probability. Note that the new $t$ is still positive because $X$ is non-negative and we have already considered the case when $E[X] = 0$.
+This is an equivalent statement, simply replace $t$ with $\frac{t}{E[X]}$ for $E[X] \neq 0$.
+
+When $E[X] = 0$, the result is trivially true from the definition of probability. Note that the new $t$ is still positive because $X$ is non-negative and we have already considered the case when $E[X] = 0$.
 
 Let $Z_t := t\mathbb{1}_{[X \geq t]}$. (Indicator function is $1$ if statement true, 0 otherwise)
 
@@ -83,7 +85,7 @@ $$E[X] \geq E[Z_t] = E[t\mathbb{1}_{[X \geq t]}] = tP(X \geq t)$$
 
 The last equality is true because $Z_t$ is a [bernoulli random variable](https://en.wikipedia.org/wiki/Bernoulli_distribution)
 
-**Theorem (Chebyshev's Inequality):** For any random variable $X$, s.t., $\sigma^2 = var(X) < \infty$,
+**Theorem ([Chebyshev's Inequality](https://en.wikipedia.org/wiki/Chebyshev%27s_inequality)):** For any random variable $X$, s.t., $\sigma^2 = var(X) < \infty$,
 
 $$P(|X - E[X]| \geq t\sigma) \leq \frac{1}{t^2} \quad \forall t > 0$$
 
@@ -100,15 +102,14 @@ $$P(Z \geq t^2\sigma^2) \leq \frac{E[Z]}{t^2\sigma^2} = \frac{\sigma^2}{t^2\sigm
 
 Here we used the equivalent form of Markov's theorem that is discussed in its proof.
 
-**Moment Generating Function (MGF):**
-Professor went briefly over it and presented the [wikipedia page](https://en.wikipedia.org/wiki/Moment-generating_function).
+**Definition 5.7 [Moment Generating Function (MGF)](https://en.wikipedia.org/wiki/Moment-generating_function):**
 
-The MGF of a random variable $X$ is defined as $M_X(t) = E[e^{tX}]$, provided this expectation exists for $t$ in some open neighborhood of 0. The MGF, if it exists, uniquely determines the probability distribution of a random variable.
+$M_X(t) = E[e^{tX}]$
 
-Intuitively, from my understanding, the MGF is a way of encapsulating all the moments (mean, variance, skewness, kurtosis, etc.) of a probability distribution in one function. By taking derivatives of the MGF and evaluating at $t=0$, we can find all the moments of the distribution.
+Provided this expectation exists for $t$ in some open neighborhood of 0. The MGF, if it exists, uniquely determines the probability distribution of a random variable. The MGF is a way of encapsulating all the moments (mean, variance, skewness, kurtosis, etc.) of a probability distribution in one function. By taking derivatives of the MGF and evaluating at $t=0$, we can find all the moments of the distribution.
 
 
-**Definition 5.7 ($\sigma$[-subgaussian](https://en.wikipedia.org/wiki/Sub-Gaussian_distribution)):**
+**Definition 5.8 ($\sigma$[-subgaussian](https://en.wikipedia.org/wiki/Sub-Gaussian_distribution)):**
 
 Let X be a random variable with $E[X] = 0$ that satisfies, for all $\lambda$:
 
@@ -120,15 +121,15 @@ In other words, a random variable is $\sigma$-subgaussian if its moment generati
 
 We use the word *sub*gaussian because gaussian random variables satisfy the above inequality with exact equality. Gaussians are known for having very fast tail decay. As you move several multiples of the variance away from the mean of the distribution, you get a very fast dropoff of the probability distribution. For our purposes, we tend to work not with Gaussians but with bounded random variables, which are very common in machine learning. 
 
-**Theorem (Hoeffding's Lemma):** It turns out that any bounded random variable is going to be subgaussian, and we see this in Hoeffding's Lemma. For any random variable $X \in [a, b]$ with $E[X] = 0$ we have: 
+**Theorem ([Hoeffding's Lemma](https://en.wikipedia.org/wiki/Hoeffding%27s_lemma)):** It turns out that any bounded random variable is going to be subgaussian, and we see this in Hoeffding's Lemma. For any random variable $X \in [a, b]$ with $E[X] = 0$ we have: 
 $$E[e^{\lambda X}] \leq e^{\frac{\lambda^2 (b - a)^2}{8}}$$
 
 That is, $X$ is $\frac{|b - a|}{2}$-subgaussian. In this case $\sigma = \frac{|b - a|}{2}$. The $E[X] = 0$ is just a conveniency and not required for this Lemma; however, this attribute reveals the result in a more simple manner.
 
-**Theorem (Hoeffding's Inequality):**  Let $X_1, ..., X_n$ be independent random variables with $E[X_i] = 0$ and $X_i \in [a_i,b_i]$. Then the following inequality must hold:
+**Theorem ([Hoeffding's Inequality](https://en.wikipedia.org/wiki/Hoeffding%27s_inequality)):**  Let $X_1, ..., X_n$ be independent random variables with $E[X_i] = 0$ and $X_i \in [a_i,b_i]$. Then the following inequality must hold:
 $$P(\sum\limits_{i}^{n}X_i \geq t) \leq \exp (\frac{-2t^2}{\sum_i (a_i - b_i)^2})$$
 
-**Motivation**: can be thought of as the fundamental theorem of statistical learning theory. Although not necessary for Hoeffding's Inequality, we generally assume the random variables $X_1, ..., X_n$ are also identically distributed. However, we prove the general case below. For simplicity, assume the mean of every $X_i$ is $0$. This means that $a_i \leq 0$ and $b_i \geq 0$. We want to show that the probability of the sum of random variables exceeding a threshold $t$ is going to be bounded by something that exponentially decays in terms of this threshold $t$. This looks like Hoeffdings Lemma, and we will use it in our proof! Our proof will utilize Markov's inequalty, exponentiation tricks, independence of random variables, the expectation of a product is the product of the expectation, and a tuning parameter to obtain a correct choice of $\lambda$. The result is often called a [Chernoff bound](https://en.wikipedia.org/wiki/Chernoff_bound).
+**Motivation**: This is considered a core concept in statistical learning theory. We often assume that the random variables $X_1, ..., X_n$ are identically distributed. We prove a general case where the mean of each $X_i$ is $0$, implying $a_i \leq 0$ and $b_i \geq 0$. We want to show that the probability of the sum of random variables exceeding a threshold $t$ decreases exponentially with $t$. Our approach will involve techniques such as Hoeffding's Lemma, Markov's inequality, and exponential bounds. By treating these variables as independent and using a suitable tuning parameter $\lambda$, we derive what is known as the [Chernoff bound](https://en.wikipedia.org/wiki/Chernoff_bound).
 
 Fun Fact: Professor was asked to speak on Chernoff's 98th birthday on why Chernoff bound is important in machine learning.
 
