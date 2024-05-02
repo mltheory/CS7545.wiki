@@ -25,9 +25,9 @@ Note: Spring 2023's lecture notes remain on this wiki, and can be found [here](h
 | 2/15/2024  | [Lecture 10](CS7545_Sp24_Lecture_10) |
 | 2/20/2024  | [Lecture 11](CS7545_Sp24_Lecture_11) |
 | 2/22/2024  | [Lecture 12](CS7545_Sp24_Lecture_12) |
-| 2/27/2024  | [Lecture 13](CS7545_Sp24_Lecture_13) |
-| 2/29/2024  | [Lecture 14](CS7545_Sp24_Lecture_14) |
-| 3/07/2024  | [Lecture 15](CS7545_Sp24_Lecture_15) |
+| 2/27/2024  | [Lecture 13](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_13:-VC%E2%80%90Dimension-Contd.-&-Sauer%E2%80%90Shelah-Lemma) |
+| 2/29/2024  | [Lecture 14](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_14:-Introduction-to-Online-Learning) |
+| 3/07/2024  | [Lecture 15](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_15:-Online-Convex-Optimization-&-Gradient-Descent) |
 | 3/12/2024  | [Lecture 16](CS7545_Sp24_Lecture_16) |
 | 3/14/2024  | [Lecture 17](CS7545_Sp24_Lecture_17) |
 | 3/26/2024  | [Lecture 18](CS7545_Sp24_Lecture_18) |
