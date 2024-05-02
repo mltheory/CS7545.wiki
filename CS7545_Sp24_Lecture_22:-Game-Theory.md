@@ -48,15 +48,21 @@ Consider that a "mixed strategy" for either player is the distribution: $$\vec{p
 \mathbb{E}_{i \in \Delta_p , j in \Delta_q} M_{ij} = \sum_{i=1}^n \sum_{i=1}^m p_i q_i M_{ij} = p^T M q 
 ```
 
-We can write this quantity (nested optimization) in matrix notation. We can write the following:
+We can write this quantity (nested optimization) in matrix notation. 
+
+Now we will try to demonstrate the the following:
 ```math
 \min_{p \in \Delta_n} (\max_{q \in \Delta_m } p^TMq) \geq \max_{q \in \Delta_m } (\min_{p \in \Delta_n}  p^TMq)
 ```
-Two optimizations are happening here. First, we optimize the inner quantity and then the outer quantity. (Because, by optimizing the inner piece, we've sort of "committed" to some $p$ and subsequently optimize the $q$ as a function of this outcome. Thus we have that the P player is playing first in this expression. 
+Two optimizations are happening here. First, we optimize the inner quantity and then the outer quantity. (Because, by optimizing the inner piece, we've sort of "committed" to some $p$ and subsequently optimize the $q$ as a function of this outcome. Thus we have that the P player is playing first in the following expression:
+```math
+\max_{q \in \Delta_m } (\min_{p \in \Delta_n}  p^TMq)
+```
+Logically, this strategy is naturally worse than $\min_{p \in \Delta_n} (\max_{q \in \Delta_m } p^TMq)$, as it allows for your opponent to make to maximize your loss for any strategy you chose. This conclusion is also known as [weak duality](https://en.wikipedia.org/wiki/Weak_duality), which can be used to formally demonstrate this conclusion.
 
-$$\max_q \min_p p^TMq$$
-
+However, with the $M$ in Zero-Sum games, it can be demonstrated that:
+```math
 $$\min_p (\max_q p^TMq) = \max_q (\min_p p^TMq)$$
-
-This result is also known as the [Minimax Theorem](https://en.wikipedia.org/wiki/Minimax_theorem).
+```
+This result is also known as Von Neumann's [Minimax Theorem](https://en.wikipedia.org/wiki/Minimax_theorem).
 
