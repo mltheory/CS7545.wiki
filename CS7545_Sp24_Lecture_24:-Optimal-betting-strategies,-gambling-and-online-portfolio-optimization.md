@@ -1,12 +1,12 @@
 <h1 align=center> CS 7545: Machine Learning Theory -- Spring 2024 </h1>
 <h4 align=center> Instructor: Jacob Abernethy </h4>
-<h2 align=center> Notes for Lecture 24: t</h2>
+<h2 align=center> Notes for Lecture 24: Optimal betting strategies, gambling and online portfolio optimization</h2>
 <h3 align=center> April 18, 2024 </h3>
 <h4 align=center> Scribes: Matthew So </h4>
 
 ## Part 1: Betting
 
-Suppose that you are horse betting across $n$ horses, with a reward of $r_i$ for the $i$-th horse. This means that if you bet \$ 1 on that horse, and the horse wins, you will receive \$ 1 $+ r_i$ dollars, but you will lose all of the money on all of your other bets.
+Suppose that you are horse betting across $n$ horses, with a reward of $r_i$ for the $i$-th horse. This means that if you bet \$1 on that horse, and the horse wins, you will receive 1 + $r_i$ dollars, but you will lose all of the money on all of your other bets.
 
 As it turns out, the optimal betting strategy, assuming that you have perfect information about the probability that each horse will win, is to place bets proportional to the probability that each horse will win, regardless of how large the reward is. The whole proof was not covered in class.
 
@@ -22,7 +22,7 @@ The Constant Rebalanced Portfolio (CRP) says that based on a distribution $\vec{
 
 Cover's Universal Portfolio (CUP) proposes to combine multiple CRPs. This method achieves polynomially worse performance than the best CRP, which is exponential. This means that CUP is only polynomially worse than the best CRP. The difference between CUP and the best CRP worsens as the number of CRPs used increases.
 
-The proof is below.
+**Proof:**
 
 Define $r_t$ as the reward for each stock at time T and $w_t$ as the percent of each stock held at time T (note that $w_t$ sums to 1). Then CUP is designed to optimize 
 
@@ -40,10 +40,10 @@ Algorithm: $\forall w \in \Delta_n$, invest in the average of all constant-weigh
 
 After $T$ steps, for any $w \in \Delta_n, \epsilon \in (0, 1)$, consider $B_\epsilon (w) = \{ \epsilon v + (1 - \epsilon) w: v \in \Delta_n \}$.
 
-Lemma:
+**Lemma 1:**
 Let $w^\*$ be the optimal portfolio. Then for all $w \in B_\epsilon (w^\*)$, $(1 + w^T r_t) \geq (1 - \epsilon) (1 + w^{\*T} r_t)$
 
-Lemma 2: 
+**Lemma 2:** 
 $$\frac{\text{val}(B_\epsilon(w^\*))}{\text{val}(\Delta_n)} \geq \epsilon^{n-1}$$
 
 Thus, the wealth of this strategy is at least
