@@ -3,7 +3,7 @@
 <h2 align=center> Notes for Lecture 04</h2>
 <h3 align=center> January 18, 2024 </h3>
 <h4 align=center> Scribes: Siddharth M. Sundaram, Ricardo J. Velasquez</h4>
-
+ 
 # Announcements
 
 * Tuesday ($\text{23}^{\text{rd}}$ January 2024) may be virtual as Prof. Jake may be out of town. 
