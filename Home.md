@@ -16,9 +16,9 @@ Note: Spring 2023's lecture notes remain on this wiki, and can be found [here](h
 | 1/09/2024  | [Lecture 01](CS7545_Sp24_Lecture_01) |
 | 1/11/2024  | [Lecture 02](CS7545_Sp24_Lecture_02) |
 | 1/16/2024  | [Lecture 03](CS7545_Sp24_Lecture_03) |
-| 1/18/2024  | [Lecture 04](CS7545_Sp24_Lecture_04: Convex Analysis) |
-| 1/23/2024  | [Lecture 05](CS7545_Sp24_Lecture_05: Probability Basics) |
-| 1/25/2024  | [Lecture 06](CS7545_Sp24_Lecture_06: Binary Classification) |
+| 1/18/2024  | [Lecture 04](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_04:-Convex-Analysis) |
+| 1/23/2024  | [Lecture 05](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_05:-Probability-Basics) |
+| 1/25/2024  | [Lecture 06](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_06:-Binary-Classification) |
 | 1/30/2024  | [Lecture 07](CS7545_Sp24_Lecture_07) |
 | 2/1/2024   | [Lecture 08](CS7545_Sp24_Lecture_08) |
 | 2/13/2024  | [Lecture 09](CS7545_Sp24_Lecture_09) |
