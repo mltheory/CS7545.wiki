@@ -6,7 +6,7 @@
 
 [**Pre-recorded lecture on YouTube!**](https://youtu.be/4oMdDsGuqC0?si=2K3jNlf20RFY9xZr)
 
-# Basics of Probability
+# Basics of Probability 
 
 **Definition 5.1 ([Random Variable](https://en.wikipedia.org/wiki/Random_variable))**
 
