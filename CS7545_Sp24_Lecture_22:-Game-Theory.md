@@ -64,5 +64,5 @@ However, with the $M$ in Zero-Sum games, it can be demonstrated that:
 ```math
 $$\min_p (\max_q p^TMq) = \max_q (\min_p p^TMq)$$
 ```
-This result is also known as Von Neumann's [Minimax Theorem](https://en.wikipedia.org/wiki/Minimax_theorem).
+This result is also known as Von Neumann's [Minimax Theorem](https://en.wikipedia.org/wiki/Minimax_theorem). A formal proof of this can be found [here](http://5010.mathed.usu.edu/Fall2018/ZCottrell/Minimax.pdf):
 
