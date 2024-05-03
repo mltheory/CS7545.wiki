@@ -27,7 +27,7 @@ We make the following assumptions in the context of Online Convex Optimization (
 
 1. The decision set $W$ is convex, and for all $t \in$ { $1, 2, \ldots, T$ }, the loss functions $f_t$ are convex.
 2. The set $W$ is bounded, i.e., for all $w, w' \in W, \|w-w'\|_2 \leq D$.
-3. The gradients of the loss functions are bounded, i.e., for all $t \in \{1, 2, \ldots, T\}$, and for all $w \in W, \|\nabla f_t(w)\|_2 \leq G$.
+3. The gradients of the loss functions are bounded, i.e., for all $t \in$ { $1, 2, \ldots, T$ }, and for all $w \in W, \|\nabla f_t(w)\|_2 \leq G$.
 
 # Online Gradient Descent (OGD)
 
@@ -111,7 +111,7 @@ $$- ||w'_{t+1} - w^{\*}||^2).$$
 Applying the lemma and the update rule, this can be simplified to:
 
 $$
-f_t(w_t) - f_t(w^*) \leq \frac{\eta G^2}{2} + \frac{1}{2\eta} ( ||w_t - w^{\*}||^2 - ||w_{t+1} - w^{\*}||^2 ) = m(t)
+f_t(w_t) - f_t(w^*) \leq \frac{\eta G^2}{2} + \frac{1}{2\eta} ( ||w_t - w^{\*}||^2 - ||w_{t+1} - w^{\*}||^2 ) = m(t).
 $$
 
 **Step 2: Summation and Regret Bound**
