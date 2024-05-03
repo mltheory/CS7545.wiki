@@ -105,6 +105,7 @@ f_t(w_t) - f_t(w^{\*}) &\leq \langle \nabla f_t(w_t), w_t - w^{\*} \rangle \\
 \end{align*}$$
 
 $$=\frac{1}{2\eta} (||w_t - w'_{t+1}||^2 + ||w_t - w^{\*}||^2$$
+
 $$- ||w'_{t+1} - w^{\*}||^2).$$
 
 Applying the lemma and the update rule, this can be simplified to:
@@ -122,18 +123,6 @@ R_T &\leq \sum_{t=1}^{T} m(t) \\
 &\leq \frac{\eta G^2 T}{2} + \frac{1}{2\eta} ( ||w_1 - w^\*||^2 - ||w_{T+1} - w^\*||^2) \\
 &\leq \frac{\eta G^2 T}{2} + \frac{D^2}{2\eta}.
 \end{align*}
-$$
-
-$$
-R_T \leq \sum_{t=1}^{T} m(t)
-$$
-
-$$
-\leq \frac{\eta G^2 T}{2} + \frac{1}{2\eta} ( ||w_1 - w^\*||^2 - ||w_{T+1} - w^\*||^2)
-$$
-
-$$
-\leq \frac{\eta G^2 T}{2} + \frac{D^2}{2\eta}.
 $$
 
 Choosing $\eta^* = D/(G\sqrt{T})$, we conclude:
