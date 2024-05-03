@@ -103,7 +103,7 @@ Combining the previous two equations, we get:
 $$\frac{1}{p} \log (a^p) + \frac{1}{q} \log (b^q) \leq \log (\frac{1}{p}a^p + \frac{1}{q} b^q)$$
 And because $`\log`$ is a monotonically increasing function, Young's Inequality follows.
 
-### Homework
+## Homework
 Prove the following norm inequalities. Assume $\mathbf{x} \in \mathbb{R}^N$.
 
 Part a)
