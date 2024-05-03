@@ -103,7 +103,7 @@ $$\min \sum_{t=1}^T f_t(w_t)$$
 
 $\quad$ **Assumption:** The decision set $\mathcal{W} \subseteq \mathbb{R}^d$ is a convex set, and $\forall t \in [T]$, $f_t : \mathcal{W} \rightarrow \mathbb{R}$ is a convex function.
 
-**(_Recall_) First Order Condition of Convexity:**
+**([__Recall__](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_03)) First Order Condition of Convexity:**
 
 $\quad$ For differentiable function $f: \mathcal{W} \rightarrow \mathbb{R}$, $f$ is convex if and only if
 
