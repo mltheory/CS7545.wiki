@@ -125,17 +125,17 @@ We can basically plug each of these and staple them together.
 
 The following is with probability of $1 - \delta$
 
-$$L(h) \leq \hat{L}_{s}(\mathcal{H}) + R(\mathcal{H}) + \sqrt{\frac{\log 1/\delta}{2m}},$$
+$$L(h) \leq \hat{L}_{s}(\mathcal{H}) + R(\mathcal{H}) + \sqrt{\frac{\log 1/\delta}{2m}}$$
 
 because we can replace $2R(\mathcal{F}) = R(\mathcal{H})$
 
-$$L(h) \leq \hat{L}_{s}(\mathcal{H}) + \sqrt{\frac{2\log \Pi(m)}{m}} + \sqrt{\frac{\log 1/\delta}{2m}},$$
+$$L(h) \leq \hat{L}_{s}(\mathcal{H}) + \sqrt{\frac{2\log \Pi(m)}{m}} + \sqrt{\frac{\log 1/\delta}{2m}}$$
 
 by plugging in Rademacher Growth Function Connection by Massart's
 
 $$L(h) \leq \hat{L}_{s}(\mathcal{H}) + \sqrt{\frac{2\log (\frac{em}{d})^{d}}{m}} + \sqrt{\frac{\log 1/\delta}{2m}}$$
 
-$$L(h) \leq \hat{L}_{s}(\mathcal{H}) + \sqrt{\frac{2d\log (\frac{em}{d})}{m}} + \sqrt{\frac{\log 1/\delta}{2m}},$$
+$$L(h) \leq \hat{L}_{s}(\mathcal{H}) + \sqrt{\frac{2d\log (\frac{em}{d})}{m}} + \sqrt{\frac{\log 1/\delta}{2m}}$$
 
 by applying Sauer-Shelah Lemma.
 
@@ -145,7 +145,7 @@ Key Takeaways:
 
 ## Why do we study this? State of MLT Research
 
-Rademacher variables have been there since the 2000s, and VC-dimension has been known since the 1970s. These were created pre-deep learning, as deep learning broke everything. How does it break everything? Let's take a neural network. There is a way to compute the VC(NN) approximately be equal to O(width * depth), where width is the number of parameters per layer and depth is the depth of the network. When looking at networks life GPT, Llama, etc., the VC-dimension is massive (into the quadrillions and more). When looking at the training data for these deep models, they are large but they are still less than the VC-dimension. With these DL models, we do not get the situation where $m >> d$, which is where our generalization bound with VC makes a difference. However, these models still show great performance. 
+Rademacher variables have been there since the 2000s, and VC-dimension has been known since the 1970s. These were created pre-deep learning, as deep learning broke everything. How does it break everything? Let's take a neural network. There is a way to compute the VC(NN) approximately be equal to $O(\text{width * depth})$, where width is the number of parameters per layer and depth is the depth of the network. When looking at networks life GPT, Llama, etc., the VC-dimension is massive (into the quadrillions and more). When looking at the training data for these deep models, they are large but they are still less than the VC-dimension. With these DL models, we do not get the situation where $m >> d$, which is where our generalization bound with VC makes a difference. However, these models still show great performance. 
 
 This tells us a couple things. These bounds analyze in a very worst case scenario, while also not really considering the algorithm. For example, for some of these deep models, there are many ERMs. However, through some gradient descent, one of these ERMs is successful as shown through the performance. There are 2 main questions:
 1. How does gradient descent find the best ERM?
