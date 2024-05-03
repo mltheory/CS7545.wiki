@@ -6,12 +6,12 @@
 
 ## Class Logistics
 
-The one-stop shop for class information is this class Wiki. The wiki is meant to be a public resource that everyone can edit and collaborate on (including non-scribes, if you think the scribes missed anything!). Homework is given before/during/right after class, for every lecture. The homework problem will be in the scribe notes. Homework assignments are due four days before the exams. Grade cutoffs may be adjusted at the end of the semester, but only down (i.e., getting a 90% will guarantee an A). There will be no final exam.
+The one-stop shop for class information is this class Wiki. The wiki is meant to be a public resource that everyone can edit and collaborate on (including non-scribes, if you think the scribes missed anything!). For every lecture, homework is given before/during/right after class. The homework problem will be in the scribe notes. Homework assignments are due four days before the exams. Grade cutoffs may be adjusted at the end of the semester, but only down (i.e., getting a 90% will guarantee an A). There will be no final exam.
 
 ## Norms and Inequalities
 
 ### Linear Algebra Notation
-Here are some of the common definitions and notation for linear algebra concepts used in the class.
+Here are some common definitions and notations for linear algebra concepts used in the class.
 
 #### Variables
 - Vectors are denoted with $\vec{x}$, $\hat{x}$, or just $x$.
@@ -22,13 +22,14 @@ Here are some of the common definitions and notation for linear algebra concepts
 #### Matrices
 - Symmetric matrix: $M \in \mathbb{R}^{n \times n}$ satisfies $M_{ij}=M_{ji} $, or equiv $M = M^T$.
 - Positive Semi-Definite matrix: A matrix $M \in \mathbb{R}^{n \times n}$ is Positive Semi-Definite (PSD) if $\forall \vec{x} \in \mathbb{R}^n$ we have $\vec{x}^T M \vec{x} \geq 0$. Often written as $M \geq 0$. We will assume in this class that all PSD matrices are symmetric unless otherwise noted.
-- Positive Definite matrix (subset of PSD matrices): $M$ is Positive Definite (PD) if $M$ is PSD and $\vec{x}^T M \vec{x} = 0 \iff \vec{x} = 0$. Denoted $M > 0$.
+- Positive Definite matrix (a subset of PSD matrices): $M$ is Positive Definite (PD) if $M$ is PSD and $\vec{x}^T M \vec{x} = 0 \iff \vec{x} = 0$. Denoted $M > 0$.
 
 Fact: 
 - $M \geq 0$ iff all eigenvalues of $M \geq 0$.
 - $M > 0$ iff all eigenvalues of $M > 0$.
 
-### Norms
+### ([Norms](https://en.wikipedia.org/wiki/Norm_(mathematics)))
+
 #### Definition
 A function $||\cdot||$: $\mathbb{R}^n \rightarrow \mathbb{R}$ is a norm iff $\forall \vec{x}, \vec{y} \in \mathbb{R}^n, \forall \alpha \in \mathbb{R}$ we have:
 1. $||\vec{x}|| = 0 \iff x = 0$
@@ -56,7 +57,9 @@ And since we established that the norm of $x$ is 0 only when $x=0$, we arrive at
 
 
 
-### Duals of Norms
+### ([Duals of Norms](https://en.wikipedia.org/wiki/Dual_norm))
+
+
 Given any norm $`||\cdot||`$ on $`\mathbb{R}^n`$, the dual norm $`||\cdot||^*`$ is defined as:
  
 $$||\vec{y}||^* \coloneqq \sup_\{\vec{x} \in \mathbb{R}^n, ||\vec{x}|| \leq 1} \langle x, y \rangle = \sup_\{\vec{x} \in \mathbb{R}^n} \frac{\langle x, y \rangle}{||\vec{x}||} $$
@@ -77,16 +80,16 @@ Examples:
 ### Cauchy-Schwarz Inequality
 Let $x$ and $y$ be vectors in $\mathbb{R}^n$. Then, for all $x$ and $y$, we have:
 
-$$x^Ty \leq ||x||_2 \cdot ||y||_2$$
+$$\boxed{x^Ty \leq ||x||_2 \cdot ||y||_2}$$
 **Exercise:** The Cauchy-Schwarz Inequality can be proven directly from the fact that the 2-norm is dual to itself. Can you think of the proof?
 
-_Aside:_ A large part of theoretical machine learning boils down to establishing inequalities and upper bounds for various problems (i.e., minimizing loss). The success of many machine learning models is derived from provable lower/upper bounds of optimization/minimization metrics.
+_Aside:_ A large part of theoretical machine learning involves establishing inequalities and upper bounds for various problems (i.e., minimizing loss). The success of many machine learning models is derived from provable lower/upper bounds of optimization/minimization metrics.
 
 ### Young's Inequality
 
 Let $`p, q \in (1, \infty), \frac{1}{p} + \frac{1}{q} = 1`$. Then for any $a, b \in \mathbb{R}_{\geq 0}$,
 
-$$ ab \leq \frac{1}{p}a^p + \frac{1}{q}b^q$$
+$$ \boxed{ab \leq \frac{1}{p}a^p + \frac{1}{q}b^q}$$
 
 _Proof_:
 
