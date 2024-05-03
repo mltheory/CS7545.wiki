@@ -77,9 +77,9 @@ $$
 
 The proof consists of two main steps:
 
-**Step 1:** Show that for all $t \in \{1, 2, \ldots, T\}$, we have $f_t(w_t) - f_t(w^*) \leq m(t)$, where $m(t)$ will be defined based on the convexity of $f_t$ and the update rule of P-OGD.
+_Step 1:_ Show that for all $t \in \{1, 2, \ldots, T\}$, we have $f_t(w_t) - f_t(w^*) \leq m(t)$, where $m(t)$ will be defined based on the convexity of $f_t$ and the update rule of P-OGD.
 
-**Step 2:** Demonstrate that $R_T^{\text{P-OGD}} \leq \sum_{t=1:T} m(t) \leq GD\sqrt{T}$.
+_Step 2:_ Demonstrate that $R_T^{\text{P-OGD}} \leq \sum_{t=1:T} m(t) \leq GD\sqrt{T}$.
 
 ## Detailed Proof
 
