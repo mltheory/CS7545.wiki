@@ -29,9 +29,9 @@ To prove $VC(\mathcal{H}) = d$:
 
 2) $\nexists$ a set of size $d + 1$ which is shattered by $\mathcal{H}$.
 
-__Question__: For a given hypothesis class, if a set of size $d$ is shattered, does that imply for all values less than $d$, that there exists a set of that size that is shattered?
+_Question_: For a given hypothesis class, if a set of size $d$ is shattered, does that imply for all values less than $d$, that there exists a set of that size that is shattered?
 
-__Answer__: Yes!
+_Answer_: Yes!
 
 Let's say we have a sample of size d that is shattered. This means that for every $x_{1}, x_{2}, x_{3}, ..., x_{d}$, every possibility is possible. All we have to do is remove a single element, and we have a sample of size $d-1$ that is shattered. We can do this for every value less than $d$, so we now know that if a set of size $d$ is shattered for a given hypothesis class, there exists a set of size $d-1, d-2, d-3, ..$ that is also shattered for the same hypothesis class.
 
@@ -53,9 +53,9 @@ With 4 points, there are 2 cases:
 - Case 1: All four points lie on the convex hull
 - Case 2: At least one point is inside the convex hull
 
-Case 1: If 4 points are vertices on the convex hull, you cannot do alternating classifications (+, -, +, -, ..). If you have less than 4 vertices, you cannot do +1 on the vertices and -1 on everything else.
+_Case 1_: If 4 points are vertices on the convex hull, you cannot do alternating classifications (+, -, +, -, ..). If you have less than 4 vertices, you cannot do +1 on the vertices and -1 on everything else.
 
-Case 2: If we have at least one point inside the convex hull, you cannot do +1 on the vertices of the convex hull, and -1 on the point(s) inside the convex hull. 
+_Case 2_: If we have at least one point inside the convex hull, you cannot do +1 on the vertices of the convex hull, and -1 on the point(s) inside the convex hull. 
 
 Therefore, no set of size 4 is shattered for this hypothesis class, so we have proven that the VC($\mathcal{H}$) = 3
 
