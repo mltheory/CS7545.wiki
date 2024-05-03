@@ -4,9 +4,9 @@
 <h3 align=center> February 1, 2024 </h3>
 <h4 align=center> Scribes: Nitin Vegesna, Yash Kankariya</h4>
 
-## Exam Details:
+# Exam Details:
 No calculator needed. Cheat sheet allowed with "normal" size paper front and back. 
-## Terms:
+# Terms:
  
 Recall $X$ is in input space, $D$ is distribution on $X \times$ \{ -1, 1 \}, $\mathbb{H}$ is Hypothesis Class. 
 
@@ -14,7 +14,7 @@ Recall $X$ is in input space, $D$ is distribution on $X \times$ \{ -1, 1 \}, $\m
 
 Ensures that $\forall \mathbb{H}$, there is a distribution that is at least upper bound mentioned in previous lecture. 
 
-### Generalization error: $$L(h) = Pr[h(x) \neq y]$$
+## Generalization error: $$L(h) = Pr[h(x) \neq y]$$
 
 $$S = {(x_i, y_i)}_i=1^m ~ D^m$$ Remember that S consists of i.i.d variables. 
 
@@ -34,7 +34,7 @@ Prop: $$L(\hat{h}) - L(h^*) \leq 2 \sup_{h \in \mathbb{h}} \left| L(h) - \hat{L}
 
 We now want to bound the supremum, which depends on the sample size $m$. Generally, as m gets larger, the deviation of the sample from the true distribution gets smaller. 
 
-### Important: The following are world's apart. 
+## Important: The following are world's apart. 
 
 1. There exists $m$ such that $\forall h \in \mathbb{H}$ with prob $\geq 1 - \delta$, $\left| L(h) - \hat{L}_S(h) \right| \leq \epsilon$
 
@@ -47,7 +47,7 @@ The first statement looks like CLT/Hoeffding's. Second is more sophisticated, an
 - $\left| L(h) - \hat{L}_S(h) \right|$ is called "uniform distributions"
 - second statement is called "uniform convergence"
 
-## "Uniform Convergence Generalization Bound"
+# "Uniform Convergence Generalization Bound"
 
 Prop: Let $\mathbb{H}$ be a set of functions mapping $h$ to $\{-1, 1\}$, such that $|\mathbb{H}| < \infty$.
 
@@ -62,7 +62,7 @@ Key term: $\sqrt{\log\left| \mathbb{H} \right|/m}$
 
 Big research question: How to deal with infinite sized hypothesis classes. 
 
-### Proof: 
+## Proof: 
 
 We want to find $\epsilon$ such that $$Pr[\forall h \in H, L(h) - \hat{L}_S(h) \leq \epsilon] \geq 1 - \delta$$
 
@@ -91,20 +91,20 @@ $$-2m\epsilon^2 \leq log(\delta /  \left| H \right|)$$
 
 $$\epsilon \leq \sqrt{-\frac{\delta / \left| H \right|}{2m}} = \sqrt{\frac{log(\left| H \right|) + log(1/\delta)}{2m}}$$
 
-### Complexity of $\mathbb{H}$
+## Complexity of $\mathbb{H}$
 
 Complexity of $\mathbb{H}$ correlates with size of $\mathbb{H}$ but what is complexity of infinite sized class. Can't use size, so we must have another evaluation metric.
 
 Generalize  $\mathbb{H}$ to $\mathbb{F}$ which is the set of functions $f$ mapping $X \to \mathbb{R}$.
 
-#### Rademacher random variable: 
+## Rademacher random variable: 
 
 $$\sigma_i = \begin{cases} 
 +1 & \text{with prob } 1/2 \\
 -1 & \text{otherwise }
 \end{cases}$$
 
-#### Rademacher random vector:
+### Rademacher random vector:
 
 $$\sigma = (\sigma_1, ..., \sigma_m) \text{ independent}$$
 
@@ -120,13 +120,13 @@ $$\mathbb{R}(\mathbb{F}) = \underset{\mathcal{S -> D^m}}{\mathbb{E}}[\hat{R}_S(\
 
 $$\mathbb{R}(\mathbb{F}) \text{ is real number, and the higher it is, the more complex } \mathbb{F} \text{ is} $$
 
-#### Interpretation 1: $\sigma$ partitions $S$
+### Interpretation 1: $\sigma$ partitions $S$
 
 $$\mathbb{R}(\mathbb{F}) = \frac{1}{m} \underset{\mathcal{\sigma}}{\mathbb{E}}[\underset{\mathcal{f \in \mathbb{F}}}{\sup}(  \underset{\mathcal{i: \sigma_i = 1}}{\sum}^m \sigma_i f(x_i) - \underset{\mathcal{j: \sigma_j = -1}}{\sum}^m \sigma_j f(x_j))]$$
 
 Think of it as measuring how different the total function values can be with a random partition of $S$. 
 
-#### Interpretation 2: Write $\vec{f} = (f(x_1), ..., f(x_n))$
+### Interpretation 2: Write $\vec{f} = (f(x_1), ..., f(x_n))$
 
 $$\hat{R}_S(\mathbb{F}) = \frac{1}{m} \underset{\mathcal{\sigma}}{\mathbb{E}}[\underset{\mathcal{f \in \mathbb{F}}}{\sup} 
 \langle\sigma, \vec{f}\rangle]$$
@@ -134,7 +134,7 @@ $$\hat{R}_S(\mathbb{F}) = \frac{1}{m} \underset{\mathcal{\sigma}}{\mathbb{E}}[\u
 Think of it as measuring how well $\mathbb{F}$ can correlate with Rademacher random noise. 
 
 
-## Homework
+# Homework
 
 In lecture we showed the following one-sided uniform convergence generalization bound: for $\mathcal{H}\subseteq \\{h:\mathcal{X}\to\\{-1,1\\}\\}$ such that $|\mathcal{H}|<\infty$ and any $\delta>0$, with probability at least $1-\delta$ over $S\sim\mathcal{D}^m$, the following holds for all $h\in\mathcal{H}$:
 $$L(h)\leq \widehat{L}_S(h)+\sqrt{\frac{\log|\mathcal{H}|+\log 1/\delta}{2m}}.$$
