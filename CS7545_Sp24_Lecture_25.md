@@ -41,7 +41,7 @@ $$\forall z \in [0, 1], E[p(y) | g(y) = z] = z$$
 
 (Approx Calibration) $V_b(g) := \\{B_{[0, t_1]}, B_{(t_1, t_2]}, ..., B_{(t_{b-1}, t_b]}\\}$ where $t_i = \sup\\{z \in [0, 1] | \sum_{y:g(y) \leq z} g(y) \leq i/b\\}$
 
-(Miscalibration) The miscalibration of $g$ with respect to $p$ is $Mis_{b}(g, p) := ||p^{V_{b}(g)} - g||_{TV}=\sum_{B}$.
+(Miscalibration) The miscalibration of $g$ with respect to $p$ is $Mis_{b}(g, p) := ||p^{V_{b}(g)} - g||_{TV}=\sum\_{B}$.
 
 ## 5. Main theorem
 Fix $\theta \in [0, 1], b,n \in \mathbb{N}, r,s \in \mathbb{R}$. Then for any algorithm $A: X^n \rightarrow \Delta(X)$, with probability $\geq 1 - \theta$ over $D_L ~ D_{world}$ and $x_{train} ~ D_{L}^{\times n}$,
