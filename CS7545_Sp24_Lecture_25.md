@@ -6,7 +6,7 @@
 <h4 align=center> Scribes: Hoang Ho, Yinan Huang</h4>
 
 ## 1. What is a Language Model?
-A Language Model is simply a probability distribution $D$ over sequences of tokens, i.e., words or other character sequences. More formally, a Language Model is defined as $D_L ∈ \Delta(X)$ over documents (i.e., strings of text) $x \in X$.
+A Language Model is simply a probability distribution $D$ over sequences of tokens, i.e., words or other character sequences. More formally, let $X$ be the set of all documents (i.e., strings of text) and $\Delta(X)$ be the set of all probabilistic distributions. A Language Model is defined as $D_L ∈ \Delta(X)$.
 
 
 ## 2. What is hallucination?
