@@ -86,7 +86,7 @@ Suppose $\mathcal{H} = \\{ h : \mathcal{X} \rightarrow \\{-1, 1\\} \\}$. Then, $
 
 $$L(h) \leq \hat{L_s}(h) + \mathfrak{R}(\mathcal{F}) + \sqrt{\frac{\log \frac{1}{\delta}}{2m}} \qquad (3)$$
 
-$$L(h) \leq \hat{L_s}(h) + \hat{R_s}(\mathcal{F}) + 3\sqrt{\frac{\log \frac{2}{\delta}}{2m}} \qquad (4) $$
+$$L(h) \leq \hat{L_s}(h) + \mathfrak{R}_s(\mathcal{F}) + 3\sqrt{\frac{\log \frac{2}{\delta}}{2m}} \qquad (4) $$
 
 **Proof Sketch:** Create mapped set $f = \\{(x, y) \mapsto \mathbb{1}(h(x) \neq y) : h \in \mathcal{H}\\}$, which we previously defined as the "loss class" with respect to the $0, 1$ loss. This enables us to move from our hypothesis class which labels data points from $\\{-1, 1\\}$ to a set which bounds our outputs in $[0, 1]$, which is a requirement to apply the previous theorem.
 
