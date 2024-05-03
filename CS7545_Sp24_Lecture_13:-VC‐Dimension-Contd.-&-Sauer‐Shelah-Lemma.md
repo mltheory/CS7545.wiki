@@ -19,9 +19,9 @@ This is for binary classification. You can replace the 2 with the number of clas
 
 $$|\mathcal{H}|s| = 2^{m}$$
 
-The above means that the set S is shattered.
+The above means that the set $S$ is shattered.
 
-$VC(\mathcal H)$ is the maximum value d in which there exists a sample of size d which is shattered.
+$VC(\mathcal H)$ is the maximum value $d$ in which there exists a sample of size $d$ which is shattered.
 
 To prove $VC(\mathcal{H}) = d$:
 
@@ -29,9 +29,9 @@ To prove $VC(\mathcal{H}) = d$:
 
 2) $\nexists$ a set of size $d + 1$ which is shattered by $\mathcal{H}$.
 
-Question: For a given hypothesis class, if a set of size d is shattered, does that imply for all values less than d, that there exists a set of that size that is shattered?
+__Question__: For a given hypothesis class, if a set of size $d$ is shattered, does that imply for all values less than $d$, that there exists a set of that size that is shattered?
 
-Answer: Yes!
+__Answer__: Yes!
 
 Let's say we have a sample of size d that is shattered. This means that for every $x_{1}, x_{2}, x_{3}, ..., x_{d}$, every possibility is possible. All we have to do is remove a single element, and we have a sample of size $d-1$ that is shattered. We can do this for every value less than $d$, so we now know that if a set of size $d$ is shattered for a given hypothesis class, there exists a set of size $d-1, d-2, d-3, ..$ that is also shattered for the same hypothesis class.
 
@@ -63,27 +63,27 @@ Therefore, no set of size 4 is shattered for this hypothesis class, so we have p
 
 We will have n points: $e_{i} = (0, ..., 1, ..., 0)$, where the $i^{\text{th}}$ coordinate is 1 and the rest are 0.
 
-Our prediction is still $sgn(w^{T}x + b)$. For every classification, we can set the $w_{i} = y_{i}$, where $y_{i}$ is 1 or -1, the label of the point $e_i$. If we set $b=0$, we get that $sgn(y^Te_i) = y_i$. Thus, we have shown that all permutations are possible with this set of points, so we can say that for this hypothesis class, the set of size n is shattered.
+Our prediction is still $sgn(w^{T}x + b)$. For every classification, we can set the $w_{i} = y_{i}$, where $y_{i}$ is 1 or -1, the label of the point $e_i$. If we set $b=0$, we get that $sgn(y^Te_i) = y_i$. Thus, we have shown that all permutations are possible with this set of points, so we can say that for this hypothesis class, the set of size $n$ is shattered.
 
-Let's see if we can shatter n + 1 points.
+Let's see if we can shatter $n + 1$ points.
 
-We can take the same example as with n points with an adjustment to include the origin. The weights we keep the same as with n points, except now, we add a bias of $y_{0}/2$, where $y_{0}$ is what the classification for the origin needs to be in the permutation. Why does this work? This works for the n points that are not the origin, because $|y_{0}/2| < 1$, so it will never change the sign. Therefore, we can do all classifications on the n points. We can also do all permutations for the origin because $sgn(y_{0}/2) = y_{0}$. We have shown that all permutations are positive with this set of points, so we can say that for this hypothesis class, the set of size n + 1 is shattered.
+We can take the same example as with n points with an adjustment to include the origin. The weights we keep the same as with n points, except now, we add a bias of $y_{0}/2$, where $y_{0}$ is what the classification for the origin needs to be in the permutation. Why does this work? This works for the n points that are not the origin, because $|y_{0}/2| < 1$, so it will never change the sign. Therefore, we can do all classifications on the n points. We can also do all permutations for the origin because $sgn(y_{0}/2) = y_{0}$. We have shown that all permutations are positive with this set of points, so we can say that for this hypothesis class, the set of size $n + 1$ is shattered.
 
-We will now make the claim that VC(Halfspaces in $\mathbb{R}^{n}$) = n + 1.
+We will now make the claim that VC(Halfspaces in $\mathbb{R}^{n}$) = $n + 1$.
 
-To prove this, we need to show that there does not exist a set of size n + 2 that is shattered with the hypothesis class. For this, we will introduce a new theorem.
+To prove this, we need to show that there does not exist a set of size $n + 2$ that is shattered with the hypothesis class. For this, we will introduce a new theorem.
 
-**[Radon's Theorem](https://en.wikipedia.org/wiki/Radon%27s_theorem#:~:text=In%20geometry%2C%20Radon's%20theorem%20on,Radon%20point%20of%20the%20set.): Any set of n + 2 points in $\mathbb{R}^{n}$ can be partitioned into 2 sets $X_{1}$ and $X_{2}$ such that the convex hull of $X_{1}$ and $X_{2}$ intersect $\rightarrow Conv(X_{1}) \cap Conv(X_{2}) \neq \emptyset$**
+**[Radon's Theorem](https://en.wikipedia.org/wiki/Radon%27s_theorem#:~:text=In%20geometry%2C%20Radon's%20theorem%20on,Radon%20point%20of%20the%20set.): Any set of $n + 2$ points in $\mathbb{R}^{n}$ can be partitioned into 2 sets $X_{1}$ and $X_{2}$ such that the convex hull of $X_{1}$ and $X_{2}$ intersect $\rightarrow Conv(X_{1}) \cap Conv(X_{2}) \neq \emptyset$**
 
 We can show an example in 2 dimensions. Let's say we have 4 points in a square. If we put the top-right corner and bottom-left corner in 1 set and the top-left corner and bottom-right corner in 1 set, we have intersecting convex hulls.
 
 **Note: Radon's Theorem states that there exists at least 1 partition such that the convex hulls intersect, NOT that every partition results in convex hulls intersecting.
 
-We can use this to show that we cannot shatter n + 2 points in our halfspace example.
+We can use this to show that we cannot shatter $n + 2$ points in our halfspace example.
 
 Given: If $X_{1}, X_{2}$ are separated by a hyperplane, where points in $X_{1}$ are positive and $X_{2}$ are negative (or vice versa), the convex hulls are separated.
 
-We know that by Radon, that there exists a partition such that $X_{1}, X_{2}$ have intersecting hulls. This means that we cannot separate the points by a hyperplane, which means this partition (permutation of classification of points) cannot be achieved by the hypothesis class. This shows that not all permutations are possible, and therefore VC($\mathcal{H}$) = n + 1
+We know that by Radon's Theorem, that there exists a partition such that $X_{1}, X_{2}$ have intersecting hulls. This means that we cannot separate the points by a hyperplane, which means this partition (permutation of classification of points) cannot be achieved by the hypothesis class. This shows that not all permutations are possible, and therefore VC($\mathcal{H}$) = $n + 1.$
 
 # Sauer-Shelah Lemma
 
@@ -91,7 +91,7 @@ We know that by Radon, that there exists a partition such that $X_{1}, X_{2}$ ha
 
 - This provides a much better bound for $\Pi_{\mathcal{H}}(m)$ than $2^{m} \rightarrow \Sigma_{i=0}^{m} \binom{m}{i} = 2^m$
 
-**Corollary: Suppose VC($\mathcal{H}$) = d. For $m \geq d$, $\Pi_{\mathcal{H}}(m) \leq (\frac{em}{d})^{d} = O(m^d)$**
+**Corollary: Suppose VC($\mathcal{H}$) = $d$. For $m \geq d$, $\Pi_{\mathcal{H}}(m) \leq (\frac{em}{d})^{d} = O(m^d)$**
 
 The growth function has 2 behaviors:
 1. If $VC(\mathcal H)=\infty$, then $\Pi_\mathcal H(m) = 2^m$.
@@ -103,7 +103,7 @@ Why is this important? This tells us that the growth function after the VC dimen
 
 **Theorem: Uniform Convergence VC Dimension Bound**
 
-Let $\mathcal{H} \subseteq \{h: X \rightarrow [-1, 1]\}$ with VC($\mathcal{H}$) = d, where $d < \infty$
+Let $\mathcal{H} \subseteq \{h: X \rightarrow [-1, 1]\}$ with VC($\mathcal{H}$) = $d$, where $d < \infty$
 
 Then for $\delta > 0$, with probability $\geq 1 - \delta$ over $S$ ~ $D^{m}$ for $h \in \mathcal{H}$: 
 $L(h) \leq \hat{L}_{s}(h) + \sqrt{\frac{2d \log(\frac{em}{d})}{m}} + \sqrt{\frac{\log(1/\delta)}{2m}}$
