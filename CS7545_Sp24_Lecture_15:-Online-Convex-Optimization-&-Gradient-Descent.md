@@ -104,6 +104,8 @@ f(x)-f(y)&\leq \lVert\nabla f(z)\rVert_* \lVert x-y\rVert && \text{by Hölder's 
 &\leq c\lVert x-y\rVert && \text{by the assumption} 
 \end{align*}$$  
 
+$$\frac{1}{2\eta} (||w_t - w'_{t+1}||^2 + ||w_t - w^{*}||^2 - ||w'_{t+1} - w^{*}||^2)$$
+
 $$\begin{align*}
 \frac{1}{2\eta} (||w_t - w'_{t+1}||^2 + ||w_t - w^{*}||^2 - ||w'_{t+1} - w^{*}||^2)
 \end{align*}$$
