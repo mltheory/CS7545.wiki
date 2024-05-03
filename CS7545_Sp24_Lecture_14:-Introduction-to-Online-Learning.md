@@ -116,7 +116,7 @@ The important takeaway from this theorem is that there is a linear lower bound f
     2. Convexity defines a tractable case for optimization (we cannot solve optimization efficiently in general).
     3. We can use convexity as a tool for understanding why algorithms work. We often use assumptions like local convexity to understand the non-convex case.
 
-* Performance Measure: Regret
+* Performance Measure: _Regret_
     - The regret of algorithm $\mathcal{A}$ after $T$ iterations is defined as: 
     $$\text{Reg}\_T ^{\mathcal{A}} := {\sum_{t=1}^T f_t(w_t)} - \min_{w \in \mathcal{W}} \sum_{t=1}^T f_t(w)$$
     - Regret is the difference between the cumulative loss across our decisions and the best possible loss in hindsight.
