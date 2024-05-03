@@ -55,7 +55,7 @@ $$
 There's two optimizations happening. First, we optimize the inner quantity and then the outer quantity.(Because the, the optimizing the inner piece, we've sort of "committed" to some $p$ and subsequently optimize the $q$ as a function of this outcome. Thus we have that the P player is playing first in this expression. 
 
 
-Now, if I wrote over here 
+Now, 
 
 $$
 \begin{equation}
