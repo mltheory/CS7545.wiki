@@ -61,13 +61,13 @@ Therefore, no set of size 4 is shattered for this hypothesis class, so we have p
 
 ## Extension: Halfspaces in $\mathbb{R}^{n}$
 
-We will have n points: $e_{i} = (0, ..., 1, ..., 0)$, where the $i^{\text{th}}$ coordinate is 1 and the rest are 0.
+We will have $n$ points: $e_{i} = (0, ..., 1, ..., 0)$, where the $i^{\text{th}}$ coordinate is 1 and the rest are 0.
 
 Our prediction is still $sgn(w^{T}x + b)$. For every classification, we can set the $w_{i} = y_{i}$, where $y_{i}$ is 1 or -1, the label of the point $e_i$. If we set $b=0$, we get that $sgn(y^Te_i) = y_i$. Thus, we have shown that all permutations are possible with this set of points, so we can say that for this hypothesis class, the set of size $n$ is shattered.
 
 Let's see if we can shatter $n + 1$ points.
 
-We can take the same example as with n points with an adjustment to include the origin. The weights we keep the same as with n points, except now, we add a bias of $y_{0}/2$, where $y_{0}$ is what the classification for the origin needs to be in the permutation. Why does this work? This works for the n points that are not the origin, because $|y_{0}/2| < 1$, so it will never change the sign. Therefore, we can do all classifications on the n points. We can also do all permutations for the origin because $sgn(y_{0}/2) = y_{0}$. We have shown that all permutations are positive with this set of points, so we can say that for this hypothesis class, the set of size $n + 1$ is shattered.
+We can take the same example as with $n$ points with an adjustment to include the origin. The weights we keep the same as with $n$ points, except now, we add a bias of $y_{0}/2$, where $y_{0}$ is what the classification for the origin needs to be in the permutation. Why does this work? This works for the $n$ points that are not the origin, because $|y_{0}/2| < 1$, so it will never change the sign. Therefore, we can do all classifications on the $n$ points. We can also do all permutations for the origin because $sgn(y_{0}/2) = y_{0}$. We have shown that all permutations are positive with this set of points, so we can say that for this hypothesis class, the set of size $n + 1$ is shattered.
 
 We will now make the claim that VC(Halfspaces in $\mathbb{R}^{n}$) = $n + 1$.
 
@@ -97,7 +97,7 @@ The growth function has 2 behaviors:
 1. If $VC(\mathcal H)=\infty$, then $\Pi_\mathcal H(m) = 2^m$.
 2. If $VC(\mathcal H)=d < \infty$, then $\Pi_\mathcal H(m) = 2^m$ for $m< d$, $\Pi_\mathcal H(m) = O(m^d)$ for $m\geq d$.
 
-Why is this important? This tells us that the growth function after the VC dimension grows polynomially as a function of m, rather than exponentially as a function of m. If the VC dimension is infinite, then the growth function will just grow exponentially forever.
+Why is this important? This tells us that the growth function after the VC dimension grows polynomially as a function of $m$, rather than exponentially as a function of $m$. If the VC dimension is infinite, then the growth function will just grow exponentially forever.
 
 # Rachemacher Complexity and VC-Dimension
 
@@ -108,7 +108,7 @@ Let $\mathcal{H} \subseteq \{h: X \rightarrow [-1, 1]\}$ with VC($\mathcal{H}$) 
 Then for $\delta > 0$, with probability $\geq 1 - \delta$ over $S$ ~ $D^{m}$ for $h \in \mathcal{H}$: 
 $L(h) \leq \hat{L}_{s}(h) + \sqrt{\frac{2d \log(\frac{em}{d})}{m}} + \sqrt{\frac{\log(1/\delta)}{2m}}$
 
-The key term is $\frac{d}{m}$. To get a good bound, we need $m >> d$. We know that the generalization error is bound by 1, so if m and d are relatively equal, our upper bound will be so high that it will not give us any meaningful information. This shows us why we need $m >> d$.
+The key term is $\frac{d}{m}$. To get a good bound, we need $m >> d$. We know that the generalization error is bound by 1, so if $m$ and $d$ are relatively equal, our upper bound will be so high that it will not give us any meaningful information. This shows us why we need $m >> d$.
 
 We can also remove the log factors (outside the scope of this class and is very hard), which leads us to:
 
@@ -118,26 +118,26 @@ $L(h) \leq \hat{L}_{s}(h) + O(\sqrt{\frac{d}{m}})$
 
 We use 3 specific Tools:
 1) Rademacher Generalization Bound: $L(f) \leq \hat{L}_{s}(F) + 2R(F) + \sqrt{\frac{\log 1/\delta}{2m}}$
-2) Rademacher Growth Function Connection By Massart: $R(\mathcal{H}) \leq \sqrt{\frac{2 log(\Pi_{\mathcal{H}}(m))}{m}}$
-3) Sauer Shelah Lemma: $\Pi_{\mathcal{H}}(m) \leq (\frac{em}{d})^{d}$
+2) Rademacher Growth Function Connection by Massart: $R(\mathcal{H}) \leq \sqrt{\frac{2 log(\Pi_{\mathcal{H}}(m))}{m}}$
+3) Sauer-Shelah Lemma: $\Pi_{\mathcal{H}}(m) \leq (\frac{em}{d})^{d}$
 
 We can basically plug each of these and staple them together.
 
 The following is with probability of $1 - \delta$
 
-$$L(h) \leq \hat{L}_{s}(\mathcal{H}) + R(\mathcal{H}) + \sqrt{\frac{\log 1/\delta}{2m}}$$
+$$L(h) \leq \hat{L}_{s}(\mathcal{H}) + R(\mathcal{H}) + \sqrt{\frac{\log 1/\delta}{2m}},$$
 
 because we can replace $2R(\mathcal{F}) = R(\mathcal{H})$
 
-$$L(h) \leq \hat{L}_{s}(\mathcal{H}) + \sqrt{\frac{2\log \Pi(m)}{m}} + \sqrt{\frac{\log 1/\delta}{2m}}$$
+$$L(h) \leq \hat{L}_{s}(\mathcal{H}) + \sqrt{\frac{2\log \Pi(m)}{m}} + \sqrt{\frac{\log 1/\delta}{2m}},$$
 
-by plugging in Rademacher Growth Function Connection By Massart's
+by plugging in Rademacher Growth Function Connection by Massart's
 
 $$L(h) \leq \hat{L}_{s}(\mathcal{H}) + \sqrt{\frac{2\log (\frac{em}{d})^{d}}{m}} + \sqrt{\frac{\log 1/\delta}{2m}}$$
 
-$$L(h) \leq \hat{L}_{s}(\mathcal{H}) + \sqrt{\frac{2d\log (\frac{em}{d})}{m}} + \sqrt{\frac{\log 1/\delta}{2m}}$$
+$$L(h) \leq \hat{L}_{s}(\mathcal{H}) + \sqrt{\frac{2d\log (\frac{em}{d})}{m}} + \sqrt{\frac{\log 1/\delta}{2m}},$$
 
-by plugging Sauer Shelah Lemma.
+by applying Sauer-Shelah Lemma.
 
 Key Takeaways: 
 1. If $VC(\mathcal H)=\infty$, there is no guarantee for a generalization bound. 
