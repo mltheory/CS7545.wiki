@@ -36,7 +36,7 @@ $$- \log \text{ratio} := Reg_T = \sum_{t=1}^T - \log (1 + r_t^T w_t) - \min_{w \
 
 **Theorem:** There exists an algorithm s.t. for any $r_1, ..., r_T$, $Reg_T \leq n \log T$. 
 
-Algorithm: $\forall w \in \Delta_n$, invest in the average of all constant-weighted portfolios weighted by their performances. This is equivalent to buying an infinitesimally small part of every possible CRP, weighted by performance.
+**Algorithm:** $\forall w \in \Delta_n$, invest in the average of all constant-weighted portfolios weighted by their performances. This is equivalent to buying an infinitesimally small part of every possible CRP, weighted by performance.
 
 After $T$ steps, for any $w \in \Delta_n, \epsilon \in (0, 1)$, consider $B_\epsilon (w) = \{ \epsilon v + (1 - \epsilon) w: v \in \Delta_n \}$.
 
