@@ -112,7 +112,7 @@ The key term is $\frac{d}{m}$. To get a good bound, we need $m >> d$. We know th
 
 We can also remove the log factors (outside the scope of this class and is very hard), which leads us to:
 
-$L(h) \leq \hat{L}_{s}(h) + O(\sqrt{\frac{d}{m}})$
+$$L(h) \leq \hat{L}_{s}(h) + O(\sqrt{\frac{d}{m}})$$
 
 **Proof:**
 
