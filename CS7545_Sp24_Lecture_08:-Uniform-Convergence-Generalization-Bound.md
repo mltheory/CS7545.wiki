@@ -20,11 +20,24 @@ $$S = {(x_i, y_i)}_i=1^m ~ D^m$$ Remember that S consists of i.i.d variables.
 
 Empirical error: $$\hat{L}_s(h)= \frac{1}{m} \sum _{i=1}^m \mathbb{1} (h(x_i)\neq y_i)$$
 
-ERM:  $$\hat{h} = argmin_{h \in \mathbb{H}} \hat{L}_s(h)$$
+ERM:  
+```math
+\begin{align*}
 
-$$h^* = argmin_{h \in \mathbb{H}} L(h)$$
+\hat{h} 
 
-$$L(\hat{h}) - L(h) = (L(\hat{h}) - L(h^\*)) + (L(h^\*) - L(h))$$
+&= argmin_{h \in \mathbb{H}} \hat{L}_s(h) \\
+
+h^*
+
+&= argmin_{h \in \mathbb{H}} L(h) \\
+
+L(\hat{h}) - L(h)
+
+&= (L(\hat{h}) - L(h^*)) + (L(h^*) - L(h))
+
+\end{align*}
+```
 
 Estimation error: $(L(\hat{h}) - L(h^\*))$
 
@@ -70,9 +83,15 @@ Equivalent to $$Pr[\exists h \in H, L(h) - \hat{L}_S(h) \geq \epsilon] \leq \del
 
 LHS can be written as: $Pr[\cup_{h \in \mathbb{H}} (L(h) - \hat{L}_S(h) \geq \epsilon)]$
 
-$$Pr[\cup x_i] \leq \sum Pr[x_i]$$
+```math
+\begin{align*}
+Pr[\cup x_i] 
+& \leq \sum Pr[x_i] \\
 
-$$\textbf{** } Pr[\cup_{h \in \mathbb{H}} (L(h) - \hat{L}_S(h) \geq \epsilon)] \leq \sum_h Pr[(L(h) - \hat{L}_S(h) \geq \epsilon)]$$
+\textbf{** } Pr[\cup_{h \in \mathbb{H}} (L(h) - \hat{L}_S(h) \geq \epsilon)] 
+&\leq \sum_h Pr[(L(h) - \hat{L}_S(h) \geq \epsilon)]
+\end{align*}
+```
 
 Recall Hoeffding's $z_1, ..., z_m$ are independent random variables in $[a_i, b_i]$, 
 $$Pr[\mathbb{E}[\frac{1}{m}\sum z_i] - \frac{1}{m} \sum z_i \geq \epsilon] \leq exp(\frac{-2(m \epsilon)^2}{\sum_m (a_i - b_i)^2})$$
@@ -83,13 +102,21 @@ By Hoeffding's: $$Pr[(L(h) - \hat{L}_S(h) \geq \epsilon)] \leq exp(\frac{-2(m \e
 
 Returning to ** equation: $$Pr[\cup_{h \in \mathbb{H}} (L(h) - \hat{L}_S(h) \geq \epsilon)] \leq \sum_h exp(-2m\epsilon^2) = \left| H \right| exp(-2m\epsilon^2)$$
 
-$$\text{Want } \left| H \right| exp(-2m\epsilon^2) \leq \delta$$
+Want $\left| H \right| exp(-2m\epsilon^2) \leq \delta$
 
-$$\text{Solve for } \epsilon$$
+Solve for $\epsilon$
 
-$$-2m\epsilon^2 \leq log(\delta /  \left| H \right|)$$
+```math
+\begin{align*}
 
-$$\epsilon \leq \sqrt{-\frac{\delta / \left| H \right|}{2m}} = \sqrt{\frac{log(\left| H \right|) + log(1/\delta)}{2m}}$$
+-2m\epsilon^2 
+&\leq log(\delta /  \left| H \right|)\\
+
+\epsilon \leq \sqrt{-\frac{\delta / \left| H \right|}{2m}} 
+&= \sqrt{\frac{log(\left| H \right|) + log(1/\delta)}{2m}}
+
+\end{align*}
+```
 
 ## Complexity of $\mathbb{H}$
 
