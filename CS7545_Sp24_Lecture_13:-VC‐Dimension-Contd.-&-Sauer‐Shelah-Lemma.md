@@ -45,7 +45,7 @@ Any 3 points that are non-collinear can be shattered. If we want to classify the
 
 Let's make the claim that VC($\mathcal{H}$) = 3.
 
-We now need to prove that a set of size d + 1 is not shattered.
+We now need to prove that a set of size $d + 1$ is not shattered.
 
 Let's take a set of 4 points; can we shatter them?
 
@@ -61,7 +61,7 @@ Therefore, no set of size 4 is shattered for this hypothesis class, so we have p
 
 ## Extension: Halfspaces in $\mathbb{R}^{n}$
 
-We will have n points: $e_{i} = (0, ..., 1, ..., 0)$, where the ith coordinate is 1 and the rest are 0.
+We will have n points: $e_{i} = (0, ..., 1, ..., 0)$, where the $i^{\text{th}}$ coordinate is 1 and the rest are 0.
 
 Our prediction is still $sgn(w^{T}x + b)$. For every classification, we can set the $w_{i} = y_{i}$, where $y_{i}$ is 1 or -1, the label of the point $e_i$. If we set $b=0$, we get that $sgn(y^Te_i) = y_i$. Thus, we have shown that all permutations are possible with this set of points, so we can say that for this hypothesis class, the set of size n is shattered.
 
