@@ -22,8 +22,8 @@ We also define _factoids_ which are arbitrary pieces of information that are eit
 We assume that each document has at most 1 factor and all training documents are factoids.
 
 Some factoids assumptions:
-1. 1 factoid for one doc: $f: X \rightarrow Y$ where $X$ is documents, $Y$ is factoids.
-2. Training distribution $p$: $F := supp(p) \cup \{⊥\}$ where $F$ is facts, $supp(p) =$ { $y \in Y | p(y) > 0$ }
+1. 1 factoid for one doc: $f: X \rightarrow Y$ where $X$ is documents, $Y$ is factoids. Let $D_{L}\in\Delta(X)$ be the ground-truth distribution and denote the induced factoid distribution by $p(y):=\sum_{x:f(x)=y}D_{L}(x)$.
+2. Good training data: $F := supp(p) \cup \{⊥\}$ where $F$ is facts, $supp(p) =$ { $y \in Y | p(y) > 0$ }. That is, training dataset only contains facts.
 3. Spare facts: There exists $s \in R$ such that, with probability 1 over $D_L ∼ D_{world}$:
 $$|F| \leq e^{-s}|H|, s \geq 0$$
 where $H=YF$ which is hallucination.
