@@ -21,7 +21,7 @@ Note: Spring 2023's lecture notes remain on this wiki, and can be found [here](h
 | 1/25/2024  | [Lecture 06](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_06:-Binary-Classification) |
 | 1/30/2024  | [Lecture 07](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_07:-Generalization-Error-Bounds) |
 | 2/1/2024   | [Lecture 08](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_08:-Uniform-Convergence-Generalization-Bound) |
-| 2/13/2024  | [Lecture 09](CS7545_Sp24_Lecture_09) |
+| 2/13/2024  | [Lecture 09](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_09:-Rademacher-Complexity) |
 | 2/15/2024  | [Lecture 10](CS7545_Sp24_Lecture_10) |
 | 2/20/2024  | [Lecture 11](CS7545_Sp24_Lecture_11) |
 | 2/22/2024  | [Lecture 12](CS7545_Sp24_Lecture_12) |
