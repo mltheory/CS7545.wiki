@@ -48,5 +48,4 @@ Fix $\theta \in [0, 1], b,n \in \mathbb{N}, r,s \in \mathbb{R}$. Then for any al
 $$g(H) \geq \hat{MF} - Mis_b(g, p) - \frac{3rne^{-s}}{\theta} - \sqrt{\frac{6ln(6/\theta)}{n}}$$
 where $D_{LM} = A(x_{train}), g(H)$ is the LM hallucination rate, and $\hat{MF}$ is the monofact estimate of the missing fact rate $\Rightarrow$ The language model **MUST** hallucinate at a certain point.
 
-
-{Other scribes proof}
+*Proof.* Recall Markov's inequality $Pr(W\ge \mathbb{E}[W]\ge \delta)\le delta$ for non-negative random variable $W$.
