@@ -4,25 +4,25 @@
 <h3 align=center> January 16, 2024 </h3>
 <h4 align=center> Scribes: Elias Izmirlian, Carlos Sanchez Vargas</h4>
 
-### Announcements
+## Announcements
 Exams moved one week forward:
 * Exam 1: 1/30 -> 2/6
 * Exam 2:  2/27 -> 3/5
 * Exam 3:  4/2 -> 4/9
 
-<p> HWs due 4 - 7 days before Exam, Bonus points for submitting homeworks early </p>
+<p> HWs due 4 - 7 days before Exam, Bonus points for submitting homework early </p>
 <p> Exam content will largely overlap with homework content - "In the same zone as homework problems" </p>
 
-### Last Time
-**Dual Norms** \
+## Last Time
+**[Dual Norms](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_02#Duals-of-Norms)** \
 Given a norm  $‖⋅‖$  on $\mathbb{R}^n$, the dual norm $‖⋅‖_∗$  is defined as $$‖ \vec{y} ‖_∗ = \sup\limits _{x \in \mathbb{R}^n, ‖x‖ \leq 1}⁡ \langle \vec{x},\vec{y} \rangle$$
 Alternately, $$‖ \vec{y} ‖_∗ = \sup\limits _{x \in \mathbb{R}^n, ‖x‖ \neq 0}⁡ \frac{\langle \vec{x},\vec{y} \rangle}{‖x‖}$$
 A $p$-Norm is dual to some $q$-norm iff $\frac{1}{p} + \frac{1}{q} = 1$.
 
-**Young's Inequality** \
+**[Young's Inequality](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_02#Young's-Inequality)** \
 Let $p, q \in (1, \infty), \frac{1}{p} + \frac{1}{q} = 1$. Then, $$\forall a, b \in \mathbb{R}_{\geq 0}, ab \leq \frac{1}{p}a^p + \frac{1}{q}b^q$$
 
-### H&ouml;lder's Inequality
+## H&ouml;lder's Inequality
 Let $p, q$ be dual norms. Then, $$\forall x,y \in \mathbb{R}^n : \langle x, y \rangle \leq ‖x‖_p ‖y‖_q$$
 **Proof**
 $$\frac{\langle x, y \rangle}{‖x‖_p ‖y‖_q} = \left\langle \frac{x}{‖x‖_p}, \frac{y}{‖y‖_q} \right\rangle \leq \sum^n\limits _{i = 1}\frac{|x_i|}{‖x‖_p} \frac{|y_i|}{‖y‖_q} \leq \sum^n\limits _{i = 1} (\frac{1}{p} \frac{|x_i|^p}{‖x‖_p^p} + \frac{1}{q} \frac{|y_i|^q}{‖y‖_q^q})$$
@@ -35,7 +35,7 @@ Let $‖\cdot‖, ‖\cdot‖_{*}$ be a "dual pair", then:
 
 $$\forall x, y \in \mathbb{R}^n : \langle x, y \rangle \leq ‖x‖ ‖y‖_*$$
 
-### Convex Analysis
+## Convex Analysis
 
 Definition: A set $U \subseteq \mathbb{R}^n$ is convex if $\forall x, y \in U : \frac{x + y}{2} \in U$ \
 Alternate definition: $\forall \alpha \in [0, 1]: \alpha x + (1 - \alpha)y \in U$
@@ -69,7 +69,7 @@ Definition 2: If $f$ is differentiable, then $f$ is convex $\Leftrightarrow \for
 
 Definition 3: If $f$ is 2-differentiable, then $f$ is convex $\Leftrightarrow \bigtriangledown ^2 f(x) \succeq 0, \forall x \in \text{dom}(f)$
 
-### Smoothness and Strong Convexity
+## Smoothness and Strong Convexity
 Let $f$ be any differentiable function. Let $‖ \cdot ‖$ be any norm. Let $\mu > 0.$ $f$ is $\mu$-smooth if: $$\forall x, y \in \text{dom}(f): f(y) \leq f(x) + \bigtriangledown f(x)^T(y - x) + \frac{\mu}{2}‖y - x‖^2$$ 
 $f$ is $\mu$-strongly convex if: $$\forall x,y \in \text{dom}(f): f(y) \geq f(x) + \bigtriangledown f(x)^T (y - x) + \frac{\mu}{2}‖x - y‖^2$$
 If $‖ \cdot ‖$ is 2-norm then: \
@@ -78,7 +78,7 @@ $f$ is $\mu$-strongly convex $\Leftrightarrow \bigtriangledown^2 f(x) \succeq \m
 and similarly, $f$ is $\mu$-smooth $\Leftrightarrow \bigtriangledown^2 f(x) \preceq \mu I$.
 
 
-### Homework
+## Homework
 
 1. Let $p$ lie in the probability simplex $\Delta\_N$ and have all entries greater than 0. That is,
 $$\sum\_{i=1}^N p\_i = 1 \text{ and } p\_i > 0 \text{ for } i=1,\ldots,N.$$
