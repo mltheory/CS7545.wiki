@@ -23,7 +23,7 @@ We assume that each document has at most 1 factor and all training documents are
 
 Some factoids assumptions:
 1. 1 factoid for one doc: $f: X \rightarrow Y$ where $X$ is documents, $Y$ is factoids. Let $D_{L}\in\Delta(X)$ be the ground-truth distribution and denote the induced factoid distribution by $p(y):=\sum_{x:f(x)=y}D_{L}(x)$.
-2. Good training data: $F := supp(p) \cup {\{ \perp \}}$ where $F$ is facts, $supp(p) = \{ y \in Y | p(y) > 0 \}$. That is, training dataset only contains facts. The set of hallucinations is $H := Y \backslash F$.
+2. Good training data: $F := supp(p) \cup {\{ \perp \}}$ where $F$ is facts, $supp(p) = $\{ $y \in Y | p(y) > 0 $\}$$. That is, training dataset only contains facts. The set of hallucinations is $H := Y \backslash F$.
 3. Sparse facts: There exists $s \in R$ such that, with probability 1 over $D_L ∼ D_{world}$:
 $$|F| \leq e^{-s}|H|, s \geq 0$$
 4. Regularity: $D_{world}$ has regular facts if for all $x_{train} \in supp(D_{train})$:
