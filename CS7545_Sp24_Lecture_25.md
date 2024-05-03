@@ -52,3 +52,5 @@ where $D_{LM} = A(x_{train}), g(H)$ is the LM hallucination rate, and $\hat{MF}$
 $$p(U)-||p^{\Pi}-g||\_{TV}-g(H)\ge \frac{3}{2\delta}(\max\_{y\in U}Pr\_{p\sim v}[y\in F]+|O|\max\_{y\in U}\mathbb{E}\_{v}p(y)).$$
 Rearrange terms, we get: with probability at least $1-2\delta/3$,
 $$g(H)\ge p(U)-||p^{\Pi}-g||\_{TV}- \frac{3}{2\delta}(\max\_{y\in U}Pr\_{p\sim v}[y\in F]+|O|\max\_{y\in U}\mathbb{E}\_{v}p(y)).$$
+Also, Corollary 6 of Appendix A with $\delta \rightarrow \delta /3$ implies that for any $\delta \in (0, 1]$ and any $D\_{L}$, 
+$$Pr\_{x_{\text {train }} \sim D\_L^{\times n}}\left[p(U) \geq \widehat{M F}-\sqrt{\frac{6 \ln (6 / \delta)}{n}}\right] \geq 1-\frac{\delta}{3} .$$
