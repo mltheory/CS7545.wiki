@@ -10,9 +10,9 @@ No calculator needed. Cheat sheet allowed with "normal" size paper front and bac
  
 Recall $X$ is in input space, $D$ is distribution on $X \times$ \{ -1, 1 \}, $\mathbb{H}$ is Hypothesis Class. 
 
-### No-free-Lunch Theorem  Review
+## No-free-Lunch Theorem  Review
 
-Ensures that $\forall \mathbb{H}$, there is a distribution that is at least upper bound mentioned in previous lecture. 
+Ensures that $\forall \mathbb{H}$, there is a distribution that is at least upper bound mentioned in [previous lecture](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_07:-Generalization-Error-Bounds). 
 
 ## Generalization error: $$L(h) = Pr[h(x) \neq y]$$
 
@@ -20,11 +20,11 @@ $$S = {(x_i, y_i)}_i=1^m ~ D^m$$ Remember that S consists of i.i.d variables.
 
 Empirical error: $$\hat{L}_s(h)= \frac{1}{m} \sum _{i=1}^m \mathbb{1} (h(x_i)\neq y_i)$$
 
-ERM: $$\hat{h} = argmin_{h \in \mathbb{H}} \hat{L}_s(h)$$
-
-$$h^* = argmin_{h \in \mathbb{H}} L(h)$$
-
-$$L(\hat{h}) - L(h) = (L(\hat{h}) - L(h^\*)) + (L(h^\*) - L(h))$$
+ERM: \begin{align*}
+&\hat{h} = \text{argmin}_{h \in \mathbb{H}} \hat{L}_s(h)\\
+&h^* = \text{argmin}_{h \in \mathbb{H}} L(h)\\
+&L(\hat{h}) - L(h) = (L(\hat{h}) - L(h^*)) + (L(h^*) - L(h))
+\end{align*}
 
 Estimation error: $(L(\hat{h}) - L(h^\*))$
 
@@ -97,14 +97,14 @@ Complexity of $\mathbb{H}$ correlates with size of $\mathbb{H}$ but what is comp
 
 Generalize  $\mathbb{H}$ to $\mathbb{F}$ which is the set of functions $f$ mapping $X \to \mathbb{R}$.
 
-## Rademacher random variable: 
+# Rademacher random variable: 
 
 $$\sigma_i = \begin{cases} 
 +1 & \text{with prob } 1/2 \\
 -1 & \text{otherwise }
 \end{cases}$$
 
-### Rademacher random vector:
+## Rademacher random vector:
 
 $$\sigma = (\sigma_1, ..., \sigma_m) \text{ independent}$$
 
@@ -120,7 +120,7 @@ $$\mathbb{R}(\mathbb{F}) = \underset{\mathcal{S -> D^m}}{\mathbb{E}}[\hat{R}_S(\
 
 $$\mathbb{R}(\mathbb{F}) \text{ is real number, and the higher it is, the more complex } \mathbb{F} \text{ is} $$
 
-### Interpretation 1: $\sigma$ partitions $S$
+## Interpretation 1: $\sigma$ partitions $S$
 
 $$\mathbb{R}(\mathbb{F}) = \frac{1}{m} \underset{\mathcal{\sigma}}{\mathbb{E}}[\underset{\mathcal{f \in \mathbb{F}}}{\sup}(  \underset{\mathcal{i: \sigma_i = 1}}{\sum}^m \sigma_i f(x_i) - \underset{\mathcal{j: \sigma_j = -1}}{\sum}^m \sigma_j f(x_j))]$$
 
