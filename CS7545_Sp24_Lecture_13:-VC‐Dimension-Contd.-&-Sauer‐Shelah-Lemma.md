@@ -33,7 +33,7 @@ Question: For a given hypothesis class, if a set of size d is shattered, does th
 
 Answer: Yes!
 
-Let's say we have a sample of size d that is shattered. This means that for every $x_{1}, x_{2}, x_{3}, ..., x_{d}$, every possibility is possible. All we have to do is remove a single element, and we have a sample of size d-1 that is shattered. We can do this for every value less than d, so we now know that if a set of size d is shattered for a given hypothesis class, there exists a set of size d-1, d-2, d-3, .. that is also shattered for the same hypothesis class.
+Let's say we have a sample of size d that is shattered. This means that for every $x_{1}, x_{2}, x_{3}, ..., x_{d}$, every possibility is possible. All we have to do is remove a single element, and we have a sample of size $d-1$ that is shattered. We can do this for every value less than $d$, so we now know that if a set of size $d$ is shattered for a given hypothesis class, there exists a set of size $d-1, d-2, d-3, ..$ that is also shattered for the same hypothesis class.
 
 # Half-Space VC-Dimension Example
 
