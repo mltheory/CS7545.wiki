@@ -99,21 +99,16 @@ $$
 
 Hence, we obtain:
 
-$$\begin{align*}f(x)-f(y)&=\nabla f(z)^\top (x-y) && \text{for some $z$ by Intermediate Value Theorem} \\ 
-f(x)-f(y)&\leq \lVert\nabla f(z)\rVert_* \lVert x-y\rVert && \text{by Hölder's inequality}\\
-&\leq c\lVert x-y\rVert && \text{by the assumption} 
-\end{align*}$$  
-
-$$\frac{1}{2\eta} (||w_t - w'_{t+1}||^2 + ||w_t - w^{*}||^2 - ||w'_{t+1} - w^{*}||^2)$$
-
-\begin{align*}
-\frac{1}{2\eta} (||w_t - w'_{t+1}||^2 + ||w_t - w^\* ||^2 - ||w'_{t+1} - w^\* ||^2)
-\end{align*}
+$$\begin{align*}
+f_t(w_t) - f_t(w^{\*}) &\leq \langle \nabla f_t(w_t), w_t - w^{\*} \rangle \\
+&=\frac{1}{\eta} \langle w_t - w'_{t+1}, w_t - w^{\*} \rangle \\
+&=\frac{1}{2\eta} (||w_t - w'_{t+1}||^2 + ||w_t - w^\* ||^2 - ||w'_{t+1} - w^\* ||^2)
+\end{align*}$$
 
 Applying the lemma and the update rule, this can be simplified to:
 
 $$
-f_t(w_t) - f_t(w^*) \leq \frac{\eta G^2}{2} + \frac{1}{2\eta} ( ||w_t - w^\*||^2 - ||w_{t+1} - w^\*||^2 ) = m(t)
+f_t(w_t) - f_t(w^*) \leq \frac{\eta G^2}{2} + \frac{1}{2\eta} ( ||w_t - w^{\*}||^2 - ||w_{t+1} - w^{\*}||^2 ) = m(t)
 $$
 
 **Step 2: Summation and Regret Bound**
