@@ -68,3 +68,7 @@ $$
     \min_p (\max_q p^TMq) = \max_q (\min_p p^TMq) 
 \end{equation} 
 $$
+
+Would you rather be the first player or the second player? P player goes first, and then the Q player goes, and the Q player doesn't see what the P player samples, but it does see that the players distribution.
+ 
+ It's clear that you would rather be the second player in that you'd rather have more information and respond to your opponent. So if you look at this, and you're the min player, the min player prefers to be in the inner optimization. 
