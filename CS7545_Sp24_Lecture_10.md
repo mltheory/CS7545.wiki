@@ -62,9 +62,9 @@ $$= \mathfrak{R}(\mathcal{F}) + \mathfrak{R}(\mathcal{F}) = 2\mathfrak{R}(\mathc
 Suppose $\mathcal{F} \subseteq \\{f: \mathcal{X} \rightarrow [0, 1]\\}$
 Then for any $\delta > 0$, with probability at least $1 - \delta$ over $S \sim D^m$, for all $f \in \mathcal{F}$, we have:
 
-1. $$L(f) \leq \widehat{L}_{S}(f) + 2\mathcal{R}(\mathcal{F}) + \sqrt{\frac{\log\frac{1}{\delta}}{2m}}$$
+1. $$L(f) \leq \widehat{L}_{S}(f) + 2\mathfrak{R}(\mathcal{F}) + \sqrt{\frac{\log\frac{1}{\delta}}{2m}}$$
 
-2. $$L(f) \leq \widehat{L}_{S}(f) + 2\widehat{\mathcal{R}}_S(\mathcal{F}) + 3\sqrt{\frac{\log\frac{2}{\delta}}{2m}}$$
+2. $$L(f) \leq \widehat{L}_{S}(f) + 2\widehat{\mathfrak{R}}_S(\mathcal{F}) + 3\sqrt{\frac{\log\frac{2}{\delta}}{2m}}$$
 
 
 We introduce a new concentration bound called McDiarmid’s Inequality.
