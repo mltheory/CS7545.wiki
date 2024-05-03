@@ -17,7 +17,7 @@ $$
 R_T = \sum_{t=1}^{T} f_t(w_t) - \sum_{t=1}^{T} f_t(w^*),
 $$
 
-where $w^* = \arg\min_{w \in W} \sum_{t=1:T} f_t(w)$ represents the best fixed decision in hindsight. The goal is to achieve sublinear regret, such that $R_T = O(\sqrt{T})\)$ or $\(O(\log T)$, indicating that the average regret per time step vanishes as $T \rightarrow \infty$.
+where $w^* = \arg\min_{w \in W} \sum_{t=1:T} f_t(w)$ represents the best fixed decision in hindsight. The goal is to achieve sublinear regret, such that $R_T = O(\sqrt{T})\)$ or $O(\log T)$, indicating that the average regret per time step vanishes as $T \rightarrow \infty$.
 
 # Online Convex Optimization
 
@@ -25,7 +25,7 @@ where $w^* = \arg\min_{w \in W} \sum_{t=1:T} f_t(w)$ represents the best fixed d
 
 We make the following assumptions in the context of Online Convex Optimization (OCO):
 
-1. The decision set $W$ is convex, and for all $t \in \{1, 2, \ldots, T\}$, the loss functions $f_t$ are convex.
+1. The decision set $W$ is convex, and for all $t \in$ {$1, 2, \ldots, T$}, the loss functions $f_t$ are convex.
 2. The set $W$ is bounded, i.e., for all $w, w' \in W, \|w-w'\|_2 \leq D$.
 3. The gradients of the loss functions are bounded, i.e., for all $t \in \{1, 2, \ldots, T\}$, and for all $w \in W, \|\nabla f_t(w)\|_2 \leq G$.
 
