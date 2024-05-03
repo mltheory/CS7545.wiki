@@ -17,7 +17,7 @@ The simplest version of this is the two player zero-sum game. Every zero-sum gam
 - $M_{ij}$ is the gain to the column player 
 - $M_{ij}$ is also called the loss to the to the row player (so that $-M_{ij}$ is the gain to the to the row player)
 
-This applies to lots of games; every finite action space zero-sum game is defined by a matrix and every matrix can be thought of as as representing a zero-sum game. With zero-sum games there is just one matrix because the gain of one player is the loss to another player. If 1 player gains $m_{ij}$ then the other player loses $m_{ij}$.
+This applies to lots of games; every finite action space zero-sum game is defined by a matrix and every matrix can be thought of as as representing a zero-sum game. With zero-sum games there is just one matrix because the gain of one player is the loss to another player. If 1 player gains $M_{ij}$ then the other player loses $M_{ij}$.
 
 ### Example: Rock, Paper, Scissors
 
