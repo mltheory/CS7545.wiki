@@ -8,29 +8,29 @@
 
 The one-stop shop for class information is this class Wiki. The wiki is meant to be a public resource that everyone can edit and collaborate on (including non-scribes, if you think the scribes missed anything!). For every lecture, homework is given before/during/right after class. The homework problem will be in the scribe notes. Homework assignments are due four days before the exams. Grade cutoffs may be adjusted at the end of the semester, but only down (i.e., getting a 90% will guarantee an A). There will be no final exam.
 
-## Norms and Inequalities
 
-### Linear Algebra Notation
+## Linear Algebra Notation
 Here are some common definitions and notations for linear algebra concepts used in the class.
 
-#### Variables
+### Variables
 - Vectors are denoted with $\vec{x}$, $\hat{x}$, or just $x$.
 - Matrices are usually upper-case letters; i.e., $A, M \in \mathbb{R}^{m \times n}$.
 - Scalars are often Greek letters, i.e., $\alpha, \beta, \mu > 0$.
 - Inner products can be represented as: $$\vec{x} \cdot \vec{y} = \vec{x}^{T}\vec{y} = \langle \vec{x}, \vec{y} \rangle \coloneqq \sum_{i=1}^n x_iy_i$$
 
-#### Matrices
-- Symmetric matrix: $M \in \mathbb{R}^{n \times n}$ satisfies $M_{ij}=M_{ji} $, or equiv $M = M^T$.
-- Positive Semi-Definite matrix: A matrix $M \in \mathbb{R}^{n \times n}$ is Positive Semi-Definite (PSD) if $\forall \vec{x} \in \mathbb{R}^n$ we have $\vec{x}^T M \vec{x} \geq 0$. Often written as $M \geq 0$. We will assume in this class that all PSD matrices are symmetric unless otherwise noted.
+### Matrices
+- [Symmetric matrix](https://en.wikipedia.org/wiki/Symmetric_matrix): $M \in \mathbb{R}^{n \times n}$ satisfies $M_{ij}=M_{ji} $, or equiv $M = M^T$.
+- [Positive Semi-Definite matrix](https://en.wikipedia.org/wiki/Definite_matrix): A matrix $M \in \mathbb{R}^{n \times n}$ is Positive Semi-Definite (PSD) if $\forall \vec{x} \in \mathbb{R}^n$ we have $\vec{x}^T M \vec{x} \geq 0$. Often written as $M \geq 0$. We will assume in this class that all PSD matrices are symmetric unless otherwise noted.
 - Positive Definite matrix (a subset of PSD matrices): $M$ is Positive Definite (PD) if $M$ is PSD and $\vec{x}^T M \vec{x} = 0 \iff \vec{x} = 0$. Denoted $M > 0$.
 
 Fact: 
 - $M \geq 0$ iff all eigenvalues of $M \geq 0$.
 - $M > 0$ iff all eigenvalues of $M > 0$.
 
-### ([Norms](https://en.wikipedia.org/wiki/Norm_(mathematics)))
+## Norms and Inequalities
 
-#### Definition
+### [Norms](https://en.wikipedia.org/wiki/Norm_(mathematics))
+
 A function $||\cdot||$: $\mathbb{R}^n \rightarrow \mathbb{R}$ is a norm iff $\forall \vec{x}, \vec{y} \in \mathbb{R}^n, \forall \alpha \in \mathbb{R}$ we have:
 1. $||\vec{x}|| = 0 \iff x = 0$
 2. $||\alpha \cdot \vec{x}|| = |\alpha| \cdot ||\vec{x}||$
@@ -57,8 +57,7 @@ And since we established that the norm of $x$ is 0 only when $x=0$, we arrive at
 
 
 
-### ([Duals of Norms](https://en.wikipedia.org/wiki/Dual_norm))
-
+### [Duals of Norms](https://en.wikipedia.org/wiki/Dual_norm)
 
 Given any norm $`||\cdot||`$ on $`\mathbb{R}^n`$, the dual norm $`||\cdot||^*`$ is defined as:
  
@@ -81,7 +80,7 @@ Examples:
 Let $x$ and $y$ be vectors in $\mathbb{R}^n$. Then, for all $x$ and $y$, we have:
 
 $$\boxed{x^Ty \leq ||x||_2 \cdot ||y||_2}$$
-**Exercise:** The Cauchy-Schwarz Inequality can be proven directly from the fact that the 2-norm is dual to itself. Can you think of the proof?
+**Exercise:** The Cauchy-Schwarz Inequality can be proven directly from the fact that the [2-norm is dual to itself](https://inst.eecs.berkeley.edu/~ee127/sp21/livebook/def_dual_norm.html). Can you think of the proof?
 
 _Aside:_ A large part of theoretical machine learning involves establishing inequalities and upper bounds for various problems (i.e., minimizing loss). The success of many machine learning models is derived from provable lower/upper bounds of optimization/minimization metrics.
 
@@ -95,7 +94,7 @@ _Proof_:
 
 $$\log(ab) = \log a + \log b$$
 $$= \frac{1}{p} \log (a^p) + \frac{1}{q} \log (b^q)$$ \
-_Aside_: The log function is concave, meaning if you pick any two points along the curve of the log function and then find their average log value, the log value of their midpoint (in terms of x-coordinates) will always be higher than this average. The mathematical way of saying this is:
+_Aside_: The log function is [concave](https://en.wikipedia.org/wiki/Concave_function), meaning if you pick any two points along the curve of the log function and then find their average log value, the log value of their midpoint (in terms of x-coordinates) will always be higher than this average. The mathematical way of saying this is:
 
 $$r \log (\alpha) + (1-r) \log (\beta) \leq \log (r\alpha + (1-r)\beta)$$
 
