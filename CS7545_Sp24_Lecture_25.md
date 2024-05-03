@@ -49,4 +49,6 @@ $$g(H) \geq \hat{MF} - Mis_b(g, p) - \frac{3rne^{-s}}{\theta} - \sqrt{\frac{6ln(
 where $D_{LM} = A(x_{train}), g(H)$ is the LM hallucination rate, and $\hat{MF}$ is the monofact estimate of the missing fact rate $\Rightarrow$ The language model **MUST** hallucinate at a certain point.
 
 *Proof.* Recall Markov's inequality $Pr(W\ge \mathbb{E}[W]\ge \delta)\le \delta$ for non-negative random variable $W$. In our case, let $W:=(p(U)-||p^{\Pi}-g||\_{TV}-g(H))\_+$. Apply Theorem 1 in the paper, we obtain that with probability at least $2\delta/3$,
-$$p(U)-||p^{\Pi}-g||\_{TV}-g(H)\ge \frac{3}{2\delta}(\max\_{y\in U}Pr\_{p\sim v}(y\in F))$$
+$$p(U)-||p^{\Pi}-g||\_{TV}-g(H)\ge \frac{3}{2\delta}(\max\_{y\in U}Pr\_{p\sim v}[y\in F]+|O|\max\_{y\in U}\mathbb{E}\_{v}p(y)).$$
+Rearrange terms, we get
+$$g(H)\ge p(U)-||p^{\Pi}-g||\_{TV}- \frac{3}{2\delta}(\max\_{y\in U}Pr\_{p\sim v}[y\in F]+|O|\max\_{y\in U}\mathbb{E}\_{v}p(y)).$$
