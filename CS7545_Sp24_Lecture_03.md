@@ -50,7 +50,7 @@ The [Hessian](https://en.wikipedia.org/wiki/Hessian_matrix) of $f$ is the matrix
 ### Lipschitz
 
 A function $f$ is $c$-Lipschitz (w.r.t. some norm $‖\cdot‖$) if: $$\boxed{\forall x,y \in \text{dom}(f) : f(x) - f(y) \leq c‖x - y‖}$$
-Fact: If $f$ is differentiable, then: \
+Fact: If $f$ is [differentiable](https://en.wikipedia.org/wiki/Differentiable_function), then: \
 $c$-Lipschitz $\Longleftrightarrow ‖\bigtriangledown f(x)‖_* \leq c$
 
 
