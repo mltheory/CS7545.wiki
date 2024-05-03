@@ -66,7 +66,7 @@ $$L_{excess}(h) = L(h) -  L_{Bayes}$$
 Our goal is to bound this excess error term.
 - Unfortunately, machine learning theorists have proven that this is generally impossible. 
 
-**([Theorem: No Free Lunch Theorem](https://en.wikipedia.org/wiki/No_free_lunch_theorem#:~:text=In%20mathematical%20folklore%2C%20the%20%22no,Free%20Lunch%20Theorems%20for%20Optimization%22.)**
+**[Theorem: No Free Lunch Theorem](https://en.wikipedia.org/wiki/No_free_lunch_theorem#:~:text=In%20mathematical%20folklore%2C%20the%20%22no,Free%20Lunch%20Theorems%20for%20Optimization%22.)**
 
 For any algorithm $A$ that maps from a samples set to a hypothesis, and any $m, \epsilon > 0$, there exists a distribution $D$ such that $L(h_\text{Bayes})=0$ and
 
