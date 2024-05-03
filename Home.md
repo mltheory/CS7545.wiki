@@ -19,7 +19,7 @@ Note: Spring 2023's lecture notes remain on this wiki, and can be found [here](h
 | 1/18/2024  | [Lecture 04](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_04:-Convex-Analysis) |
 | 1/23/2024  | [Lecture 05](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_05:-Probability-Basics) |
 | 1/25/2024  | [Lecture 06](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_06:-Binary-Classification) |
-| 1/30/2024  | [Lecture 07](CS7545_Sp24_Lecture_07) |
+| 1/30/2024  | [Lecture 07](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_07:-Generalization-Error-Bounds) |
 | 2/1/2024   | [Lecture 08](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_08:-Uniform-Convergence-Generalization-Bound) |
 | 2/13/2024  | [Lecture 09](CS7545_Sp24_Lecture_09) |
 | 2/15/2024  | [Lecture 10](CS7545_Sp24_Lecture_10) |
