@@ -54,8 +54,12 @@ Fact: If $f$ is [differentiable](https://en.wikipedia.org/wiki/Differentiable_fu
 $c$-Lipschitz $\Longleftrightarrow ‖\bigtriangledown f(x)‖_* \leq c$
 
 
-Proof Sketch ($\Longleftarrow$): 
-Using the Mean Value Theorem, take $z$ on the line between $x$ and $y$ (convex combination) so that $f(x) - f(y) = \bigtriangledown f(z)^T(x - y)$, then by [H&ouml;lder](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_03#h%C3%B6lders-inequality) we get $\bigtriangledown f(z)^T(x - y) \leq ‖\bigtriangledown f(z)‖_* ‖x - y‖ \leq c ‖x - y‖$
+Proof Sketch ($\Longleftarrow$): \
+Using the Mean Value Theorem, take $z$ on the line between $x$ and $y$ (convex combination) so that $f(x) - f(y) = \bigtriangledown f(z)^T(x - y)$, 
+
+then by [H&ouml;lder](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_03#h%C3%B6lders-inequality) we get 
+
+$\bigtriangledown f(z)^T(x - y) \leq ‖\bigtriangledown f(z)‖_* ‖x - y‖ \leq c ‖x - y‖$
 
 ### Jensen's Inequality 
 For all random variables $X$ in the domain of a convex function $f$: $$\boxed{f(\mathbb{E}[X]) \leq \mathbb{E}[f(X)]}$$
