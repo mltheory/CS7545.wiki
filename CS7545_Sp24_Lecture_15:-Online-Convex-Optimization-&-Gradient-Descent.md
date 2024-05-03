@@ -106,9 +106,9 @@ f(x)-f(y)&\leq \lVert\nabla f(z)\rVert_* \lVert x-y\rVert && \text{by Hölder's 
 
 $$\frac{1}{2\eta} (||w_t - w'_{t+1}||^2 + ||w_t - w^{*}||^2 - ||w'_{t+1} - w^{*}||^2)$$
 
-$$\begin{align*}
+\begin{align*}
 \frac{1}{2\eta} (||w_t - w'_{t+1}||^2 + ||w_t - w^\* ||^2 - ||w'_{t+1} - w^\* ||^2)
-\end{align*}$$
+\end{align*}
 
 Applying the lemma and the update rule, this can be simplified to:
 
