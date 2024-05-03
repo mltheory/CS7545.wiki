@@ -20,7 +20,7 @@ and minimize the empirical risk:
 
 $$\widehat{L}(h) = \frac{1}{m} \sum_{i=1}^m \ell (h(x), y).$$
 
-In class, [we previously showed](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_08#uniform-convergence-generalization-bound) the following generalization bound for finite hypothesis classes.
+In class, [we previously showed](https://github.com/mltheory/CS7545/wiki/CS7545_Sp24_Lecture_08:-Uniform-Convergence-Generalization-Bound) the following generalization bound for finite hypothesis classes.
 
 **Theorem**:
 
