@@ -56,5 +56,5 @@ Also, Corollary 6 of Appendix A with $\delta \rightarrow \delta /3$ implies that
 $$Pr\_{x_{\text {train }} \sim D\_L^{\times n}}\left[p(U) \geq \widehat{M F}-\sqrt{\frac{6 \ln (6 / \delta)}{n}}\right] \geq 1-\frac{\delta}{3} .$$
 Now, suppose $D\_{\text{world}}$ has 1-regular facts and 1-regular-probabilities, with probability 1 it satisfies
 $$\max\_{y \in U} Pr\_{p \sim \nu}[y \in F]+|O| \max\_{y \in U} \mathbb{E}[p(y)] \leq \frac{\mathbb{E}[|F \cap U|]}{|U|}+\frac{|O|}{|U|} \mathbb{E}[p(U)] \leq 2 \frac{|F|}{|U|} \leq 2 e^{-s} .$$
-In the above we have used the fact that $O \subseteq F$ and $U\supseteq H$. The proof follows immediately from
+In the above we have used the fact that $O \subseteq F$ and $U\supseteq H$. The desired lower bound of $g(H)$ follows immediately from
 the three equations above and union bound, using $\Pi = V\_b(g)$. The proof of $D_{\text{world}}$ with only $r$-regular facts also follows directly, where we use the fact that $|O|\le n$.
