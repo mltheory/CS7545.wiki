@@ -39,7 +39,7 @@ $$\forall B \in \Pi, \forall y \in B,  D^{\Pi}(y)= \frac{D(B)}{|B|}$$
 The average probability over each bin that shares a common value of $g(y)$ is $g(y)$, which can be written as,
 $$\forall z \in [0, 1], E[p(y) | g(y) = z] = z$$
 
-(Approx Calibration) $V_b(g) := {B_{[0, t_1]}, B_{(t_1, t_2]}, ..., B_{(t_{b-1}, t_b}}$ where $t_i = \sup{z \in [0, 1] | \sum_{y:g(y) \leq z} g(y) \leq i/b}$
+(Approx Calibration) $V_b(g) := \\{B_{[0, t_1]}, B_{(t_1, t_2]}, ..., B_{(t_{b-1}, t_b]}\\}$ where $t_i = \sup{z \in [0, 1] | \sum_{y:g(y) \leq z} g(y) \leq i/b}$
 
 (Miscalibration) The miscalibration of $g$ with respect to $p$ is $Mis_{b}(g, p) := ||p^{V_{b}(g)} - g||_{TV}$
 
