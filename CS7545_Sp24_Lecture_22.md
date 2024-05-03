@@ -1,3 +1,8 @@
+<h1 align=center> CS 7545: Machine Learning Theory -- Spring 2024 </h1>
+<h2 align=center> Notes for Lecture 24: Game Theory Applications to Online Learning
+<h3 align=center> April 11, 2024 </h3>
+<h4 align=center> Scribes: Alexandra Stewart, </h4>
+
 # Game Theory
 
 Game theory involves trying to understand the behavior of multiple players that interact. Through a function of the actions that they take, the players receive rewards or losses (real numbers) during the game. It's a way to understand their behavior when multiple parties get loss or gain as a function of the actions of all of the parties in question. (In this analogy optimization looks at how one party can choose an action (vector) or number to minimize some function. And oftentimes, the single agent view is the standard view that we take. Game theory is more of a multi-agent view in comparison, where the gain to the players can depend on others players in the game. 
