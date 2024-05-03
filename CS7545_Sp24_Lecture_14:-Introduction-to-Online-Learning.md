@@ -26,7 +26,7 @@ In class, [we previously showed](https://github.com/mltheory/CS7545/wiki/CS7545_
 
 $\forall h \in \mathcal{H}$ , with probability greater than $1-\delta$,
 
-$$L(h) - \widehat{L}(h) \leq \sqrt{\frac{\log \frac{1}{\delta} + \log |\mathcal{H}| }{2m}}$$
+$$L(h) - \widehat{L}(h) \leq \sqrt{\frac{\log \frac{1}{\delta} + \log |\mathcal{H}| }{2m}}.$$
 
 ## Limitations of the Statistical Learning Theory Framework
 
@@ -46,8 +46,8 @@ $$L(h) - \widehat{L}(h) \leq \sqrt{\frac{\log \frac{1}{\delta} + \log |\mathcal{
 
 # Framework: Online Learning
 
-For t = 1, 2, ..., T do: \
-    - Learner picks a decision $w_t$ from a set W \
+For $t = 1, 2, ..., T$ do: \
+    - Learner picks a decision $w_t$ from a set $\mathbb W$ \
     - Simultaneously, environment chooses a loss function $f_t:\mathbb W\to\mathbb N$ \
     - Learner then suffer loss $f_t(w_t)$ and updates $w_t$ \
 End For 
