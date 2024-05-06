@@ -74,3 +74,15 @@ Would you rather be the first player or the second player? P player goes first, 
  It's clear that you would rather be the second player in that you'd rather have more information and respond to your opponent. So if you look at this, and you're the min player, the min player prefers to be in the inner optimization. 
 
 ## Minimax Theorem and its Relation to Online Learning
+
+##### Claim
+ $$
+ \min_{p\in \Delta}(\max{q \in \Delta}  P^TMQ \leq \max_{q \in \Delta}  \min_{p\in \Delta}P^T Q + $\epsilon$
+ $$
+
+For any $\epsilon$, I'm going to show this and then the corollary C is true without $\epsilon$, which is obvious. If it's true for small $\epsilon$, it's true for $\epsilon$=0 too.
+
+
+ **Claim:** There exists an algorithm which determines $w_T = l_1$ of the $l_{t-1}$, this is going to be inside of simplex such that $\frac{1}{ T} \sum w e^T l_{t} - \min{\sum l_{t} = o(1).$
+
+Fact: with exponential weights our algorithm is to set t equal to $\frac{log(n)}{ \epsilon^2}$ and solve for $t$.
