@@ -106,10 +106,9 @@ Consider $\frac{1}{T}\sum P_t^T M Q_t$ And this is the expected value lost by th
  $$\min_{p\in \Delta_n} \sum P^T l(t)$$
 
 
- $-\epsilon_t+ \min_{P \in ∆_n} \max_{q \in ∆_m} P^T q$ 
+ $$-\epsilon_t+ \min_{P \in ∆_n} \max_{q \in ∆_m} P^T q$$ 
 
-
-$\min_p \max_q P^T M Q - \epsilon$ t \leq \max_q \min_p p^T M q + \epsilon_t$  the only thing that has a t now is $\epsilon$. 
+$\min_p \max_q P^T M Q - \epsilon_t \leq \max_q \min_p p^T M q + \epsilon_t$  the only thing that has $t$ now is $\epsilon$. 
 
 The idea is if you gave me some time to learn from your actions, I can do as well as if I knew them in advance and had to commit to a fixed rate. 
 
