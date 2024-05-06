@@ -101,14 +101,14 @@ What's going on here? The players both pick their mix strategies. And then each 
 
 Both players use the exponential weights algorithm to update their probability distributions on the actions. The indices i and j are the these are the actions. The matrix goes over rows I and columns j. So 1 player is getting the distribution of the rows, the other player is the distribution of the columns in the matrix.
 
-Consider $\frac{1}{T}\sum P_t^T M Q_t$ And this is the expected value lost by the P player. The row player plays $p_t$ and Q player plays $q_t$. How much did the row player lose over the course of this game on average? We take the inner product of $q_t$ with the M as $l_{t}$. 
+Consider $\frac{1}{T}\sum p_t^T M q_t$ And this is the expected value lost by the P player. The row player plays $p_t$ and Q player plays $q_t$. How much did the row player lose over the course of this game on average? We take the inner product of $q_t$ with the M as $l_{t}$. 
 
- $$\min_{p\in \Delta_n} \sum P^T l(t)$$
+ $$\min_{p\in \Delta_n} \sum p^T l(t)$$
 
 
- $$-\epsilon_t+ \min_{P \in ∆_n} \max_{q \in ∆_m} P^T q$$ 
+ $$-\epsilon_t+ \min_{p \in ∆_n} \max_{q \in ∆_m} p^T q$$ 
 
-$\min_p \max_q P^T M Q - \epsilon_t \leq \max_q \min_p p^T M q + \epsilon_t$  the only thing that has $t$ now is $\epsilon$. 
+$\min_p \max_q p^T M q - \epsilon_t \leq \max_q \min_p p^T M q + \epsilon_t$  the only thing that has $t$ now is $\epsilon$. 
 
 The idea is if you gave me some time to learn from your actions, I can do as well as if I knew them in advance and had to commit to a fixed rate. 
 
