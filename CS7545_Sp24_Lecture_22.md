@@ -99,7 +99,7 @@ $l_{t}$ is going to equal $Mq_t$. And $g_t$ is going to equal $M^T p^T$.
 
 What's going on here? The players both pick their mix strategies. And then each of them is going to look at their opponents mixed strategy and figure out the loss vector for their actions on this round. If my opponent tells me that they're going to play rock half the time and then paper the other half the time and then scissors 0\% of the time.If the column player does $\frac{1}{2}$, $\frac{1}{2}$, 0, you can multiply this matrix out to figure out what the loss vector for the row player.
 
-Both players use the exponential weights algorithm to update their probability distributions on the actions. The indices i and j are the these are the actions. The matrix goes over rows I and columns j. So 1 player is getting the distribution of the rows, the other player is the distribution of the columns in the matrix.
+Both players use the exponential weights algorithm to update their probability distributions on the actions. The indices $i$ and $j$ are the actions. The matrix goes over rows $i$ and columns $j$. So 1 player is getting the distribution of the rows, the other player is the distribution of the columns in the matrix.
 
 Consider $\frac{1}{T}\sum p_t^T M q_t$ And this is the expected value lost by the P player. The row player plays $p_t$ and Q player plays $q_t$. How much did the row player lose over the course of this game on average? We take the inner product of $q_t$ with the M as $l_{t}$. 
 
