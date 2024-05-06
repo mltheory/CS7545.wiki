@@ -83,6 +83,9 @@ Would you rather be the first player or the second player? P player goes first, 
 For any $\epsilon$, I'm going to show this and then the corollary C is true without $\epsilon$, which is obvious. If it's true for small $\epsilon$, it's true for $\epsilon$=0 too.
 
 
- **Claim:** There exists an algorithm which determines $w_T = l_1$ of the $l_{t-1}$, this is going to be inside of simplex such that $\frac{1}{ T} \sum w e^T l_{t} - \min{\sum l_{t} = o(1).$
+ **Claim:** There exists an algorithm which determines $w_T = l_1$ of the $l_{t-1}$, this is going to be inside of simplex such that 
+$$
+\frac{1}{T} \sum w e^T l_{t} - \min{\sum l_{t} = o(1).
+$$
 
 Fact: with exponential weights our algorithm is to set t equal to $\frac{log(n)}{ \epsilon^2}$ and solve for $t$.
