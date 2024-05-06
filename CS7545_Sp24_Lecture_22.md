@@ -77,7 +77,7 @@ Would you rather be the first player or the second player? P player goes first, 
 
 ##### Claim
 $$
-\min_{p\in \Delta}(\max{q \in \Delta_m}  P^TMQ \leq \max_{q \in \Delta}  \min_{p\in \Delta_n}P^T Q + \epsilon
+\min_{p\in \Delta}\max{q \in \Delta_m}  p^TMq \leq \max_{q \in \Delta_m}  \min_{p\in \Delta_n}p^TMq + \epsilon
 $$
 
 For any $\epsilon$, I'm going to show this and then the corollary C is true without $\epsilon$, which is obvious. If it's true for small $\epsilon$, it's true for $\epsilon$=0 too.
@@ -95,7 +95,7 @@ rounds. V equals the 1s vector for $T = 1... T$.The Loss vector for the for the 
 
 $$p_{t}=w_t \sum q_{t}=V_t \sum V_t$$
 
-$l_{t}$ is going to equal $Mq_t$. And $g_t$ is going to equal $M^T PT$. 
+$l_{t}$ is going to equal $Mq_t$. And $g_t$ is going to equal $M^T p^T$. 
 
 What's going on here? The players both pick their mix strategies. And then each of them is going to look at their opponents mixed strategy and figure out the loss vector for their actions on this round. If my opponent tells me that they're going to play rock half the time and then paper the other half the time and then scissors 0\% of the time.If the column player does $\frac{1}{2}$, $\frac{1}{2}$, 0, you can multiply this matrix out to figure out what the loss vector for the row player.
 
