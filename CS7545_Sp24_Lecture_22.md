@@ -76,9 +76,9 @@ Would you rather be the first player or the second player? P player goes first, 
 ## Minimax Theorem and its Relation to Online Learning
 
 ##### Claim
- $$
- \min_{p\in \Delta}(\max{q \in \Delta}  P^TMQ \leq \max_{q \in \Delta}  \min_{p\in \Delta}P^T Q + $\epsilon$
- $$
+$$
+\min_{p\in \Delta}(\max{q \in \Delta}  P^TMQ \leq \max_{q \in \Delta}  \min_{p\in \Delta}P^T Q + $\epsilon$
+$$
 
 For any $\epsilon$, I'm going to show this and then the corollary C is true without $\epsilon$, which is obvious. If it's true for small $\epsilon$, it's true for $\epsilon$=0 too.
 
