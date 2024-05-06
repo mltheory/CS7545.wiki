@@ -77,15 +77,28 @@ Would you rather be the first player or the second player? P player goes first, 
 
 ##### Claim
 $$
-\min_{p\in \Delta}(\max{q \in \Delta}  P^TMQ \leq \max_{q \in \Delta}  \min_{p\in \Delta}P^T Q + $\epsilon$
+\min_{p\in \Delta}(\max{q \in \Delta}  P^TMQ \leq \max_{q \in \Delta}  \min_{p\in \Delta}P^T Q + \epsilon
 $$
 
 For any $\epsilon$, I'm going to show this and then the corollary C is true without $\epsilon$, which is obvious. If it's true for small $\epsilon$, it's true for $\epsilon$=0 too.
 
 
  **Claim:** There exists an algorithm which determines $w_T = l_1$ of the $l_{t-1}$, this is going to be inside of simplex such that 
-$$
-\frac{1}{T} \sum w e^T l_{t} - \min{\sum l_{t} = o(1)
-$$
+
+$$\frac{1}{T} \sum w e^T l_{t} - \min{sum l_{t}=o(1)$$
 
 Fact: with exponential weights our algorithm is to set t equal to $\frac{log(n)}{ \epsilon^2}$ and solve for $t$.
+
+Imagine a protocol: Imagine row and column player play for $t$
+rounds. 
+
+$w_1 = \frac{1}{   N}, \frac{1}{   n}$
+
+V equals the 1s vector for $T = 1... T$.The Loss vector for the for the first players, $l_{t}$ equals $m$
+
+
+$p_{t}=w_t \sum$4 $q_{t}=VT \sum VT.
+
+$l_{t}$ is going to equal $Mq_t$. And $g_t$ is going to equal $M^T PT$. 
+
+What's going on here? The players both pick their mix strategies. And then each of them is going to look at their opponents mixed strategy and figure out the loss vector for their actions on this round. If my opponent tells me that they're going to play rock half the time and then paper the other half the time and then scissors 0\% of the time. We have $0001 -1, 1 -1. 1 -1$. If the column player does $\frac{1}{2}$, $\frac{1}{2}$, 0, you can multiply this matrix out to figure out what the loss vector for the row player
