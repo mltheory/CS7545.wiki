@@ -133,7 +133,7 @@ $$P(\sum\limits_{i}^{n}X_i \geq t) \leq \exp (\frac{-2t^2}{\sum_i (a_i - b_i)^2}
 
 Fun Fact: Professor was asked to speak on Chernoff's 98th birthday on why Chernoff bound is important in machine learning.
 
-**Proof:** Let's analyze the probability that the sum of the random variables $X_i$ exceeds some threshold $t$. For all $\lambda \leq 0$, the following holds:
+**Proof:** Let's analyze the probability that the sum of the random variables $X_i$ exceeds some threshold $t$. For all $\lambda \geq 0$, the following holds:
 $$Pr(\sum\limits_{i=1}^n X_i > t) =  Pr(\exp(\lambda \sum\limits_{i=1}^n X_i) > \exp(\lambda t)))$$
 
 We applied a monotonic transformation to both sides of the inequality involving exponentiation. We include the parameter $\lambda$.
@@ -156,7 +156,7 @@ We can further rewrite
 
 $$\exp(-\lambda t) \prod\limits_{i=1}^{n} \exp(\frac{\lambda^2 (a_i - b_i)^2)}{8}) = \exp(\frac{\sum\limits_{i=1}^{n} (a_i - b_i)^2 \lambda^2}{8} - t\lambda)$$
 
-Notice that we've rewritten the right hand side as $e$ to a second order polynomial multiplied by $\lambda$. Recall that this inequality that we are proving holds for *any* $\lambda$. So we can plug in any $\lambda$ that we'd like. We can obtain $\lambda$ simply by minimizing this function in the exponent. From doing this, we find that our choice of $\lambda$ that we can plug in is
+Notice that we've rewritten the right hand side as $e$ to a second order polynomial multiplied by $\lambda$. Recall that this inequality that we are proving holds for *any* $\lambda \geq 0$. So we can plug in any $\lambda$ that we'd like. We can obtain $\lambda$ simply by minimizing this function in the exponent. From doing this, we find that our choice of $\lambda$ that we can plug in is
 
 $$\lambda = \frac{4t}{\sum\limits_{i=1}^{n} (a_i - b_i)^2}$$
 
