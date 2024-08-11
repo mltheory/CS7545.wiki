@@ -24,7 +24,7 @@ An extremely natural question to ask is how big is $|\hat{\mu}-\mu|$? In other w
 
 By Jensen's inequality applied to the convex function $f(\cdot)=\cdot^2$ and random variable $Z=|\hat{\mu}_n-\mu|$,
 
-$$f(\mathbb{E} Z)\le \mathbb{E}[f(Z)]$$
+$$f(\mathbb{E} [Z])\le \mathbb{E}[f(Z)]$$
 
 which expands to
 
